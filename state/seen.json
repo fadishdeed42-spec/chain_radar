@@ -2,9 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1795790385.089649,
-1795792144.6724732,
-1795793135.7068365,
 1795796836.5423794,
 1795803308.2048519,
 1795848904.7954261,
@@ -13,7 +10,8 @@
 1795851955.921096,
 1795862013.8380466,
 1795863847.4807928,
-1795876024.2650912
+1795876024.2650912,
+1795882184.1707432
 ],
 "menu": {
 "02553bfbed08": {
@@ -250,19 +248,6 @@
 "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report"
 ]
 },
-"16d40d2318b3": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1795709079.57579,
-"t0": 1795687516.0,
-"tgtext": "\ud83d\udd25 JUST IN: Vitalik Buterin advocates for open-source hardware to improve security and verifiability, introducing a new mantra: \u201cNot your silicon, not your keys.\u201d\n\nNews | Markets | YouTube",
-"title": "Vitalik Buterin advocates for open-source hardware to improve security and verifiability, introducing a new mantra: \u201cNot your silicon, not your keys.\u201d",
-"url": "https://t.me/cointelegraph/73542",
-"urls": []
-},
 "171ec461b880": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -336,7 +321,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795872216.0,
 "tgtext": "",
 "title": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic",
@@ -695,7 +680,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795863831.0,
 "tgtext": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment\n\nFormer FTX COO Constance Wang recalled in a post that after CZ announced he would sell FTT on November 6, 2022, roughly $6 billion left the platform within 72 hours. On November 8, she saw a massive negative figure at the bottom of the balance sheet; Binance then quickly walked away on Wednesday after receiving due diligence documents, and Bahamian regulators froze local entity assets the next day. Constance revealed that at around 4:40 a.m. on November 11, the team received a message from Justin Sun offering $4 billion in liquidity backed by the FTX Ventures portfolio\u2014arriving roughly 10 minutes after SBF had signed the letter appointing John Ray as the new CEO. Although SBF tried to revoke the appointment, it was too late, and Ray took FTX and its affiliates into Chapter 11 bankruptcy hours later. \u2014 link",
 "title": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment",
@@ -944,7 +929,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795868752.0,
 "tgtext": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik\n\nCZ: Negative Comments Could Discourage Vitalik\n\nBinance founder Changpeng Zhao (CZ) said at BNB Bangkok Demo Night on November 27 that he has known Vitalik Buterin since 2013 and initially doubted he could build Ethereum. CZ believes crypto would be much smaller without Ethereum, possibly lacking ICOs and ERC-20 tokens. Binance launched in 2017, with BNB initially an Ethereum-based ERC-20 token before becoming native a few years later. CZ said negative comments about ETH's price might demotivate Vitalik, while more community encouragement could help him spend more time on Ethereum. He believes Vitalik remains committed to building it. \u2014 link",
 "title": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik",
@@ -1376,6 +1361,34 @@
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93OTFkR0Uwemkwc2ZEaTgtQVdieEswN0laYURLSWtWLWlKTzY5WDFZbDhTempWQ3hlRmtHRm9jd0I3c29sTVNicjRXQXpIQkpidV9mVEpSU1ZmU01sVUxTZC1xNU9yS203d0JuZFAtcjVlQThDYUE?oc=5",
 "urls": []
 },
+"599b79b2aea1": {
+"coin": "ethereum",
+"src": "24/7 Wall St.",
+"srcs": [
+"24/7 Wall St.",
+"BeInCrypto",
+"Watcher.Guru"
+],
+"t": 1795882184.1707432,
+"t0": 1795865854.0,
+"tgtext": "JUST IN: Trump family's World Liberty Financial $WLFI cryptocurrency has now crashed over 50% in the past 10 hours.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
+"title": "How Much Ethereum Does Trump\u2019s World Liberty Hold After Its $19 Million Loss?",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUNNeUFXMDdQbXVMSTNTVGFfQi1SYlZwSm1pdmM3WVpWcGFLUHY1VVluYUIwUFVUdlBzYUhIcXdLaHJFNDhuR1hBS1Jrc1R1S1NNZWdVc1BnY1NKOTRoenpfOEVmMFVhYWVBQ2IyZWVtM253YU5sUU84MDhrX2pKVno4Uldta0V3d0xnMlpSMDZHN1g1RURGZl9sNU9zdFBLcV83MDBZTlllWmJISUtxcEtrdmhxaVVNWUp2eDZlc1dVcXBvcmZESDhFX3lYdw?oc=5",
+"urls": []
+},
+"59da22ed98f8": {
+"coin": "world-liberty-financial",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1795881878.3331275,
+"t0": 1795881554.0,
+"tgtext": "JUST IN: Trump family's World Liberty Financial $WLFI cryptocurrency has now crashed over 50% in the past 10 hours.\n\n@WatcherGuru",
+"title": "Trump family's World Liberty Financial WLFI cryptocurrency has now crashed over 50% in the past 10 hours.",
+"url": "https://t.me/WatcherGuru/16380",
+"urls": []
+},
 "5b770edabd40": {
 "coin": "bitcoin",
 "src": "Yahoo Finance",
@@ -1627,7 +1640,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795872480.0,
 "tgtext": "",
 "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -1929,7 +1942,7 @@
 "Traders Union",
 "TradingView"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795874400.0,
 "tgtext": "",
 "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
@@ -2036,7 +2049,7 @@
 "Pluang",
 "www.tokenpost.com"
 ],
-"t": 1795881262.8138454,
+"t": 1795882184.1707432,
 "t0": 1795873424.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations hit $13.87M as price dips slightly to $59,030",
@@ -2685,7 +2698,7 @@
 "Crypto News",
 "Cryptonews.net"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795861200.0,
 "tgtext": "",
 "title": "Binance After The $6.3 Billion Hack: Co-CEO Richard Teng Explains Why Trust Hasn't Been Hit",
@@ -3387,7 +3400,7 @@
 "BigGo Finance",
 "Investing.com"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795863900.0,
 "tgtext": "",
 "title": "Bitcoin price falls below $60,000 as whales buy dip, ETF outflows mount",
@@ -3682,6 +3695,19 @@
 "tgtext": "JUST IN: Elon Musk says the goal of Grok Bot is to allow users to build an entire company with AI.\n\n@WatcherGuru",
 "title": "Elon Musk says the goal of Grok Bot is to allow users to build an entire company with AI.",
 "url": "https://t.me/WatcherGuru/16372",
+"urls": []
+},
+"e043c58e3365": {
+"coin": "bitcoin",
+"src": "TradingView",
+"srcs": [
+"TradingView"
+],
+"t": 1795881878.3331275,
+"t0": 1795868433.0,
+"tgtext": "",
+"title": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin'",
+"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWEUwQXhiRmlNbE53N0ZrbjhjZUFLd0hUZHBvUlJfY3JTeW56TUNMOWhiajFfUF9DTE9HZXZzdDFGUm10dWhjZHZucHN0MllNbVA0azlCQ3VYa2U3N3FRTEd3TUtHQTJscUhBM0gyTlNJZGJCVVpjS3REZl9lclp5NUdFS3RsTl81TEt2STk3dG1wNE1hSXRVd1JIbGxTUERKd0JoT1lFMG5YVzlRNEN5d2NGcnhtS2xweUxsamIwNFRLYkwyTmVQWUwwTHZHVWV1alhCWmRIUTM2dUt6UmZLYTRsY2Y4T0h5dUZGOXBQMF80S0N1UXA5Z3hqQkRuaGh0MHJXd1IxVjZDb2dS?oc=5",
 "urls": []
 },
 "e05c594ff4a8": {
@@ -4096,7 +4122,7 @@
 "CryptoTicker.io",
 "Inshorts"
 ],
-"t": 1795881568.8698254,
+"t": 1795882184.1707432,
 "t0": 1795864344.0,
 "tgtext": "",
 "title": "Trump's own crypto WLFI crashes, his other crypto USD1 now worth less than $1",
@@ -4265,24 +4291,24 @@
 "000a8e71a008": 0.025,
 "05eaa03e5344": 0.035,
 "0a105dd0b7d2": 0.059,
+"0bcd6f990876": 0.142,
 "127fefa6c14e": 0.025,
-"1314e55f3574": 0.043,
 "1b3bff702b70": 0.069,
 "1be5d11d43be": 0.369,
 "26e2a858cc39": 0.081,
 "277f8c60c570": 0.056,
-"2824852cf548": 0.352,
-"2c2ac1f916d1": 0.057,
+"2c2ac1f916d1": 0.139,
 "322a309eb89f": 0.458,
-"388d9f3ce140": 0.175,
 "3f974b84f919": 0.509,
 "403115168ba1": 0.177,
+"418429c58087": 0.099,
 "4239e3f859cd": 0.169,
 "4ff3f81206a1": 0.053,
-"599b79b2aea1": 0.098,
-"6a6a3e8d9c82": 0.251,
+"599b79b2aea1": 0.999,
+"5ef8f6f857bd": 0.041,
+"6a6a3e8d9c82": 0.212,
 "6e6536dff442": 0.023,
-"7217ac59074b": 0.094,
+"7217ac59074b": 0.116,
 "78f7a83e386d": 0.086,
 "7a870c23bc76": 0.116,
 "7d7a53118a38": 0.37,
@@ -4297,52 +4323,13 @@
 "d374356bc163": 0.115,
 "d4be390dab02": 0.386,
 "d71909e8c3b0": 0.095,
-"dd39508ec19b": 0.064,
 "f0f4df77966a": 0.018,
+"f4b1c88faf8f": 0.115,
 "f542deb39f21": 0.063,
 "f907c0fdceee": 0.335,
 "fefdc339086e": 0.103
 },
 "sent": [
-{
-"e": [
-"binance",
-"fca",
-"hack",
-"highlights",
-"laundering",
-"money",
-"plans",
-"risks",
-"rules",
-"tighter"
-],
-"k": [
-"hack"
-],
-"t": 1795706012.3896415,
-"u": [
-"https://news.google.com/rss/articles/CBMixAFBVV95cUxOZElDVDU3Q2ZGaXFCOWpSVkFrNkMwSjRScXpDeUk2WnpiVWtpNEd0R0RjNjZEelNOZUlyR29TVklKUUliNmNIbmNaSXp1N1pKZWJsVDBlODlxQ2J4d25tZEVfOEdBNDV4WGphLVkxSGFvQ2ZaS1NaWHZnbFljOEpvQVd6MnlXZGFkUmNtV3hselpMOS1zLVN2V0hMbEl1Vl9UTmZoMW1pSk1JcFdvRTFwYUY2Qk9BVEMxZDAyMGF3WHdVQmFJ?oc=5",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE5uYWxWNW9EcFlnMkdvMk95d0s1MW1LZEJNMVpuczJfY0hNTG9sZDhWdXkyNk9VRDBTdlVRdWZYbE9DUmJIMFlkZElSc2lXN2RycmNPMGROZ0FrazF3Rl9fYUVtN2V2eloya0FUT1h6RzVOZS0wRXBpMFFEZw?oc=5",
-"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY2o0Z2tSSGR5NmxjNlYwbnRlTTNZdnplUXNxeXdySHVLMTBnbk94YXhZQTJ0ZjB1Y1ZuZ3Z0QzhzS2hhcjE3dy1Ba1RtV1BGQ0s4MlJEVFF4NFp2OWg0UjlqT0pwMDNxZmxUX2hxcFpCM3cyeGlfX3JhaGQ4WldMLW5HdzRJazlHSGVKakJueEI5Rm1vNGNoMjFYd1JfTzJTdGdoVWgxYTBvTlFPVnpRT0I3b3FLQUc5aXVQZ3JITmFHTGZYS19rd3ZnTS1GdVJvZ2lxUE9WOU13Rk5V?oc=5",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNak1GeGFtY2NNZUlnWGtyaVh2WkI2MkdoVmFEXzk5RnZNN3gxSmZ5a00xcUdYZnVzRXZuUVhlYlRPZWdNclhMbGxIUldUdW5ZeEQwRGhOUzdLY0hXZzcxQzZIYU01OThBcE45bzA0MUw3b0hVcHZ0TGNFZUNIQWdzWjMyR1V0Y1B5eWNEUEVncGdZNGlObkYwYWFXNW5ycVMzQ3FoNkxRQnhoZw?oc=5",
-"https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-"https://news.google.com/rss/articles/CBMikgJBVV95cUxPMTlqcURSLWt0c3hhc1pXMDJWNWNCMFNZQUtQX1ZDMThnbG5jNTl5SE9tdmxfREJJaGMyc1VXQTRvNEpMTTNtZTliRHdvb2I4b05zMzJBRVFDMVExSllsOUx5ZXJkSkxSU1ZXaktYaERFQjU1STRSOWVkbnNHY0ZrWjhYXy1Md3dkN3Vqb3pQSC1OZXJJOHdTbkFOeVcyUnQyZkxkanJyZDItRl92Sm5xTlgxblVXWXM4LW15eDZ2bGRPWlpEeDhnNGo4ZnZyQmVyOHlmdUQ3cElXRE1nV0JmZ3I1NS1tQUxPRVpHclV5MXF5MkdpWDRJUGFWMFJraTZOUC04WVE4NVB4RjNtQkZPOW5B0gGXAkFVX3lxTE42Q2NVeWJubzlzZnZUbmM4MlNpWHdoU1JTcUxrX2pxU2JvdzVjc3RFa0hSUEc0QWFmT3lna2lQUkYtOG1YMkl6SzNPSGZqMzhOWEtwZktEa3JMYlBpYUdSN2VyVnRqYll0YUJ4U2RpT2ZQOVVhanpjQ0k1MG4xR1pOaWJqYmNDZnNLVW8tdTczYko5MEtEdWlmZ3B5YXprbzBRNmYtMmQyQktsT3RpTlR5ajNfYUJkUzJQRWhubW42ek1WbDJxWjlIeTh4TU5obXhwMUxxanJ5cGZFc3k5ai1mQzBRaG1PTE9UcDhXbENHSXZrTERaSXo4STBhaHltOVhGYUZmNGZMNWRPVEJ6NTJmS3VfYzFvcw?oc=5"
-],
-"w": [
-"binance",
-"defi",
-"fca",
-"hack",
-"highlights",
-"laundering",
-"money",
-"plans",
-"risks",
-"rules",
-"tighter"
-]
-},
 {
 "e": [
 "gdp",
@@ -5454,71 +5441,103 @@
 "won",
 "you"
 ]
+},
+{
+"e": [
+"does",
+"hold",
+"liberty",
+"loss",
+"million",
+"much",
+"trump",
+"world"
+],
+"k": [],
+"t": 1795882184.1707432,
+"u": [
+"https://news.google.com/rss/articles/CBMic0FVX3lxTE45ZkY3emZYUDVQdVI3dEFUZzFNWm5HMXhTUE0tNmVQTFFvd2owM3kzRDd4RDByYTF1UWpIbXdOazRBcUtldUk1UTZwR2RhQ2VEVWI5eXhtdnJSc3RTSXotOHFyWjZCUl9NY1dsX0lHU3dQamM?oc=5",
+"https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUNNeUFXMDdQbXVMSTNTVGFfQi1SYlZwSm1pdmM3WVpWcGFLUHY1VVluYUIwUFVUdlBzYUhIcXdLaHJFNDhuR1hBS1Jrc1R1S1NNZWdVc1BnY1NKOTRoenpfOEVmMFVhYWVBQ2IyZWVtM253YU5sUU84MDhrX2pKVno4Uldta0V3d0xnMlpSMDZHN1g1RURGZl9sNU9zdFBLcV83MDBZTlllWmJISUtxcEtrdmhxaVVNWUp2eDZlc1dVcXBvcmZESDhFX3lYdw?oc=5",
+"https://t.me/WatcherGuru/16380"
+],
+"w": [
+"$19",
+"does",
+"ethereum",
+"hold",
+"how",
+"liberty",
+"loss",
+"million",
+"much",
+"trump",
+"world"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"599b79b2aea1",
+42,
+272,
+3
+],
+[
 "a4ae43bc0702",
-64,
-339,
-12
+63,
+350,
+11
 ],
 [
 "3f974b84f919",
-14,
-214,
+13,
+224,
 1
 ],
 [
 "322a309eb89f",
-32,
-296,
+31,
+306,
 1
 ],
 [
 "d4be390dab02",
-27,
-294,
+26,
+305,
 2
 ],
 [
 "7d7a53118a38",
 80,
-119,
-6
+130,
+5
 ],
 [
 "1be5d11d43be",
 28,
-156,
+166,
 1
 ],
 [
-"2824852cf548",
-27,
-357,
-3
+"f907c0fdceee",
+23,
+297,
+2
 ],
 [
-"f907c0fdceee",
-24,
-287,
+"80339bb8661b",
+41,
+146,
 2
 ],
 [
 "6a6a3e8d9c82",
 33,
-151,
-1
-],
-[
-"77d3bb8d5544",
-1,
-357,
+162,
 1
 ]
 ],
-"top_at": 1795881568.8698254
+"top_at": 1795882184.1707432
 }
