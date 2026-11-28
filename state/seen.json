@@ -337,7 +337,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795872216.0,
 "tgtext": "",
 "title": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic",
@@ -711,7 +711,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795863831.0,
 "tgtext": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment\n\nFormer FTX COO Constance Wang recalled in a post that after CZ announced he would sell FTT on November 6, 2022, roughly $6 billion left the platform within 72 hours. On November 8, she saw a massive negative figure at the bottom of the balance sheet; Binance then quickly walked away on Wednesday after receiving due diligence documents, and Bahamian regulators froze local entity assets the next day. Constance revealed that at around 4:40 a.m. on November 11, the team received a message from Justin Sun offering $4 billion in liquidity backed by the FTX Ventures portfolio\u2014arriving roughly 10 minutes after SBF had signed the letter appointing John Ray as the new CEO. Although SBF tried to revoke the appointment, it was too late, and Ray took FTX and its affiliates into Chapter 11 bankruptcy hours later. \u2014 link",
 "title": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment",
@@ -947,7 +947,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795868752.0,
 "tgtext": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik\n\nCZ: Negative Comments Could Discourage Vitalik\n\nBinance founder Changpeng Zhao (CZ) said at BNB Bangkok Demo Night on November 27 that he has known Vitalik Buterin since 2013 and initially doubted he could build Ethereum. CZ believes crypto would be much smaller without Ethereum, possibly lacking ICOs and ERC-20 tokens. Binance launched in 2017, with BNB initially an Ethereum-based ERC-20 token before becoming native a few years later. CZ said negative comments about ETH's price might demotivate Vitalik, while more community encouragement could help him spend more time on Ethereum. He believes Vitalik remains committed to building it. \u2014 link",
 "title": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik",
@@ -986,6 +986,19 @@
 "urls": [
 "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"4239e3f859cd": {
+"coin": "",
+"src": "CoinMarketCap",
+"srcs": [
+"CoinMarketCap"
+],
+"t": 1795873625.4801846,
+"t0": 1795861278.0,
+"tgtext": "",
+"title": "Initia Halts Layer 1 and Rollups After Security Incident",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVUlKbkpBY0hZY0dWdDhNVFlmQWNtWWhDUi1BWVQyRnM3MDJDT3dPbUEyemlfWGNtcEstLUdvNzVKZmNLdm8xY3Y0MU5CaTFYUlJkeGNkTDBKSzQ5cGVFWE1TQV9LZUZJQWNmQVJFWEdHU0dOUGctazBPZmNHTVo4R0hQbGRZaXI0WXVj?oc=5",
+"urls": []
 },
 "43e8063b1638": {
 "coin": "",
@@ -1661,7 +1674,7 @@
 "Digg",
 "Incrypted"
 ],
-"t": 1795873013.7986414,
+"t": 1795873625.4801846,
 "t0": 1795854127.0,
 "tgtext": "",
 "title": "Binance After The $6.3 Billion Hack: Co-CEO Richard Teng Explains Why Trust Hasn't Been Hit",
@@ -1854,7 +1867,7 @@
 "srcs": [
 "Coinpedia"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795869227.0,
 "tgtext": "",
 "title": "Bitcoin Price Crashes Below $60K Again: Why Is BTC Struggling to Sustain Its Recovery?",
@@ -2358,7 +2371,7 @@
 "Pluang",
 "The Crypto Times"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795856060.0,
 "tgtext": "",
 "title": "Bitcoin dips below $60K amid Wall Street's best week since 2022 and heavy crypto liquidations.",
@@ -2807,21 +2820,6 @@
 "url": "https://t.me/binance_announcements/9174",
 "urls": []
 },
-"b51208dae523": {
-"coin": "bitcoin",
-"src": "Crypto News",
-"srcs": [
-"Crypto News",
-"The Crypto Times",
-"Yahoo Finance"
-],
-"t": 1795700798.6020107,
-"t0": 1795681718.0,
-"tgtext": "",
-"title": "21Shares warns Bitcoin could fall to $53,250 as stablecoin supply sees biggest drop since Terra collapse",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjZQNFNwZVRMOXZlbzV0S3BBV2hPNXpudFdYVjFNcU1uUnlyZkg0SjZJclEzN2dBSlNFRnNoYVJpbFhwODRFZFBLMDFMZjBkS2sybHRMWjQ4bzY3c3I2WlZJVko2S1FITjRJVnpRY0NWRWFUT2NrckU0eGcwbFVMRQ?oc=5",
-"urls": []
-},
 "b5e71bc5e749": {
 "coin": "hyperliquid",
 "src": "NewsCord",
@@ -2843,9 +2841,10 @@
 "coin": "bitcoin",
 "src": "CoinDesk",
 "srcs": [
-"CoinDesk"
+"CoinDesk",
+"Cryptonews.net"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795870938.0,
 "tgtext": "",
 "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
@@ -3842,15 +3841,17 @@
 "src": "Inshorts",
 "srcs": [
 "CoinDesk",
+"Cointelegraph",
 "Inshorts"
 ],
-"t": 1795873318.5437117,
+"t": 1795873625.4801846,
 "t0": 1795858371.0,
 "tgtext": "",
 "title": "Trump's own crypto WLFI crashes, his other crypto USD1 now worth less than $1",
 "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3hfSEt3VnI2Tk5sTXY3NGd1TkZRNE9sdFQwMEV6OEg2S3FoaFppWGJKU080MnpsNVBwNXZpZlhsQWZ1ZWppc1JQajh3My1uY2VZenF5SDZ1N2E2eWtOOGsyTkg3Y01lT2V3SlJ0RWVvMm5fRVI0czZKeWxYUG85WDFkUzNpN2hBRHVOcE1vQ19DWXBIV3NLa3htaERteldYNklYSE5pQ3M0SC1sU000Q3BGbjQ3eDBUNjc3SQ?oc=5",
 "urls": [
-"https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+"https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+"https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "ea1e06825648": {
@@ -4182,7 +4183,7 @@
 "Cryptonews.net",
 "Startup Fortune"
 ],
-"t": 1795873013.7986414,
+"t": 1795873625.4801846,
 "t0": 1795870544.0,
 "tgtext": "",
 "title": "OKX CEO Dismisses $2 Billion Hack Rumors After Friday Night Crypto Panic",
@@ -4287,38 +4288,38 @@
 "2c2ac1f916d1": 0.085,
 "322a309eb89f": 0.855,
 "3f974b84f919": 0.613,
-"4239e3f859cd": 0.179,
+"4239e3f859cd": 0.368,
 "491d7c1404d9": 0.04,
 "4ff3f81206a1": 0.079,
 "5b1561f4f25f": 0.033,
+"6cf3b0d7788d": 0.558,
 "6f8230974cc6": 0.04,
 "7217ac59074b": 0.137,
 "7630b58bf042": 0.049,
 "7878e6680e30": 0.152,
+"7a77c27795a0": 0.036,
 "7a870c23bc76": 0.273,
-"8e2d9eeb74c8": 0.03,
+"8c79fc8bb84a": 0.13,
 "90a73a0ec920": 0.148,
 "91f824e31554": 0.036,
 "992b7d97ca32": 0.38,
-"a4ae43bc0702": 0.323,
 "a4bb3d0377bf": 0.05,
+"a83c6a29f5fa": 0.2,
 "a83fcebdbbe4": 0.027,
 "af02023ca3ef": 0.055,
-"b2d89665b3f6": 0.161,
-"b604fd8ac887": 0.222,
-"b8b47e510644": 0.078,
+"b604fd8ac887": 0.345,
 "b93d562c6cf9": 0.043,
 "c4dfa65a4484": 0.056,
 "c7c3725c0f84": 0.117,
-"d4be390dab02": 0.071,
+"d02ead7f7bb9": 0.265,
 "d6e5c956c65f": 0.05,
 "d71909e8c3b0": 0.139,
-"d947e2bc19e1": 0.033,
 "dcd0186856f5": 0.09,
 "dd19ee6e578b": 0.098,
-"ea1a4bcc97ba": 0.734,
-"ec297c1b9d05": 0.138,
-"edf1dc185779": 0.841
+"e97855676da8": 0.032,
+"ea1a4bcc97ba": 0.912,
+"f907c0fdceee": 0.235,
+"fc31c2ce3440": 0.29
 },
 "sent": [
 {
@@ -5576,65 +5577,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"ea1a4bcc97ba",
+51,
+254,
+3
+],
+[
 "322a309eb89f",
 47,
-158,
+163,
 1
-],
-[
-"edf1dc185779",
-23,
-358,
-2
-],
-[
-"ea1a4bcc97ba",
-41,
-249,
-2
 ],
 [
 "3f974b84f919",
 18,
-76,
+81,
 1
+],
+[
+"6cf3b0d7788d",
+66,
+325,
+9
 ],
 [
 "1be5d11d43be",
 28,
-18,
+23,
 1
 ],
 [
 "992b7d97ca32",
-27,
-288,
+26,
+293,
 2
 ],
 [
-"a4ae43bc0702",
-83,
-202,
-5
-],
-[
-"7a870c23bc76",
-20,
-68,
+"4239e3f859cd",
+29,
+206,
 1
 ],
 [
 "b604fd8ac887",
-10,
-40,
-1
+28,
+45,
+2
 ],
 [
-"cec3aa74ca6f",
-0,
-359,
+"fc31c2ce3440",
+68,
+51,
+2
+],
+[
+"7a870c23bc76",
+20,
+73,
 1
 ]
 ],
-"top_at": 1795873318.5437117
+"top_at": 1795873625.4801846
 }
