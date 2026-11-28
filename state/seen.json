@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1795777659.946888,
-1795784153.82351,
 1795790385.089649,
 1795792144.6724732,
 1795793135.7068365,
@@ -14,7 +12,8 @@
 1795850734.8844972,
 1795851955.921096,
 1795862013.8380466,
-1795863847.4807928
+1795863847.4807928,
+1795876024.2650912
 ],
 "menu": {
 "02553bfbed08": {
@@ -337,7 +336,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795872216.0,
 "tgtext": "",
 "title": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic",
@@ -698,7 +697,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795863831.0,
 "tgtext": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment\n\nFormer FTX COO Constance Wang recalled in a post that after CZ announced he would sell FTT on November 6, 2022, roughly $6 billion left the platform within 72 hours. On November 8, she saw a massive negative figure at the bottom of the balance sheet; Binance then quickly walked away on Wednesday after receiving due diligence documents, and Bahamian regulators froze local entity assets the next day. Constance revealed that at around 4:40 a.m. on November 11, the team received a message from Justin Sun offering $4 billion in liquidity backed by the FTX Ventures portfolio\u2014arriving roughly 10 minutes after SBF had signed the letter appointing John Ray as the new CEO. Although SBF tried to revoke the appointment, it was too late, and Ray took FTX and its affiliates into Chapter 11 bankruptcy hours later. \u2014 link",
 "title": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment",
@@ -934,7 +933,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795868752.0,
 "tgtext": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik\n\nCZ: Negative Comments Could Discourage Vitalik\n\nBinance founder Changpeng Zhao (CZ) said at BNB Bangkok Demo Night on November 27 that he has known Vitalik Buterin since 2013 and initially doubted he could build Ethereum. CZ believes crypto would be much smaller without Ethereum, possibly lacking ICOs and ERC-20 tokens. Binance launched in 2017, with BNB initially an Ethereum-based ERC-20 token before becoming native a few years later. CZ said negative comments about ETH's price might demotivate Vitalik, while more community encouragement could help him spend more time on Ethereum. He believes Vitalik remains committed to building it. \u2014 link",
 "title": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik",
@@ -980,7 +979,7 @@
 "srcs": [
 "CoinMarketCap"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795861278.0,
 "tgtext": "",
 "title": "Initia Halts Layer 1 and Rollups After Security Incident",
@@ -1211,7 +1210,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795868433.0,
 "tgtext": "",
 "title": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin'",
@@ -1875,9 +1874,11 @@
 "src": "CoinDesk",
 "srcs": [
 "CoinDesk",
-"Crypto Briefing"
+"Crypto Briefing",
+"Traders Union",
+"TradingView"
 ],
-"t": 1795875102.4828463,
+"t": 1795876024.2650912,
 "t0": 1795874400.0,
 "tgtext": "",
 "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
@@ -1968,7 +1969,7 @@
 "Pluang",
 "www.tokenpost.com"
 ],
-"t": 1795875408.491624,
+"t": 1795875718.0940175,
 "t0": 1795873424.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations hit $13.87M as price dips slightly to $59,030",
@@ -2397,7 +2398,7 @@
 "Pluang",
 "The Crypto Times"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795856060.0,
 "tgtext": "",
 "title": "Bitcoin dips below $60K amid Wall Street's best week since 2022 and heavy crypto liquidations.",
@@ -2604,7 +2605,7 @@
 "NDTV Profit",
 "The National"
 ],
-"t": 1795875102.4828463,
+"t": 1795875718.0940175,
 "t0": 1795861200.0,
 "tgtext": "",
 "title": "Binance After The $6.3 Billion Hack: Co-CEO Richard Teng Explains Why Trust Hasn't Been Hit",
@@ -3539,16 +3540,17 @@
 },
 "d947e2bc19e1": {
 "coin": "bitcoin",
-"src": "Investing.com",
+"src": "CryptoTicker.io",
 "srcs": [
 "CryptoTicker.io",
-"Investing.com"
+"Investing.com",
+"Pluang"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795857557.0,
 "tgtext": "",
-"title": "Bitcoin price falls below $60,000 as whales buy dip, ETF outflows mount",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVG5RbV9WdldtMjdNQUg3YlpJeHNjYmEzeVFyLXVQV1NkSW84TFRKMXQ0LVM3cG42WkZsYWtpRHMxZ0lnQ2RnRFAwc0NuU01FZmdSZ2dhNklrQzNLMkFjM2dzTU94MGlOMnVXczl6SVBsU1hwZmpEZEJlVXk3ZzBDZXVkSFg4cXhLem9lNFBrRWtNR0x3Y3pTRzZGODdxQTFuWWZpVi1peEdGdGhQZy0zNVJOSmRtaGVhS21qNERFTlhESHNMc3lIZWowYw?oc=5",
+"title": "Bitcoin price at $59,600 lags Wall Street as ETF outflows hit an eighth day",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1FwWVRIZnlRSU8yV284bzZldFQtM2NZNG9Ddy1sT1E4endaRXl4ZnlyeUQxRXpSbGhpdWZDOEZpbGFWRGxKTllrVVVIRnJrWk92RnJjN0E1akhVUjctRS1LSEZPU3dXdXFXYXVsc1R4bllGZzVVT0tfZWxtdjhuU0R2YjlmalhDalpR?oc=5",
 "urls": []
 },
 "d954b3eaf39d": {
@@ -3603,19 +3605,6 @@
 "urls": [
 "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report"
 ]
-},
-"d9d0f6880e43": {
-"coin": "",
-"src": "www.techtimes.co.uk",
-"srcs": [
-"www.techtimes.co.uk"
-],
-"t": 1795702637.980912,
-"t0": 1795699014.0,
-"tgtext": "",
-"title": "Florida Man Gets 47 Months for Using AI to Clone Streamer's Voice in $260,000 Crypto Scam",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmc4VHZ5TjF0WGt1WDZ5dDZRTXVlQlFuUXJXQjQtRW1oZTVWcmNzcFJma0hLXy00ZnI3V1NfNHF3V3hfaEZWRk5EenU1YU1FNnJSaWE5dmVtSmRPRk1PLWRBcEdUMHVPUGVRMUl0d3c2cW9FUjMzbXNKN3JoQU9jRmhER2JwTENVa2c?oc=5",
-"urls": []
 },
 "da7480c0ace0": {
 "coin": "",
@@ -3736,12 +3725,12 @@
 "src": "NDTV Profit",
 "srcs": [
 "Crypto Briefing",
+"Crypto News",
 "Digg",
-"Livemint",
-"NDTV Profit",
-"The National"
+"Incrypted",
+"Livemint"
 ],
-"t": 1795874126.415691,
+"t": 1795876024.2650912,
 "t0": 1795855803.0,
 "tgtext": "",
 "title": "Binance After The $6.3 Billion Hack: Co-CEO Richard Teng Explains Why Trust Hasn't Been Hit",
@@ -3840,7 +3829,7 @@
 "Cointelegraph",
 "Inshorts"
 ],
-"t": 1795875408.491624,
+"t": 1795876024.2650912,
 "t0": 1795858371.0,
 "tgtext": "",
 "title": "Trump's own crypto WLFI crashes, his other crypto USD1 now worth less than $1",
@@ -4179,7 +4168,7 @@
 "Cryptonews.net",
 "Startup Fortune"
 ],
-"t": 1795873625.4801846,
+"t": 1795876024.2650912,
 "t0": 1795870544.0,
 "tgtext": "",
 "title": "OKX CEO Dismisses $2 Billion Hack Rumors After Friday Night Crypto Panic",
@@ -4282,169 +4271,42 @@
 "277f8c60c570": 0.083,
 "2c2ac1f916d1": 0.085,
 "322a309eb89f": 0.855,
-"388d9f3ce140": 0.245,
 "3f974b84f919": 0.613,
 "4239e3f859cd": 0.368,
 "49091663d98e": 0.112,
 "4dfc3b0f3393": 0.306,
-"6cf3b0d7788d": 0.558,
+"51dd3b60d13b": 0.03,
+"5b1561f4f25f": 0.033,
 "6f8230974cc6": 0.04,
 "7217ac59074b": 0.137,
 "7630b58bf042": 0.049,
 "7878e6680e30": 0.124,
 "7a870c23bc76": 0.273,
-"7d7a53118a38": 0.305,
-"80339bb8661b": 0.313,
+"7d7a53118a38": 0.274,
+"80339bb8661b": 0.072,
+"85d69e24c7b4": 0.187,
 "8a18e03617d1": 0.27,
-"8c79fc8bb84a": 0.285,
 "90a73a0ec920": 0.148,
-"96af644fbf77": 0.033,
+"91f824e31554": 0.036,
 "992b7d97ca32": 0.38,
 "af02023ca3ef": 0.055,
+"b604fd8ac887": 0.222,
+"b8b47e510644": 0.078,
 "b93d562c6cf9": 0.043,
 "bb28f2f9fa30": 0.167,
 "c4dfa65a4484": 0.056,
 "c7c3725c0f84": 0.26,
 "d6e5c956c65f": 0.05,
+"d71909e8c3b0": 0.139,
 "d75bcdc7803e": 0.132,
-"d947e2bc19e1": 0.498,
+"d947e2bc19e1": 0.507,
 "dcd0186856f5": 0.09,
 "dd19ee6e578b": 0.098,
-"dd39508ec19b": 0.151,
-"e97855676da8": 0.038,
+"e2518bcade28": 0.502,
 "ea1a4bcc97ba": 0.94,
-"f09c9a6c838a": 0.148,
-"f907c0fdceee": 0.235,
 "fc31c2ce3440": 0.29
 },
 "sent": [
-{
-"e": [
-"chartered",
-"custody",
-"reuters",
-"standard",
-"zodia"
-],
-"k": [
-"hack"
-],
-"t": 1795691307.402088,
-"u": [
-"https://t.me/cointelegraph/73544",
-"https://t.me/wublockchainenglish/26961"
-],
-"w": [
-"addresses",
-"breach",
-"chartered",
-"client",
-"custody",
-"email",
-"employee",
-"exposing",
-"names",
-"per",
-"reuters",
-"security",
-"standard",
-"suffers",
-"unit",
-"zodia"
-]
-},
-{
-"e": [
-"switzerland"
-],
-"k": [
-"etf"
-],
-"t": 1795695594.8416145,
-"u": [
-"https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-"https://cointelegraph.com/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE5XbHdHWHl5aTItRmNEc0tKaFRsRkNRUjAxdXoyVm9IZ2RKbGFGWXVGcFpLNUJETjNTRWJuWUtKSklGWnZ4NGhxeTdYcVlDdk91TGR2YWhuVTVUZnlaX3NfRHptS093VU5Xa3MyeUtHS1g1UUd3VU1qbGhBYw?oc=5"
-],
-"w": [
-"350",
-"annual",
-"assets",
-"bitcoin",
-"btc",
-"debuts",
-"etf",
-"fee",
-"first",
-"spot",
-"switzerland"
-]
-},
-{
-"e": [
-"auros",
-"based",
-"collapse",
-"ftx",
-"gradually",
-"hong",
-"kong",
-"maker",
-"operations",
-"survived",
-"which",
-"winding"
-],
-"k": [],
-"t": 1795697124.8599684,
-"u": [
-"https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
-"https://t.me/wublockchainenglish/26962"
-],
-"w": [
-"auros",
-"based",
-"collapse",
-"ftx",
-"gradually",
-"hong",
-"kong",
-"maker",
-"market",
-"operations",
-"survived",
-"which",
-"winding"
-]
-},
-{
-"e": [
-"could",
-"inside"
-],
-"k": [
-"crash"
-],
-"t": 1795700186.0865908,
-"u": [
-"https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGQ4RDJ1NEhVTE9sRGhBbG1SVy1xTi1IT0NWQ0RPTG5iaU5Zd0xRS2NWYnYzNTNiSENmeEFZVFNCbmppeURqQnpLUDhOY082UW0zdHdRY1phMGh0VjdzMmhPc3BqcTI2V1FPcHlFc3RtVVdxQ2tHTnNqaTVkOGRBOGh4SHNUbnB0bGxhM0hveFdtQ2lnbGs3enRYbHhac24xelE?oc=5",
-"https://t.me/cointelegraph/73548"
-],
-"w": [
-"$16b",
-"again",
-"bears",
-"bitcoin",
-"btc",
-"could",
-"get",
-"inside",
-"liquidation",
-"short",
-"squeezed",
-"zone"
-]
-},
 {
 "e": [
 "binance",
@@ -5567,6 +5429,34 @@
 "reveals",
 "sun"
 ]
+},
+{
+"e": [
+"bybit",
+"you"
+],
+"k": [
+"hack"
+],
+"t": 1795876024.2650912,
+"u": [
+"https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjNmQnZqNmVKZzIwbDBieFFRYXJuNThtRm9jR1VOY2xVTko3VEtyZUJSYTBZR1JKeVZuS1dxUWsxcW91MkNGYU9HcF80Sm40U3lVemExUklkVlVycU53YmU2ODN3OENfaGRpQnd0Zzhvd2lxR09VYWExQ2hJcTI2bFdKWDluUnBjR2dOei1NR2VOTUhmd0o4SjVRdVRUMTNzakVSbkgxQjU3d0dEaExZUzdva3lXZkU?oc=5",
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzd0OUgzWnVHMlVUZVVNOC15TlUyRkxmdnpjNEtSTUNRUzdzZlNCaTV6TVJFbkllME1CSnBBbnJWZHUwWVY1OU1CZTN0cGVrdVBOOFdMUGVuTEpicnl3dldXS2NENVZCVnlhT3NGaVJhR0trYjlubkVoNjJkX1RsNEtta2N4a1h3eTRZdVBEWC1VRFg0VUVtNUJFLVJmWEsyejlFWWlwaHRldHVvQkg1eXR5QUZxdXU4Qk5Z?oc=5",
+"https://news.google.com/rss/articles/CBMidEFVX3lxTE84Rk1TLXVMd1NCcU0zX1lfSjQ0dGhZZnFOS1d2T0RsZ1ExbTU5MkZLaGZ5WHlBcWRSLXpEdGt5NkJoZVdmRkdsYU1uZnJrQUVPeW1GaUlhUHlHa25VUm9hdlFrSmFCTEJ6MnhZdHd1WFFTWGxI?oc=5",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm03OEw5ZVo3alFlUTd1TUZzY1hpcjhNNnRBYjdwbm1XTzhpQ1hXOUdjQ2hRVWh5VmhheWFVamFrQW9VVTFVZXF6ZFhUeE1kdU5PUHZkdDBzRGZuNzRqU0FUVDhYWUpTRjU2M3JLTkpzVTJ4QTZVQVlmM3NpZnhpOTg1Ukx2T2hiTE1WWVJfWkhXWDlrTVhBMzdYTGo2SWw1a3c?oc=5"
+],
+"w": [
+"billion",
+"bybit",
+"get",
+"hack",
+"postmortem",
+"ready",
+"see",
+"won",
+"you"
+]
 }
 ],
 "stories": {},
@@ -5574,64 +5464,64 @@
 "top": [
 [
 "ea1a4bcc97ba",
-47,
-284,
+45,
+294,
 3
 ],
 [
 "322a309eb89f",
-46,
-193,
+44,
+203,
 1
 ],
 [
 "3f974b84f919",
 18,
-111,
+121,
 1
 ],
 [
-"6cf3b0d7788d",
-62,
-355,
-8
+"d947e2bc19e1",
+56,
+308,
+3
 ],
 [
-"d947e2bc19e1",
-27,
-298,
-2
+"e2518bcade28",
+65,
+337,
+7
 ],
 [
 "1be5d11d43be",
 28,
-53,
+63,
 1
 ],
 [
 "992b7d97ca32",
-23,
-322,
+21,
+333,
 2
 ],
 [
 "4239e3f859cd",
-25,
-236,
+24,
+246,
 1
-],
-[
-"80339bb8661b",
-49,
-33,
-2
 ],
 [
 "4dfc3b0f3393",
 10,
-116,
+127,
 1
+],
+[
+"fc31c2ce3440",
+60,
+91,
+2
 ]
 ],
-"top_at": 1795875408.491624
+"top_at": 1795876024.2650912
 }
