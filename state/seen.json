@@ -76,19 +76,6 @@
 "url": "https://t.me/cointelegraph/73567",
 "urls": []
 },
-"0d66ca5e1582": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1795716366.8084493,
-"t0": 1795715722.0,
-"tgtext": "Bitcoin Core Contributor Finds $0.35 Attack Could Link Bitcoin Addresses to Node IPs\n\nBitcoin Core contributor Abubakar Sadiq Ismail disclosed on Delving Bitcoin that a long-known privacy weakness in Bitcoin Core\u2019s wallet rebroadcast mechanism could allow attackers to link Bitcoin addresses to the IP addresses of nodes tracking them for less than $0.35 per attempt. The method achieved a 100% success rate across 30 simulated attributions on a regression test network (regtest), but has not been validated on mainnet. The weakness affects both hot and watch-only wallets, meaning an identified node does not necessarily control the associated funds. Other potentially affected software includes Bitcoin Knots, Sparrow in Bitcoin Core mode, Specter Desktop, Liana and Electrum Personal Server. Disabling wallet broadcasting can mitigate the risk but requires users to broadcast their transactions manually. A proposed code change, PR #36482, remains unreleased and does not eliminate all rebroadcast-related privacy risks. \u2014 link",
-"title": "Bitcoin Core Contributor Finds $0.35 Attack Could Link Bitcoin Addresses to Node IPs",
-"url": "https://t.me/wublockchainenglish/26964",
-"urls": []
-},
 "0efc2b86ac28": {
 "coin": "",
 "src": "CryptoSlate",
@@ -213,6 +200,21 @@
 "url": "https://t.me/WatcherGuru/16376",
 "urls": []
 },
+"15199bba0aa8": {
+"coin": "bitcoin",
+"src": "Brave New Coin",
+"srcs": [
+"Analytics Insight",
+"Brave New Coin",
+"Watcher.Guru"
+],
+"t": 1795889568.6132789,
+"t0": 1795882772.0,
+"tgtext": "JUST IN: Bitcoin 'Fear & Greed Index' falls to 10, extreme fear.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
+"title": "Crypto News Today: Bitcoin Price Risks a $55K Breakdown, Ethereum Faces RSI Extremes, and XRP Defends $0.93 Support",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0tzVnMySnBveTRrNGFMUC1iMlJZd25wMDRxckpOV0hIbS1uTFFqVUhBQ05JaTI2M3QxOU15MVd3UW1oLWxkYktOVVBTRGVkLWdudy03akdQZzRvbmtWOWdCT1VSX0gwSlZMRFRIVzNXSkZKcXhjZXNPcGZ0WjZ3QnMxeGE2TEp6R1Nka1FWcXk2ZDZpakpEbkNaVGxFalFPeXk0bWVOeEdjOTh6MjZ5M0R5ZktBVmp4eGdFSFdwT195YTd5LU5hMkx0Mjc0YkFyLVp4aFVYb0w5UkI4?oc=5",
+"urls": []
+},
 "1596c9752617": {
 "coin": "usd-coin",
 "src": "Benzinga",
@@ -304,7 +306,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795882456.0,
 "tgtext": "JUST IN: Binance founder CZ explores legal action against Netflix over its FTX crypto series, saying it portrays him as the villain and Sam Bankman-Fried as the good guy.\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Binance founder CZ is considering legal action against Netflix over his portrayal in \u201cThe Altruists,\u201d calling it defamatory.\n\nHe also suggested the series could be an attempt to shape public opinion ahead of a potential pardon for Sam Bankman-Fried.\n\nNews | Markets | YouTube",
 "title": "Binance founder CZ explores legal action against Netflix over its FTX crypto series, saying it portrays him as the villain and Sam Bankman-Fried as the good guy.",
@@ -317,7 +319,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795872216.0,
 "tgtext": "",
 "title": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic",
@@ -940,7 +942,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795868752.0,
 "tgtext": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik\n\nCZ: Negative Comments Could Discourage Vitalik\n\nBinance founder Changpeng Zhao (CZ) said at BNB Bangkok Demo Night on November 27 that he has known Vitalik Buterin since 2013 and initially doubted he could build Ethereum. CZ believes crypto would be much smaller without Ethereum, possibly lacking ICOs and ERC-20 tokens. Binance launched in 2017, with BNB initially an Ethereum-based ERC-20 token before becoming native a few years later. CZ said negative comments about ETH's price might demotivate Vitalik, while more community encouragement could help him spend more time on Ethereum. He believes Vitalik remains committed to building it. \u2014 link",
 "title": "Highlight Clip: CZ: Negative Comments Could Discourage Vitalik",
@@ -1410,7 +1412,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795881554.0,
 "tgtext": "JUST IN: Trump family's World Liberty Financial $WLFI cryptocurrency has now crashed over 50% in the past 10 hours.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Trump family's World Liberty Financial WLFI cryptocurrency has now crashed over 50% in the past 10 hours.",
@@ -1615,7 +1617,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795872480.0,
 "tgtext": "",
 "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -1926,12 +1928,11 @@
 "coin": "",
 "src": "CoinDesk",
 "srcs": [
-"Altcoin Buzz",
 "CoinDesk",
 "Crypto Briefing",
 "TradingView"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795874400.0,
 "tgtext": "",
 "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
@@ -2125,7 +2126,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795888953.24357,
+"t": 1795889262.8661318,
 "t0": 1795885531.0,
 "tgtext": "JUST IN: Bitcoin 'Fear & Greed Index' falls to 10, extreme fear.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Bitcoin 'Fear & Greed Index' falls to 10, extreme fear.",
@@ -2162,23 +2163,6 @@
 "urls": [
 "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence"
 ]
-},
-"8898c06035d1": {
-"coin": "",
-"src": "Crypto Economy",
-"srcs": [
-"CoinCodex",
-"Crypto Economy",
-"Gadgets 360",
-"Traders Union",
-"ValueWalk"
-],
-"t": 1795716366.8084493,
-"t0": 1795694942.0,
-"tgtext": "",
-"title": "UK FCA Pushes Ahead With Tighter DeFi Rules, Citing $6.3B Binance Hack",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uYWxWNW9EcFlnMkdvMk95d0s1MW1LZEJNMVpuczJfY0hNTG9sZDhWdXkyNk9VRDBTdlVRdWZYbE9DUmJIMFlkZElSc2lXN2RycmNPMGROZ0FrazF3Rl9fYUVtN2V2eloya0FUT1h6RzVOZS0wRXBpMFFEZw?oc=5",
-"urls": []
 },
 "8a18e03617d1": {
 "coin": "",
@@ -3697,7 +3681,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795887416.820493,
+"t": 1795889568.6132789,
 "t0": 1795868433.0,
 "tgtext": "",
 "title": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin'",
@@ -4079,7 +4063,7 @@
 "The Market Periodical",
 "Wisevoter"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795868635.0,
 "tgtext": "",
 "title": "Hyperliquid Price Prediction as Franklin Templeton Eyes HYPE Addition to Crypto Index ETF",
@@ -4150,7 +4134,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795888953.24357,
+"t": 1795889568.6132789,
 "t0": 1795883041.0,
 "tgtext": "\u23f3 LAST CALL: Bybit's World Series of Trading 2026 enters its final days, and there's still time to compete.\n\nThe Individual, AI and TradFi Perps leaderboards stay open until Dec. 2 at 10:00 UTC. To rank on the P&L leaderboards, keep at least 100 USDT in your Unified Trading Account throughout the competition.\n\nBybit has also lowered the volume thresholds that unlock the Squad and Individual Showdown prize pools. Across all tracks, up to 10M USDT is on the line.\n\n[Brought to you by Bybit]\n\nNews | Markets | YouTube",
 "title": "LAST CALL: Bybit's World Series of Trading 2026 enters its final days, and there's still time to compete.",
@@ -4182,21 +4166,6 @@
 "tgtext": "WLFI(@worldlibertyfi) sold 10,600 $ETH($17.58M) and 1,378 $mETH($2.48M) 4 hours ago.\n\nhttps://arkm.com/explorer/entity/worldlibertyfi",
 "title": "WLFI(@worldlibertyfi) sold 10,600 ETH($17.58M) and 1,378 mETH($2.48M) 4 hours ago.",
 "url": "https://t.me/lookonchainchannel/11306",
-"urls": []
-},
-"f99c26ffd4ac": {
-"coin": "bitcoin",
-"src": "Coinpaper",
-"srcs": [
-"CoinGape",
-"Coinpaper",
-"Crypto News"
-],
-"t": 1795716677.0200677,
-"t0": 1795702411.0,
-"tgtext": "",
-"title": "Bitcoin Price Prediction: Can BTC Reach $70K Before the End of 2026?",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazJkQ0Y3TU56WjNyUm1hbXowN3NpQXpFUVh3R1ZvVHV6NTd2RlJDRjR6OUswTG5aR3ZxNW5jODdsZUp2YjVuUmxTa19ndy0yZ1BJX09uaklIdy1nUXpkTmp5Tk13WkFEbWdEbllhTUlodGR1SlhKS1pFWmRYSTMtWVlIekdaN2dhZ2ZiekdnUFd4WE5LVlFHbUJNMkxlNUdJZjI4UmhGUQ?oc=5",
 "urls": []
 },
 "fa84b56c965e": {
@@ -4235,7 +4204,7 @@
 "Startup Fortune",
 "www.tokenpost.com"
 ],
-"t": 1795888647.1637676,
+"t": 1795889262.8661318,
 "t0": 1795870544.0,
 "tgtext": "",
 "title": "OKX CEO Dismisses $2 Billion Hack Rumors After Friday Night Crypto Panic",
@@ -4336,42 +4305,42 @@
 "076b08616818": 0.026,
 "0abe55f5c5ca": 0.03,
 "0bcd6f990876": 0.052,
-"15199bba0aa8": 0.011,
+"15199bba0aa8": 0.249,
 "19592ce5b967": 0.089,
+"1b3bff702b70": 0.03,
 "1b4538bc4ab9": 0.774,
 "1be5d11d43be": 0.094,
-"26e2a858cc39": 0.015,
-"277f8c60c570": 0.01,
+"277f8c60c570": 0.013,
 "2c2ac1f916d1": 0.028,
-"388d9f3ce140": 0.159,
 "403115168ba1": 0.067,
-"418429c58087": 0.035,
+"418429c58087": 0.044,
+"49091663d98e": 0.034,
 "5013b6c10cf3": 0.016,
 "59da22ed98f8": 0.921,
-"5f34eac4bb69": 0.062,
 "6a6a3e8d9c82": 0.2,
 "734ad1e1241e": 0.056,
-"7a870c23bc76": 0.035,
-"7d7a53118a38": 0.15,
+"7a870c23bc76": 0.043,
+"7d7a53118a38": 0.181,
 "80339bb8661b": 0.021,
 "8067489649d6": 0.094,
-"84355502f85f": 0.224,
 "8a18e03617d1": 0.041,
+"91546e4e3ad8": 0.029,
 "92eb4fc96621": 0.077,
-"95aeb3747146": 0.015,
+"942bbc901aa8": 0.019,
 "9f44bae5afc4": 0.032,
 "a9a1e8e24dfc": 0.008,
-"b18454fce306": 0.008,
-"b93d562c6cf9": 0.025,
-"bb28f2f9fa30": 0.042,
+"b93d562c6cf9": 0.014,
+"bb28f2f9fa30": 0.053,
+"c7073f1235d6": 0.005,
 "d75bcdc7803e": 0.017,
+"e043c58e3365": 0.109,
 "e200b5078c08": 0.026,
 "f0f4df77966a": 0.006,
 "f465e2f4b2f1": 0.016,
 "f4b1c88faf8f": 0.11,
+"f542deb39f21": 0.028,
 "f899e365a746": 0.181,
-"fc7ddcc079b1": 0.015,
-"fefdc339086e": 0.008
+"fc7ddcc079b1": 0.015
 },
 "sent": [
 {
@@ -5508,63 +5477,63 @@
 [
 "59da22ed98f8",
 43,
-123,
+134,
 1
 ],
 [
 "1b4538bc4ab9",
 28,
-108,
+119,
 2
 ],
 [
 "3f974b84f919",
 0,
-337,
+347,
 1
 ],
 [
-"84355502f85f",
-10,
-57,
-1
+"15199bba0aa8",
+30,
+113,
+3
 ],
 [
 "6a6a3e8d9c82",
-21,
-275,
-1
-],
-[
-"f899e365a746",
-10,
-99,
-1
-],
-[
-"388d9f3ce140",
-24,
-258,
+20,
+285,
 1
 ],
 [
 "7d7a53118a38",
-72,
-243,
-4
-],
-[
-"f4b1c88faf8f",
-23,
-339,
+61,
+253,
 3
 ],
 [
+"f899e365a746",
+10,
+109,
+1
+],
+[
+"f4b1c88faf8f",
+22,
+349,
+3
+],
+[
+"e043c58e3365",
+0,
+352,
+1
+],
+[
 "1be5d11d43be",
-15,
-279,
+14,
+289,
 1
 ]
 ],
-"top_at": 1795888953.24357
+"top_at": 1795889568.6132789
 }
