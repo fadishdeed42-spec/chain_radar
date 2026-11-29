@@ -743,7 +743,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795943288.0,
 "tgtext": "A wallet (3HQWEZ) withdrew 260 $BTC($15.4M) from #Binance after more than 6 years of inactivity.\n\nhttps://arkm.com/explorer/address/3HQWEZb7V2XhQ4wd9RJShsPhTddHDcjxfN",
 "title": "A wallet (3HQWEZ) withdrew 260 BTC($15.4M) from Binance after more than 6 years of inactivity.",
@@ -756,7 +756,7 @@
 "srcs": [
 "Bitcoin Magazine"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795947543.0,
 "tgtext": "",
 "title": "New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders",
@@ -1007,9 +1007,11 @@
 "src": "Crypto News",
 "srcs": [
 "Cointelegraph",
-"Crypto News"
+"Crypto News",
+"Traders Union",
+"TradingView"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795941737.0,
 "tgtext": "",
 "title": "POTS Money suffers $5.71 million exploit as IBS token price collapses on BNB Chain",
@@ -1314,9 +1316,10 @@
 "srcs": [
 "Blockchain News",
 "CryptoRank",
-"CryptoTicker.io"
+"CryptoTicker.io",
+"KuCoin"
 ],
-"t": 1795953488.776444,
+"t": 1795955817.1572065,
 "t0": 1795935832.0,
 "tgtext": "",
 "title": "Ethereum (ETH) Price Prediction: Citi trims Ether target as ETH stays trapped below the trend stack",
@@ -1401,7 +1404,7 @@
 "srcs": [
 "Crypto News"
 ],
-"t": 1795955323.0284462,
+"t": 1795955510.3413372,
 "t0": 1795953000.0,
 "tgtext": "",
 "title": "Bitcoin price falls below $59K as WLFI crashes 65%, BTW surges 77%: Market watch",
@@ -1699,7 +1702,7 @@
 "srcs": [
 "CoinCodex"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795946400.0,
 "tgtext": "",
 "title": "Over $600M in Binance Hack Funds Flowed Through THORChain, Generating $1M in Fees",
@@ -2448,7 +2451,7 @@
 "SSBCrack",
 "www.tokenpost.com"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795945389.0,
 "tgtext": "",
 "title": "Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated",
@@ -2537,7 +2540,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795934506.0,
 "tgtext": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update\n\nGalaxy Head of Research Alex Thorn said Crypto com has not published a new proof-of-reserves (PoR) report since December 2022. His comments followed a user's complaint on X that a friend's account was suspended after attempting to withdraw nearly $15,000 in BTC, with the issue unresolved despite additional identity verification.\n\nCrypto com\u2019s website still displays a Mazars report dated December 9, 2022, based on assets and customer liabilities as of December 7. In October 2022, Crypto com transferred 320,000 ETH, worth around $400 million at the time, to Gate, raising concerns over reserve transparency. The exchanges said the transfer was accidental and the funds were returned. Gate said its PoR snapshot predated the transfer. \u2014 link",
 "title": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update",
@@ -2809,7 +2812,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795948045.0,
 "tgtext": "FUN FACT: Exactly 9 years ago today, Bitcoin hit $10,000 for the first time in history.\n\n@WatcherGuru",
 "title": "FUN FACT: Exactly 9 years ago today, Bitcoin hit $10,000 for the first time in history.",
@@ -3361,7 +3364,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795955323.0284462,
+"t": 1795955817.1572065,
 "t0": 1795942261.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf7 LATEST: Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.\n\nNews | Markets | YouTube",
 "title": "Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.",
@@ -3574,8 +3577,8 @@
 "srcs": [
 "Coingecko"
 ],
-"t": 1795917495.3688245,
-"t0": 1795896120.0,
+"t": 1795955817.1572065,
+"t0": 1795953540.0,
 "tgtext": "",
 "title": "Crypto Liquidation Heatmap: BTC, ETH, SOL Liquidation Levels",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UeFNrOERLeGJ2QzU4eF9Wck5zeTVCOGdsMlNnM2dVTXBPR0dFNkJfTEdSdGptNmlVTXdVQ3JXYTBlYS1yWjZIXzJENkw3OTNEUGdBdWQ0cDMxQUswNDJpTmJqMk0xUQ?oc=5",
@@ -3802,45 +3805,45 @@
 "world-liberty-financial": 1795849208.317836
 },
 "probs": {
-"027c2d78bdc6": 0.158,
 "038ee61174a8": 0.049,
 "048a6700866f": 0.092,
-"05329fbfc6f4": 0.086,
+"19ce391b9f72": 0.064,
 "37588fd4d380": 0.894,
 "37ec7bc3b7cb": 0.386,
-"43f83d217921": 0.25,
-"46fb881d0a85": 0.432,
+"439497c3086b": 0.203,
+"46fb881d0a85": 0.585,
 "497062fc7127": 0.079,
 "49808fca690f": 0.2,
 "4b95831ceb3d": 0.121,
-"5754139b5849": 0.092,
+"4d02afb12058": 0.068,
+"585291c68dbc": 0.433,
+"5a5e874aa1a0": 0.097,
 "5ef3b8eea337": 0.341,
-"652006d95d1c": 0.187,
+"5f438eb541a7": 0.063,
+"612be02b6110": 0.047,
 "6544d3f1dd67": 0.102,
-"67fe83d5dc40": 0.073,
 "725d63832069": 0.066,
 "746aba20a807": 0.109,
 "7550f7ad9e09": 0.057,
 "78ce5c9a0431": 0.389,
-"8431f26f96a1": 0.052,
 "8826f766d21c": 0.056,
+"88fd2e45a361": 0.086,
 "8de558de57e2": 0.048,
 "98afac94375f": 0.083,
 "9905fd1aa26a": 0.062,
-"ab26885b2c05": 0.45,
+"9f786f29b856": 0.117,
+"ab26885b2c05": 0.581,
 "af155bceb779": 0.073,
-"b5a15ad61de8": 0.115,
-"bacdab1ff170": 0.169,
-"bbf7332b259b": 0.098,
+"afab0a98de69": 0.119,
 "ca747e26ddf3": 0.343,
-"d4aeb6817326": 0.074,
-"d54bd4f966e2": 0.282,
+"d54bd4f966e2": 0.173,
 "d982eb4976f1": 0.133,
-"e0c1a4bcec7d": 0.224,
+"e0c1a4bcec7d": 0.059,
 "e288604da013": 0.059,
 "e8e3e769eed4": 0.692,
-"eb2030239481": 0.859,
 "eb4d325b7f04": 0.04,
+"f416d8f38575": 0.435,
+"f48ef268e81d": 0.094,
 "f7f35992e277": 0.031
 },
 "sent": [
@@ -4724,64 +4727,64 @@
 "top": [
 [
 "37588fd4d380",
-22,
-201,
-1
-],
-[
-"eb2030239481",
-45,
-208,
+21,
+209,
 1
 ],
 [
 "aff986b63be2",
 0,
-347,
+355,
 1
 ],
 [
 "e8e3e769eed4",
-13,
-218,
+12,
+226,
 1
+],
+[
+"46fb881d0a85",
+74,
+235,
+4
 ],
 [
 "ab26885b2c05",
 51,
-166,
+174,
 3
 ],
 [
-"46fb881d0a85",
-55,
-226,
-2
+"f416d8f38575",
+25,
+38,
+1
+],
+[
+"585291c68dbc",
+30,
+333,
+4
 ],
 [
 "78ce5c9a0431",
 49,
-149,
+157,
 1
 ],
 [
 "37ec7bc3b7cb",
 43,
-130,
+138,
 1
 ],
 [
 "ca747e26ddf3",
 10,
-121,
-1
-],
-[
-"5ef3b8eea337",
-20,
-39,
+130,
 1
 ]
 ],
-"top_at": 1795955323.0284462
+"top_at": 1795955817.1572065
 }
