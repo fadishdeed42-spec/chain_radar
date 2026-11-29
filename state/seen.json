@@ -46,6 +46,21 @@
 "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
 ]
 },
+"06261ed380cb": {
+"coin": "",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk"
+],
+"t": 1795994701.9909432,
+"t0": 1795976825.0,
+"tgtext": "",
+"title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+"url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+"urls": [
+"https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+]
+},
 "0785eca5b533": {
 "coin": "world-liberty-financial",
 "src": "The Block",
@@ -395,7 +410,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795973401.0,
 "tgtext": "\ud83d\udea8 BIG: Trump family-linked World Liberty Financial (WLFI) plunges nearly 63% in a week, falling to $0.01616.\n\nNews | Markets | YouTube",
 "title": "BIG: Trump family-linked World Liberty Financial (WLFI) plunges nearly 63% in a week, falling to $0.01616.",
@@ -494,7 +509,7 @@
 "Cryptonews.net",
 "grafa.com"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795974369.0,
 "tgtext": "",
 "title": "DeFi platform POTS Money loses $5.7 mn in BNB Chain USDT exploit involving 1 bn IBS tokens",
@@ -960,7 +975,7 @@
 "Bitcoin News",
 "grafa.com"
 ],
-"t": 1795993783.2296414,
+"t": 1795994396.9878714,
 "t0": 1795983154.0,
 "tgtext": "",
 "title": "DeFi platform POTS Money loses $5.7 mn in BNB Chain USDT exploit involving 1 bn IBS tokens",
@@ -1675,7 +1690,7 @@
 "Crypto Briefing",
 "NewsBreak: Local News & Alerts"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795978074.0,
 "tgtext": "",
 "title": "Forbes Publishes 'Dirty 30,' Former 30 Under 30 Honorees Who've Faced Criminal Charges",
@@ -1735,7 +1750,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795988309.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 President Trump says China should not have access to Nvidia $NVDA Blackwell AI chips.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 President Trump says China should not have access to Nvidia NVDA Blackwell AI chips.",
@@ -2187,7 +2202,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795975201.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Kalshi traders price in a 60% chance that the U.S. House will impeach President Donald Trump before 2028.\n\nNews | Markets | YouTube",
 "title": "Kalshi traders price in a 60% chance that the U.S. House will impeach President Donald Trump before 2028.",
@@ -2617,7 +2632,7 @@
 "Cryptonews.net",
 "Watcher.Guru"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795985389.0,
 "tgtext": "JUST IN: Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption, which is used to secure global financial systems.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Elon Musk says he heard a leading AI lab cracked RSA-2048 encryption, which is used to secure global financial systems.",
@@ -3067,7 +3082,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795987282.0,
 "tgtext": "",
 "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
@@ -3352,7 +3367,7 @@
 "srcs": [
 "24/7 Wall St."
 ],
-"t": 1795993783.2296414,
+"t": 1795994701.9909432,
 "t0": 1795991580.0,
 "tgtext": "",
 "title": "Should You Buy the Shiba Inu (SHIB) Dip Now or Dollar-Cost Average Into 2027?",
@@ -3689,7 +3704,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1795994088.275794,
+"t": 1795994701.9909432,
 "t0": 1795989955.0,
 "tgtext": "",
 "title": "Over $317 million in crypto positions liquidated in 24 hours",
@@ -3718,45 +3733,45 @@
 "world-liberty-financial": 1795849208.317836
 },
 "probs": {
-"0b44fbab2969": 0.168,
+"0b44fbab2969": 0.061,
+"0dc3b33aec30": 0.055,
 "24f79a1e89be": 0.004,
 "26ead7395f86": 0.482,
 "2b11fb7e6e0c": 0.046,
 "2b5901cc42f3": 0.084,
 "37bc5a65fbad": 0.013,
-"3a88f15ab3ca": 0.024,
-"49534f64328a": 0.063,
+"42dd079aa32d": 0.043,
+"49534f64328a": 0.079,
 "4b3b31aca25b": 0.073,
+"4c59c8dfcbf5": 0.012,
 "59fb5863fe78": 0.005,
 "5bd2822679d8": 0.027,
-"6d1dd456a99c": 0.097,
-"70a6f42b0eb6": 0.052,
+"632b4fb92347": 0.026,
 "74cd7a07e303": 0.021,
-"774a22cfd8e5": 0.064,
+"774a22cfd8e5": 0.026,
+"78d56b3e5b65": 0.043,
 "7a7e8dca97e1": 0.088,
-"7db847c75369": 0.3,
+"7db847c75369": 0.1,
+"8146aab2e0eb": 0.012,
 "88ef83e07359": 0.057,
 "8a515c53d906": 0.061,
 "8d8f2b5847d3": 0.013,
+"8e8010a72859": 0.028,
 "9277e50d58c6": 0.003,
-"9c5f730af5af": 0.074,
 "a1bd6cb760fa": 0.032,
 "a3fa374cdc88": 0.004,
-"b19b58528dd3": 0.024,
+"a6e1f5cea40a": 0.026,
 "b19de767d60d": 0.017,
 "ba82c56182dd": 0.029,
 "ba95c662c569": 0.401,
 "d0dfe0d01765": 0.01,
-"d58f8baf67d5": 0.008,
+"d58f8baf67d5": 0.01,
 "d6d595c1fccf": 0.016,
 "dbec9009ea2b": 0.083,
 "e2e31474eac2": 0.066,
 "ea36b9c162d7": 0.079,
-"ee421ef06a5a": 0.043,
-"f2167a3e42d2": 0.017,
 "f3a100896a90": 0.056,
 "f5cf66e52062": 0.016,
-"f7df1b1f4fd9": 0.009,
 "fd5977111a41": 0.098
 },
 "sent": [
@@ -4402,64 +4417,64 @@
 "top": [
 [
 "9d058bb91cf8",
-1,
-315,
+0,
+325,
 1
 ],
 [
 "26ead7395f86",
-7,
-345,
+5,
+355,
 1
 ],
 [
 "ba95c662c569",
 28,
-145,
+155,
 2
 ],
 [
 "7db847c75369",
 18,
-96,
+107,
 1
-],
-[
-"0b44fbab2969",
-40,
-281,
-2
 ],
 [
 "fd5977111a41",
 31,
-69,
-1
-],
-[
-"6d1dd456a99c",
-24,
-17,
+79,
 1
 ],
 [
 "7a7e8dca97e1",
-27,
-267,
+26,
+277,
 2
 ],
 [
+"06261ed380cb",
+0,
+298,
+1
+],
+[
 "2b5901cc42f3",
-62,
-329,
+60,
+339,
 4
 ],
 [
 "dbec9009ea2b",
 18,
-113,
+124,
+1
+],
+[
+"ea36b9c162d7",
+10,
+52,
 1
 ]
 ],
-"top_at": 1795994088.275794
+"top_at": 1795994701.9909432
 }
