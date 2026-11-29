@@ -88,7 +88,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795922753.0,
 "tgtext": "A newly created wallet (t1SPke) withdrew 5,000 $ZEC($3.62M) from #Binance 16 hours ago.\n\nhttps://arkm.com/explorer/address/t1SPkeicFVxxeV8Va75MkGRe5zkwAxkvzFc",
 "title": "A newly created wallet (t1SPke) withdrew 5,000 ZEC($3.62M) from Binance 16 hours ago.",
@@ -388,15 +388,16 @@
 },
 "1be5d11d43be": {
 "coin": "bitcoin",
-"src": "Forbes",
+"src": "StoneX",
 "srcs": [
-"Forbes"
+"Forbes",
+"StoneX"
 ],
-"t": 1795893572.4587746,
-"t0": 1795872216.0,
+"t": 1795932885.7621002,
+"t0": 1795929178.0,
 "tgtext": "",
-"title": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
+"title": "Bitcoin Price Forecast: BTC/USD 37% Crash Tests Yearly Low\u2014Breakdown or Bounce?",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV2NXeGFoR3llbmVsT3JvZmR3djFnM3ZLWHJPc1hyWmd5STNONFdRRlVOOVFNOEdwT21Da2NtRy1VdDlIT21hZ1VxUlBLYWlHRWhybGwyRnVheEM0SkpIWVh1NGZ1cFRPcGVnSk1jREhVWmh5VVFQblJVak8wQ3hlZFVmeFhiaVNuSHkwWllGeTY3aHF0QzlPb3hVQng0Q1E4cUMxUGc0dU8tM0FLX0JhVW40TFZ5bXJSb3RYdjNKNzl5SGNHMVE?oc=5",
 "urls": []
 },
 "1c9aa69308b8": {
@@ -415,6 +416,19 @@
 "urls": [
 "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack"
 ]
+},
+"1d63f992d9b8": {
+"coin": "bitcoin",
+"src": "ad-hoc-news.de",
+"srcs": [
+"ad-hoc-news.de"
+],
+"t": 1795932579.8865793,
+"t0": 1795932223.0,
+"tgtext": "",
+"title": "Bitcoin price: Binance shifts 7,500 BTC from SAFU to treasury",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWgwSmEwWkRWb3VTQV9QWXRhMWlxYTVTMFdpTmFnSE9yTWg3ZURTamdwSzZrNmh4eXoxYjVGZm9BUkxHSUUyNFRKM3Z4dF83OFpfdC1lcEZBbFVlMEVuZWc2X2JBaTl1c0lrSDVxSEE5Rk5mQkZWc0lHeVhmWTRWN3FtR2hhcXRCY3VfbUctb3ZVdkRJbVRDZkNoSlhQcVdncDNYa3lVd1VraktoTV9GMnZvOVlWT1BNelE5YUszUQ?oc=5",
+"urls": []
 },
 "215817a745a9": {
 "coin": "tether",
@@ -1150,7 +1164,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795912379.0,
 "tgtext": "JUST IN: Elon Musk's X is testing an \"Undo Refresh\" button to recover posts that disappear after refreshing your feed.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Elon Musk's X is testing an \"Undo Refresh\" button to recover posts that disappear after refreshing your feed.",
@@ -1195,7 +1209,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1795931963.7429872,
+"t": 1795932579.8865793,
 "t0": 1795928741.0,
 "tgtext": "",
 "title": "Bitcoin wallets holding over 100,000 BTC slow t...",
@@ -1393,7 +1407,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795922425.0,
 "tgtext": "WLFI treasury company ALT5 Sigma deposited 3.58B $WLFI ($60.95M) into #BitGo, then withdrew the same amount.\n\nALT5 Sigma acquired 7.28B $WLFI at $0.20 per token and is now sitting on an unrealized loss of ~$1.33B (-91%).\n\nhttps://arkm.com/explorer/entity/alt5-sigma",
 "title": "WLFI treasury company ALT5 Sigma deposited 3.58B WLFI ($60.95M) into BitGo, then withdrew the same amount.",
@@ -1599,25 +1613,6 @@
 "title": "Fluid Halts DEX Swaps After Anthropic's Mythos 5.2 Security Review, $5.57B in Monthly Volume Suspended",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xb1NpeEVMbFY5R3NBRGZGRkdleVNVbkRmS2pVQnpBZy1qZGxfSjZTUERBQ0Y3aDhhaFVLRzlvcXNka1RSUTd4ZERwTFlYdFo2Y2l1MWsyOXRZM3hfeVU5RnUwT19VX0Y2elpVajFGU0I2b0xxa1E?oc=5",
 "urls": []
-},
-"72792482f3e7": {
-"coin": "usd-coin",
-"src": "Benzinga",
-"srcs": [
-"Benzinga",
-"Business Standard",
-"CoinDesk",
-"Crypto Economy",
-"Kriptofoni"
-],
-"t": 1795759689.0847726,
-"t0": 1795741954.0,
-"tgtext": "",
-"title": "Binance Lifts Withdrawal Suspension After Record $6.3 Billion Hack, but USDC Withdrawals Stay Paused",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcU5nMXdHa3dHNldEXzJWazhiVXEyS2RVT1UxaGh6ZVI0d0VHZjIxdm5PcUJHV3VrQlV3R3ByV01iWWxFUEJfdUVZYjJaNEhLUGNTZEI3b0hQbEpoaXV2dENuTGs2VnQyeTIybUZPa2RSLVVYU2VoeVNscjRBc3FCMHZ5MFVlTDMtSnBDY21ITUREeHUya3ZzRUV2QjJWOG1VYUhLT3k0Tm4?oc=5",
-"urls": [
-"https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack"
-]
 },
 "734ad1e1241e": {
 "coin": "bitcoin",
@@ -2140,7 +2135,7 @@
 "CryptoRank",
 "FXEmpire"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795917015.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December?",
@@ -2199,7 +2194,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795914489.0,
 "tgtext": "Highlight Clip: CZ: We Could See 5\u201310 Different Hacks Every Day Over the Next 6\u201312 Months\n\nCZ: We Could See 5\u201310 Different Hacks Every Day Over the Next 6\u201312 Months\n\nBinance founder Changpeng Zhao (CZ) said at BNB Bangkok Demo Night on November 27 that we could see 5\u201310 different hacks every day over the next 6\u201312 months, though security systems will also improve. Citing the recent Binance hack, he acknowledged the scale and pain of the attack but said the industry continues to grow and can become more secure. CZ described AI as a double-edged sword that could strengthen security if used properly. He also highlighted opportunities for AI security startups, particularly in protecting source code, improving operational security, and providing security training. \u2014 link",
 "title": "Highlight Clip: CZ: We Could See 5\u201310 Different Hacks Every Day Over the Next 6\u201312 Months",
@@ -2519,7 +2514,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795924883.4794006,
+"t": 1795932885.7621002,
 "t0": 1795920623.0,
 "tgtext": "WLFI Sold Treasury ETH and mETH to Repay Debt, Says No WLFI Tokens Were Sold\n\nTrump family-backed World Liberty Financial (WLFI) said it sold treasury-held ETH and mETH over the past 24 hours to repay debt, consolidating three lending positions into two and significantly reducing remaining debt. Its WLFI collateral liquidation price fell nearly 70% from above $0.02 to $0.00631, with no WLFI tokens sold. WLFI said these positions involve only two disclosed wallets and pledged to further reduce leverage. It emphasized that USD1 reserves remain separate and fully backed 1:1 by assets held at Fidelity, verifiable through KPMG\u2019s monthly attestations and Chainlink\u2019s real-time on-chain Proof of Reserves. \u2014 link",
 "title": "WLFI Sold Treasury ETH and mETH to Repay Debt, Says No WLFI Tokens Were Sold",
@@ -2676,7 +2671,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795930211.0,
 "tgtext": "IBS (@pots_money) was hacked!\n\n40 minutes ago, the hacker minted 1B $IBS tokens and dumped them all for 5.71M $USDT.\n\nhttps://bscscan.com/tx/0xb4afba99752a799184c642046d9a9ef950c27f5204790f477901b83550136cd6",
 "title": "IBS (@pots_money) was hacked!",
@@ -2872,7 +2867,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795919640.0,
 "tgtext": "",
 "title": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9",
@@ -3821,7 +3816,7 @@
 "srcs": [
 "www.tokenpost.com"
 ],
-"t": 1795932269.636443,
+"t": 1795932885.7621002,
 "t0": 1795914420.0,
 "tgtext": "",
 "title": "WLFI-Linked Positions Top $20 Million in 24-Hour Liquidations",
@@ -3983,26 +3978,23 @@
 },
 "probs": {
 "049d79391458": 0.04,
-"0834390fb4d1": 0.025,
+"0834390fb4d1": 0.031,
 "0906180f1929": 0.42,
 "1af4255cdbbb": 0.054,
+"1be5d11d43be": 0.126,
 "1c3afe4bf7a1": 0.036,
-"304d34804c4f": 0.04,
 "30f95fee3d03": 0.03,
-"3591d8b0e6c5": 0.031,
-"393ce405576d": 0.167,
-"4bf628dd9635": 0.045,
 "4e4d9e975561": 0.117,
 "4eac16b9ca7e": 0.037,
-"5ea2fd1a6d00": 0.101,
-"62a646b891ce": 0.479,
-"87520b67f9ab": 0.016,
+"5ea2fd1a6d00": 0.137,
 "907b2b9cd3de": 0.061,
 "941affdcba21": 0.862,
+"a77b592042f2": 0.309,
 "adb26d3f38a7": 0.058,
 "ae7751112bf0": 0.334,
 "ba140094ff02": 0.025,
 "bf71a2f3a030": 0.104,
+"f7def99e0249": 0.018,
 "f89741e888d1": 0.15
 },
 "sent": [
@@ -5191,64 +5183,64 @@
 "top": [
 [
 "941affdcba21",
-3,
-296,
+2,
+307,
 1
-],
-[
-"62a646b891ce",
-12,
-359,
-2
 ],
 [
 "0906180f1929",
 24,
-159,
+169,
 1
 ],
 [
 "ae7751112bf0",
 35,
-34,
+45,
 1
 ],
 [
-"393ce405576d",
-20,
-15,
+"a77b592042f2",
+7,
+204,
 1
 ],
 [
 "f89741e888d1",
-16,
-297,
-1
-],
-[
-"4e4d9e975561",
-0,
-332,
-1
-],
-[
-"bf71a2f3a030",
-6,
-210,
+14,
+308,
 1
 ],
 [
 "5ea2fd1a6d00",
-31,
-164,
+16,
+174,
+1
+],
+[
+"1be5d11d43be",
+38,
+62,
+2
+],
+[
+"4e4d9e975561",
+0,
+342,
+1
+],
+[
+"bf71a2f3a030",
+5,
+221,
 1
 ],
 [
 "907b2b9cd3de",
-19,
-254,
+17,
+265,
 2
 ]
 ],
-"top_at": 1795932269.636443
+"top_at": 1795932885.7621002
 }
