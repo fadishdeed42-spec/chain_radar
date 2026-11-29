@@ -2,13 +2,13 @@
 "hacks": {},
 "init": true,
 "log": [
-1795885875.893565,
 1795894568.8400118,
 1795898873.1337345,
 1795942484.4439452,
 1795944011.0160027,
 1795948290.7852333,
-1795958627.119474
+1795958627.119474,
+1795973011.2646668
 ],
 "menu": {
 "02553bfbed08": {
@@ -339,11 +339,12 @@
 "coin": "bitcoin",
 "src": "Forbes",
 "srcs": [
-"Forbes"
+"Forbes",
+"Watcher.Guru"
 ],
-"t": 1795972090.1272812,
+"t": 1795973011.2646668,
 "t0": 1795959420.0,
-"tgtext": "",
+"tgtext": "JUST IN: Trump family's crypto project World Liberty Financial $WLFI continues to crash, now down over 63% in the past week.\n\n@WatcherGuru",
 "title": "\u2018FTX Moment\u2019\u2014Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down As \u2018Death Spiral\u2019 Fears Spark Bitcoin Price Crash Panic",
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
 "urls": []
@@ -528,7 +529,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795958542.0,
 "tgtext": "Highlight Clip: Yi He: I Bought Some NVIDIA Stock to Support Jensen Huang\n\nYi He: I Bought Some NVIDIA Stock to Support Jensen Huang\n\nOn November 27, Binance co-founder Yi He revealed during a BNB Chain livestream that she had purchased NVIDIA stock to support Jensen Huang. However, the stock price fell shortly after her purchase, resulting in a loss. She believes that as long as an investment is based on an independent assessment of an asset's value, short-term volatility should be accepted. Whether investing in stocks or cryptocurrencies, investors should seek out high-quality assets they genuinely believe in. \u2014 link",
 "title": "Highlight Clip: Yi He: I Bought Some NVIDIA Stock to Support Jensen Huang",
@@ -1366,6 +1367,19 @@
 "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
 ]
 },
+"5c9c043bc502": {
+"coin": "world-liberty-financial",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1795972705.519547,
+"t0": 1795972424.0,
+"tgtext": "JUST IN: Trump family's crypto project World Liberty Financial $WLFI continues to crash, now down over 63% in the past week.\n\n@WatcherGuru",
+"title": "Trump family's crypto project World Liberty Financial WLFI continues to crash, now down over 63% in the past week.",
+"url": "https://t.me/WatcherGuru/16396",
+"urls": []
+},
 "5ea2fd1a6d00": {
 "coin": "world-liberty-financial",
 "src": "Lookonchain",
@@ -1416,7 +1430,7 @@
 "NewsBTC",
 "The Crypto Times"
 ],
-"t": 1795971476.1727564,
+"t": 1795973011.2646668,
 "t0": 1795953180.0,
 "tgtext": "",
 "title": "POTS Money Exploit: IBS Token Crashes 100% After 1 Billion Mint Drains $5.71M on BNB Chain",
@@ -1586,7 +1600,7 @@
 "Forbes",
 "KuCoin"
 ],
-"t": 1795972396.9151134,
+"t": 1795972705.519547,
 "t0": 1795952836.0,
 "tgtext": "",
 "title": "\u2018FTX Moment\u2019\u2014Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down As \u2018Death Spiral\u2019 Fears Spark Bitcoin Price Crash Panic",
@@ -2110,7 +2124,7 @@
 "TradingView",
 "www.tokenpost.com"
 ],
-"t": 1795969020.441708,
+"t": 1795973011.2646668,
 "t0": 1795952647.0,
 "tgtext": "",
 "title": "Zcash Rises 3.27% in One Hour to $738 as Short Liquidations Reach $860,000",
@@ -2688,7 +2702,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795965174.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran's currency collapses to another new all-time low.\n\nThe rial is effectively worthless against the US dollar.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf7 Iran's currency collapses to another new all-time low.",
@@ -2763,7 +2777,7 @@
 "Gizmo Times",
 "NewsBTC"
 ],
-"t": 1795972396.9151134,
+"t": 1795972705.519547,
 "t0": 1795951260.0,
 "tgtext": "",
 "title": "Privileged Governance Account Drains $5.72M USDT From POTS Money IBS Pool on BNB Chain: 8 outlets compared",
@@ -2911,22 +2925,6 @@
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlVKTHFVWnozbWNUekM0Sm9MVlpaM0QyV1ZoalRaNjEtQkp6cjRiM1NNNGpya09UeVhBbWFjYWlERmdiRjVwMjZRZVo1YnUyVVB5WU02eG8tQ09IQjdqbGhkU1VMcjNMWGJQdDFsTFJuRWNiRUtDcDNKRE1JN3ZseGJvcm1lZFczR3lybk9ET095VHVlVG9lZEhkMjd0aTJfaUQ2Q2I4NVJJNjlvNGE2cmhsLXA0bk9IaFow?oc=5",
 "urls": []
 },
-"d41a9dd69100": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Cointelegraph",
-"Wu Blockchain"
-],
-"t": 1795799915.120086,
-"t0": 1795778519.0,
-"tgtext": "Brazil\u2019s B3 and Six Financial Institutions to Launch Real-Pegged Stablecoin in Q1 2027\n\nAccording to Valor Econ\u00f4mico, Brazilian stock exchange B3 has partnered with Bradesco, BTG Pactual, Ita\u00fa Unibanco, Safra, Santander and XP to launch Open BRL in Q1 2027. Issued by Banco B3 and backed 1:1 by Brazilian reais, the stablecoin will facilitate cross-institution transfers and tokenized stock settlement. The partners will jointly fund the project, with investment amounts undisclosed. Other financial institutions can join from launch. \u2014 link",
-"title": "Brazil\u2019s B3 and Six Financial Institutions to Launch Real-Pegged Stablecoin in Q1 2027",
-"url": "https://t.me/wublockchainenglish/26973",
-"urls": [
-"https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "d4be390dab02": {
 "coin": "bitcoin",
 "src": "Investing.com",
@@ -3071,7 +3069,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795969757.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.",
@@ -3196,7 +3194,7 @@
 "srcs": [
 "HackerNoon"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795960363.0,
 "tgtext": "",
 "title": "The $6.3 Billion Binance Hack Exposes a Deeper Problem With Privileged Access",
@@ -3365,7 +3363,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795958273.0,
 "tgtext": "YZi Labs Deployed $905M Across 134 Investments, With Robotics Receiving More Capital Than Crypto\n\nYZi Labs managing partner Ella Zhang said the firm deployed $905 million across 134 investments in 2025 and 2026, with an overall book MOIC of about 1.83x. Crypto and blockchain accounted for $224 million across 87 companies, while robotics received the largest capital allocation at $242 million and AI about $90 million. YZi Labs said its 2027 focus areas include AI and Web3 security, AI applications, onchain RWAs and longevity. \u2014 link",
 "title": "YZi Labs Deployed $905M Across 134 Investments, With Robotics Receiving More Capital Than Crypto",
@@ -3518,7 +3516,7 @@
 "srcs": [
 "Coingecko"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795953540.0,
 "tgtext": "",
 "title": "Crypto Liquidation Heatmap: BTC, ETH, SOL Liquidation Levels",
@@ -3669,7 +3667,7 @@
 "srcs": [
 "www.tokenpost.com"
 ],
-"t": 1795972396.9151134,
+"t": 1795973011.2646668,
 "t0": 1795970092.0,
 "tgtext": "",
 "title": "Ether Jumps 2.21% in Four Hours to $1,663 as Shorts Liquidate",
@@ -3716,37 +3714,37 @@
 "probs": {
 "06f214016ac5": 0.035,
 "17ea31f18018": 0.016,
+"1aaa89fd0d80": 0.998,
 "1c6487b8ef95": 0.03,
-"255126cd9baf": 0.074,
+"255126cd9baf": 0.041,
 "2b11fb7e6e0c": 0.109,
-"2bfde9454721": 0.118,
-"3ac7ba7cc713": 0.284,
+"2bfde9454721": 0.035,
+"389b06e9bf0d": 0.212,
 "3b7062a6842d": 0.112,
+"412fa163410c": 0.05,
+"441108abfb84": 0.199,
 "453b15f8d375": 0.095,
-"4d02afb12058": 0.031,
-"4eaf6d1bcf9f": 0.084,
-"4f8adaeae3f9": 0.039,
+"47f403facbef": 0.22,
+"4d8208803ad7": 0.061,
+"4f8adaeae3f9": 0.049,
 "62a616387785": 0.049,
-"6fd731ffcf29": 0.727,
+"62d4072ea04d": 0.7,
 "778f5ca31e68": 0.063,
-"8de558de57e2": 0.044,
-"98afac94375f": 0.147,
+"8de558de57e2": 0.056,
+"98afac94375f": 0.265,
 "9cb33f0ee33d": 0.043,
-"9f7c4e732aff": 0.199,
+"a5cc200f74aa": 0.109,
 "a6dcad82e501": 0.051,
 "ab2c5ce2dfc9": 0.194,
 "abda4b7ca92b": 0.07,
 "adedf1b66c32": 0.017,
-"b405ecac6fa0": 0.038,
+"b175d27b04b3": 0.068,
+"b405ecac6fa0": 0.048,
 "b86eb6c83a06": 0.081,
-"bdcb3fb7e7cb": 0.146,
-"c2ea51089a3b": 0.031,
+"c2ea51089a3b": 0.079,
 "c393c7a43eab": 0.565,
 "c627c09577fc": 0.023,
-"c9af5d5ef295": 0.36,
-"d2c13e89b02b": 0.06,
-"d73b76416817": 0.024,
-"d75c0da43ac7": 0.04,
+"d2c13e89b02b": 0.075,
 "d7869e82900b": 0.47,
 "e2c27a3622bb": 0.315,
 "ec378ee3fa26": 0.607,
@@ -3756,176 +3754,6 @@
 "fbca833e40c1": 0.222
 },
 "sent": [
-{
-"e": [
-"african",
-"south"
-],
-"k": [
-"legal"
-],
-"t": 1795790385.089649,
-"u": [
-"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcEdxZVJKS016ZVJmdlVpaXMtd0x5UkZOaG5QVGxla1BiOEdlTmpDWHBqU29VTFdyeE41TG1jSThKNTBVd05PNXN3SnBKQmw1bm9MLWlTVXhOZm9HLUVldGlMdS1PU2pWeDFVZDFITGRuaUhLTE1OMW9oWUtNRFB2VmNvMFppQTVuZDVWeEs4eENxZW9Oalh2REE5bnpZWDJjYXQ2MER2QTBlbzE5NHpPMTNIbHR6N3VGYTlwd05ZY1JMSWNha2ZyX0dXTGxjb2xYNVFlbXBncDQxVVg0enFZ?oc=5",
-"https://t.me/wublockchainenglish/26975"
-],
-"w": [
-"abuse",
-"african",
-"case",
-"child",
-"court",
-"hearing",
-"man",
-"material",
-"missing",
-"sexual",
-"south",
-"wanted"
-]
-},
-{
-"e": [
-"buterin",
-"history",
-"vitalik"
-],
-"k": [],
-"t": 1795792144.6724732,
-"u": [
-"https://t.me/cointelegraph/73562"
-],
-"w": [
-"ago",
-"beyond",
-"bitcoin",
-"blockchain",
-"buterin",
-"ethereum",
-"history",
-"imagined",
-"published",
-"vitalik",
-"whitepaper",
-"years"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1795793135.7068365,
-"u": [
-"https://t.me/WatcherGuru/16364"
-],
-"w": [
-"$250",
-"000",
-"liquidated",
-"longs",
-"minutes",
-"past",
-"worth"
-]
-},
-{
-"e": [
-"binance",
-"coin",
-"delist",
-"following",
-"kucoin",
-"monero",
-"november",
-"okx",
-"privacy",
-"xmr"
-],
-"k": [
-"list"
-],
-"t": 1795793445.6439326,
-"u": [
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3lYTDZJNklnM20wWG03cmd3aE84dnoyMlJpSUIzZ1lMMm0wX3dybVotMlhPWXJWeUktaXplQy1zaEs1ZTVnR1NRVkRCVU03SExZWGFOZE5zbzlxdldJMWw0MUE1bmdQSFk1QXZ5bVdKclhzTEJ5QW5TTWExMDVGX1FVZ0kwby1V?oc=5",
-"https://t.me/wublockchainenglish/26976"
-],
-"w": [
-"binance",
-"coin",
-"delist",
-"following",
-"kucoin",
-"monero",
-"november",
-"okx",
-"privacy",
-"xmr"
-]
-},
-{
-"e": [
-"president",
-"thanksgiving",
-"trump"
-],
-"k": [
-"record"
-],
-"t": 1795795913.614782,
-"u": [
-"https://t.me/cointelegraph/73567"
-],
-"w": [
-"all",
-"best",
-"bitcoin",
-"days",
-"economy",
-"market",
-"president",
-"rebound",
-"record",
-"stock",
-"stocks",
-"thanksgiving",
-"time",
-"trump"
-]
-},
-{
-"e": [
-"december",
-"fed",
-"risk"
-],
-"k": [],
-"t": 1795796836.5423794,
-"u": [
-"https://t.me/cointelegraph/73568"
-],
-"w": [
-"amid",
-"currencies",
-"december",
-"dollar",
-"expectations",
-"fed",
-"gain",
-"hike",
-"rallied",
-"rate",
-"rebounded",
-"remained",
-"risk",
-"sensitive",
-"stocks",
-"tech",
-"track",
-"weekly",
-"while"
-]
-},
 {
 "e": [
 "china",
@@ -4608,71 +4436,113 @@
 "robotics",
 "yzi"
 ]
+},
+{
+"e": [
+"crash",
+"crashing",
+"death",
+"donald",
+"empire",
+"fears",
+"ftx",
+"moment",
+"panic",
+"spark",
+"spiral",
+"suddenly",
+"trump"
+],
+"k": [
+"crash"
+],
+"t": 1795973011.2646668,
+"u": [
+"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
+"https://t.me/WatcherGuru/16396"
+],
+"w": [
+"bitcoin",
+"crash",
+"crashing",
+"death",
+"donald",
+"empire",
+"fears",
+"ftx",
+"moment",
+"panic",
+"price",
+"spark",
+"spiral",
+"suddenly",
+"trump"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"1aaa89fd0d80",
+32,
+227,
+2
+],
+[
 "28b8e452ebd0",
-4,
-231,
+2,
+241,
 1
 ],
 [
-"6fd731ffcf29",
-47,
-326,
-4
+"62d4072ea04d",
+65,
+331,
+5
 ],
 [
 "ec378ee3fa26",
-9,
-235,
+8,
+246,
 1
 ],
 [
 "c393c7a43eab",
 20,
-120,
+131,
 1
 ],
 [
 "d7869e82900b",
 10,
-44,
+54,
 1
-],
-[
-"c9af5d5ef295",
-63,
-352,
-7
 ],
 [
 "e2c27a3622bb",
-53,
-201,
+51,
+211,
 1
 ],
 [
-"3ac7ba7cc713",
-28,
-358,
-3
+"98afac94375f",
+20,
+339,
+2
 ],
 [
 "f416d8f38575",
-8,
-314,
+6,
+325,
 1
 ],
 [
 "fbca833e40c1",
 25,
-38,
+49,
 1
 ]
 ],
-"top_at": 1795972396.9151134
+"top_at": 1795973011.2646668
 }
