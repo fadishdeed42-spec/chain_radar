@@ -2,10 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1795848904.7954261,
-1795850124.8023057,
-1795850734.8844972,
-1795851955.921096,
 1795862013.8380466,
 1795863847.4807928,
 1795876024.2650912,
@@ -13,7 +9,8 @@
 1795882799.0033,
 1795885875.893565,
 1795894568.8400118,
-1795898873.1337345
+1795898873.1337345,
+1795942484.4439452
 ],
 "menu": {
 "02553bfbed08": {
@@ -88,7 +85,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795922753.0,
 "tgtext": "A newly created wallet (t1SPke) withdrew 5,000 $ZEC($3.62M) from #Binance 16 hours ago.\n\nhttps://arkm.com/explorer/address/t1SPkeicFVxxeV8Va75MkGRe5zkwAxkvzFc",
 "title": "A newly created wallet (t1SPke) withdrew 5,000 ZEC($3.62M) from Binance 16 hours ago.",
@@ -127,7 +124,7 @@
 "srcs": [
 "MLQ.ai"
 ],
-"t": 1795941873.2100298,
+"t": 1795942484.4439452,
 "t0": 1795934183.0,
 "tgtext": "",
 "title": "Binance to offer trading in over 1,000 Hong Kong stocks and ETFs from Dec. 1",
@@ -450,7 +447,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795941873.2100298,
+"t": 1795942788.4806907,
 "t0": 1795930320.0,
 "tgtext": "",
 "title": "Eurozone Bitcoin CPI falls 8.25% in October as BTC buys more groceries",
@@ -1434,7 +1431,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795922425.0,
 "tgtext": "WLFI treasury company ALT5 Sigma deposited 3.58B $WLFI ($60.95M) into #BitGo, then withdrew the same amount.\n\nALT5 Sigma acquired 7.28B $WLFI at $0.20 per token and is now sitting on an unrealized loss of ~$1.33B (-91%).\n\nhttps://arkm.com/explorer/entity/alt5-sigma",
 "title": "WLFI treasury company ALT5 Sigma deposited 3.58B WLFI ($60.95M) into BitGo, then withdrew the same amount.",
@@ -1478,7 +1475,7 @@
 "srcs": [
 "The Washington Post"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795933755.0,
 "tgtext": "",
 "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
@@ -2635,7 +2632,7 @@
 "Crypto News",
 "Lookonchain"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795930211.0,
 "tgtext": "IBS (@pots_money) was hacked!\n\n40 minutes ago, the hacker minted 1B $IBS tokens and dumped them all for 5.71M $USDT.\n\nhttps://bscscan.com/tx/0xb4afba99752a799184c642046d9a9ef950c27f5204790f477901b83550136cd6",
 "title": "POTS Money suffers $5.71 million exploit as IBS token price collapses on BNB Chain",
@@ -2677,7 +2674,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795934506.0,
 "tgtext": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update\n\nGalaxy Head of Research Alex Thorn said Crypto com has not published a new proof-of-reserves (PoR) report since December 2022. His comments followed a user's complaint on X that a friend's account was suspended after attempting to withdraw nearly $15,000 in BTC, with the issue unresolved despite additional identity verification.\n\nCrypto com\u2019s website still displays a Mazars report dated December 9, 2022, based on assets and customer liabilities as of December 7. In October 2022, Crypto com transferred 320,000 ETH, worth around $400 million at the time, to Gate, raising concerns over reserve transparency. The exchanges said the transfer was accidental and the funds were returned. Gate said its PoR snapshot predated the transfer. \u2014 link",
 "title": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update",
@@ -3160,7 +3157,7 @@
 "srcs": [
 "SSBCrack"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795940950.0,
 "tgtext": "",
 "title": "Florida Man Sentenced to 47 Months for Using AI to Impersonate Streamer in $260,000 Crypto Fraud",
@@ -3514,6 +3511,19 @@
 "url": "https://t.me/WatcherGuru/16374",
 "urls": []
 },
+"e8e3e769eed4": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1795942788.4806907,
+"t0": 1795942261.0,
+"tgtext": "\ud83c\uddee\ud83c\uddf7 LATEST: Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.\n\nNews | Markets | YouTube",
+"title": "Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.",
+"url": "https://t.me/cointelegraph/73586",
+"urls": []
+},
 "ea1a4bcc97ba": {
 "coin": "usd1-wlfi",
 "src": "Inshorts",
@@ -3554,7 +3564,7 @@
 "Business Standard",
 "MLQ.ai"
 ],
-"t": 1795942177.1931348,
+"t": 1795942788.4806907,
 "t0": 1795929080.0,
 "tgtext": "",
 "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
@@ -3612,7 +3622,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795941873.2100298,
+"t": 1795942788.4806907,
 "t0": 1795932000.0,
 "tgtext": "",
 "title": "Trump Says SEC Chair Paul Atkins Will Soon Make The Term \u2018Super Intelligence\u2019 Mandatory \u2014 \u2018Like Me, He Likes Accuracy In Language\u2019",
@@ -3680,7 +3690,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795941565.9917097,
+"t": 1795942484.4439452,
 "t0": 1795938900.0,
 "tgtext": "",
 "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
@@ -3910,19 +3920,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQelk4X0tfcEY1SUt2dFh3UDMwUkFKaFdpdWZEOTZ4MDEyYXVVTXB3UzNQWXhScDFILXRrRGlsQ1VqVl9LVkhCY19jeEQxZEFJbkRXTU9kdE92UQ?oc=5",
 "urls": []
 },
-"fc5806454425": {
-"coin": "bitcoin",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1795769871.9165766,
-"t0": 1795748448.0,
-"tgtext": "A whale swapped 1,023 $BTC ($62.5M) for 36,195 $ETH ($62.5M) via #THORChain over the past 3 days.\n\nhttps://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
-"title": "A whale swapped 1,023 BTC ($62.5M) for 36,195 ETH ($62.5M) via THORChain over the past 3 days.",
-"url": "https://t.me/lookonchainchannel/11298",
-"urls": []
-},
 "fd95aceba363": {
 "coin": "",
 "src": "Crypto News",
@@ -3982,24 +3979,16 @@
 },
 "probs": {
 "0906180f1929": 0.652,
-"098c72d1c37f": 0.045,
-"0ea91361f806": 0.063,
-"1d63f992d9b8": 0.103,
+"2112e5a75107": 0.126,
+"2fd08e4ce9d0": 0.061,
 "3947a195ff05": 0.058,
 "39cd0155c57f": 0.068,
-"3e112053a223": 0.024,
-"3e49d531de0b": 0.017,
-"49d8509f7e1f": 0.059,
-"4b36322bbaae": 0.15,
-"4cce1ea82d8f": 0.043,
+"4cce1ea82d8f": 0.023,
 "4eac16b9ca7e": 0.047,
-"4f912ce71ff5": 0.185,
-"545fe7a35378": 0.069,
-"585291c68dbc": 0.089,
 "5ea2fd1a6d00": 0.379,
 "63c8a4a5031f": 0.217,
+"69ea1101dfba": 0.074,
 "725d63832069": 0.039,
-"a77b592042f2": 0.632,
 "adb26d3f38a7": 0.04,
 "ae7751112bf0": 0.404,
 "aff986b63be2": 0.232,
@@ -4007,386 +3996,16 @@
 "ba140094ff02": 0.031,
 "bbf7332b259b": 0.035,
 "bf99f8707ded": 0.101,
+"bfc4b81ae678": 0.009,
 "d54bd4f966e2": 0.156,
-"d84547d65777": 0.025,
 "d982eb4976f1": 0.048,
-"df97a7125531": 0.022,
 "e0c1a4bcec7d": 0.082,
+"e8e3e769eed4": 0.659,
 "ece945de10ad": 0.258,
 "eeb01b6ea954": 0.145,
-"f38b9cb9ae66": 0.118,
-"f7def99e0249": 0.023,
-"fb77d71dcdf3": 0.061
+"f38b9cb9ae66": 0.118
 },
 "sent": [
-{
-"e": [
-"america",
-"elon",
-"musk",
-"spacex",
-"spcx"
-],
-"k": [],
-"t": 1795741048.0893626,
-"u": [
-"https://t.me/WatcherGuru/16359",
-"https://t.me/cointelegraph/73553"
-],
-"w": [
-"america",
-"child",
-"donate",
-"elon",
-"every",
-"his",
-"musk",
-"pledges",
-"share",
-"spacex",
-"spcx",
-"stock",
-"year"
-]
-},
-{
-"e": [
-"abraxas",
-"capital"
-],
-"k": [],
-"t": 1795742315.576642,
-"u": [
-"https://t.me/lookonchainchannel/11297"
-],
-"w": [
-"$103m",
-"700",
-"abraxas",
-"another",
-"bought",
-"btc",
-"capital"
-]
-},
-{
-"e": [
-"arthur",
-"fed",
-"fomc",
-"friday",
-"hayes",
-"monday",
-"now"
-],
-"k": [
-"crash"
-],
-"t": 1795745687.1257117,
-"u": [
-"https://t.me/cointelegraph/73555"
-],
-"w": [
-"ahead",
-"arthur",
-"before",
-"blackout",
-"could",
-"doesn",
-"dovish",
-"dumped",
-"fed",
-"fomc",
-"friday",
-"get",
-"hayes",
-"monday",
-"now",
-"open",
-"pre",
-"starts",
-"turn",
-"weekend"
-]
-},
-{
-"e": [
-"accounted",
-"bluefin",
-"december",
-"futures",
-"historical",
-"perpetual",
-"perps",
-"shut",
-"sui",
-"trading",
-"volume",
-"which"
-],
-"k": [],
-"t": 1795748141.032529,
-"u": [
-"https://t.me/wublockchainenglish/26967"
-],
-"w": [
-"accounted",
-"bluefin",
-"december",
-"futures",
-"historical",
-"perpetual",
-"perps",
-"shut",
-"sui",
-"trading",
-"volume",
-"which"
-]
-},
-{
-"e": [
-"thorchain"
-],
-"k": [],
-"t": 1795748754.0752318,
-"u": [
-"https://t.me/lookonchainchannel/11298"
-],
-"w": [
-"$62",
-"023",
-"195",
-"btc",
-"days",
-"eth",
-"past",
-"swapped",
-"thorchain",
-"via",
-"whale"
-]
-},
-{
-"e": [
-"add",
-"flr",
-"kgen",
-"pairs",
-"trading",
-"upbit"
-],
-"k": [],
-"t": 1795749062.2780993,
-"u": [
-"https://t.me/wublockchainenglish/26968"
-],
-"w": [
-"add",
-"btc",
-"flr",
-"kgen",
-"pairs",
-"trading",
-"upbit",
-"usdt"
-]
-},
-{
-"e": [
-"trader"
-],
-"k": [],
-"t": 1795749062.2780993,
-"u": [
-"https://t.me/lookonchainchannel/11299"
-],
-"w": [
-"$53",
-"0xda26",
-"22m",
-"43m",
-"602",
-"ago",
-"closed",
-"eth",
-"his",
-"loss",
-"minutes",
-"short",
-"taking",
-"trader"
-]
-},
-{
-"e": [
-"another",
-"binance",
-"coinjoin",
-"flowed",
-"funds",
-"including",
-"moved",
-"potentially",
-"repeated",
-"reuters",
-"stolen",
-"thorchain",
-"through",
-"transfers"
-],
-"k": [
-"hack"
-],
-"t": 1795751206.7804928,
-"u": [
-"https://t.me/wublockchainenglish/26969"
-],
-"w": [
-"$342m",
-"$600m",
-"another",
-"binance",
-"coinjoin",
-"flowed",
-"funds",
-"including",
-"moved",
-"potentially",
-"repeated",
-"reuters",
-"stolen",
-"thorchain",
-"through",
-"transfers",
-"via"
-]
-},
-{
-"e": [
-"agents",
-"autonomous",
-"bnb",
-"chain",
-"finance",
-"frequency",
-"high",
-"litepaper",
-"payments",
-"private",
-"releases",
-"targeting",
-"trading"
-],
-"k": [],
-"t": 1795755992.590308,
-"u": [
-"https://t.me/wublockchainenglish/26970"
-],
-"w": [
-"agents",
-"autonomous",
-"bnb",
-"chain",
-"finance",
-"frequency",
-"high",
-"litepaper",
-"payments",
-"private",
-"releases",
-"targeting",
-"trading"
-]
-},
-{
-"e": [
-"japan",
-"seal"
-],
-"k": [
-"hack"
-],
-"t": 1795757840.9451654,
-"u": [
-"https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnlTUTVkbzJ3SXRmSERIQ29mUjRxQ01TcUxWdkRtVkV0UUdUNGpNUXBaMGFlMG1mZjhRdllaZGFySmNhZTBaUjJldHRXTHJ2VnJPVzB2ZDgyS2JveVZhb1dWYlZNTzNmRkV2YllLQmlqNjZLZ1JBNFhtdzN0bGVsQWw5b2VVbHBScjYzYi15X2haaVRSUVgtVG8tVEFveUJ4SjhnQjd0MA?oc=5",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxPR2RLVFdibm1pVVVpcHByWERVbmY2MGVtMU8wZTBfclJoVnk1WEdPVy0xWUVFeEcxOGhNbXAtYkpmOEk2czhJY1pNZ0phNm9QY240aFMtaXJ3S0NEZXVKMVctR3h5dTVWTzU3X0dtaG0wRlI5TnQwUEJQV3EtaWtUallQTm1BUQ?oc=5"
-],
-"w": [
-"group",
-"hack",
-"japan",
-"response",
-"seal",
-"security",
-"speed",
-"taps"
-]
-},
-{
-"e": [
-"dec",
-"glamsterdam",
-"hoodi",
-"now"
-],
-"k": [],
-"t": 1795758766.7219303,
-"u": [
-"https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://t.me/cointelegraph/73558"
-],
-"w": [
-"about",
-"changes",
-"concerns",
-"date",
-"dec",
-"developers",
-"ethereum",
-"gas",
-"glamsterdam",
-"hoodi",
-"launch",
-"months",
-"nearly",
-"now",
-"original",
-"pricing",
-"set",
-"slipped",
-"testnet",
-"two"
-]
-},
-{
-"e": [
-"binance",
-"chain",
-"ipos",
-"job",
-"may",
-"postings",
-"preparing",
-"suggest"
-],
-"k": [],
-"t": 1795769256.1924787,
-"u": [
-"https://t.me/wublockchainenglish/26972"
-],
-"w": [
-"binance",
-"chain",
-"ipos",
-"job",
-"may",
-"postings",
-"preparing",
-"suggest"
-]
-},
 {
 "e": [
 "aon",
@@ -5197,71 +4816,104 @@
 "since",
 "trump"
 ]
+},
+{
+"e": [
+"elon",
+"iran",
+"musk",
+"post",
+"starlink",
+"washington"
+],
+"k": [
+"hack"
+],
+"t": 1795942484.4439452,
+"u": [
+"https://t.me/cointelegraph/73586"
+],
+"w": [
+"according",
+"against",
+"attacks",
+"elon",
+"forces",
+"internet",
+"iran",
+"musk",
+"post",
+"satellite",
+"service",
+"starlink",
+"used",
+"washington"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"0906180f1929",
-5,
-324,
+"e8e3e769eed4",
+18,
+9,
 1
 ],
 [
-"a77b592042f2",
-0,
-359,
+"0906180f1929",
+4,
+334,
 1
 ],
 [
 "ae7751112bf0",
-59,
-199,
+58,
+210,
 2
 ],
 [
 "5ea2fd1a6d00",
-12,
-329,
+10,
+339,
 1
 ],
 [
 "ece945de10ad",
-23,
-218,
+22,
+228,
 2
 ],
 [
 "aff986b63be2",
 10,
-128,
+138,
 1
 ],
 [
 "63c8a4a5031f",
 28,
-140,
-1
-],
-[
-"4f912ce71ff5",
-5,
-224,
+151,
 1
 ],
 [
 "d54bd4f966e2",
 28,
-20,
+31,
 1
 ],
 [
-"4b36322bbaae",
-24,
-35,
+"eeb01b6ea954",
+32,
+180,
+1
+],
+[
+"2112e5a75107",
+7,
+208,
 1
 ]
 ],
-"top_at": 1795942177.1931348
+"top_at": 1795942788.4806907
 }
