@@ -778,7 +778,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795943288.0,
 "tgtext": "A wallet (3HQWEZ) withdrew 260 $BTC($15.4M) from #Binance after more than 6 years of inactivity.\n\nhttps://arkm.com/explorer/address/3HQWEZb7V2XhQ4wd9RJShsPhTddHDcjxfN",
 "title": "A wallet (3HQWEZ) withdrew 260 BTC($15.4M) from Binance after more than 6 years of inactivity.",
@@ -791,7 +791,7 @@
 "srcs": [
 "Bitcoin Magazine"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795947543.0,
 "tgtext": "",
 "title": "New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders",
@@ -1738,7 +1738,7 @@
 "srcs": [
 "CoinCodex"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795946400.0,
 "tgtext": "",
 "title": "Over $600M in Binance Hack Funds Flowed Through THORChain, Generating $1M in Fees",
@@ -2407,25 +2407,6 @@
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53Y1hna1QyMXcwdDFYTzBlbmxyRFV1UEkwR1FJS3NiWVpxZW1Dc0Z3UHFXRVFHMHV2YVVLN3ZLT1RzRDFNNlVZaWh1cjJFbUI5N0JDcTBhbWh5aU14VkMxNA?oc=5",
 "urls": []
 },
-"a37245140971": {
-"coin": "usd-coin",
-"src": "Benzinga",
-"srcs": [
-"Benzinga",
-"Coin Gabbar",
-"CoinDesk",
-"CryptoNinjas",
-"Howl.Link"
-],
-"t": 1795776103.339948,
-"t0": 1795754700.0,
-"tgtext": "",
-"title": "Binance Lifts Withdrawal Suspension After Record $6.3 Billion Hack, but USDC Withdrawals Stay Paused",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcU5nMXdHa3dHNldEXzJWazhiVXEyS2RVT1UxaGh6ZVI0d0VHZjIxdm5PcUJHV3VrQlV3R3ByV01iWWxFUEJfdUVZYjJaNEhLUGNTZEI3b0hQbEpoaXV2dENuTGs2VnQyeTIybUZPa2RSLVVYU2VoeVNscjRBc3FCMHZ5MFVlTDMtSnBDY21ITUREeHUya3ZzRUV2QjJWOG1VYUhLT3k0Tm4?oc=5",
-"urls": [
-"https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack"
-]
-},
 "a4ae43bc0702": {
 "coin": "",
 "src": "NDTV Profit",
@@ -2543,7 +2524,7 @@
 "Crypto Briefing",
 "www.tokenpost.com"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795945389.0,
 "tgtext": "",
 "title": "Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated",
@@ -2599,15 +2580,18 @@
 "coin": "binancecoin",
 "src": "Crypto News",
 "srcs": [
+"Cointelegraph",
 "Crypto News",
 "Lookonchain"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795930211.0,
 "tgtext": "IBS (@pots_money) was hacked!\n\n40 minutes ago, the hacker minted 1B $IBS tokens and dumped them all for 5.71M $USDT.\n\nhttps://bscscan.com/tx/0xb4afba99752a799184c642046d9a9ef950c27f5204790f477901b83550136cd6",
 "title": "POTS Money suffers $5.71 million exploit as IBS token price collapses on BNB Chain",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fVlNpZW5RczNLUEJQTFl6cjREYlp5UlBnTHc0MG5QcE5DZ0FvRlZIeVNkcU41MVNHMi1Bd3JDbWppeGc5a3hOYWMzbG1LbnRXWmk4MFBhdGMwdVdSc3RVVGNTdw?oc=5",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "ae812cdefd65": {
 "coin": "bitcoin",
@@ -2644,7 +2628,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795934506.0,
 "tgtext": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update\n\nGalaxy Head of Research Alex Thorn said Crypto com has not published a new proof-of-reserves (PoR) report since December 2022. His comments followed a user's complaint on X that a friend's account was suspended after attempting to withdraw nearly $15,000 in BTC, with the issue unresolved despite additional identity verification.\n\nCrypto com\u2019s website still displays a Mazars report dated December 9, 2022, based on assets and customer liabilities as of December 7. In October 2022, Crypto com transferred 320,000 ETH, worth around $400 million at the time, to Gate, raising concerns over reserve transparency. The exchanges said the transfer was accidental and the funds were returned. Gate said its PoR snapshot predated the transfer. \u2014 link",
 "title": "Galaxy Research Head Questions Crypto com\u2019s Reserve Transparency, Citing Nearly Four Years Without a Proof-of-Reserves Update",
@@ -2935,7 +2919,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795948045.0,
 "tgtext": "FUN FACT: Exactly 9 years ago today, Bitcoin hit $10,000 for the first time in history.\n\n@WatcherGuru",
 "title": "FUN FACT: Exactly 9 years ago today, Bitcoin hit $10,000 for the first time in history.",
@@ -3487,7 +3471,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795942261.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf7 LATEST: Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.\n\nNews | Markets | YouTube",
 "title": "Iran used Elon Musk\u2019s Starlink satellite internet service in attacks against U.S. forces, according to The Washington Post.",
@@ -3518,27 +3502,12 @@
 "srcs": [
 "Seoul Economic Daily"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795942858.0,
 "tgtext": "",
 "title": "Trump-Linked WLFI Coin Halves in a Day After Binance Liquidations",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1ZULTV6U3gwbW9GQkFlbVFiMm9ubFZmQjk2VWhtZjl6OHlxR2hBb2VjdUdVY1RSMVExbEJrWExXVXV2enNwR19kd3AtX2FiY1BObkFuTGVZeXFtdlRoeTY0WVJySmUwVmEyLUI1MWhTbm03dVZod0JIY2o3d1dEclF6dFJKUi1DcFRXRXVMZjFTVEgtcllF?oc=5",
 "urls": []
-},
-"ecb99cc9b558": {
-"coin": "ethereum",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1795776410.684869,
-"t0": 1795754856.0,
-"tgtext": "\ud83d\udea8 NOW: Ethereum developers set Dec. 15 for Glamsterdam's launch on the Hoodi testnet, nearly two months after the original date slipped over concerns about gas pricing changes.\n\nNews | Markets | YouTube",
-"title": "NOW: Ethereum developers set Dec. 15 for Glamsterdam's launch on the Hoodi testnet, nearly two months after the original date slipped over concerns about gas pricing changes.",
-"url": "https://t.me/cointelegraph/73558",
-"urls": [
-"https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "ece945de10ad": {
 "coin": "",
@@ -3604,7 +3573,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1795948901.9131343,
+"t": 1795949513.419989,
 "t0": 1795932000.0,
 "tgtext": "",
 "title": "Trump Says SEC Chair Paul Atkins Will Soon Make The Term \u2018Super Intelligence\u2019 Mandatory \u2014 \u2018Like Me, He Likes Accuracy In Language\u2019",
@@ -3961,39 +3930,39 @@
 },
 "probs": {
 "048a6700866f": 0.057,
+"0c2aceb2d1d9": 0.22,
 "2112e5a75107": 0.154,
-"2fd08e4ce9d0": 0.076,
 "37588fd4d380": 0.834,
 "37ec7bc3b7cb": 0.272,
-"3947a195ff05": 0.017,
+"3947a195ff05": 0.044,
 "43f83d217921": 0.068,
+"497062fc7127": 0.048,
 "49808fca690f": 0.13,
 "4b95831ceb3d": 0.03,
 "63c8a4a5031f": 0.157,
 "652006d95d1c": 0.098,
-"69ea1101dfba": 0.174,
 "725d63832069": 0.161,
 "746aba20a807": 0.068,
 "78ce5c9a0431": 0.275,
 "8431f26f96a1": 0.025,
 "8826f766d21c": 0.034,
 "88fd2e45a361": 0.053,
+"9905fd1aa26a": 0.069,
 "ab26885b2c05": 0.256,
-"ae7751112bf0": 0.834,
+"ae7751112bf0": 0.931,
 "aff986b63be2": 0.649,
 "b5b0339eaaf7": 0.051,
 "ba140094ff02": 0.039,
 "bbf7332b259b": 0.108,
 "bce02fec248d": 0.06,
 "bf99f8707ded": 0.07,
-"ca747e26ddf3": 0.623,
+"ca747e26ddf3": 0.544,
 "d1b34e9b47f4": 0.037,
 "d54bd4f966e2": 0.19,
 "d982eb4976f1": 0.06,
 "e288604da013": 0.036,
 "e8e3e769eed4": 0.572,
 "eb2030239481": 0.784,
-"ece945de10ad": 0.229,
 "eeb01b6ea954": 0.234,
 "f38b9cb9ae66": 0.145
 },
@@ -4877,65 +4846,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"37588fd4d380",
-24,
-94,
-1
+"ae7751112bf0",
+53,
+322,
+3
 ],
 [
-"ae7751112bf0",
-44,
-312,
-2
+"37588fd4d380",
+24,
+104,
+1
 ],
 [
 "eb2030239481",
 48,
-101,
+111,
 1
 ],
 [
 "aff986b63be2",
-3,
-240,
-1
-],
-[
-"ca747e26ddf3",
-10,
-14,
+1,
+250,
 1
 ],
 [
 "e8e3e769eed4",
 18,
-111,
+121,
+1
+],
+[
+"ca747e26ddf3",
+10,
+24,
 1
 ],
 [
 "78ce5c9a0431",
 49,
-42,
+52,
 1
 ],
 [
 "37ec7bc3b7cb",
 43,
-23,
+33,
 1
 ],
 [
 "ab26885b2c05",
-49,
-59,
+41,
+69,
 2
 ],
 [
 "eeb01b6ea954",
-19,
-282,
+18,
+292,
 1
 ]
 ],
-"top_at": 1795948901.9131343
+"top_at": 1795949513.419989
 }
