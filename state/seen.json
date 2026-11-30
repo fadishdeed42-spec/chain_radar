@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1795942484.4439452,
 1795944011.0160027,
 1795948290.7852333,
 1795958627.119474,
@@ -14,7 +13,8 @@
 1796000974.2449088,
 1796021459.9551253,
 1796025471.5930908,
-1796025777.120958
+1796025777.120958,
+1796029791.7933953
 ],
 "menu": {
 "02553bfbed08": {
@@ -143,7 +143,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796015617.0,
 "tgtext": "It's like the market is out to get Aguila Trades(@AguilaTrades)!  Long or short, he just keeps losing money.  2 days ago, he went long on 2,440 $BTC ($150M) and lost $3.51M in just 4 hours.  He then flipped short on 1,500 $BTC ($89.65M) and lost another $998K.\u2026",
 "title": "It's like the market is out to get Aguila Trades(@AguilaTrades)! Long or short, he just keeps losing money. 2 days ago, he went long on 2,440 BTC ($150M) and lost $3.51M in just 4 hours. He then flipped short on 1,500 BT",
@@ -182,7 +182,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796015227.0,
 "tgtext": "Two wallets woke up after 2 years of dormancy and deposited a total of 4,652 $ETH ($7.79M) into #Coinbase.\n\nhttps://arkm.com/explorer/address/0x26d3E8594a7A7822d88Da80ec43c5e429423e099\nhttps://arkm.com/explorer/address/0xFa545ef83e1402f077c86e21DfFF5D1Be59ae6cB",
 "title": "Two wallets woke up after 2 years of dormancy and deposited a total of 4,652 ETH ($7.79M) into Coinbase.",
@@ -364,7 +364,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796021127.0,
 "tgtext": "Buy the top, sell the bottom \u2014 this whale nailed it!\n\nWhale 0x7245 bought 10,117 $ETH ($43.28M) near the market top at $4,278 in December 2021 and staked it.\n\nHe earned 990 $ETH ($1.65M) in staking rewards.\n\nOver the past 2 days, he sold 10,000 $ETH ($16.63M) at $1,663.\n\nEven with $1.65M in staking rewards, he's still down $24.8M!\n\nhttps://arkm.com/explorer/address/0x39FD78FE6A72FaaE2aB5f1f053c253B2e3685C15\nhttps://arkm.com/explorer/address/0x7245499b9869113b00a516A6Ff648d3Aba07F2d9",
 "title": "Buy the top, sell the bottom \u2014 this whale nailed it!",
@@ -1535,7 +1535,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796014959.0,
 "tgtext": "",
 "title": "After Binance\u2019s $6.3 Billion Hack, Changpeng Zhao Warns About More Attacks on Crypto in the Coming Months",
@@ -1629,7 +1629,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796024947.0,
 "tgtext": "From $356K to $3.85M in just 16 days \u2014 a more than 10x return!\n\nWallet 0xcD89 received 329,917 $EVAA from #GalaxyDigital 16 days ago, worth $356K at the time.\n\nAs $EVAA skyrocketed, those 329,917 $EVAA are now worth $3.85M!\n\nhttps://arkm.com/explorer/address/0xcD89bDCC2E64DCBC0A3c5ac9a85a8C611dd3E7C3",
 "title": "From $356K to $3.85M in just 16 days \u2014 a more than 10x return!",
@@ -1760,12 +1760,12 @@
 "src": "Wu Blockchain",
 "srcs": [
 "Cointelegraph",
+"Crypto News",
 "The Crypto Times",
 "The Times of India",
-"Wu Blockchain",
-"bloomingbit"
+"Wu Blockchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796010279.0,
 "tgtext": "Latin American Crypto Exchange Buda Suffers Cyberattack, Exposing Personal Data of Approximately 190k People\n\nLatin American crypto exchange Buda com confirmed a cyberattack that exposed personal and billing information belonging to approximately 190k users in Chile, Colombia, and Peru, including names, identification numbers, and fees charged by the exchange. Some users' email addresses, phone numbers, and residential addresses were also exposed.\n\nThe attacker accessed Odoo, a third-party accounting system, using a password belonging to an external collaborator. Buda said it detected and blocked the intrusion on November 19 and found no evidence of unauthorized access to customer accounts or any impact on funds held on the exchange. The company has replaced the compromised credentials and notified the relevant authorities. \u2014 link",
 "title": "Latin American Crypto Exchange Buda Suffers Cyberattack, Exposing Personal Data of Approximately 190k People",
@@ -1961,9 +1961,11 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Crypto Briefing",
+"TradingView",
 "Wu Blockchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796016194.0,
 "tgtext": "Spot Bitcoin ETFs Record $1.643 Billion in Weekly Net Outflows, Marking Fifth Consecutive Week of Outflows\n\nFrom November 23 to November 27 (ET), U.S. spot Bitcoin ETFs recorded net outflows of $1.643 billion, marking their fifth consecutive week of net outflows. Spot Ethereum ETFs saw net outflows of $287 million, extending their streak to nine consecutive weeks. \u2014 link",
 "title": "Spot Bitcoin ETFs Record $1.643 Billion in Weekly Net Outflows, Marking Fifth Consecutive Week of Outflows",
@@ -2471,7 +2473,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796023753.0,
 "tgtext": "Transaction fees on #TRON keep falling.\n\nThe average burned fee has dropped to a record low of $0.03818 per transaction.\n\nThat's less than 4 cents per transaction.",
 "title": "Transaction fees on TRON keep falling.",
@@ -2700,7 +2702,7 @@
 "Firstpost",
 "The Times of India"
 ],
-"t": 1796024547.6529896,
+"t": 1796030099.881852,
 "t0": 1796010348.0,
 "tgtext": "\ud83d\udea8 JUST IN: Forbes names crypto figures Do Kwon, Sam Bankman-Fried and Caroline Ellison in its \"Dirty 30,\" a list of former 30 Under 30 honorees who later faced criminal charges.\n\nNews | Markets | YouTube",
 "title": "Forbes names crypto figures Do Kwon, Sam Bankman-Fried and Caroline Ellison in its \"Dirty 30,\" a list of former 30 Under 30 honorees who later faced criminal charges.",
@@ -2741,7 +2743,7 @@
 "Binance",
 "Livemint"
 ],
-"t": 1796029479.8271902,
+"t": 1796030099.881852,
 "t0": 1796010432.0,
 "tgtext": "From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK bStocks on Binance\n\n\n\nFollowing the launch of U.S. stock trading, Binance is taking another step toward bringing traditional financial markets and crypto together on one platform. Eligible users can now access over 1,000 Hong Kong-listed stocks and ETFs directly through Binance, opening up new opportunities to explore one of Asia's leading financial markets.\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance to expand into mainstream financial markets \u2014 Over 1,000 Hong Kong-listed equities, ETFs on offer; check details",
@@ -3544,45 +3546,45 @@
 "world-liberty-financial": 1795849208.317836
 },
 "probs": {
+"001eac1e56da": 0.084,
 "0a1126ed1369": 0.031,
-"0ef60356864a": 0.876,
 "0fb05aa035ad": 0.13,
 "10cac7c8d5b2": 0.622,
-"1ea47fcfa968": 0.861,
+"1ea47fcfa968": 0.818,
 "1ec8cb7ef998": 0.05,
 "1f185c8c9a3f": 0.08,
 "2bf1511a9db7": 0.03,
 "3094d3b85189": 0.042,
 "30bb5104c2ec": 0.038,
 "348931ac0ff1": 0.067,
+"372e6e8e0393": 0.085,
 "3ad2611c8957": 0.046,
-"3b5afb4e7da1": 0.101,
-"57c149b1a2d4": 0.236,
-"668b30efc87e": 0.064,
+"4f7356ecb697": 0.012,
+"668b30efc87e": 0.268,
 "6aecc5fa91d3": 0.038,
 "6dd0d1ba2e02": 0.471,
+"7165cc478231": 0.038,
+"72d3e307b03d": 0.068,
 "74ad1140d350": 0.149,
-"783714c8ea90": 0.618,
-"78f7a83e386d": 0.079,
-"7eec2e68b3a9": 0.95,
+"783714c8ea90": 0.55,
+"7eec2e68b3a9": 0.936,
 "7f60091e2043": 0.086,
 "8a9168e4207d": 0.213,
 "8a983ecf6aad": 0.012,
-"8fd5c3c366e3": 0.299,
+"8d650dd9e6b4": 0.032,
+"8fd5c3c366e3": 0.737,
 "9c5bfe7cad21": 0.172,
-"9e9cfe02ef01": 0.046,
-"9f445d8c40ce": 0.069,
-"a1c77c2c3947": 0.045,
+"9e9cfe02ef01": 0.113,
 "b06e1dee8497": 0.021,
 "b7dbe323bd2f": 0.134,
 "bbada6465104": 0.051,
 "be26e655a64a": 0.065,
-"bff10030ac5d": 0.046,
 "c425ea82d931": 0.106,
-"ca5dab22a599": 0.085,
-"cd828afbbdf6": 0.459,
+"c786e90daf6c": 0.224,
+"ca5dab22a599": 0.852,
 "cf915daebe4e": 0.015,
-"dab6861a3926": 0.2,
+"dab6861a3926": 0.186,
+"e24c4c299e09": 0.25,
 "f6ac1d5bb10b": 0.159
 },
 "sent": [
@@ -4324,6 +4326,50 @@
 "just",
 "return"
 ]
+},
+{
+"e": [
+"bankman",
+"caroline",
+"dirty",
+"ellison",
+"forbes",
+"fried",
+"kwon",
+"sam",
+"under"
+],
+"k": [
+"legal",
+"ban"
+],
+"t": 1796029791.7933953,
+"u": [
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT2dFRkcxQVlCbkVOUGZPQlFSOFc5MUNFVkVReVlpbFFCZ2dBYWpIb3ZuSFdMeXVnSWFHRjlVQ3RRNWtfR3Z2Y1pwbmIzSDVMU2tOQUlrSlJROXducUo4T2JCS2N2QkV0cHlwLV9KencyWmpkcno1T1Z1QXRHWnBQZDlobXg4TmxLaVp4clpBUUZjaDBYX0toYjZFeF9PQ09zVUtyQ3ltb3lVX1XSAbABQVVfeXFMTnRteER2M1lqS0ZxRHplR2F1RXNpUUFKaHBoU0p6M2dDWlo1NW8wS0N4cmY1ZTVSQms4RVZLcHFsQTZQTkVBMXpSTFpmdE12WE41RnA0MWZaai1BSXZTQzFhbFFOVlJCWklLQUxjTXlobVJBblZQajhhVE9oSlZhY1pGRlZxSzNnU0hGaV9qdnZtb0FaVEE5cUtJZlEzZG9OZ0tOSTlmVGFvbWJpTTQ1REk?oc=5",
+"https://news.google.com/rss/articles/CBMiiwJBVV95cUxQWGVQSURVbU04cldqXzdBc0xKQW5QWTVnQlJHWm9jUW16eTdfbV9EcVdISWM2NXcwdjFGVV9EcVA1MkR3Ylg0RGpqZzJsNG92SGlZWTc2VVZjSmF2dTRHVWtxUHhRMm5yR3JSQ0ZtREdmcUxPSGFLamZzSXNqSFR6b1ZVNFNmZkhGTDUxMEZQcGNJUmEteTNHeEVaUGF6Yk1GaVhUb3hLYmo1em1yUXBYalI0RUI1dXdfcXBjeldWQzFUSnVHNFM5THFseFZDVXVES016TktZOEJJbnhYVG9oMnBsTEtTMnJmcFc5LXVHLWJuU0RwTHdYZW02WHRvLWVmbnA2dmowa2Q0TEnSAYsCQVVfeXFMUFhlUElEVW1NOHJXal83QXNMSkFuUFk1Z0JSR1pvY1Ftenk3X21fRHFXSEljNjV3MHYxRlVfRHFQNTJEd2JYNERqamcybDRvdkhpWVk3NlVWY0phdnU0R1VrcVB4UTJuckdyUkNGbURHZnFMT0hhS2pmc0lzakhUem9WVTRTZmZIRkw1MTBGUHBjSVJhLXkzR3hFWlBhemJNRmlYVG94S2JqNXptclFwWGpSNEVCNXV3X3FwY3pXVkMxVEp1RzRTOUxxbHhWQ1V1REtNek5LWThCSW54WFRvaDJwbExLUzJyZnBXOS11Ry1iblNEcEx3WGVtNlh0by1lZm5wNnZqMGtkNExJ?oc=5",
+"https://t.me/cointelegraph/73599"
+],
+"w": [
+"bankman",
+"caroline",
+"charges",
+"criminal",
+"dirty",
+"ellison",
+"faced",
+"figures",
+"forbes",
+"former",
+"fried",
+"honorees",
+"kwon",
+"later",
+"list",
+"names",
+"sam",
+"under",
+"who"
+]
 }
 ],
 "stories": {},
@@ -4331,64 +4377,64 @@
 "top": [
 [
 "7eec2e68b3a9",
-47,
-320,
-5
+45,
+330,
+6
 ],
 [
 "0ef60356864a",
-10,
-231,
+8,
+241,
 1
+],
+[
+"ca5dab22a599",
+29,
+329,
+3
 ],
 [
 "1ea47fcfa968",
 18,
-139,
+150,
 1
 ],
 [
+"8fd5c3c366e3",
+51,
+232,
+3
+],
+[
 "10cac7c8d5b2",
-17,
-238,
+15,
+248,
 1
 ],
 [
 "783714c8ea90",
 16,
-76,
+86,
 1
+],
+[
+"cd828afbbdf6",
+9,
+328,
+2
 ],
 [
 "b05a1e006f5c",
 10,
-95,
+106,
 1
 ],
 [
 "6dd0d1ba2e02",
-67,
-242,
+66,
+252,
 3
-],
-[
-"cd828afbbdf6",
-10,
-317,
-2
-],
-[
-"96c9e8cf1327",
-0,
-257,
-1
-],
-[
-"8fd5c3c366e3",
-32,
-221,
-1
 ]
 ],
-"top_at": 1796029479.8271902
+"top_at": 1796030099.881852
 }
