@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1795975468.5688236,
 1796000363.8171906,
 1796000974.2449088,
 1796021459.9551253,
@@ -17,7 +16,8 @@
 1796040643.8039293,
 1796041286.117335,
 1796046197.8188252,
-1796061689.0181727
+1796061689.0181727,
+1796065418.465534
 ],
 "menu": {
 "01ced330fc12": {
@@ -86,7 +86,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796046307.0,
 "tgtext": "AguilaTrades (@AguilaTrades) closed his short on 1,500 $BTC ($89M) 1 hour ago, making $841K.\n\nHe then flipped long again, opening a 40x long on 1,000 $BTC ($59.3M).\nhttps://x.com/lookonchain/status/2127269749885473128",
 "title": "AguilaTrades (@AguilaTrades) closed his short on 1,500 BTC ($89M) 1 hour ago, making $841K.",
@@ -596,7 +596,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796045797.0,
 "tgtext": "BitMine Adds 7,640 ETH, Holdings Reach 6.09M and 4.98% of Supply\n\nBitMine said it acquired 7,640 ETH over the past week, bringing total holdings to 6,093,204 ETH, or about 4.98% of Ethereum\u2019s supply. The company has 5,227,037 ETH staked, generating estimated annualized staking revenue of about $225 million; at full staking, projected annualized rewards would be about $263 million. Total crypto, cash, marketable securities and other investments stand at about $10.9 billion. \u2014 link\n\ud83d\udd25 JUST IN: Tom Lee\u2019s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.\n\nNews | Markets | YouTube",
 "title": "Tom Lee\u2019s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.",
@@ -620,16 +620,19 @@
 },
 "2e3ad6b0a6ea": {
 "coin": "bitcoin",
-"src": "Wu Blockchain",
+"src": "Bitcoin Magazine",
 "srcs": [
+"Bitcoin Magazine",
 "Wu Blockchain"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796043968.0,
 "tgtext": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC\n\nStrategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired for about $64.30 billion at an average cost of $75,424. The company also repurchased 2.32 million STRC shares for $227.1 million. It raised $22.8 million through MSTR share sales for bitcoin purchases, with another $48.7 million of USD Cash used to fund the purchases. \u2014 link",
-"title": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC",
-"url": "https://t.me/wublockchainenglish/27000",
-"urls": []
+"title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
+"url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+"urls": [
+"https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin"
+]
 },
 "2ef8ff964e1d": {
 "coin": "",
@@ -806,19 +809,6 @@
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oY0MxZDlyaTlLNzZOb1JEeWRGVG4zZjZZRGxFWXc0Q1NBQkY5RFpWMWpDZ2pYd0FFcXdKT2JPejZCVWV3TmY5azlaV3lwdC13Z3BLM2FUTGpLYkwwU0NDMlNMMkJpc1pOaVpDMnhfRzNPb0xiaW1ZUDBWN0c?oc=5",
 "urls": []
 },
-"388d9f3ce140": {
-"coin": "",
-"src": "TechJuice",
-"srcs": [
-"TechJuice"
-],
-"t": 1795892031.7191918,
-"t0": 1795873482.0,
-"tgtext": "",
-"title": "NCCIA Arrests 14 in Lahore Over Rs400 Million Petrol Fraud",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcm9qdmN4b1FGcEh0NlVTS0lmRHdPWjJUV0hMbDFCdFpzbDM2ckJ1aVRXTDdNREhyYlBYRFpkeWVsRWkzbkxSSTdiRk5yaWpEWWlXS1RXWWp2NHloQ0hTMFg0Q09qbmJHSGNzTHJlVE5CU3JmMEZLYmtub3hhMk5zRzN3VTR6RmpfbEY5Vw?oc=5",
-"urls": []
-},
 "389b06e9bf0d": {
 "coin": "",
 "src": "New York Post",
@@ -939,7 +929,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796061601.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf1 BIG: Nvidia announces a major AI infrastructure expansion in Israel, with plans to deploy more than 200,000 GPUs by 2030.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddee\ud83c\uddf1 Nvidia $NVDA announces massive AI infrastructure expansion in Israel, deploying over 200,000 GPUs by 2030.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "BIG: Nvidia announces a major AI infrastructure expansion in Israel, with plans to deploy more than 200,000 GPUs by 2030.",
@@ -1114,6 +1104,19 @@
 "urls": [
 "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"47178183e71b": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796065418.465534,
+"t0": 1796065201.0,
+"tgtext": "\ud83d\udea8 INSIGHT: Sam Altman warns that AI systems vastly beyond human understanding could become impossible for people to control.\n\nNews | Markets | YouTube",
+"title": "INSIGHT: Sam Altman warns that AI systems vastly beyond human understanding could become impossible for people to control.",
+"url": "https://t.me/cointelegraph/73621",
+"urls": []
 },
 "4723eafa602e": {
 "coin": "bitcoin",
@@ -1302,7 +1305,7 @@
 "Cointelegraph",
 "Yahoo Finance"
 ],
-"t": 1796064802.3250926,
+"t": 1796065112.0240717,
 "t0": 1796049470.0,
 "tgtext": "\ud83d\udd25 WATCH: Binance co-founder CZ warns of a massive wave of AI-powered crypto hacks over the next 6\u201312 months.\n\nAt Binance Blockchain Week, CZ explores the intersection of AI and crypto, the rise of prediction markets and the future of Layer 1 blockchains. \n\nIs the crypto industry prepared for AI-powered attacks?\n\nhttps://www.youtube.com/watch?v=fOTNwrfKXWg\n\nNews | Markets | YouTube",
 "title": "WATCH: Binance co-founder CZ warns of a massive wave of AI-powered crypto hacks over the next 6\u201312 months.",
@@ -1411,7 +1414,7 @@
 "CoinDesk",
 "Watcher.Guru"
 ],
-"t": 1796064495.2166033,
+"t": 1796065112.0240717,
 "t0": 1796052316.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $5,700,000,000 worth of net $BTC outflows in November.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
@@ -1907,7 +1910,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796048361.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.\n\nNews | Markets | YouTube",
 "title": "Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.",
@@ -2004,11 +2007,11 @@
 "Livemint",
 "The Hill"
 ],
-"t": 1796059840.639841,
+"t": 1796065418.465534,
 "t0": 1796044440.0,
 "tgtext": "",
 "title": "Forbes 30 Under 30 Hall of Shame: From Sam Bankman-Fried, Martin Shkreli to Meade Lewis \u2014 Check list",
-"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRdIB9AFBVV95cUxNU05weEpaR2k3VXhhSmtaUDQtc0hTcVY5RTVhUGRWdzZ6cTkzWkFrNEVjLVNzeENlUktQWjMzOHRvT21yMVlyZWtyWUd6UHAzSG5NR0had05lbDhVek0xUUJwX3lwSzY1a2ZOVHdydGFHVUx4cTRsQTV4alBvVjBlN2dsQ3Yyb3RVeVdVanhJRmktUlNxSVJDUVd5Zk1SZ1kxVGZlckhncjFjaWZYQm9lNmJrWVZjOW9jY3lIYmtyUHJ3UlppaHFFNXVOZk1iS0x3TDR0Rmg0R0g1LUl0WnRON3JZQW9XcTNsT1FlcWxSampKaHd0?oc=5",
 "urls": []
 },
 "83f00e635a3b": {
@@ -2293,6 +2296,21 @@
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaWRjbmxMNFhSYUFyVlduTVI0Vld4NjFmS1B0SzNlOW1LQzg0eDR2NTlPTXN4NnhpZXVyWHBUYXktMUxPWmY4YWI3THcydGlfamRjZjg3SkFHZUY1Mm1pREpFY214SnItZ2RpNzZ0WnRpamR0YzRVZEF2WXE0MmE0YVJMUWJPaWJ6amhPYw?oc=5",
 "urls": []
 },
+"9b6d47111faa": {
+"coin": "",
+"src": "Pluang",
+"srcs": [
+"Pluang",
+"Protos | Informed crypto news",
+"www.tokenpost.com"
+],
+"t": 1796065418.465534,
+"t0": 1796062974.0,
+"tgtext": "",
+"title": "Hack leads to $2M token sale, Black Bull (ANSEM) token drops 60%, Discord server paused",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdWVkxVU0I3UmFWbTVlbFZYQklsYlBMTklzNVg2T2xMajNFN0NQeXhKMlhpRDZGbGtIZkcxNDlFLWxNZnA5ZTB4VUxwX2k5TEphUDBKMjZPWGtLTXBDTDBzVGtNX0E2bFllMG1peUdEUDgyUmZsemRQMjFrc2g2VDNDRGY4RUFmSVRQaHllbXBkVHFYRHc?oc=5",
+"urls": []
+},
 "9c5f730af5af": {
 "coin": "",
 "src": "Talking Biz News",
@@ -2447,7 +2465,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796051039.0,
 "tgtext": "JUST IN: \ud83c\udde9\ud83c\uddea Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\udde9\ud83c\uddea JUST IN: Germany\u2019s federal cybersecurity agency is investigating claims that RSA-2048 encryption has been cracked after Elon Musk raised the issue on X. \n\nThe claims remain unverified, but RSA-2048 is widely used to secure sensitive data across multiple industries, including finance.\n\nNews | Markets | YouTube",
 "title": "\ud83c\udde9\ud83c\uddea Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.",
@@ -2737,21 +2755,6 @@
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGEwVk45eUpkQjdVeGNMOFpjV2JyRkxaQjg1d2ZtX0tWMUxRMnRENmRNR1ZPejlmUU9oWlhqclN5NXFHSWx5Q3Q4dEIzNXFmd3ZHUW43X1RIYXg3VVhUYkx6cmUxc0JQQzlzSnlNcjJiZFNVLUNfby16d3hIWHZwUWtNaEtsNjJtUG1uV1d1bml6M2l2WW9MbmZSczhkNmtXNXlILXgxR3ZYcTY5bDlseEFzTjVxeEtna2oyQlFnNndyWTY5NVVrV1pPYjRCQQ?oc=5",
 "urls": []
 },
-"b604fd8ac887": {
-"coin": "bitcoin",
-"src": "CoinDesk",
-"srcs": [
-"CoinDesk"
-],
-"t": 1795892341.4057038,
-"t0": 1795870938.0,
-"tgtext": "",
-"title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-"url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-"urls": [
-"https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
-]
-},
 "b7dbe323bd2f": {
 "coin": "hyperliquid",
 "src": "CryptoDaily",
@@ -2932,7 +2935,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796058591.0,
 "tgtext": "\ud83d\udd25 BIG: Anthropic shares surge 9% to reclaim the $100 mark. \n\nThe stock has rebounded 36% from last week\u2019s low of $73.85.",
 "title": "BIG: Anthropic shares surge 9% to reclaim the $100 mark.",
@@ -3026,7 +3029,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796064802.3250926,
+"t": 1796065418.465534,
 "t0": 1796064579.0,
 "tgtext": "JUST IN: Anthropic to announce it has cracked a major quantum-resistant encryption, The Guardian reports.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Anthropic to announce it has cracked a major quantum-resistant encryption, The Guardian reports.",
@@ -3372,6 +3375,23 @@
 "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZW03OUNMNTF1bGRfWFBqS3lqVEw0TW40N21PcFFhS3AyV0p4dHpMVHNqM0puSlV6X3BaMEpqS0xmWmVQYm15TUlxbnNnaDBsOG8tZDZkWTQ1dWtHMjljeTBHX1FadUpaN1FfTzZ2a2d5UmVnT0IxT1N6b2dCa3NUT09Lek91ZkpKY0ladGtFTVAxb01telNKczF6NXJIUGFnSk1PRjBldEtyRkhqS2otYzRYUXVLRkMwNW9NWlFmQ21KSzdTVEh0QTRoMnpvWHpJMXF0cWRsVjJYUldhakJHQTc1OVIteW_SAecBQVVfeXFMUGVtNzlDTDUxdWxkX1hQakt5alRMNE1uNDdtT3BRYUtwMldKeHR6TFRzajNKbkpVel9wWjBKaktMZlplUGJteU1JcW5zZ2gwbDhvLWQ2ZFk0NXVrRzI5Y3kwR19RWnVKWjdRX082dmtneVJlZ09CMU9Tem9nQmtzVE9PS3pPdWZKSmNJWnRrRU1QMW9NbXpTSnMxejVySFBhZ0pNT0YwZXRLckZIaktqLWM0WFF1S0ZDMDVvTVpRZkNtSks3U1RIdEE0aDJ6b1h6STFxdHFkbFYyWFJXYWpCR0E3NTlSLXlv?oc=5",
 "urls": []
 },
+"ee5d47d9443d": {
+"coin": "",
+"src": "The Block",
+"srcs": [
+"Cointelegraph",
+"The Block",
+"Wu Blockchain"
+],
+"t": 1796065112.0240717,
+"t0": 1796043610.0,
+"tgtext": "\ud83d\udd25 JUST IN: Michael Saylor's Strategy buys another 1,195 $BTC over the past week.\n\nNews | Markets | YouTube\nStrategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC\n\nStrategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired for about $64.30 billion at an average cost of $75,424. The company also repurchased 2.32 million STRC shares for $227.1 million. It raised $22.8 million through MSTR share sales for bitcoin purchases, with another $48.7 million of USD Cash used to fund the purchases. \u2014 link\n\ud83d\udd25 JUST IN: Tom Lee\u2019s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.\n\nNews | Markets | YouTube",
+"title": "Michael Saylor\u2019s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+"url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+"urls": [
+"https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+]
+},
 "eeb01b6ea954": {
 "coin": "",
 "src": "TradingView",
@@ -3639,11 +3659,9 @@
 "probs": {
 "049ff0f30076": 0.033,
 "0b7eefb42684": 0.032,
-"10b0fa62bd35": 0.983,
-"145e48c9a23e": 0.023,
+"145e48c9a23e": 0.077,
 "19d80cbcf9a8": 0.028,
 "350305bdd9b9": 0.149,
-"3945239d29de": 0.012,
 "3b6844689393": 0.022,
 "3b991503d3be": 0.709,
 "42d49352892c": 0.025,
@@ -3651,8 +3669,7 @@
 "49e5bc398d79": 0.009,
 "4f24773a959d": 0.325,
 "4fbbba29b501": 0.02,
-"52ce906ba0b6": 0.008,
-"58043974e408": 0.307,
+"58043974e408": 0.319,
 "59c6f698bfdc": 0.005,
 "66a6e208a9f5": 0.146,
 "6de86511051d": 0.025,
@@ -3661,22 +3678,25 @@
 "872667dea89f": 0.058,
 "8efb916ef791": 0.023,
 "94b26feb53c6": 0.314,
-"95d107578932": 0.042,
 "98751d405b04": 0.059,
-"9b6d47111faa": 0.143,
+"9b6d47111faa": 0.164,
 "a2e6246d1cc0": 0.01,
 "a8019f6373ae": 0.029,
 "a807e4634a6a": 0.75,
 "aeb2ba1307a7": 0.044,
 "aebb1bfa948c": 0.145,
-"b6c0f0a74cbd": 0.036,
+"b6c0f0a74cbd": 0.02,
 "b6fb703aa5d1": 0.035,
 "cb40e407d251": 0.01,
 "cb7174269b5f": 0.466,
 "d76ea96cbdf3": 0.063,
+"d842af7f4b02": 0.045,
+"ebaf749eb79c": 0.01,
+"f44bdf80de31": 0.279,
 "f45b9ff4625e": 0.061,
 "f6c8725cc37b": 0.011,
-"fd11428737b4": 0.126
+"fd11428737b4": 0.126,
+"fd37caeb3c3d": 0.03
 },
 "sent": [
 {
@@ -4684,71 +4704,104 @@
 "nvidia",
 "plans"
 ]
+},
+{
+"e": [
+"ansem",
+"black",
+"bull",
+"discord",
+"hack"
+],
+"k": [
+"hack",
+"outage"
+],
+"t": 1796065418.465534,
+"u": [
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnFrQzhDd2paODF1d1RCQWRVM2w1bDhrSU9Vb09QbzY2N19TTGVJVkg2UEZCdEMtbGZYRnFlbjRpejhpSVMzT3l2b2J6b1JFQkRCUjctY2FJUlRmS09XV3haU2taWWVtX3poN0I4Wk1PRDFjVkhfMk84U0lyMXJtUWczV2lKU2g0blE?oc=5",
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeUl4OFd1UzBEd3NMQzhCUG9WdHBOYWZLWEJTcGZJb1NBc1BWSTVlYVhTMFBUamF6QzloVE40ZDQtZG95Y0R3UkhSZ3NXdlpsSE1qSmZpbTBOMlk?oc=5",
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdWVkxVU0I3UmFWbTVlbFZYQklsYlBMTklzNVg2T2xMajNFN0NQeXhKMlhpRDZGbGtIZkcxNDlFLWxNZnA5ZTB4VUxwX2k5TEphUDBKMjZPWGtLTXBDTDBzVGtNX0E2bFllMG1peUdEUDgyUmZsemRQMjFrc2g2VDNDRGY4RUFmSVRQaHllbXBkVHFYRHc?oc=5"
+],
+"w": [
+"$2m",
+"ansem",
+"black",
+"bull",
+"discord",
+"drops",
+"hack",
+"leads",
+"paused",
+"sale",
+"server",
+"token"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"10b0fa62bd35",
-46,
-355,
-6
+"d3a60bb63bf6",
+10,
+14,
+1
 ],
 [
 "2c1265e7efb6",
-12,
-317,
+11,
+327,
 3
 ],
 [
 "a807e4634a6a",
-22,
-229,
+21,
+240,
 2
 ],
 [
 "3b991503d3be",
-28,
-53,
+20,
+64,
 2
 ],
 [
-"d3a60bb63bf6",
-10,
-4,
-1
-],
-[
 "2e3ad6b0a6ea",
-0,
-347,
-1
+3,
+358,
+2
 ],
 [
 "cb7174269b5f",
 20,
-104,
+114,
 1
 ],
 [
 "074776bdd563",
 0,
-308,
+319,
 1
 ],
 [
 "7c6efc9a03e5",
 0,
-274,
+284,
 1
 ],
 [
-"4f24773a959d",
-18,
-256,
-2
+"47178183e71b",
+10,
+4,
+1
+],
+[
+"83c59753be0c",
+8,
+350,
+3
 ]
 ],
-"top_at": 1796064802.3250926
+"top_at": 1796065418.465534
 }
