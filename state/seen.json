@@ -86,7 +86,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796046307.0,
 "tgtext": "AguilaTrades (@AguilaTrades) closed his short on 1,500 $BTC ($89M) 1 hour ago, making $841K.\n\nHe then flipped long again, opening a 40x long on 1,000 $BTC ($59.3M).\nhttps://x.com/lookonchain/status/2127269749885473128",
 "title": "AguilaTrades (@AguilaTrades) closed his short on 1,500 BTC ($89M) 1 hour ago, making $841K.",
@@ -227,7 +227,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796043475.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 1,195 Bitcoin worth $71 million.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Michael Saylor's Strategy buys another 1,195 $BTC over the past week.\n\nNews | Markets | YouTube",
 "title": "Michael Saylor\u2019s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
@@ -247,6 +247,19 @@
 "tgtext": "Two wallets woke up after 2 years of dormancy and deposited a total of 4,652 $ETH ($7.79M) into #Coinbase.\n\nhttps://arkm.com/explorer/address/0x26d3E8594a7A7822d88Da80ec43c5e429423e099\nhttps://arkm.com/explorer/address/0xFa545ef83e1402f077c86e21DfFF5D1Be59ae6cB",
 "title": "Two wallets woke up after 2 years of dormancy and deposited a total of 4,652 ETH ($7.79M) into Coinbase.",
 "url": "https://t.me/lookonchainchannel/11328",
+"urls": []
+},
+"12d986a93f7f": {
+"coin": "hyperliquid",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796058298.2573571,
+"t0": 1796057873.0,
+"tgtext": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism\n\nHyperliquid co-founder Jeff Yan said on Discord that the next network upgrade will add Bitfinex as a spot oracle source with a weight of 1. Spot oracles with fewer than three price sources will also incorporate the weighted median of external perpetual futures prices as an additional input with a weight of 1. Existing spot oracle sources include Binance, OKX, Bybit, Kraken, KuCoin, Gate, MEXC, and Hyperliquid, with respective weights of 3, 2, 2, 1, 1, 1, 1, and 1.\n\nSpot oracle sources are selected based on each asset\u2019s spot liquidity distribution. External perpetual futures prices are calculated as the weighted median of mid-prices from Binance, OKX, Bybit, Gate, and MEXC, with respective weights of 3, 2, 2, 1, and 1. Spot oracle prices are updated approximately every three seconds and used to calculate funding rates and as an input for mark price calculations. Mark prices are used for margining, liquidations, triggering take-profit and stop-loss orders, and calculating unrealized PnL. \u2014 link",
+"title": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism",
+"url": "https://t.me/wublockchainenglish/27003",
 "urls": []
 },
 "15199bba0aa8": {
@@ -566,7 +579,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796045797.0,
 "tgtext": "BitMine Adds 7,640 ETH, Holdings Reach 6.09M and 4.98% of Supply\n\nBitMine said it acquired 7,640 ETH over the past week, bringing total holdings to 6,093,204 ETH, or about 4.98% of Ethereum\u2019s supply. The company has 5,227,037 ETH staked, generating estimated annualized staking revenue of about $225 million; at full staking, projected annualized rewards would be about $263 million. Total crypto, cash, marketable securities and other investments stand at about $10.9 billion. \u2014 link\n\ud83d\udd25 JUST IN: Tom Lee\u2019s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.\n\nNews | Markets | YouTube",
 "title": "Tom Lee\u2019s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.",
@@ -594,7 +607,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796057616.4983392,
+"t": 1796058298.2573571,
 "t0": 1796043968.0,
 "tgtext": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC\n\nStrategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired for about $64.30 billion at an average cost of $75,424. The company also repurchased 2.32 million STRC shares for $227.1 million. It raised $22.8 million through MSTR share sales for bitcoin purchases, with another $48.7 million of USD Cash used to fund the purchases. \u2014 link",
 "title": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC",
@@ -629,19 +642,6 @@
 "urls": [
 "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
 ]
-},
-"322a309eb89f": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1795885260.8228898,
-"t0": 1795863831.0,
-"tgtext": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment\n\nFormer FTX COO Constance Wang recalled in a post that after CZ announced he would sell FTT on November 6, 2022, roughly $6 billion left the platform within 72 hours. On November 8, she saw a massive negative figure at the bottom of the balance sheet; Binance then quickly walked away on Wednesday after receiving due diligence documents, and Bahamian regulators froze local entity assets the next day. Constance revealed that at around 4:40 a.m. on November 11, the team received a message from Justin Sun offering $4 billion in liquidity backed by the FTX Ventures portfolio\u2014arriving roughly 10 minutes after SBF had signed the letter appointing John Ray as the new CEO. Although SBF tried to revoke the appointment, it was too late, and Ray took FTX and its affiliates into Chapter 11 bankruptcy hours later. \u2014 link",
-"title": "Former FTX COO First Reveals: Justin Sun Offered $4B Rescue, Arriving ~10 Minutes After Bankruptcy Appointment",
-"url": "https://t.me/wublockchainenglish/26983",
-"urls": []
 },
 "329fce3e5799": {
 "coin": "",
@@ -929,6 +929,20 @@
 "urls": [
 "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/"
 ]
+},
+"3c46d87895d8": {
+"coin": "bitcoin",
+"src": "Coinpedia",
+"srcs": [
+"Coinpedia",
+"Watcher.Guru"
+],
+"t": 1796058298.2573571,
+"t0": 1796047302.0,
+"tgtext": "JUST IN: Spot Bitcoin ETFs record over $5,700,000,000 worth of net $BTC outflows in November.\n\n@WatcherGuru",
+"title": "Bitcoin Falls 23% in November as $16B Open Interest Vanishes \u2013 Can a Short Squeeze Push BTC Price to $65,000 in December?",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbVZrRU5TVVdOQjAxanBSOEtzU3N1LTdSeXlQOVEyZTdmQ0dRd3lwamczZ3NQSWtDcVBNWl9ncHh5dHpGbFg2ZkpyZThQNkEwb1dvdGhKUWF5WWl3Z0JfY3FFcHp5dmdVS1ozcVk3Qlc3SHdac0ZEZ0lldkhlSmFUZEt5dXlBUnpaWjgwRHJrSnI2bWVpQ0VWcDA0bFFpblh1NS1seHFnTm1LaFhWbks0VDZ0UDJTS2RZTk83TndXZ09ySGVuaExYaFYtQmNMWDZRTk5jWUZRQ2RWczZsVFVEdHRzdE1rcHfSAewBQVVfeXFMUDZBdVkzXzJBcjRMeWlDbF9GV3dvWG5FN0tJaW9KU3dHcXNqeGNCS0NCcHV6dVA0cEF6Rk5zaEl5Wko3WElrMGxsVXNNQ3lRNWxJUm1vZkNtNXBBRUFRUTZVLXRvcUpLNjd2Q0ZRYUt4YVZHdkR1OFV5QkJiRTRXTGVCUGlzU1NMdUxRcmdtS29ZWjRKYUdDTWJsMmxpNlBsY1B0V1hXclRnT1gtZXEtdHJ4U1Biak12al85LVRzUWZXb24xSmEzYmZCVXV6SEtLc2RpZDFXQ0RHMTFvU0pWOURBU0dXZGlIR3lSajQ?oc=5",
+"urls": []
 },
 "3ccc59c489d7": {
 "coin": "bitcoin",
@@ -1709,6 +1723,19 @@
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVhxNC1GUVpZQjFQRi1lcDFmUmI5QnB2NW9HM0pnSHAzS2E3V0xFVEZyU1hGTnZnaDA4a2hTQm5wbHdCZXNNSDl2UFlxRnNEZXh5SlVSUzJ3bUxTVUNneXhIekdDa00zN08wMlBDZU5TaXQwMDJoVmdhSFBZYV9PQ0tuc2o4VUtweW9LTF9nTUg5Y011WlJlT1BUVklZcFY4dXF6dTQtNlk?oc=5",
 "urls": []
 },
+"6f6131274d78": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796058608.8974192,
+"t0": 1796058343.0,
+"tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's economy grows 7.9% in Q3 2026, remaining the world's fastest-growing major economy.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
+"title": "\ud83c\uddee\ud83c\uddf3 India's economy grows 7.9% in Q3 2026, remaining the world's fastest-growing major economy.",
+"url": "https://t.me/WatcherGuru/16414",
+"urls": []
+},
 "6fd731ffcf29": {
 "coin": "bitcoin",
 "src": "Forbes",
@@ -1818,21 +1845,6 @@
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMmI0YXdCR1ZyNGsycGUyYWtrQU82RE8yby1KSVd4aGNRVUQ1dlNKbEhCcjNpQWpuT01Wc3p4dHdpNVVHOUtHU3QwMUZhTlJ1TnpJTGZpcXpTUHp4bEo0Smk2enBmNjIySWNOYmFZa3J2WjRJYkJLalZPUXhiZ0dlZlR4MTRQdTltUS1PTGY0bjY2M3h1YkRhQVpSck1nWUVVNmE4ZHdyc2NQZWQ1RXZ6VnNJVVU1WDEzUDgxM1JQVFJmWUxiS2ZtdXkxXzkwZmw2a1BSLVBvYi0?oc=5",
 "urls": []
 },
-"7a870c23bc76": {
-"coin": "bitcoin",
-"src": "CryptoPotato",
-"srcs": [
-"Coinpaper",
-"Coinpedia",
-"CryptoPotato"
-],
-"t": 1795885260.8228898,
-"t0": 1795869227.0,
-"tgtext": "",
-"title": "Bitcoin Price Analysis: Why BTC\u2019s Compression Below $60K Could Spark an Extended Consolidation",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVZITHVBYXNsb2dwQmRqckpjQmJkNlpCd3lERWx6R1BobENmRDFQYTFxVEdwYVo2YlJKbU5Tb3h2MmlBOFRCeVJpWnZLcDE5OUNscXJ4enppSFJMZm5naVR6eVZveml6dlZtcnBsN3JvWXFtS1BvWGdYWFAxb0F6WmhjOUhMbFZTcWdzVHV6dktuMVNKWk96TlVFQTZuTzVjc1RjXzNTWW9UTjRtaGlEcC1KRjY0M0Fh?oc=5",
-"urls": []
-},
 "7a885618e998": {
 "coin": "ethereum",
 "src": "bloomingbit",
@@ -1854,7 +1866,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796048361.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.\n\nNews | Markets | YouTube",
 "title": "Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.",
@@ -1965,11 +1977,11 @@
 "Livemint",
 "The Hill"
 ],
-"t": 1796057616.4983392,
+"t": 1796058298.2573571,
 "t0": 1796044440.0,
 "tgtext": "",
 "title": "Forbes 30 Under 30 Hall of Shame: From Sam Bankman-Fried, Martin Shkreli to Meade Lewis \u2014 Check list",
-"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRdIB9AFBVV95cUxNU05weEpaR2k3VXhhSmtaUDQtc0hTcVY5RTVhUGRWdzZ6cTkzWkFrNEVjLVNzeENlUktQWjMzOHRvT21yMVlyZWtyWUd6UHAzSG5NR0had05lbDhVek0xUUJwX3lwSzY1a2ZOVHdydGFHVUx4cTRsQTV4alBvVjBlN2dsQ3Yyb3RVeVdVanhJRmktUlNxSVJDUVd5Zk1SZ1kxVGZlckhncjFjaWZYQm9lNmJrWVZjOW9jY3lIYmtyUHJ3UlppaHFFNXVOZk1iS0x3TDR0Rmg0R0g1LUl0WnRON3JZQW9XcTNsT1FlcWxSampKaHd0?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFMzR0lOMzYwTzVkVXlMSmMtUmw3YmdYUnoxMDN6RVpJbVNtRmVfOHNaQndvbzd0bkFDOXl3ekp6TWI3aUdMSkdkS2JtLU9ZVVhIb0hfcDU2S3p4MDhwVWE1ZFplYUQxb2ZQaTFFbHU4ZnlNdVh4VlRYNUNkUEo0bkdOb1EyVjlLajRkXzI5U0drZFN3R1RBbnNoQVlLUGRVLUNZR0tIUGV6TXd2SnBRUmlyOG5TWDZKQ1J1SWZBYmFfZkJNTmFIVFV3NTJBYjJFYlZhYXlSa3hwbDZjZ3BydzQySi1uR2I0ckZkMS1uRQ?oc=5",
 "urls": []
 },
 "83f00e635a3b": {
@@ -2402,7 +2414,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796051039.0,
 "tgtext": "JUST IN: \ud83c\udde9\ud83c\uddea Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\udde9\ud83c\uddea JUST IN: Germany\u2019s federal cybersecurity agency is investigating claims that RSA-2048 encryption has been cracked after Elon Musk raised the issue on X. \n\nThe claims remain unverified, but RSA-2048 is widely used to secure sensitive data across multiple industries, including finance.\n\nNews | Markets | YouTube",
 "title": "\ud83c\udde9\ud83c\uddea Germany investigates claims that AI cracked RSA-2048 encryption used to secure global financial systems, following comments from Elon Musk.",
@@ -2429,7 +2441,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796057314.5671968,
+"t": 1796058608.8974192,
 "t0": 1796040174.0,
 "tgtext": "",
 "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
@@ -2654,7 +2666,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796042267.0,
 "tgtext": "Strategy Buys 1,195 BTC for $71.5M, Repurchases $227.1M of STRC\n\nStrategy purchased 1,195 BTC for $71.5 million at an average price of $59,842 between November 23 and 29, bringing total holdings to 852,500 BTC acquired for about $64.30 billion at an average cost of $75,424. The company also repurchased 2.32 million STRC shares for $227.1 million. It raised $22.8 million through MSTR share sales for bitcoin purchases, with another $48.7 million of USD Cash used to fund the purchases. \u2014 link",
 "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
@@ -3211,9 +3223,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796057651.0,
-"tgtext": "JUST IN: Spot Bitcoin ETFs record over $5,700,000,000 worth of net $BTC outflows in November.\n\n@WatcherGuru",
+"tgtext": "JUST IN: Spot Bitcoin ETFs record over $5,700,000,000 worth of net $BTC outflows in November.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $5,700,000,000 worth of net BTC outflows in November.",
 "url": "https://t.me/WatcherGuru/16413",
 "urls": []
@@ -3511,7 +3523,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796057922.0096073,
+"t": 1796058608.8974192,
 "t0": 1796057739.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f JUST IN: UK PM Andy Burnham confirms the creation of a cabinet committee on AI.\n\nNews | Markets | YouTube",
 "title": "UK PM Andy Burnham confirms the creation of a cabinet committee on AI.",
@@ -3629,15 +3641,14 @@
 },
 "probs": {
 "049ff0f30076": 0.068,
+"0b7eefb42684": 0.09,
 "10b0fa62bd35": 0.967,
 "145e48c9a23e": 0.028,
 "19d80cbcf9a8": 0.08,
 "2c1265e7efb6": 0.979,
 "350305bdd9b9": 0.165,
 "3945239d29de": 0.027,
-"3dd83c2bc77e": 0.054,
 "462a755fd532": 0.178,
-"4a872ce6d416": 0.097,
 "4bd6f9d4c16b": 0.087,
 "4fbbba29b501": 0.042,
 "50cd82dcd09c": 0.495,
@@ -3649,14 +3660,14 @@
 "5d4234a8a15a": 0.156,
 "5e6e0333a9f9": 0.177,
 "5eed9d6405f5": 0.189,
-"66fa654688a6": 0.245,
 "6de86511051d": 0.07,
-"73ca7ab6c530": 0.53,
+"729c013c7366": 0.198,
+"73ca7ab6c530": 0.375,
 "872667dea89f": 0.155,
 "95d107578932": 0.047,
+"a2e6246d1cc0": 0.118,
 "a8019f6373ae": 0.059,
 "a807e4634a6a": 0.925,
-"a9cba37dbdbb": 0.047,
 "aac1aa4df8c3": 0.117,
 "b049ab8ac79a": 0.057,
 "b2d2d139b419": 0.946,
@@ -3664,8 +3675,9 @@
 "b6c0f0a74cbd": 0.041,
 "d329f3de4c16": 0.283,
 "e12735150984": 0.06,
-"e727bccaa9ab": 0.928,
+"e727bccaa9ab": 0.982,
 "f45b9ff4625e": 0.162,
+"f6c8725cc37b": 0.022,
 "fd11428737b4": 0.139,
 "fe5c2e8708ad": 0.353
 },
@@ -4652,65 +4664,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"e727bccaa9ab",
+22,
+16,
+1
+],
+[
 "2c1265e7efb6",
-28,
-202,
+26,
+214,
 3
 ],
 [
 "10b0fa62bd35",
-36,
-241,
+35,
+252,
 3
 ],
 [
 "b2d2d139b419",
-44,
-261,
+42,
+272,
 7
 ],
 [
-"e727bccaa9ab",
-22,
-5,
+"fad87c98ed92",
+10,
+14,
 1
 ],
 [
 "a807e4634a6a",
 28,
-115,
+126,
 2
 ],
 [
-"4f4a4fa5ea0f",
+"6f6131274d78",
 10,
-29,
-1
-],
-[
-"fad87c98ed92",
-10,
-3,
+4,
 1
 ],
 [
 "074776bdd563",
-15,
-194,
+13,
+205,
 1
 ],
 [
 "7c6efc9a03e5",
 10,
-159,
+171,
 1
 ],
 [
-"01ced330fc12",
-16,
-132,
+"a9c5284dcf0a",
+4,
+307,
 1
 ]
 ],
-"top_at": 1796057922.0096073
+"top_at": 1796058608.8974192
 }
