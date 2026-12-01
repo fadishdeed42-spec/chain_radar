@@ -86,7 +86,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796119706.0,
 "tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.\n\nNews | Markets | YouTube",
 "title": "Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.",
@@ -1276,6 +1276,19 @@
 "url": "https://t.me/lookonchainchannel/11356",
 "urls": []
 },
+"4e959f24edfa": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796131454.2894516,
+"t0": 1796131304.0,
+"tgtext": "\ud83d\udd25 NEW: Russians have invested an estimated 3.7 trillion rubles in digital currencies, says President Vladimir Putin.\n\n\"Digital currencies are becoming an important element of the modern financial market\"\n\nNews | Markets | YouTube",
+"title": "Russians have invested an estimated 3.7 trillion rubles in digital currencies, says President Vladimir Putin.",
+"url": "https://t.me/cointelegraph/73647",
+"urls": []
+},
 "4f24773a959d": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1379,7 +1392,7 @@
 "Wu Blockchain",
 "www.tokenpost.com"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796124722.0,
 "tgtext": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions\n\nAccording to Criptovaluta it, Gibson Dunn, the law firm representing Binance, reportedly sent small BTC transactions to approximately 23,500 Bitcoin addresses, containing references to an asset freezing order issued by the Abu Dhabi Global Market (ADGM) Courts. The addresses are linked to funds stolen in the October 29 Binance hack. The $6.5 billion freezing order does not technically prevent BTC transfers, but third parties who knowingly facilitate the movement of the funds could face legal liability, potentially including Bitcoin miners. The legal validity of blockchain-based notifications and miners\u2019 obligations across different jurisdictions remain unclear. Gibson Dunn has yet to confirm the use of such transactions to deliver the notice. \u2014 link",
 "title": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions",
@@ -1499,19 +1512,6 @@
 "urls": [
 "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"5ef3b8eea337": {
-"coin": "bitcoin",
-"src": "Crypto News",
-"srcs": [
-"Crypto News"
-],
-"t": 1795958318.181916,
-"t0": 1795953000.0,
-"tgtext": "",
-"title": "Bitcoin price falls below $59K as WLFI crashes 65%, BTW surges 77%: Market watch",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hWGR3bTBqUnNVOFdnMW55UjFFM3prWl96TXVZZzItTVN2SHhib29vaUt6dTdHRmpSaUJjMmRYcnpkbGxLeXJJUkRSRU9aa1F2ekVMR0cwazVGZ0dRM1ctbFlRLVVoUjkyVnhhX1AwOFdwUXM?oc=5",
-"urls": []
 },
 "5fae59d43f64": {
 "coin": "ethereum",
@@ -1764,7 +1764,7 @@
 "The Cryptonomist",
 "www.tokenpost.com"
 ],
-"t": 1796130844.2620347,
+"t": 1796131151.0423012,
 "t0": 1796110320.0,
 "tgtext": "",
 "title": "Binance Hack-Linked Wallets Move $55.7 Million Through THORChain",
@@ -1913,7 +1913,7 @@
 "Traders Union",
 "menafn"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796118599.0,
 "tgtext": "",
 "title": "Crypto Hack Losses Fell 96% in November, but One Number Just Hit a 2026 High",
@@ -2150,7 +2150,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796127688.0,
 "tgtext": "\ud83c\uddf7\ud83c\uddfa JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement. \n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddf7\ud83c\uddfa Russian President Putin says Russia is among the few countries developing a national cryptocurrency.\n\n@WatcherGuru",
 "title": "Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement.",
@@ -2490,7 +2490,7 @@
 "TradingView",
 "www.tokenpost.com"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796110694.0,
 "tgtext": "",
 "title": "Las Vegas Business Owner Sentenced to 12 Years for $24 Million AI Crypto Ponzi Scheme",
@@ -2891,18 +2891,17 @@
 },
 "c9f2cb0813b0": {
 "coin": "cosmos",
-"src": "Crypto News",
+"src": "Wu Blockchain",
 "srcs": [
-"Crypto News",
 "WEEX",
 "Wu Blockchain",
 "menafn"
 ],
-"t": 1796130844.2620347,
+"t": 1796131151.0423012,
 "t0": 1796112587.0,
 "tgtext": "Cosmos Hub Releases Emergency Security Patch, Plans Network Restart at 11:00 UTC on December 1\n\nCosmos Hub validators halted block production at around 22:51 UTC on November 30 to patch an unexploited security vulnerability. Cosmos Hub said all user funds remain safe and has released emergency upgrade v29.2.0, with a network restart scheduled for 11:00 UTC on December 1. Block production will resume once validators representing at least 67% of voting power apply the patch. Gemini has suspended ATOM deposits and withdrawals. This marks Cosmos Hub\u2019s second security-related halt in less than three months, following the Neutron exploit in September. \u2014 link",
-"title": "Cosmos Hub releases emergency security patch, targets December 1 restart following network halt",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1F6UTZneWtsVFZxRW5fT2JYTkdfQXVQeXZqSWIwRExmUlpzTG9zRi1ORDVqdW1BanZjeUtwN1pvN1JNTHJPNVo1bkZfb25vdWlBVmZaSm1QQnpDbGdfMnZuNGJkUDlPZXNmUzZ6cm9neGw2dGlobTNaQ2tlbEFYVQ?oc=5",
+"title": "Cosmos Hub Releases Emergency Security Patch, Plans Network Restart at 11:00 UTC on December 1",
+"url": "https://t.me/wublockchainenglish/27011",
 "urls": []
 },
 "ca5dab22a599": {
@@ -3073,6 +3072,24 @@
 "url": "https://t.me/cointelegraph/73634",
 "urls": []
 },
+"d179ccb3e85c": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"The Block",
+"TradingView"
+],
+"t": 1796131151.0423012,
+"t0": 1796121606.0,
+"tgtext": "",
+"title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+"url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"urls": [
+"https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213"
+]
+},
 "d18ee4fe96de": {
 "coin": "",
 "src": "Cointelegraph",
@@ -3134,7 +3151,7 @@
 "TOKENPOST",
 "TradingView"
 ],
-"t": 1796129623.2698514,
+"t": 1796131454.2894516,
 "t0": 1796127256.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations wipe out more than 9% of open interest in 30 days",
@@ -3147,7 +3164,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796116218.0,
 "tgtext": "\ud83c\udde8\ud83c\uddf3 \ud83c\uddf0\ud83c\uddf5 TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.\n\nNews | Markets | YouTube",
 "title": "TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.",
@@ -3568,6 +3585,23 @@
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkFIRUJYYmxNblVkbEpaaEZUZGlEb0UwSHZtRU9aS01kTm1YdXZIVkZOdlJCQlctckNFYW51WklSa3M3OUpkaDdsU3JNSHhsNVZ6aVh5SXUyWGRHMXRXWE9tM3JjVF9RR1JJNGoyT2NlNk8tay1mQU1LWk1aZjBoWWgzZVQwam5RbkRCcg?oc=5",
 "urls": []
 },
+"f1f696ca8726": {
+"coin": "",
+"src": "bloomingbit",
+"srcs": [
+"Cointelegraph",
+"Cointribune",
+"bloomingbit"
+],
+"t": 1796131454.2894516,
+"t0": 1796115900.0,
+"tgtext": "",
+"title": "Binance Said to Send $6.5 Billion Freeze Order to 23,500 Addresses Tied to October Hack",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQTTBvTDg1bS1QaUU1eWl0WHJVSXkxZldWdklVam1NbzNXQlh0UHVvMkdlOWM5NG5WM1ZwZGtSQ1d4Smk5R0xtdHMyUFRLaHh1Wjg4Zw?oc=5",
+"urls": [
+"https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "f21166071bfd": {
 "coin": "hyperliquid",
 "src": "Analytics Insight",
@@ -3634,7 +3668,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796130844.2620347,
+"t": 1796131454.2894516,
 "t0": 1796126396.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump reportedly serious about US government acquiring stake in Nvidia $NVDA.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump reportedly serious about US government acquiring stake in Nvidia NVDA.",
@@ -3781,12 +3815,9 @@
 "rain": 1796040337.8273177
 },
 "probs": {
-"06dfabcf1d68": 0.582,
-"152f1f80b95f": 0.077,
-"335817508680": 0.307,
-"3980a5a490d8": 0.175,
+"335817508680": 0.318,
+"3980a5a490d8": 0.244,
 "3eb670776ca2": 0.091,
-"410e4fcfd97c": 0.154,
 "47c3da6edd38": 0.163,
 "54e6b283cd54": 0.123,
 "54f227724513": 0.558,
@@ -3794,33 +3825,36 @@
 "5a7274e22286": 0.045,
 "69dc72f4685d": 0.058,
 "6c0270a9ebdb": 0.094,
-"714f0f25de46": 0.669,
-"73ca37fda38c": 0.04,
+"709507632e3b": 0.458,
+"714f0f25de46": 0.537,
 "75680c99d2ae": 0.031,
-"7ad8cce0385f": 0.2,
+"7ad8cce0385f": 0.043,
 "80f854053c18": 0.725,
 "8528aa21ba92": 0.105,
 "8b82bdf866ce": 0.218,
 "8baeb7ca7cc4": 0.198,
 "941df61ad3f9": 0.858,
+"9a7919d4f14e": 0.044,
+"9f108f399575": 0.033,
+"a53c079d2839": 0.223,
+"a661d0bf61b7": 0.129,
 "a93ebc195fb8": 0.772,
-"ad46166bcd09": 0.06,
 "adbf8c7fefeb": 0.432,
-"b82621d9d4d9": 0.025,
-"c198b15fe63c": 0.175,
-"c9f2cb0813b0": 0.881,
-"d179ccb3e85c": 0.54,
+"b82621d9d4d9": 0.031,
+"b93d1aa14ef7": 0.045,
+"c198b15fe63c": 0.102,
+"d179ccb3e85c": 0.504,
 "d24b80b34bdf": 0.047,
-"d5478debe9c8": 0.494,
+"d5478debe9c8": 0.632,
 "dd71c8d455cc": 0.478,
 "e137f999063e": 0.297,
-"e3ca20449d02": 0.23,
+"e7b2fbc5269a": 0.036,
 "e8ea185b6f4d": 0.105,
 "ea0e14b46c48": 0.053,
 "eb12c821bda4": 0.194,
-"f1f696ca8726": 0.213,
+"f1f696ca8726": 0.747,
 "f2645b4ded77": 0.288,
-"f4f608b81d8d": 0.743
+"f4f608b81d8d": 0.677
 },
 "sent": [
 {
@@ -5304,63 +5338,63 @@
 [
 "570901249a31",
 75,
-102,
+112,
 3
 ],
 [
-"c9f2cb0813b0",
-46,
-304,
-4
-],
-[
-"941df61ad3f9",
-28,
-53,
-2
-],
-[
-"4c5b63ee1ea0",
-0,
-357,
+"4e959f24edfa",
+10,
+3,
 1
 ],
 [
+"941df61ad3f9",
+20,
+63,
+2
+],
+[
 "d63cc0855587",
-2,
-244,
+1,
+254,
 1
 ],
 [
 "a93ebc195fb8",
-44,
-336,
+42,
+346,
+5
+],
+[
+"f1f696ca8726",
+65,
+259,
+3
+],
+[
+"80f854053c18",
+67,
+214,
 5
 ],
 [
 "f4f608b81d8d",
 18,
-74,
+84,
 1
-],
-[
-"80f854053c18",
-68,
-204,
-5
-],
-[
-"714f0f25de46",
-48,
-342,
-3
 ],
 [
 "06dfabcf1d68",
-10,
-186,
+8,
+196,
 1
+],
+[
+"d5478debe9c8",
+45,
+70,
+3
 ]
 ],
-"top_at": 1796130844.2620347
+"top_at": 1796131454.2894516
 }
