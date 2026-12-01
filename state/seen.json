@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796032880.6781816,
 1796034111.6745198,
 1796037866.986745,
 1796040643.8039293,
@@ -15,7 +14,8 @@
 1796089182.8302379,
 1796091645.2140741,
 1796109831.023296,
-1796117479.8599265
+1796117479.8599265,
+1796119854.3536289
 ],
 "menu": {
 "01ced330fc12": {
@@ -77,6 +77,19 @@
 "urls": [
 "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
 ]
+},
+"06dfabcf1d68": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796119854.3536289,
+"t0": 1796119706.0,
+"tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.\n\nNews | Markets | YouTube",
+"title": "Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.",
+"url": "https://t.me/cointelegraph/73641",
+"urls": []
 },
 "074776bdd563": {
 "coin": "bitcoin",
@@ -140,7 +153,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796105402.0,
 "tgtext": "Trader 0x9c6a closed his long on 30,000 $ETH ($50.03M) 3 hours ago, making another $1M.\n\nHe's now made over $5M in profit from 3 trades.\nhttps://x.com/lookonchain/status/2127231915187138887",
 "title": "Trader 0x9c6a closed his long on 30,000 ETH ($50.03M) 3 hours ago, making another $1M.",
@@ -1240,24 +1253,11 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796109433.0,
 "tgtext": "This dev made over $2M in less than 2 days just by launching tokens!\n\nHe launched 20 tokens in under 2 days, bought up most of the supply at launch, then dumped them.\n\nNow that's a money-making machine!\n\nhttps://solscan.io/account/FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58#activities",
 "title": "This dev made over $2M in less than 2 days just by launching tokens!",
 "url": "https://t.me/lookonchainchannel/11356",
-"urls": []
-},
-"4eac16b9ca7e": {
-"coin": "tether",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1795946764.3678672,
-"t0": 1795925462.0,
-"tgtext": "FT: Russian Venture Capitalist Holds Multibillion-Dollar Stake in Tether\n\nThe Financial Times, citing people familiar with the matter, reported that 56-year-old Russian venture capitalist Vitaly Bezrodnykh holds a previously undisclosed multibillion-dollar stake in Tether, with his exact ownership percentage unknown. An early Bitcoin investor, Bezrodnykh invested in Tether around 2017 and previously led business development at Russian cybersecurity firm Kaspersky, selling his stake in 2012. He is a co-founder of Fulgur Ventures, which has co-invested with Tether in Bitcoin infrastructure projects Utexo and Jan3 and jointly funded Plan B, a Bitcoin initiative in Lugano, Switzerland. \u2014 link",
-"title": "FT: Russian Venture Capitalist Holds Multibillion-Dollar Stake in Tether",
-"url": "https://t.me/wublockchainenglish/26987",
 "urls": []
 },
 "4f24773a959d": {
@@ -2214,16 +2214,17 @@
 "urls": []
 },
 "9e326f66821c": {
-"coin": "bitcoin",
-"src": "Cointelegraph",
+"coin": "ethereum",
+"src": "BeInCrypto",
 "srcs": [
+"BeInCrypto",
 "Cointelegraph"
 ],
-"t": 1796119187.383646,
+"t": 1796119550.7475548,
 "t0": 1796106595.0,
 "tgtext": "\ud83d\udea8 UPDATE: $BTC closes November down 23.12%, its worst November since 2018.\n\nCan December turn things around?\n\nNews | Markets | YouTube",
-"title": "BTC closes November down 23.12%, its worst November since 2018.",
-"url": "https://t.me/cointelegraph/73638",
+"title": "Ethereum's Worst November Since 2018 Has Whales Buying. But History Has a Warning",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vbVltLVZjRzkzamw2U2c1aEtxZzZpV183Ylg4RXdJenpvMWJibmxXZFRyeTZFMWxLbHczektwd3NLbWhZcU9QamptYWxGOVdmc3dpV0Z6OWRteTJCM2dOd0ZHcThMY3JMRmFqS0RVSWdJd3c?oc=5",
 "urls": []
 },
 "9f786f29b856": {
@@ -2466,7 +2467,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796114993.0,
 "tgtext": "Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 $VVV ($13.05M), and deposited them into #CoinbasePrime, making a profit of $11.4M!\n\nhttps://arkm.com/explorer/address/0x677631345b7B04C65DBaF29A86DBA8Ec265D2aA6",
 "title": "Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 VVV ($13.05M), and deposited them into CoinbasePrime, making a profit of $11.4M!",
@@ -2797,7 +2798,7 @@
 "Wu Blockchain",
 "menafn"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796112587.0,
 "tgtext": "Cosmos Hub Releases Emergency Security Patch, Plans Network Restart at 11:00 UTC on December 1\n\nCosmos Hub validators halted block production at around 22:51 UTC on November 30 to patch an unexploited security vulnerability. Cosmos Hub said all user funds remain safe and has released emergency upgrade v29.2.0, with a network restart scheduled for 11:00 UTC on December 1. Block production will resume once validators representing at least 67% of voting power apply the patch. Gemini has suspended ATOM deposits and withdrawals. This marks Cosmos Hub\u2019s second security-related halt in less than three months, following the Neutron exploit in September. \u2014 link",
 "title": "Cosmos Hub Releases Emergency Security Patch, Plans Network Restart at 11:00 UTC on December 1",
@@ -2852,7 +2853,7 @@
 "CoinDesk",
 "Cointelegraph"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796099040.0,
 "tgtext": "",
 "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
@@ -2881,7 +2882,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796102451.0,
 "tgtext": "\ud83d\udea8 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.\n\nNews | Markets | YouTube",
 "title": "NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
@@ -2965,7 +2966,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796100438.0,
 "tgtext": "\u26a1\ufe0f  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.",
@@ -3044,7 +3045,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796119187.383646,
+"t": 1796119854.3536289,
 "t0": 1796116218.0,
 "tgtext": "\ud83c\udde8\ud83c\uddf3 \ud83c\uddf0\ud83c\uddf5 TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.\n\nNews | Markets | YouTube",
 "title": "TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.",
@@ -3070,7 +3071,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796116256.3921769,
+"t": 1796119854.3536289,
 "t0": 1796107179.0,
 "tgtext": "JUST IN: \ud83c\uddf7\ud83c\uddfa Russia's largest bank Sberbank conducts its first pilot cryptocurrency trades on the Moscow Exchange.\n\n@WatcherGuru",
 "title": "\ud83c\uddf7\ud83c\uddfa Russia's largest bank Sberbank conducts its first pilot cryptocurrency trades on the Moscow Exchange.",
@@ -3401,19 +3402,6 @@
 "url": "https://t.me/wublockchainenglish/26990",
 "urls": []
 },
-"ece945de10ad": {
-"coin": "",
-"src": "Business Standard",
-"srcs": [
-"Business Standard"
-],
-"t": 1795946764.3678672,
-"t0": 1795929080.0,
-"tgtext": "",
-"title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZW03OUNMNTF1bGRfWFBqS3lqVEw0TW40N21PcFFhS3AyV0p4dHpMVHNqM0puSlV6X3BaMEpqS0xmWmVQYm15TUlxbnNnaDBsOG8tZDZkWTQ1dWtHMjljeTBHX1FadUpaN1FfTzZ2a2d5UmVnT0IxT1N6b2dCa3NUT09Lek91ZkpKY0ladGtFTVAxb01telNKczF6NXJIUGFnSk1PRjBldEtyRkhqS2otYzRYUXVLRkMwNW9NWlFmQ21KSzdTVEh0QTRoMnpvWHpJMXF0cWRsVjJYUldhakJHQTc1OVIteW_SAecBQVVfeXFMUGVtNzlDTDUxdWxkX1hQakt5alRMNE1uNDdtT3BRYUtwMldKeHR6TFRzajNKbkpVel9wWjBKaktMZlplUGJteU1JcW5zZ2gwbDhvLWQ2ZFk0NXVrRzI5Y3kwR19RWnVKWjdRX082dmtneVJlZ09CMU9Tem9nQmtzVE9PS3pPdWZKSmNJWnRrRU1QMW9NbXpTSnMxejVySFBhZ0pNT0YwZXRLckZIaktqLWM0WFF1S0ZDMDVvTVpRZkNtSks3U1RIdEE0aDJ6b1h6STFxdHFkbFYyWFJXYWpCR0E3NTlSLXlv?oc=5",
-"urls": []
-},
 "ee5d47d9443d": {
 "coin": "",
 "src": "The Block",
@@ -3706,8 +3694,9 @@
 "rain": 1796040337.8273177
 },
 "probs": {
-"0eca2873b89b": 0.429,
+"06dfabcf1d68": 0.785,
 "11f2e899d457": 0.038,
+"147257858c86": 0.034,
 "25e9b929711e": 0.036,
 "3b0607da6c99": 0.145,
 "410e4fcfd97c": 0.097,
@@ -3716,35 +3705,34 @@
 "530df04f23ad": 0.039,
 "54e6b283cd54": 0.055,
 "664843bae814": 0.028,
-"6facfdb48858": 0.071,
+"66d896ffd6fa": 0.016,
 "714f0f25de46": 0.094,
-"74b192926802": 0.253,
-"8096a6b3fe57": 0.03,
-"80f854053c18": 0.298,
-"84319bed3e2e": 0.128,
+"74b192926802": 0.294,
+"80f854053c18": 0.201,
+"8888712a3d02": 0.06,
 "8aff297f31c5": 0.069,
 "8c9d75611e86": 0.025,
 "98186665e2ee": 0.013,
 "989cccf1bc9a": 0.009,
-"a7d354921f4d": 0.048,
-"a93ebc195fb8": 0.062,
+"9e326f66821c": 0.412,
+"a6cef3176f69": 0.372,
 "ab5e59fa671b": 0.018,
 "adbf8c7fefeb": 0.54,
-"b53022d5ff1e": 0.083,
+"b53022d5ff1e": 0.046,
+"bf6250873079": 0.046,
 "c0f8630b206b": 0.065,
 "c198b15fe63c": 0.112,
 "c94f274f523c": 0.018,
 "c9f2cb0813b0": 0.523,
+"cb56978209f6": 0.048,
 "cc16e8f0c7d3": 0.503,
-"cc92a4c65aac": 0.186,
-"cd59c2e42c75": 0.964,
+"cd59c2e42c75": 0.934,
 "cd725b370b76": 0.169,
 "d60c732f20c5": 0.103,
 "d63cc0855587": 0.703,
 "d75654d46be8": 0.038,
-"dce1a563353e": 0.041,
+"dce1a563353e": 0.052,
 "ea0e14b46c48": 0.023,
-"f1f696ca8726": 0.134,
 "f9259523243d": 0.197
 },
 "sent": [
@@ -5047,6 +5035,27 @@
 "visit",
 "years"
 ]
+},
+{
+"e": [
+"eurozone",
+"november",
+"october"
+],
+"k": [],
+"t": 1796119854.3536289,
+"u": [
+"https://t.me/cointelegraph/73641"
+],
+"w": [
+"below",
+"eurozone",
+"expectations",
+"falls",
+"inflation",
+"november",
+"october"
+]
 }
 ],
 "stories": {},
@@ -5054,64 +5063,64 @@
 "top": [
 [
 "cd59c2e42c75",
-20,
-279,
+19,
+290,
+1
+],
+[
+"06dfabcf1d68",
+10,
+2,
 1
 ],
 [
 "d63cc0855587",
 10,
-49,
+61,
 1
 ],
 [
 "d11777fdf281",
-1,
-312,
+0,
+324,
 1
 ],
 [
 "4c5b63ee1ea0",
 16,
-163,
+174,
 1
 ],
 [
 "adbf8c7fefeb",
 24,
-70,
+81,
 1
 ],
 [
 "c9f2cb0813b0",
 20,
-110,
+121,
 2
 ],
 [
 "cc16e8f0c7d3",
-14,
-336,
+12,
+347,
 2
 ],
 [
 "0eca2873b89b",
-10,
-230,
+8,
+241,
 1
 ],
 [
-"125e4935704f",
-5,
-267,
-1
-],
-[
-"9e326f66821c",
-7,
-210,
+"d7f3fef14c3d",
+6,
+211,
 1
 ]
 ],
-"top_at": 1796119187.383646
+"top_at": 1796119854.3536289
 }
