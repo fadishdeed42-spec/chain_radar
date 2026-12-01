@@ -84,7 +84,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796119706.0,
 "tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.\n\nNews | Markets | YouTube",
 "title": "Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.",
@@ -153,7 +153,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796105402.0,
 "tgtext": "Trader 0x9c6a closed his long on 30,000 $ETH ($50.03M) 3 hours ago, making another $1M.\n\nHe's now made over $5M in profit from 3 trades.\nhttps://x.com/lookonchain/status/2127231915187138887",
 "title": "Trader 0x9c6a closed his long on 30,000 ETH ($50.03M) 3 hours ago, making another $1M.",
@@ -1047,7 +1047,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796108702.0,
 "tgtext": "Highlight Clip: He Yi: What Are Binance's Token Listing Standards?\n\nHe Yi: What Are Binance's Token Listing Standards?\n\nOn November 27, 2026, Binance co-founder Yi He said at BNB Bangkok Demo Night that Binance's listing decisions are not based solely on management's personal preferences, but also take market demand into account. Citing meme coins as an example, she said that even if some assets lack real utility, Binance still has to consider listing them as long as users want to trade them, otherwise it risks losing market share. She also said Binance is planning to launch a new type of real-world asset (RWA) offering to help companies transition from traditional IPOs to tokenized IPOs. Such projects will still need to go through a professional IPO process and can only be officially launched after obtaining regulatory approval. \u2014 link",
 "title": "Highlight Clip: He Yi: What Are Binance's Token Listing Standards?",
@@ -1253,7 +1253,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796109433.0,
 "tgtext": "This dev made over $2M in less than 2 days just by launching tokens!\n\nHe launched 20 tokens in under 2 days, bought up most of the supply at launch, then dumped them.\n\nNow that's a money-making machine!\n\nhttps://solscan.io/account/FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58#activities",
 "title": "This dev made over $2M in less than 2 days just by launching tokens!",
@@ -1346,9 +1346,10 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
-"Wu Blockchain"
+"Wu Blockchain",
+"bloomingbit"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796124722.0,
 "tgtext": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions\n\nAccording to Criptovaluta it, Gibson Dunn, the law firm representing Binance, reportedly sent small BTC transactions to approximately 23,500 Bitcoin addresses, containing references to an asset freezing order issued by the Abu Dhabi Global Market (ADGM) Courts. The addresses are linked to funds stolen in the October 29 Binance hack. The $6.5 billion freezing order does not technically prevent BTC transfers, but third parties who knowingly facilitate the movement of the funds could face legal liability, potentially including Bitcoin miners. The legal validity of blockchain-based notifications and miners\u2019 obligations across different jurisdictions remain unclear. Gibson Dunn has yet to confirm the use of such transactions to deliver the notice. \u2014 link",
 "title": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions",
@@ -1749,7 +1750,7 @@
 "The Cryptonomist",
 "www.tokenpost.com"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796110320.0,
 "tgtext": "",
 "title": "Binance Hack-Linked Wallets Move $55.7 Million Through THORChain",
@@ -1897,7 +1898,7 @@
 "TradingView",
 "menafn"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796118599.0,
 "tgtext": "",
 "title": "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
@@ -2439,17 +2440,19 @@
 },
 "a93ebc195fb8": {
 "coin": "",
-"src": "www.tokenpost.com",
+"src": "SSBCrack",
 "srcs": [
 "Local 3 News",
+"SSBCrack",
 "The Block",
+"TradingView",
 "www.tokenpost.com"
 ],
-"t": 1796125047.7167075,
+"t": 1796125961.0084426,
 "t0": 1796110694.0,
 "tgtext": "",
-"title": "Las Vegas Businessman Sentenced to 12 Years in $24 Million Crypto Ponzi Scheme",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BM3AxU0lEb2RGLV9DTDJTM2p4QUR3eUQ0bHlJS1RDRXBEMXg2aWpuUFlaZTk2WjNOTUtQQ0I1bGR0TVdqUzdacXh2dmpzWEZaMHFGTGlYLVZHVFk?oc=5",
+"title": "Las Vegas Business Owner Sentenced to 12 Years for $24 Million AI Crypto Ponzi Scheme",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDI3aVBsUElvczZ2MFI0SFlmYkNUOWlhV2dPaWVtZzc0clF5NHBORTBoMHZfampxSE8xbkdncGlWdkd2Y19saWhYNXc5YlNRem5Wd05UTGw1OEFSTjVtZE1OWkZucE9nbE5jTDMtMmh4Zy05bjF4MzJrZVpHSTk3LWNQNXZXZEgySjlKYUZ3NlpPMTRoOEV3eElCN0FCZ1QwT29uZ0JBQ3BQaGdrVUNnQg?oc=5",
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207"
 ]
@@ -2550,7 +2553,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796114993.0,
 "tgtext": "Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 $VVV ($13.05M), and deposited them into #CoinbasePrime, making a profit of $11.4M!\n\nhttps://arkm.com/explorer/address/0x677631345b7B04C65DBaF29A86DBA8Ec265D2aA6",
 "title": "Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 VVV ($13.05M), and deposited them into CoinbasePrime, making a profit of $11.4M!",
@@ -2866,7 +2869,7 @@
 "Wu Blockchain",
 "menafn"
 ],
-"t": 1796125351.2062862,
+"t": 1796125657.638706,
 "t0": 1796112587.0,
 "tgtext": "Cosmos Hub Releases Emergency Security Patch, Plans Network Restart at 11:00 UTC on December 1\n\nCosmos Hub validators halted block production at around 22:51 UTC on November 30 to patch an unexploited security vulnerability. Cosmos Hub said all user funds remain safe and has released emergency upgrade v29.2.0, with a network restart scheduled for 11:00 UTC on December 1. Block production will resume once validators representing at least 67% of voting power apply the patch. Gemini has suspended ATOM deposits and withdrawals. This marks Cosmos Hub\u2019s second security-related halt in less than three months, following the Neutron exploit in September. \u2014 link",
 "title": "Cosmos Hub releases emergency security patch, targets December 1 restart following network halt",
@@ -3100,7 +3103,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796125351.2062862,
+"t": 1796125961.0084426,
 "t0": 1796116218.0,
 "tgtext": "\ud83c\udde8\ud83c\uddf3 \ud83c\uddf0\ud83c\uddf5 TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.\n\nNews | Markets | YouTube",
 "title": "TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.",
@@ -3749,19 +3752,20 @@
 "rain": 1796040337.8273177
 },
 "probs": {
+"012c8653fd1c": 0.092,
 "06dfabcf1d68": 0.454,
-"147257858c86": 0.08,
 "2e03de003414": 0.112,
 "335817508680": 0.164,
-"3980a5a490d8": 0.062,
+"3980a5a490d8": 0.136,
 "3f6b879563f3": 0.018,
 "410e4fcfd97c": 0.097,
 "54e6b283cd54": 0.135,
-"570901249a31": 0.823,
+"570901249a31": 0.682,
+"5e7b331cdcf7": 0.067,
 "66d896ffd6fa": 0.013,
 "69dc72f4685d": 0.035,
-"6c0270a9ebdb": 0.058,
-"714f0f25de46": 0.528,
+"714f0f25de46": 0.442,
+"73ca37fda38c": 0.024,
 "75680c99d2ae": 0.019,
 "7ad8cce0385f": 0.026,
 "80f854053c18": 0.418,
@@ -3769,26 +3773,25 @@
 "8b82bdf866ce": 0.142,
 "8baeb7ca7cc4": 0.361,
 "989cccf1bc9a": 0.012,
-"9e326f66821c": 0.187,
-"a93ebc195fb8": 0.404,
+"a93ebc195fb8": 0.57,
 "ab5e59fa671b": 0.018,
 "ad46166bcd09": 0.037,
 "adbf8c7fefeb": 0.459,
 "bf6250873079": 0.046,
-"c0f8630b206b": 0.117,
+"c0f8630b206b": 0.102,
 "c198b15fe63c": 0.112,
 "c94f274f523c": 0.018,
-"c9f2cb0813b0": 0.743,
+"c9f2cb0813b0": 0.369,
+"cb56978209f6": 0.048,
 "cd725b370b76": 0.05,
 "d179ccb3e85c": 0.193,
 "d24b80b34bdf": 0.028,
 "d4ce720ceee8": 0.01,
+"d60c732f20c5": 0.103,
 "d63cc0855587": 0.632,
 "d75654d46be8": 0.038,
-"e11670111f5a": 0.032,
 "e3ca20449d02": 0.151,
-"ea0e14b46c48": 0.059,
-"f1f696ca8726": 0.35
+"ea0e14b46c48": 0.059
 },
 "sent": [
 {
@@ -5151,64 +5154,64 @@
 "top": [
 [
 "570901249a31",
-33,
-10,
-1
-],
-[
-"c9f2cb0813b0",
-58,
-213,
-4
+73,
+21,
+2
 ],
 [
 "4c5b63ee1ea0",
-5,
-265,
+4,
+275,
 1
 ],
 [
 "d63cc0855587",
 10,
-152,
+162,
 1
 ],
 [
-"462422260c2d",
-6,
-277,
-1
-],
-[
-"714f0f25de46",
-60,
-251,
-3
+"a93ebc195fb8",
+55,
+254,
+5
 ],
 [
 "0eca2873b89b",
 0,
-332,
+343,
+1
+],
+[
+"462422260c2d",
+4,
+288,
 1
 ],
 [
 "adbf8c7fefeb",
 24,
-173,
+183,
 1
 ],
 [
 "06dfabcf1d68",
 10,
-94,
+104,
 1
+],
+[
+"714f0f25de46",
+59,
+261,
+3
 ],
 [
 "80f854053c18",
 71,
-113,
+123,
 4
 ]
 ],
-"top_at": 1796125351.2062862
+"top_at": 1796125961.0084426
 }
