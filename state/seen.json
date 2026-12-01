@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796021459.9551253,
 1796025471.5930908,
 1796025777.120958,
 1796029791.7933953,
@@ -17,7 +16,8 @@
 1796061689.0181727,
 1796065418.465534,
 1796089182.8302379,
-1796091645.2140741
+1796091645.2140741,
+1796109831.023296
 ],
 "menu": {
 "01ced330fc12": {
@@ -168,7 +168,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796107693.3156445,
+"t": 1796109831.023296,
 "t0": 1796105402.0,
 "tgtext": "Trader 0x9c6a closed his long on 30,000 $ETH ($50.03M) 3 hours ago, making another $1M.\n\nHe's now made over $5M in profit from 3 trades.\nhttps://x.com/lookonchain/status/2127231915187138887",
 "title": "Trader 0x9c6a closed his long on 30,000 ETH ($50.03M) 3 hours ago, making another $1M.",
@@ -293,7 +293,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796090396.0,
 "tgtext": "Highlight Clip: CZ Accuses Netflix of Defamation, Seeks Legal Advice\n\nCZ Accuses Netflix of Defamation, Seeks Legal Advice\n\nOn November 28, CZ was asked about Netflix's series The Altruists at Binance Blockchain Week in Bangkok. He criticized Netflix\u2019s The Altruists for misrepresenting his relationship with Sam Bankman-Fried. CZ said he had only seen clips of the series on X and had met SBF around five times. He called the portrayal defamatory and said he was consulting lawyers over potential legal action. He also speculated that the series could be intended to build public support for a future SBF pardon. \u2014 link",
 "title": "Highlight Clip: CZ Accuses Netflix of Defamation, Seeks Legal Advice",
@@ -397,19 +397,6 @@
 "tgtext": "WLFI(@worldlibertyfi) sold another 5,725 $ETH($9.36M) at $1,636 today.\nhttps://x.com/lookonchain/status/2126493856640413993\nWLFI (@worldlibertyfi) also sold 18,392.55 $SOL ($1.3M) at $71 today to repay loans.\n\nhttps://arkm.com/explorer/address/2x6Uhxmaot1cpiRisNwUcaQFPJCryGE4aTdpTYhYLENS\nhttps://x.com/lookonchain/status/2127575971322859864",
 "title": "WLFI (@worldlibertyfi) also sold 18,392.55 SOL ($1.3M) at $71 today to repay loans.",
 "url": "https://t.me/lookonchainchannel/11352",
-"urls": []
-},
-"1d63f992d9b8": {
-"coin": "bitcoin",
-"src": "ad-hoc-news.de",
-"srcs": [
-"ad-hoc-news.de"
-],
-"t": 1795936674.609314,
-"t0": 1795932223.0,
-"tgtext": "",
-"title": "Bitcoin price: Binance shifts 7,500 BTC from SAFU to treasury",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWgwSmEwWkRWb3VTQV9QWXRhMWlxYTVTMFdpTmFnSE9yTWg3ZURTamdwSzZrNmh4eXoxYjVGZm9BUkxHSUUyNFRKM3Z4dF83OFpfdC1lcEZBbFVlMEVuZWc2X2JBaTl1c0lrSDVxSEE5Rk5mQkZWc0lHeVhmWTRWN3FtR2hhcXRCY3VfbUctb3ZVdkRJbVRDZkNoSlhQcVdncDNYa3lVd1VraktoTV9GMnZvOVlWT1BNelE5YUszUQ?oc=5",
 "urls": []
 },
 "1ea47fcfa968": {
@@ -999,7 +986,7 @@
 "Crypto News",
 "Kriptofoni"
 ],
-"t": 1796109219.9514143,
+"t": 1796109527.2342346,
 "t0": 1796092200.0,
 "tgtext": "",
 "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
@@ -1158,7 +1145,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796108915.913717,
+"t": 1796109831.023296,
 "t0": 1796091386.0,
 "tgtext": "Whales are accumulating $ETH!\n\n0x6EBB received 8,100 $ETH ($13.27M) from #GalaxyDigital 8 hours ago.\n\n0xE0cd received 5,000 $ETH ($8.26M) from #BitGo 3 hours ago.\n\n0x14A6 withdrew 3,000 $ETH ($4.98M) from #Binance after 4 months.\n\n0x8587 withdrew 2,500 $ETH ($4.14M) from #Kraken after 2 months.\n\nhttps://arkm.com/explorer/address/0x6EBB912e20Ca195771F92703e4896223D9BD936A\nhttps://arkm.com/explorer/address/0xE0cd1fB17A9FB62d2410403cDC28b11AcD1e8e22\nhttps://arkm.com/explorer/address/0x14A62731f3eCbb8c5Af4B8440DE056e9137f7d23\nhttps://arkm.com/explorer/address/0x85879aB205EcD05380A429585950ba91DECDE9c5",
 "title": "Whales are accumulating ETH!",
@@ -1291,6 +1278,19 @@
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1lhQ29NMDhuY1A4LXE5NVRGOVYxeVBFXzJFazVBdmc2T1BsQXNzTFRzYkhYcThFZXBiOWQ5Mk5SRlRvbGZpZ0lkX0lONjdnNVU3Q0dfRGdMUTBuUlhHOWY0aDRBdTdwUlZ5bkh5eFFUdE9aZDlDN29HNElxYjJhRnF3a3BCQXV0TVlZMlZ1ejdBOVZhZEFlWVV0ckkxZzRKZXFRZTZrZlM?oc=5",
 "urls": []
 },
+"4c5b63ee1ea0": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796109831.023296,
+"t0": 1796109433.0,
+"tgtext": "This dev made over $2M in less than 2 days just by launching tokens!\n\nHe launched 20 tokens in under 2 days, bought up most of the supply at launch, then dumped them.\n\nNow that's a money-making machine!\n\nhttps://solscan.io/account/FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58#activities",
+"title": "This dev made over $2M in less than 2 days just by launching tokens!",
+"url": "https://t.me/lookonchainchannel/11356",
+"urls": []
+},
 "4eac16b9ca7e": {
 "coin": "tether",
 "src": "Wu Blockchain",
@@ -1366,7 +1366,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796093455.0,
 "tgtext": "The white-hat hacker has returned 3,400 $BTC ($268.16M) to Liquid Network.  The remaining 598.5 $BTC ($47.2M) was moved to a new wallet, possibly as the bounty.  https://arkm.com/explorer/tx/a6d697a25266ce3c78774fd1d75f896b7af522ada209b0f6228ea497bc49a46d\u2026",
 "title": "The white-hat hacker has returned 3,400 BTC ($268.16M) to Liquid Network. The remaining 598.5 BTC ($47.2M) was moved to a new wallet, possibly as the bounty. https://arkm.com/explorer/tx/a6d697a25266ce3c78774fd1d75f896b7",
@@ -2027,20 +2027,6 @@
 "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/"
 ]
 },
-"907b2b9cd3de": {
-"coin": "bitcoin",
-"src": "CryptoRank",
-"srcs": [
-"CryptoRank",
-"FXEmpire"
-],
-"t": 1795936982.7719617,
-"t0": 1795917015.0,
-"tgtext": "",
-"title": "Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December?",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmRDMGVSLVRLVFRiTmR1SzBlc3NyQVY4c1dSUDJVOTViSUZlSUtTVG5yZzFBR3dfRDE3cHBUYWk5Nk1iVU9nUTNpTU5QQlFJY3g3Z0FNSTNjakpRMlpaX0U4djJOZTRQbENwQlpNcklQY0h4ZWs0Q0c0RWJZQkhnTGhVNnhIZXNwZWJFVjFVV0FsSVJjdGo3NVZPRXllZkFwaUJLT1QtRUpuR0N6VExidg?oc=5",
-"urls": []
-},
 "90c84c6e212d": {
 "coin": "bitcoin",
 "src": "Crypto News",
@@ -2098,7 +2084,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796109219.9514143,
+"t": 1796109527.2342346,
 "t0": 1796088140.0,
 "tgtext": "Trump Crypto Investors Lose $5.6 Billion as Family Takes In Over $2 Billion, Reuters Finds\n\nAccording to a Reuters investigation, WLFI, the token of Trump family-backed crypto venture World Liberty Financial, plunged more than 60% over three days and is now down roughly 97% from its September 2025 trading debut at $0.46, leaving investors with an estimated $1.84 billion in losses. The token has fallen below its earliest investors' purchase price, while 80% of their holdings remain subject to trading restrictions. Reuters estimates that outside investors across five Trump-linked crypto ventures have lost more than $5.6 billion, while the projects have generated over $2 billion in revenue for Trump and his family, including more than $1.6 billion from World Liberty Financial. Trump personally reported nearly $800 million in income from the venture in 2025. \u2014 link",
 "title": "Trump Crypto Investors Lose $5.6 Billion as Family Takes In Over $2 Billion, Reuters Finds",
@@ -2285,7 +2271,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796096558.0,
 "tgtext": "A $PEPE whale woke up after nearly 3 years of dormancy and transferred out all 1.06T $PEPE ($3.67M).\n\nThe whale spent $1.49M to buy 1.06T $PEPE in December 2023.\n\nAt the peak, he was up over $28M in unrealized profit, but now he's up just $2.18M!\n\nhttps://arkm.com/explorer/address/0x84Fa689f740aAa5FC5f5590f17abDb85a780cB10",
 "title": "A PEPE whale woke up after nearly 3 years of dormancy and transferred out all 1.06T PEPE ($3.67M).",
@@ -2853,7 +2839,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796102451.0,
 "tgtext": "\ud83d\udea8 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.\n\nNews | Markets | YouTube",
 "title": "NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
@@ -2924,7 +2910,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796100438.0,
 "tgtext": "\u26a1\ufe0f  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.",
@@ -3072,7 +3058,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796089091.0,
 "tgtext": "Aguila Trades(@AguilaTrades) has gone into high-frequency trading mode!\n\nIn just 12 hours, he completed 11 trades with a win rate of only 27.27%, losing over $2.05M in total!\n\nhttps://hyperbot.network/trader/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925",
 "title": "Aguila Trades(@AguilaTrades) has gone into high-frequency trading mode!",
@@ -3604,7 +3590,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796109219.9514143,
+"t": 1796109831.023296,
 "t0": 1796088826.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: The Senate Agriculture Committee unanimously advanced Republican Nathan Anonick and Democrat Matthew Rowland for CFTC commissioner seats.\n\nTheir nominations now go to the full Senate.\n\nNews | Markets | YouTube",
 "title": "The Senate Agriculture Committee unanimously advanced Republican Nathan Anonick and Democrat Matthew Rowland for CFTC commissioner seats.",
@@ -3636,30 +3622,31 @@
 },
 "probs": {
 "0eca2873b89b": 0.521,
+"1102b6165431": 0.03,
 "125e4935704f": 0.281,
 "1f22693b3d21": 0.126,
-"3906b804fe1e": 0.034,
+"1f53c23dca50": 0.055,
 "39d801491c76": 0.052,
 "3b0607da6c99": 0.201,
-"3fdce8b6956a": 0.7,
-"462422260c2d": 0.576,
+"3fdce8b6956a": 0.338,
+"462422260c2d": 0.507,
 "479963aedb6a": 0.029,
+"4c5b63ee1ea0": 0.782,
 "530df04f23ad": 0.022,
 "5706c5b70b0f": 0.039,
 "5ee652bb1159": 0.029,
-"6facfdb48858": 0.064,
+"674d4509f29e": 0.05,
+"6facfdb48858": 0.094,
 "74b192926802": 0.091,
-"7586f6474356": 0.087,
 "78f7a83e386d": 0.063,
 "8096a6b3fe57": 0.044,
 "8c9d75611e86": 0.037,
-"94cb85696a2d": 0.728,
+"900ccd004b28": 0.032,
 "98186665e2ee": 0.02,
 "989cccf1bc9a": 0.017,
 "a07c99b83609": 0.069,
-"a2aac38562c2": 0.812,
+"a2aac38562c2": 0.697,
 "a7d354921f4d": 0.07,
-"a7fe360a504c": 0.052,
 "a9bfa9525d87": 0.007,
 "b53022d5ff1e": 0.023,
 "c0f8630b206b": 0.048,
@@ -3673,8 +3660,7 @@
 "eb9df912f7b8": 0.255,
 "f0fb3e15ce86": 0.037,
 "f50019c2df36": 0.191,
-"f52cb9dae387": 0.154,
-"f90746afcf97": 0.029
+"f52cb9dae387": 0.154
 },
 "sent": [
 {
@@ -4980,6 +4966,24 @@
 "trump",
 "wlfi"
 ]
+},
+{
+"e": [],
+"k": [],
+"t": 1796109831.023296,
+"u": [
+"https://t.me/lookonchainchannel/11356"
+],
+"w": [
+"$2m",
+"days",
+"dev",
+"just",
+"launching",
+"less",
+"made",
+"tokens"
+]
 }
 ],
 "stories": {},
@@ -4987,64 +4991,64 @@
 "top": [
 [
 "545a88197ac6",
-5,
-263,
+4,
+273,
 1
 ],
 [
 "cd59c2e42c75",
 33,
-113,
+123,
+1
+],
+[
+"4c5b63ee1ea0",
+16,
+7,
 1
 ],
 [
 "a2aac38562c2",
-20,
-211,
+19,
+221,
 1
-],
-[
-"94cb85696a2d",
-11,
-351,
-1
-],
-[
-"3fdce8b6956a",
-41,
-284,
-4
 ],
 [
 "17c6f71d991f",
-1,
-314,
+0,
+324,
 1
 ],
 [
 "d11777fdf281",
 18,
-146,
-1
-],
-[
-"462422260c2d",
-18,
-9,
+157,
 1
 ],
 [
 "de594e5786bb",
 0,
-335,
+346,
 1
 ],
 [
 "fd95437078d5",
 0,
-340,
+350,
+1
+],
+[
+"473e645bab67",
+2,
+307,
+1
+],
+[
+"0eca2873b89b",
+16,
+74,
 1
 ]
 ],
-"top_at": 1796109219.9514143
+"top_at": 1796109831.023296
 }
