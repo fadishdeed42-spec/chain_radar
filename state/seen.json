@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796040643.8039293,
-1796041286.117335,
 1796046197.8188252,
 1796061689.0181727,
 1796065418.465534,
@@ -16,7 +14,9 @@
 1796119854.3536289,
 1796120161.323438,
 1796125351.2062862,
-1796126879.1472766
+1796126879.1472766,
+1796128453.3641233,
+1796128453.3641233
 ],
 "menu": {
 "01ced330fc12": {
@@ -85,7 +85,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796127489.5103705,
+"t": 1796128402.8086638,
 "t0": 1796119706.0,
 "tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.\n\nNews | Markets | YouTube",
 "title": "Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.",
@@ -279,7 +279,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796127792.910741,
+"t": 1796128099.3252296,
 "t0": 1796126561.0,
 "tgtext": "\ud83d\udd25 WATCH: Has Bitcoin finally hit a bottom?\n\nCrypto Banter founder Ran Neuner shares his market outlook in our exclusive interview at Solana Breakpoint.\n\nhttps://www.youtube.com/watch?v=Pbre8hEFClg\n\nNews | Markets | YouTube",
 "title": "WATCH: Has Bitcoin finally hit a bottom?",
@@ -1061,7 +1061,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796108702.0,
 "tgtext": "Highlight Clip: He Yi: What Are Binance's Token Listing Standards?\n\nHe Yi: What Are Binance's Token Listing Standards?\n\nOn November 27, 2026, Binance co-founder Yi He said at BNB Bangkok Demo Night that Binance's listing decisions are not based solely on management's personal preferences, but also take market demand into account. Citing meme coins as an example, she said that even if some assets lack real utility, Binance still has to consider listing them as long as users want to trade them, otherwise it risks losing market share. She also said Binance is planning to launch a new type of real-world asset (RWA) offering to help companies transition from traditional IPOs to tokenized IPOs. Such projects will still need to go through a professional IPO process and can only be officially launched after obtaining regulatory approval. \u2014 link",
 "title": "Highlight Clip: He Yi: What Are Binance's Token Listing Standards?",
@@ -1267,7 +1267,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796109433.0,
 "tgtext": "This dev made over $2M in less than 2 days just by launching tokens!\n\nHe launched 20 tokens in under 2 days, bought up most of the supply at launch, then dumped them.\n\nNow that's a money-making machine!\n\nhttps://solscan.io/account/FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58#activities",
 "title": "This dev made over $2M in less than 2 days just by launching tokens!",
@@ -1349,7 +1349,7 @@
 "srcs": [
 "Instagram"
 ],
-"t": 1796127182.5402653,
+"t": 1796128402.8086638,
 "t0": 1796126127.0,
 "tgtext": "",
 "title": "Forbes has published its \u201c30 Under 30 Hall of Shame,\u201d which featured 11 former honorees who have faced criminal charges ranging from cryptocurrency fraud to identity theft. According to the publication, more than 15,000 people have been featured on its Un",
@@ -1376,7 +1376,7 @@
 "Wu Blockchain",
 "bloomingbit"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796124722.0,
 "tgtext": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions\n\nAccording to Criptovaluta it, Gibson Dunn, the law firm representing Binance, reportedly sent small BTC transactions to approximately 23,500 Bitcoin addresses, containing references to an asset freezing order issued by the Abu Dhabi Global Market (ADGM) Courts. The addresses are linked to funds stolen in the October 29 Binance hack. The $6.5 billion freezing order does not technically prevent BTC transfers, but third parties who knowingly facilitate the movement of the funds could face legal liability, potentially including Bitcoin miners. The legal validity of blockchain-based notifications and miners\u2019 obligations across different jurisdictions remain unclear. Gibson Dunn has yet to confirm the use of such transactions to deliver the notice. \u2014 link",
 "title": "Binance Reportedly Sends $6.5B Asset Freezing Order to 23,500 Addresses via Bitcoin Transactions",
@@ -1774,11 +1774,10 @@
 "src": "www.tokenpost.com",
 "srcs": [
 "ForkLog",
-"Pluang",
 "The Cryptonomist",
 "www.tokenpost.com"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796110320.0,
 "tgtext": "",
 "title": "Binance Hack-Linked Wallets Move $55.7 Million Through THORChain",
@@ -2147,11 +2146,12 @@
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"Watcher.Guru"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796127688.0,
-"tgtext": "\ud83c\uddf7\ud83c\uddfa JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement. \n\nNews | Markets | YouTube",
+"tgtext": "\ud83c\uddf7\ud83c\uddfa JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement. \n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddf7\ud83c\uddfa Russian President Putin says Russia is among the few countries developing a national cryptocurrency.\n\n@WatcherGuru",
 "title": "Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement.",
 "url": "https://t.me/cointelegraph/73644",
 "urls": []
@@ -2489,7 +2489,7 @@
 "TradingView",
 "www.tokenpost.com"
 ],
-"t": 1796127792.910741,
+"t": 1796128453.3641233,
 "t0": 1796110694.0,
 "tgtext": "",
 "title": "Las Vegas Business Owner Sentenced to 12 Years for $24 Million AI Crypto Ponzi Scheme",
@@ -3144,7 +3144,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796116218.0,
 "tgtext": "\ud83c\udde8\ud83c\uddf3 \ud83c\uddf0\ud83c\uddf5 TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.\n\nNews | Markets | YouTube",
 "title": "TODAY: North Korea's Kim Jong Un arrives in Beijing for talks with Chinese President Xi Jinping, marking the first state visit to China by a North Korean leader in 44 years.",
@@ -3646,7 +3646,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796127792.910741,
+"t": 1796128402.8086638,
 "t0": 1796126396.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump reportedly serious about US government acquiring stake in Nvidia $NVDA.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump reportedly serious about US government acquiring stake in Nvidia NVDA.",
@@ -3793,41 +3793,41 @@
 "rain": 1796040337.8273177
 },
 "probs": {
-"06dfabcf1d68": 0.582,
 "147257858c86": 0.473,
 "19a6f6e1e834": 0.288,
-"2e03de003414": 0.175,
 "335817508680": 0.467,
-"3980a5a490d8": 0.158,
+"3980a5a490d8": 0.175,
 "410e4fcfd97c": 0.154,
+"479aa6723d3c": 0.033,
 "47c3da6edd38": 0.163,
-"54e6b283cd54": 0.208,
+"54e6b283cd54": 0.123,
 "54f227724513": 0.558,
-"570901249a31": 0.731,
+"570901249a31": 0.708,
 "69dc72f4685d": 0.058,
+"6c0270a9ebdb": 0.094,
 "709507632e3b": 0.458,
-"714f0f25de46": 0.621,
+"714f0f25de46": 0.571,
 "75680c99d2ae": 0.031,
 "7ad8cce0385f": 0.043,
 "80f854053c18": 0.547,
 "8528aa21ba92": 0.105,
 "8b82bdf866ce": 0.218,
 "8baeb7ca7cc4": 0.486,
+"941df61ad3f9": 0.975,
 "989cccf1bc9a": 0.021,
 "9f108f399575": 0.033,
-"a93ebc195fb8": 0.69,
-"a9e23e0db97a": 0.035,
+"a93ebc195fb8": 0.772,
 "ab5e59fa671b": 0.017,
 "ad46166bcd09": 0.107,
-"adbf8c7fefeb": 0.588,
-"bf6250873079": 0.075,
+"adbf8c7fefeb": 0.432,
+"b82621d9d4d9": 0.031,
 "c198b15fe63c": 0.175,
 "c94f274f523c": 0.03,
 "d179ccb3e85c": 0.286,
 "d24b80b34bdf": 0.047,
-"d60c732f20c5": 0.093,
 "e11670111f5a": 0.052,
 "e137f999063e": 0.048,
+"e7b2fbc5269a": 0.036,
 "e8ea185b6f4d": 0.105,
 "ea0e14b46c48": 0.096,
 "eb12c821bda4": 0.194,
@@ -5219,6 +5219,72 @@
 "security",
 "targets"
 ]
+},
+{
+"e": [
+"pres",
+"putin",
+"russia",
+"vladimir"
+],
+"k": [],
+"t": 1796128402.8086638,
+"u": [
+"https://t.me/cointelegraph/73644",
+"https://t.me/WatcherGuru/16435"
+],
+"w": [
+"achievement",
+"among",
+"calling",
+"countries",
+"cryptocurrency",
+"developing",
+"few",
+"major",
+"national",
+"pres",
+"putin",
+"russia",
+"vladimir"
+]
+},
+{
+"e": [
+"business",
+"las",
+"million",
+"owner",
+"ponzi",
+"scheme",
+"sentenced",
+"vegas",
+"years"
+],
+"k": [
+"legal"
+],
+"t": 1796128453.3641233,
+"u": [
+"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHYzbnFuZ0tfejRhcFpzQVRzd2paeWNnLTFFV3Q3YWxRX1JtemhTLWVTTC1uNFpiTmNoUFFvMlkyekNQeW1nemhsdC1PQmNMMDBKZEJDeEtyVlIzNzJuTGlQaWNoZDl4ekF0ZHVpcGwwbnB0Q3owYkJ5SVFYNnR1anJSWnd4YWJtTTdNMWZGODZJQTlSS0V5ZlVNTUVQOGhBOE55Q1dDS2YyMG5Sa2ZPbXM2Vk5ueEFwdmxCM0s4UFlldHdWN3dxa2MyVFhqTG1ZR19KdGpqOGQ?oc=5",
+"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRVJYWHBpNDdCMHBCUEptcklGNG9rWDRNX2QwbXQxVm1Hcm16NC04eEwyalBWWmJOVFZBRkZBeURpVmpDT3RHdXExeU1IbXltLTU5eWozMF9rbnFpOHRDbmVuVVNKbGlqM3RRVTBRUW4zakhSQ1hJOTBpTzdGcS0talRuRkpnZ3FtREo4ZFFENXdPTEhoZmlZN29fTFhtUkJmOFRrYzdKd18tSkFDNlQweFl3X2Z5SFp1czNWTjVwY0paNGF5Y2RUQWxKZF9WdTRw?oc=5",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxOTE9UNDVQcHpGRUhkaVVGTmYzc2ZKRXJxVHpJWGJRLWU1ckNWWC02RXdhMDlTV2lhQU1XekR2clNnQXFkYmh5Z05nVVRRdHpfa1g2WmNrYkE0M1U4cWJPaWg0U2M0REtnX200czhRN2RRZHA1QVVVeEFBR2ViY0d5T1BpWDhhUXpFejV0b1gxeVlwSk01UUpaTjZmaG15eWxOWW9Nc2FxZkxJRThJMFFQSA?oc=5",
+"https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BM3AxU0lEb2RGLV9DTDJTM2p4QUR3eUQ0bHlJS1RDRXBEMXg2aWpuUFlaZTk2WjNOTUtQQ0I1bGR0TVdqUzdacXh2dmpzWEZaMHFGTGlYLVZHVFk?oc=5",
+"https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDI3aVBsUElvczZ2MFI0SFlmYkNUOWlhV2dPaWVtZzc0clF5NHBORTBoMHZfampxSE8xbkdncGlWdkd2Y19saWhYNXc5YlNRem5Wd05UTGw1OEFSTjVtZE1OWkZucE9nbE5jTDMtMmh4Zy05bjF4MzJrZVpHSTk3LWNQNXZXZEgySjlKYUZ3NlpPMTRoOEV3eElCN0FCZ1QwT29uZ0JBQ3BQaGdrVUNnQg?oc=5"
+],
+"w": [
+"$24",
+"business",
+"las",
+"million",
+"owner",
+"ponzi",
+"scheme",
+"sentenced",
+"vegas",
+"years"
+]
 }
 ],
 "stories": {},
@@ -5226,64 +5292,64 @@
 "top": [
 [
 "941df61ad3f9",
-10,
-2,
-1
-],
-[
-"176bb665bc49",
-10,
-21,
-1
+28,
+12,
+2
 ],
 [
 "f4f608b81d8d",
 18,
-23,
+33,
 1
 ],
 [
 "d63cc0855587",
-9,
-193,
+7,
+203,
 1
+],
+[
+"a93ebc195fb8",
+49,
+295,
+5
 ],
 [
 "4c5b63ee1ea0",
 0,
-306,
+316,
 1
 ],
 [
 "570901249a31",
-73,
-51,
+65,
+61,
 2
-],
-[
-"a93ebc195fb8",
-51,
-285,
-5
 ],
 [
 "462422260c2d",
 0,
-318,
+328,
+1
+],
+[
+"06dfabcf1d68",
+10,
+145,
 1
 ],
 [
 "714f0f25de46",
-65,
-291,
-4
+53,
+301,
+3
 ],
 [
-"adbf8c7fefeb",
-20,
-213,
+"54f227724513",
+28,
+38,
 1
 ]
 ],
-"top_at": 1796127792.910741
+"top_at": 1796128402.8086638
 }
