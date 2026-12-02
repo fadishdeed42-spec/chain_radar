@@ -109,7 +109,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796232893.0,
 "tgtext": "\ud83d\udea8 BIG: The US National Security Agency (NSA) urges an immediate transition to post-quantum cryptography to protect national security systems.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.",
@@ -833,7 +833,7 @@
 "Decrypt",
 "Watcher.Guru"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796221670.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST:  Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, Axios reports\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.",
@@ -989,7 +989,7 @@
 "Crypto News",
 "Wu Blockchain"
 ],
-"t": 1796241414.2014997,
+"t": 1796242383.2682483,
 "t0": 1796237318.0,
 "tgtext": "ApeCoin Exploit Unlocks $9.87M Worth of APE on Ethereum\n\nAccording to Blockaid, ApeCoin is facing an ongoing exploit. The attacker used a CREATE2/SELFDESTRUCT loop to inflate 1 APE on ApeChain into approximately 268 million native APE, then bridged 138 million APE through the official LayerZero OFT, unlocking approximately 138 million real APE worth $9.87 million from ApeCoin Staking on Ethereum. APE has fallen approximately 15.98%, possibly as a result of the exploit. \u2014 link",
 "title": "ApeCoin plunges 17% amid suspected $9.9 million bridge exploit",
@@ -1002,7 +1002,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796232169.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.",
@@ -1482,9 +1482,10 @@
 "coin": "ethereum",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"TradingView"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796223600.0,
 "tgtext": "\ud83d\udea8 EXCLUSIVE: THORChain nodes registered to just two wallets cast 11 of 19 votes to reopen ETH swaps after the $1.5B Bybit hack.\n\nCointelegraph linked one wallet responsible for 6 votes to co-founder Chad Barraford.\n\nhttps://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack \n\nNews | Markets | YouTube",
 "title": "EXCLUSIVE: THORChain nodes registered to just two wallets cast 11 of 19 votes to reopen ETH swaps after the $1.5B Bybit hack.",
@@ -1607,7 +1608,7 @@
 "CoinDesk",
 "Cointelegraph"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796235301.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ALERT: Attorney General Bonta files a lawsuit against Kalshi for operating an illegal sports gambling platform.\n\nNews | Markets | YouTube",
 "title": "Attorney General Bonta files a lawsuit against Kalshi for operating an illegal sports gambling platform.",
@@ -1727,6 +1728,26 @@
 "title": "Introducing the Redesigned Tokenized Stocks Page on Binance Wallet Website",
 "url": "https://t.me/binance_announcements/9191",
 "urls": []
+},
+"8d5da0baa960": {
+"coin": "",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk",
+"Cointelegraph",
+"Crypto Briefing",
+"Crypto News",
+"Cryptonews.net"
+],
+"t": 1796242383.2682483,
+"t0": 1796221898.0,
+"tgtext": "",
+"title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+"url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+"urls": [
+"https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+"https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "8f841b5a592f": {
 "coin": "",
@@ -2157,24 +2178,6 @@
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42VjhRa2FVUllvQXVjNGgyb2VHdFdBRnBiVnhFeHJudHBqZXNPUUlVN05vX19TbUN5TG4xWnFra0VsUGpxd3BCVTdSWklra1BMQmdUWXZvcTBESTg2SFF2YUxjWjZkR2t0?oc=5",
 "urls": []
 },
-"a8fb953b4521": {
-"coin": "bitcoin",
-"src": "Coinpedia",
-"srcs": [
-"Bitcoin Magazine",
-"Coinpedia",
-"CryptoTicker.io",
-"Watcher.Guru"
-],
-"t": 1796069138.684759,
-"t0": 1796047568.0,
-"tgtext": "JUST IN: Spot Bitcoin ETFs record over $5,700,000,000 worth of net $BTC outflows in November.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "Bitcoin Falls 23% in November as $16B Open Interest Vanishes \u2013 Can a Short Squeeze Push BTC Price to $65,000 in December?",
-"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNkF1WTNfMkFyNEx5aUNsX0ZXd29YbkU3S0lpb0pTd0dxc2p4Y0JLQ0JwdXp1UDRwQXpGTnNoSXlaSjdYSWswbGxVc01DeVE1bElSbW9mQ201cEFFQVFRNlUtdG9xSks2N3ZDRlFhS3hhVkd2RHU4VXlCQmJFNFdMZUJQaXNTU0x1TFFyZ21Lb1laNEphR0NNYmwybGk2UGxjUHRXWFdyVGdPWC1lcS10cnhTUGJqTXZqXzktVHNRZldvbjFKYTNiZkJVdXpIS0tzZGlkMVdDREcxMW9TSlY5REFTR1dkaUhHeVJqNNIB7AFBVV95cUxQNkF1WTNfMkFyNEx5aUNsX0ZXd29YbkU3S0lpb0pTd0dxc2p4Y0JLQ0JwdXp1UDRwQXpGTnNoSXlaSjdYSWswbGxVc01DeVE1bElSbW9mQ201cEFFQVFRNlUtdG9xSks2N3ZDRlFhS3hhVkd2RHU4VXlCQmJFNFdMZUJQaXNTU0x1TFFyZ21Lb1laNEphR0NNYmwybGk2UGxjUHRXWFdyVGdPWC1lcS10cnhTUGJqTXZqXzktVHNRZldvbjFKYTNiZkJVdXpIS0tzZGlkMVdDREcxMW9TSlY5REFTR1dkaUhHeVJqNA?oc=5",
-"urls": [
-"https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes"
-]
-},
 "a93ebc195fb8": {
 "coin": "",
 "src": "SSBCrack",
@@ -2201,7 +2204,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796223395.0,
 "tgtext": "Alpaca Receives FINRA Approval to Directly Custody and Clear Tokenized Stocks, Already Holds Underlying Shares Backing Over 90% of Tokenized U.S. Equities\n\nBrokerage infrastructure firm Alpaca has received approval from the U.S. Financial Industry Regulatory Authority (FINRA) to directly custody and clear tokenized stocks and other digital securities within its regulated brokerage business. Previously, the tokens had to be held by other institutions. Alpaca said it currently custodies the underlying shares backing more than 90% of tokenized U.S. equities, while its Instant Tokenization Network has processed over $10 billion in volume this year. The approval will enable hundreds of brokers, fintech firms, and exchanges using Alpaca\u2019s infrastructure to offer digital asset securities services. \u2014 link",
 "title": "Alpaca Receives FINRA Approval to Directly Custody and Clear Tokenized Stocks, Already Holds Underlying Shares Backing Over 90% of Tokenized U.S. Equities",
@@ -2651,7 +2654,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796223005.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.\n\nhttps://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.",
@@ -2943,7 +2946,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796241717.7523482,
+"t": 1796242383.2682483,
 "t0": 1796229545.0,
 "tgtext": "JUST IN: Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.\n\n@WatcherGuru",
 "title": "Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.",
@@ -3478,45 +3481,45 @@
 "ritual": 1796203986.3988569
 },
 "probs": {
-"02e2a454dce3": 0.014,
+"04cd46d5edbe": 0.061,
 "0c69206b2975": 0.66,
-"0c72e687309e": 0.027,
 "15ecbd573277": 0.021,
-"3052ccfe53a8": 0.049,
+"1b8169b988ce": 0.03,
+"23db7f7909f4": 0.008,
 "3cdd6a79f8a5": 0.853,
+"4746c6f88385": 0.921,
 "489ede0c7364": 0.378,
 "4a7439dfb366": 0.014,
 "4fc86810936c": 0.024,
-"5059b527d3a5": 0.01,
-"53aa12c2c1d2": 0.028,
+"53aa12c2c1d2": 0.052,
 "546d25fbc115": 0.034,
-"5c76a7960b7c": 0.487,
-"70b706f98ed1": 0.055,
-"77c0e3eba71e": 0.265,
-"7916696b9802": 0.04,
+"678897a1d800": 0.007,
+"70b706f98ed1": 0.125,
+"77c0e3eba71e": 0.647,
 "7a79ab0c0ea1": 0.061,
 "7bf89449b380": 0.083,
 "7de4e033330d": 0.034,
 "82e403c0df90": 0.327,
-"8b733b2cacac": 0.009,
+"8d5da0baa960": 0.456,
 "8fb7eae61d27": 0.025,
 "9453cdc81464": 0.201,
 "9ca7c87aced7": 0.081,
-"a8854aa23e5c": 0.014,
-"aa63134a4e20": 0.126,
+"a8854aa23e5c": 0.007,
 "b70f99669401": 0.007,
-"b9a5c7c78034": 0.024,
-"bb95aa9f209c": 0.014,
 "c08ec4f8248e": 0.064,
 "c497ecac3e11": 0.026,
 "c6a1042c04b1": 0.025,
 "d1eefe09b48c": 0.012,
 "d3016d9be603": 0.005,
+"db65d6aa2072": 0.028,
 "db8e4e9816b4": 0.033,
+"e34559b18562": 0.054,
 "e867c03ebad6": 0.006,
-"ea276173c7c0": 0.022,
+"e8ca50d1244e": 0.133,
+"eb56f1755bbd": 0.015,
 "ecf350e84bdf": 0.06,
-"eef0b31d6de1": 0.222,
+"f2167a3e42d2": 0.015,
+"fcade3ae639d": 0.028,
 "fe2a56d6ae14": 0.024
 },
 "sent": [
@@ -5142,65 +5145,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"4746c6f88385",
+71,
+84,
+3
+],
+[
 "3cdd6a79f8a5",
-24,
-334,
+22,
+345,
 3
 ],
 [
 "0c69206b2975",
 30,
-147,
+158,
 3
 ],
 [
-"5c76a7960b7c",
-41,
-27,
-1
+"77c0e3eba71e",
+43,
+313,
+2
+],
+[
+"8d5da0baa960",
+64,
+341,
+9
 ],
 [
 "a9ace4a98db9",
-4,
-305,
+2,
+316,
 2
 ],
 [
 "489ede0c7364",
 10,
-159,
+170,
 1
 ],
 [
 "82e403c0df90",
 38,
-107,
+118,
 2
 ],
 [
-"77c0e3eba71e",
-34,
-302,
-1
-],
-[
 "dec935d66b74",
-7,
-203,
+6,
+214,
 1
 ],
 [
 "cbdad3f4df15",
 0,
-312,
+323,
 1
-],
-[
-"eef0b31d6de1",
-65,
-187,
-2
 ]
 ],
-"top_at": 1796241717.7523482
+"top_at": 1796242383.2682483
 }
