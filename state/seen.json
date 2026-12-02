@@ -16,7 +16,8 @@
 1796229664.2914732,
 1796235490.3872066,
 1796236722.2435615,
-1796238569.2797418
+1796238569.2797418,
+1796250017.3198242
 ],
 "menu": {
 "06c8dc950f21": {
@@ -92,15 +93,17 @@
 "src": "Watcher.Guru",
 "srcs": [
 "Cointelegraph",
+"Decrypt",
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796232893.0,
 "tgtext": "\ud83d\udea8 BIG: The US National Security Agency (NSA) urges an immediate transition to post-quantum cryptography to protect national security systems.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.",
 "url": "https://t.me/WatcherGuru/16466",
 "urls": [
+"https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
 "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
 ]
@@ -201,7 +204,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796249383.0,
 "tgtext": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance\n\nEthereum treasury company Bit Digital (Nasdaq: BTBT) announced that it received a Nasdaq deficiency notice on November 30 after its closing bid price remained below $1 for 30 consecutive business days. The notice has no immediate effect on the listing or trading of its shares. Bit Digital has until June 1, 2027, to regain compliance by maintaining a closing bid price of at least $1 for a minimum of 10 consecutive business days. If it fails to do so, the company may qualify for an additional 180-day compliance period and may implement a reverse stock split if necessary. Failure to regain compliance could result in delisting. \u2014 link",
 "title": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance",
@@ -753,19 +756,6 @@
 "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
 ]
 },
-"36d4b83e5860": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796077434.7040846,
-"t0": 1796055943.0,
-"tgtext": "JUST IN: Cryptography experts form group over fears that Anthropic's $ANT Claude AI could crack internet encryption.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "Cryptography experts form group over fears that Anthropic's ANT Claude AI could crack internet encryption.",
-"url": "https://t.me/WatcherGuru/16412",
-"urls": []
-},
 "36dec96f8869": {
 "coin": "",
 "src": "CoinDesk",
@@ -990,10 +980,10 @@
 "Crypto Briefing",
 "Crypto News",
 "The Crypto Times",
-"Wisevoter",
-"Wu Blockchain"
+"The Defiant",
+"Wisevoter"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796237318.0,
 "tgtext": "ApeCoin Exploit Unlocks $9.87M Worth of APE on Ethereum\n\nAccording to Blockaid, ApeCoin is facing an ongoing exploit. The attacker used a CREATE2/SELFDESTRUCT loop to inflate 1 APE on ApeChain into approximately 268 million native APE, then bridged 138 million APE through the official LayerZero OFT, unlocking approximately 138 million real APE worth $9.87 million from ApeCoin Staking on Ethereum. APE has fallen approximately 15.98%, possibly as a result of the exploit. \u2014 link",
 "title": "ApeCoin Exploit Reportedly Drains 138M APE From Staking as Token Slides 21%",
@@ -1006,7 +996,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796232169.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Warren Buffett warned the stock market was becoming a \"casino\" in his final interviews.",
@@ -1586,7 +1576,7 @@
 "CoinDesk",
 "Cointelegraph"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796235301.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ALERT: Attorney General Bonta files a lawsuit against Kalshi for operating an illegal sports gambling platform.\n\nNews | Markets | YouTube",
 "title": "Attorney General Bonta files a lawsuit against Kalshi for operating an illegal sports gambling platform.",
@@ -1692,6 +1682,26 @@
 "urls": [
 "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
 "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"8af0dcbe892b": {
+"coin": "",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk",
+"CoinMarketCap",
+"Cointelegraph",
+"Crypto Briefing",
+"Cryptonews.net"
+],
+"t": 1796250320.7171183,
+"t0": 1796230376.0,
+"tgtext": "",
+"title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+"url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+"urls": [
+"https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+"https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "8baeb7ca7cc4": {
@@ -1824,7 +1834,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796231514.0,
 "tgtext": "JUST IN: Instagram cracks down on AI-generated content, drastically reducing the reach of accounts that fail to disclose AI use.\n\nAccounts posting undisclosed AI-generated content will also be removed from the recommendations page.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "Instagram cracks down on AI-generated content, drastically reducing the reach of accounts that fail to disclose AI use.",
@@ -2514,7 +2524,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796244056.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.\n\n\u2022 Judicial\n\u2022 Executive\n\u2022 Legislative\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.",
@@ -2914,7 +2924,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796229545.0,
 "tgtext": "JUST IN: Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.\n\n@WatcherGuru",
 "title": "Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.",
@@ -3142,6 +3152,21 @@
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iR1dUMV9HbUJHS0hkSnlDUkZnSFRKelRPYUs2OUJZSnp5OXR6Z1hIWFBWSjM3MU9CSTVtVDNoZ1Y2bGFwTEF2TE1RM2RFdnUxTnVTRnJpSHpNTk9CZzFST0JRV3h4NF9NckhNTDg3SUFVUTNSWVE?oc=5",
 "urls": []
 },
+"e80f61d31257": {
+"coin": "",
+"src": "CityNews Toronto",
+"srcs": [
+"CityNews Toronto",
+"Toronto Star",
+"Winnipeg Sun"
+],
+"t": 1796250017.3198242,
+"t0": 1796247300.0,
+"tgtext": "",
+"title": "Reservist charged in Toronto crypto abduction, stolen ammo now accused of fraud: CAF",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2pIcXA0Q0xNb2pSUTl5SDhoYlBWTFI5WWYxV2Z5THZTTFNYME1Jbk40WkpiMV9ZY2x0ekxlXzh3ckRGSTJBWDZROEhTVllPWEJtM0lHSk43NmpYcXhNWEVpVFQzUlRvNjNUaUJlWDU1S2k1eUcweDJfQTlYV2RfVnVFU2hBbmFibmdQNHdab2J4cGUwc1NoSUFCTXgyMkVRR1VfZUo2RWFKbkU4U2pPM2VTUktBd1M1YkoyRURxbw?oc=5",
+"urls": []
+},
 "e8a20724f826": {
 "coin": "",
 "src": "Crypto Briefing",
@@ -3185,7 +3210,7 @@
 "Crypto Briefing",
 "bloomingbit"
 ],
-"t": 1796249709.6268513,
+"t": 1796250017.3198242,
 "t0": 1796230476.0,
 "tgtext": "",
 "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
@@ -3378,7 +3403,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796249709.6268513,
+"t": 1796250320.7171183,
 "t0": 1796244001.0,
 "tgtext": "\ud83d\udea8 TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.\n\nNews | Markets | YouTube",
 "title": "TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.",
@@ -3451,7 +3476,8 @@
 },
 "probs": {
 "0c2d2e947534": 0.192,
-"0c69206b2975": 0.788,
+"0c69206b2975": 0.863,
+"12aa4236c00d": 0.015,
 "15ecbd573277": 0.014,
 "1ab3fa8f25b0": 0.264,
 "1d812eb3cd11": 0.059,
@@ -3459,34 +3485,33 @@
 "2685afce9870": 0.207,
 "335891312205": 0.008,
 "347072c5d644": 0.014,
-"4746c6f88385": 0.73,
+"4746c6f88385": 0.731,
 "4a7439dfb366": 0.009,
+"4a75523cafec": 0.012,
 "4c45ea160355": 0.06,
 "4d29d72b14ad": 0.027,
 "4fc86810936c": 0.015,
 "53aa12c2c1d2": 0.034,
-"546d25fbc115": 0.04,
-"62fb7ff428c3": 0.018,
 "64a86ab6961a": 0.035,
-"682b9dfb03c6": 0.049,
-"77672b756a72": 0.054,
-"79294a80aea2": 0.006,
+"6901777e5b6f": 0.031,
+"7916696b9802": 0.047,
 "7bf89449b380": 0.098,
-"7de4e033330d": 0.04,
-"82e403c0df90": 0.366,
+"7ff4ef00fba0": 0.068,
+"82e403c0df90": 0.606,
+"86e56b8c9679": 0.018,
+"8af0dcbe892b": 0.581,
 "a38bba8f4c56": 0.112,
 "aa63134a4e20": 0.043,
-"b70f99669401": 0.008,
+"bb95aa9f209c": 0.017,
 "c61e19969c27": 0.18,
 "cbf958a6a07f": 0.025,
 "cdea3dbf6a86": 0.068,
 "d0e0f1c50696": 0.096,
-"e867c03ebad6": 0.028,
+"e80f61d31257": 0.097,
+"e867c03ebad6": 0.022,
 "ea276173c7c0": 0.026,
-"eb56f1755bbd": 0.018,
 "ebecff22fe3a": 0.018,
 "ecf350e84bdf": 0.022,
-"eef0b31d6de1": 0.591,
 "f750f91a2d17": 0.513,
 "fcade3ae639d": 0.085,
 "fe2a56d6ae14": 0.073
@@ -5108,6 +5133,35 @@
 "trump",
 "urges"
 ]
+},
+{
+"e": [
+"caf",
+"reservist",
+"toronto"
+],
+"k": [
+"hack",
+"legal"
+],
+"t": 1796250017.3198242,
+"u": [
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2pIcXA0Q0xNb2pSUTl5SDhoYlBWTFI5WWYxV2Z5THZTTFNYME1Jbk40WkpiMV9ZY2x0ekxlXzh3ckRGSTJBWDZROEhTVllPWEJtM0lHSk43NmpYcXhNWEVpVFQzUlRvNjNUaUJlWDU1S2k1eUcweDJfQTlYV2RfVnVFU2hBbmFibmdQNHdab2J4cGUwc1NoSUFCTXgyMkVRR1VfZUo2RWFKbkU4U2pPM2VTUktBd1M1YkoyRURxbw?oc=5",
+"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOamlGd2RPSUpZaEhHbHp3ZFBFS3JZUXU0clg4ejFTc1JRNTJMczJlZUVBc29xODVUQVkyajVyZzJSMkNpY0FwMGNqcGdZYzl3QkphMjgzRFE4clBORzJzak5TMW1qNk9nX0dtMXBCb1d1U3lmSGh0UEkxN240Y0lUTlFRUTEyWjRMaWZORHlUYWdJYU4wdV9YNzlNNUJ6cUcySmxlZy1MVkZzRmhxWUQyZkVrNUxPQUFycmNmZ3BEOXI3c3p0VTdqendBZklzb1NrWFJ1bEtBODhTdWh6NGVaQnJ0OEt6S1NFeWJEeDRVWkNOd21ibVBETmpwRTNBUQ?oc=5",
+"https://news.google.com/rss/articles/CBMihAJBVV95cUxOcHlENWhPckFTMGJKbW5wLV9GS09Bd3JGMFJ4SG9xVVlSZmlzb19pVmUybE9sVTFRdk1EdDB6VGVqUl9ELTdmNHZQZmhWT2Iyc08wOS0zWnJ3Rk9KNVBsNm45TzcxMTRuMk9hZXpacURkZ3R2dkJMMHhodHhQWWNXd0FmSVlWUnVJM0tPcDExTDRXV2FVdGJOTjNJVk9tNmV5SDRMWEY5S0hiR0F3QTgyT0YzaWxGSExnT2pKRDZHd1pNRVFFOXZCaTd6b3NFR2tBTGtsRmFIMGQxYmhmZEFvZDlnY0VzV05reTFXb092ZFBTYy1oZDNOVWxmenprVF9ac0N5Ug?oc=5"
+],
+"w": [
+"abduction",
+"accused",
+"ammo",
+"caf",
+"charged",
+"fraud",
+"now",
+"reservist",
+"stolen",
+"toronto"
+]
 }
 ],
 "stories": {},
@@ -5115,64 +5169,64 @@
 "top": [
 [
 "0c69206b2975",
-17,
-280,
-3
+26,
+290,
+4
 ],
 [
 "4746c6f88385",
-78,
-207,
-5
+77,
+217,
+6
 ],
 [
-"11875f05fb20",
-10,
-5,
-1
+"82e403c0df90",
+29,
+250,
+2
 ],
 [
-"eef0b31d6de1",
-67,
-321,
-5
+"8af0dcbe892b",
+65,
+332,
+7
 ],
 [
 "f750f91a2d17",
 18,
-95,
+105,
+1
+],
+[
+"11875f05fb20",
+10,
+16,
 1
 ],
 [
 "489ede0c7364",
 0,
-292,
+303,
 1
-],
-[
-"82e403c0df90",
-30,
-240,
-2
 ],
 [
 "c4244933b932",
 10,
-94,
+104,
 1
 ],
 [
 "9453cdc81464",
 0,
-303,
+313,
 1
 ],
 [
 "dec935d66b74",
 0,
-336,
+346,
 1
 ]
 ],
-"top_at": 1796249709.6268513
+"top_at": 1796250320.7171183
 }
