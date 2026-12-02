@@ -37,7 +37,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796218450.0,
 "tgtext": "This whale just deposited another 1,000 $BTC ($59.85M) into #Binance.\nhttps://x.com/lookonchain/status/2128055278080012316",
 "title": "This whale just deposited another 1,000 BTC ($59.85M) into Binance.",
@@ -232,19 +232,6 @@
 "tgtext": "U.S. Bitcoin ETFs Shed $423 Million, Extending Outflow Streak to Nine Straight Trading Days\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded $423 million in net outflows on November 30, marking their ninth consecutive trading day of withdrawals. BlackRock's IBIT led with $410 million in outflows. Spot Ethereum ETFs saw $131 million in net outflows, while Grayscale's Ethereum Mini Trust (ETH) posted the largest individual inflow at $466,500. \u2014 link",
 "title": "U.S. Bitcoin ETFs Shed $423 Million, Extending Outflow Streak to Nine Straight Trading Days",
 "url": "https://t.me/wublockchainenglish/27009",
-"urls": []
-},
-"12d986a93f7f": {
-"coin": "hyperliquid",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796058298.2573571,
-"t0": 1796057873.0,
-"tgtext": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism\n\nHyperliquid co-founder Jeff Yan said on Discord that the next network upgrade will add Bitfinex as a spot oracle source with a weight of 1. Spot oracles with fewer than three price sources will also incorporate the weighted median of external perpetual futures prices as an additional input with a weight of 1. Existing spot oracle sources include Binance, OKX, Bybit, Kraken, KuCoin, Gate, MEXC, and Hyperliquid, with respective weights of 3, 2, 2, 1, 1, 1, 1, and 1.\n\nSpot oracle sources are selected based on each asset\u2019s spot liquidity distribution. External perpetual futures prices are calculated as the weighted median of mid-prices from Binance, OKX, Bybit, Gate, and MEXC, with respective weights of 3, 2, 2, 1, and 1. Spot oracle prices are updated approximately every three seconds and used to calculate funding rates and as an input for mark price calculations. Mark prices are used for margining, liquidations, triggering take-profit and stop-loss orders, and calculating unrealized PnL. \u2014 link",
-"title": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism",
-"url": "https://t.me/wublockchainenglish/27003",
 "urls": []
 },
 "1327e87419f1": {
@@ -827,7 +814,7 @@
 "Crypto Briefing",
 "Crypto News"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796209732.0,
 "tgtext": "\ud83d\udea8 JUST IN: Binance confirms receiving funds from BitGo as it begins recovering assets frozen after the hack.\n\nNews | Markets | YouTube",
 "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
@@ -899,7 +886,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796221670.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST:  Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, Axios reports\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bernie Sanders to declare AI \"national emergency\" on the Senate floor today, calling for an immediate pause on advanced AI development and a permanent ban on superintelligence.",
@@ -908,18 +895,19 @@
 },
 "3d1d79b3d72f": {
 "coin": "",
-"src": "Cointelegraph",
+"src": "CoinDesk",
 "srcs": [
-"Cointelegraph",
-"Crypto News",
-"bloomingbit"
+"CoinDesk",
+"Cointelegraph"
 ],
-"t": 1796223813.9908214,
+"t": 1796230890.5032792,
 "t0": 1796219226.0,
 "tgtext": "\ud83d\udea8 JUST IN: Binance confirms receiving funds from BitGo as it begins recovering assets frozen after the hack.\n\nNews | Markets | YouTube",
-"title": "Binance confirms receiving funds from BitGo as it begins recovering assets frozen after the hack.",
-"url": "https://t.me/cointelegraph/73678",
-"urls": []
+"title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+"url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+"urls": [
+"https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+]
 },
 "3e2dfb18a6d0": {
 "coin": "bitcoin",
@@ -1139,19 +1127,6 @@
 "tgtext": "\ud83d\udd25 WATCH: Binance co-founder CZ warns of a massive wave of AI-powered crypto hacks over the next 6\u201312 months.\n\nAt Binance Blockchain Week, CZ explores the intersection of AI and crypto, the rise of prediction markets and the future of Layer 1 blockchains. \n\nIs the crypto industry prepared for AI-powered attacks?\n\nhttps://www.youtube.com/watch?v=fOTNwrfKXWg\n\nNews | Markets | YouTube",
 "title": "WATCH: Binance co-founder CZ warns of a massive wave of AI-powered crypto hacks over the next 6\u201312 months.",
 "url": "https://t.me/cointelegraph/73614",
-"urls": []
-},
-"4f4a4fa5ea0f": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796057922.0096073,
-"t0": 1796056201.0,
-"tgtext": "\ud83d\udea8 BIG: Nvidia is reportedly considering a major board shakeup. \n\nThe company may expand its board or replace existing members, according to Semafor.\n\nNews | Markets | YouTube",
-"title": "BIG: Nvidia is reportedly considering a major board shakeup.",
-"url": "https://t.me/cointelegraph/73616",
 "urls": []
 },
 "50cd82dcd09c": {
@@ -1542,10 +1517,9 @@
 "coin": "ethereum",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph",
-"TradingView"
+"Cointelegraph"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796223600.0,
 "tgtext": "\ud83d\udea8 EXCLUSIVE: THORChain nodes registered to just two wallets cast 11 of 19 votes to reopen ETH swaps after the $1.5B Bybit hack.\n\nCointelegraph linked one wallet responsible for 6 votes to co-founder Chad Barraford.\n\nhttps://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack \n\nNews | Markets | YouTube",
 "title": "EXCLUSIVE: THORChain nodes registered to just two wallets cast 11 of 19 votes to reopen ETH swaps after the $1.5B Bybit hack.",
@@ -2021,7 +1995,7 @@
 "TradingView",
 "menafn"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796213587.0,
 "tgtext": "",
 "title": "Dutch Police Officer Jailed For Crypto Theft Using Stolen Records",
@@ -2163,7 +2137,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796211833.0,
 "tgtext": "$1 in ETH became $97 across every bull run since 2020 with RiskON, vs $22 in a 2x perp and $27 in spot.\n\nFull breakdown in \"The Missing Risk Layer\" by Cointelegraph Research and The Risk Protocol \ud83d\udc47\n\nhttps://cointelegraph.com/research/crypto-is-still-missing-tradfis-845t-market-for-risk\n\nNews | Markets | YouTube",
 "title": "$1 in ETH became $97 across every bull run since 2020 with RiskON, vs $22 in a 2x perp and $27 in spot.",
@@ -2298,7 +2272,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796220000.0,
 "tgtext": "Alpaca Receives FINRA Approval to Directly Custody and Clear Tokenized Stocks, Already Holds Underlying Shares Backing Over 90% of Tokenized U.S. Equities\n\nBrokerage infrastructure firm Alpaca has received approval from the U.S. Financial Industry Regulatory Authority (FINRA) to directly custody and clear tokenized stocks and other digital securities within its regulated brokerage business. Previously, the tokens had to be held by other institutions. Alpaca said it currently custodies the underlying shares backing more than 90% of tokenized U.S. equities, while its Instant Tokenization Network has processed over $10 billion in volume this year. The approval will enable hundreds of brokers, fintech firms, and exchanges using Alpaca\u2019s infrastructure to offer digital asset securities services. \u2014 link",
 "title": "Alpaca Receives FINRA Approval to Directly Custody and Clear Tokenized Stocks, Already Holds Underlying Shares Backing Over 90% of Tokenized U.S. Equities",
@@ -2721,7 +2695,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796227514.6293478,
+"t": 1796231198.967417,
 "t0": 1796223005.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.\n\nhttps://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.",
@@ -3026,7 +3000,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796229545.0,
 "tgtext": "JUST IN: Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.\n\n@WatcherGuru",
 "title": "Polymarket launches pre-IPO trading for Databricks, allowing users to long or short before the AI giant goes public.",
@@ -3388,7 +3362,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796230580.0439355,
+"t": 1796231198.967417,
 "t0": 1796217731.0,
 "tgtext": "U.S. November ADP Employment Rises by 76,000, Below Expectations\n\nU.S. ADP private-sector employment increased by 76,000 in November, below expectations of 80,000 and the previous reading of 86,000. \u2014 link",
 "title": "U.S. November ADP Employment Rises by 76,000, Below Expectations",
@@ -3580,42 +3554,42 @@
 "ritual": 1796203986.3988569
 },
 "probs": {
-"06c8dc950f21": 0.698,
+"033a36eb30a6": 0.034,
+"04c2d767b305": 0.112,
+"06c8dc950f21": 0.86,
+"0b72c209935f": 0.323,
+"16377733b952": 0.052,
+"239bcbedf015": 0.15,
+"249a72e9a110": 0.362,
 "291afd92c199": 0.047,
 "2edd732d4fc1": 0.027,
-"308575b0517c": 0.047,
-"35b857da3551": 0.164,
-"36dec96f8869": 0.703,
-"3a14c01fc0d8": 0.487,
-"3ae661f65db1": 0.069,
-"3cdd6a79f8a5": 0.867,
-"5852fd9b083d": 0.418,
-"5c63f406e2c8": 0.099,
+"3052ccfe53a8": 0.223,
+"36dec96f8869": 0.761,
+"3cdd6a79f8a5": 0.831,
+"3d576b25751c": 0.058,
+"568b1c36b85e": 0.15,
+"5c63f406e2c8": 0.044,
+"5eaa58899e61": 0.201,
 "658351e2c16f": 0.153,
 "6fb8e7e1096f": 0.019,
+"6ff8ee8e059a": 0.406,
 "711993b57e69": 0.171,
-"77c0e3eba71e": 0.836,
-"78f7a83e386d": 0.086,
-"7ac8dedfa7e1": 0.133,
+"7193fb133f9e": 0.021,
+"77c0e3eba71e": 0.764,
 "7b40d38a0765": 0.103,
-"7ba2fe17ee77": 0.092,
-"7c8327cf02e7": 0.14,
-"7fcbee914ac7": 0.055,
+"7c8327cf02e7": 0.12,
 "800a75ab9c13": 0.031,
-"83aebb4d1dcf": 0.021,
 "9a3cac1ddba8": 0.45,
 "aa62da878401": 0.734,
 "baa4025c494b": 0.009,
 "bd727acdf475": 0.024,
 "bfdb2dcf02aa": 0.033,
-"c2bf9a367b1e": 0.042,
-"c311172ce9d1": 0.058,
 "c41fe878a694": 0.149,
-"cbdad3f4df15": 0.412,
-"cc782394969f": 0.094,
-"de2789414d1c": 0.049,
-"df4bb82ef884": 0.087,
-"e01d780e93b2": 0.026,
+"c6a1042c04b1": 0.071,
+"c7c3db7f086d": 0.016,
+"cc782394969f": 0.129,
+"d7e6ae5576cb": 0.159,
+"de2789414d1c": 0.121,
 "e1da99f7a737": 0.327,
 "e34559b18562": 0.147,
 "e98b94187e58": 0.057,
@@ -5276,65 +5250,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"06c8dc950f21",
+28,
+212,
+1
+],
+[
 "3cdd6a79f8a5",
 34,
-149,
+159,
 2
 ],
 [
 "77c0e3eba71e",
-60,
-116,
-2
+50,
+127,
+1
+],
+[
+"36dec96f8869",
+62,
+358,
+11
 ],
 [
 "aa62da878401",
 30,
-176,
+187,
 3
 ],
 [
-"36dec96f8869",
-63,
-347,
-12
+"a63552a3ef12",
+0,
+323,
+1
 ],
 [
-"06c8dc950f21",
-30,
-202,
+"f18498bb38c6",
+5,
+224,
 1
 ],
 [
 "dec935d66b74",
 10,
-17,
+28,
 1
-],
-[
-"a63552a3ef12",
-0,
-312,
-1
-],
-[
-"f18498bb38c6",
-6,
-214,
-1
-],
-[
-"3a14c01fc0d8",
-33,
-356,
-2
 ],
 [
 "9a3cac1ddba8",
-52,
-283,
+50,
+294,
 4
+],
+[
+"cbdad3f4df15",
+10,
+137,
+1
 ]
 ],
-"top_at": 1796230580.0439355
+"top_at": 1796231198.967417
 }
