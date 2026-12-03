@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796218664.0551538,
 1796220499.9227233,
 1796223611.4358885,
 1796224121.5692852,
@@ -17,7 +16,8 @@
 1796273175.8484652,
 1796290954.8996403,
 1796293109.7566924,
-1796294341.6485987
+1796294341.6485987,
+1796305207.3781002
 ],
 "menu": {
 "022568beb9b9": {
@@ -276,19 +276,6 @@
 "url": "https://t.me/binance_announcements/9194",
 "urls": []
 },
-"13b08615cead": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796132371.8097413,
-"t0": 1796131948.0,
-"tgtext": "JUST IN: Visa says criminals are increasingly using AI to commit fraud and third-party cyberattacks. worldwide.\n\n@WatcherGuru",
-"title": "Visa says criminals are increasingly using AI to commit fraud and third-party cyberattacks. worldwide.",
-"url": "https://t.me/WatcherGuru/16436",
-"urls": []
-},
 "14bc6e7e3c82": {
 "coin": "",
 "src": "Cointelegraph",
@@ -324,7 +311,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796302847.0,
 "tgtext": "JUST IN: Crypto continues to crash\n\n$BTC falls under $51,000\n$ETH falls under $1,500\n$XRP falls under $0.86\n$SOL falls under $63\n\n$760,000,000 in leveraged cryptocurrency positions liquidated in the past 4 hours.\n\n@WatcherGuru",
 "title": "Crypto continues to crash",
@@ -1030,7 +1017,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796285262.0,
 "tgtext": "James Fickel(@jamesfickel), who previously lost ~25K $ETH($40M now) on long ETH/BTC, deposited 15,074 $ETH ($23.78M) into #CoinbasePrime 1 hour ago.\n\nhttps://arkm.com/explorer/address/0xEfD48FFC2EA0D6ae5C72C441B84EeeFAF6e429dD\nhttps://x.com/lookonchain/status/1872845308037874119",
 "title": "James Fickel(@jamesfickel), who previously lost ~25K ETH($40M now) on long ETH/BTC, deposited 15,074 ETH ($23.78M) into CoinbasePrime 1 hour ago.",
@@ -1126,7 +1113,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796303369.0,
 "tgtext": "Another #Bitcoin OG wallet \"1KEBcw\" just moved all 555.556 $BTC ($28.38M) after over 13 years of dormancy!\n\nhttps://arkm.com/explorer/address/1KEBcwq7JzggrqdWYEZR1mK2787fiV8hnD\nhttps://x.com/lookonchain/status/2128401900634775936",
 "title": "Another Bitcoin OG wallet \"1KEBcw\" just moved all 555.556 BTC ($28.38M) after over 13 years of dormancy!",
@@ -1287,6 +1274,19 @@
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpmTEZUX2tFQndnVFVxNUZFMDNEZnVqbkttR1JnNE5zQVhUeDRuTElHd3htQnkyV2h4ODEwOWwwZmkxcW1VOGVpLWRFOEp4dWh5X002RkdTMHpTOVU3WkdsRThGUEVsWTh4akdGOFg4bHNRSUNTRDhIbFBBR2lNWldZVUFwMkFq?oc=5",
 "urls": []
 },
+"61f14a086f70": {
+"coin": "bitcoin",
+"src": "Beinsure",
+"srcs": [
+"Beinsure"
+],
+"t": 1796305207.3781002,
+"t0": 1796304927.0,
+"tgtext": "",
+"title": "Why is Bitcoin crashing today? Could AI and quantum computers hack BTC?",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDRXLWhrVXRxRUdIVkVQNGxzcHJNT01FR05VYXg0dEVxVmIzT2d1LTAwWW1LYmRSVmVkRmNUYWZ6SmpJQ0kzZDVTNUwybk42WGRsakIxNlI5ZXdfa1N4bGlEVEdBM1J5NV85OGtnWDJra3U5VTBkRlVpZDNWc1pMSDZOVjB1QTdaVU5FcWdWLXJsY2c?oc=5",
+"urls": []
+},
 "6290849954a4": {
 "coin": "",
 "src": "www.tokenpost.com",
@@ -1310,7 +1310,7 @@
 "CryptoRank",
 "Cryptonews.net"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796291148.0,
 "tgtext": "",
 "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold?",
@@ -1319,6 +1319,19 @@
 "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
 "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut"
 ]
+},
+"671e2be472f4": {
+"coin": "ethereum",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796305512.6696591,
+"t0": 1796305131.0,
+"tgtext": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515.\n\nhttps://arkm.com/explorer/address/0x9196E42E79a3B70cD79687E77b03F8a6FBD49C4E\nhttps://arkm.com/explorer/address/0xa6A18f6176C8158D7A7fC4f6B55b8e5df7F56b6d",
+"title": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M DAI to buy 11,991 ETH at $1,515.",
+"url": "https://t.me/lookonchainchannel/11405",
+"urls": []
 },
 "673785129a0c": {
 "coin": "bitcoin",
@@ -1466,7 +1479,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305207.3781002,
 "t0": 1796283673.0,
 "tgtext": "JUST IN: Solana to add post-quantum cryptography and security to its mainnet by March, 2027.\n\n\u2757Source: WG News Terminal\n\u26a1\ufe0f JUST IN: Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet. \n\nNews | Markets | YouTube\nSolana Unveils Post-Quantum Security Roadmap, Targets Mainnet Protection by March 2027\n\nThe Solana Foundation announced a post-quantum security roadmap, targeting March 31, 2027, for quantum-resistant asset protection on its Layer 1 blockchain and the end of 2027 for a consensus upgrade. The plan allows users to pre-register recovery keys using multiple post-quantum signature schemes, enabling the network to switch algorithms if one is compromised. Anza is also developing Quantumglow to replace elliptic-curve signatures in consensus with hash-based alternatives. Solana said post-quantum signatures achieved 18,500 TPS in an October test, while existing assets remain secure against known attacks and users need not take action. \u2014 link",
 "title": "Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet.",
@@ -1579,7 +1592,7 @@
 "Lookonchain",
 "Wu Blockchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796285550.0,
 "tgtext": "AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).  Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts\u2026\n300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by Kairos Research notes that the coins set a record for the longest interval between being mined and their first transfer, and appear to belong to an unidentified early private mining entity that operated multiple CPUs\u2014accounting for roughly 10% to 15% of network blocks at the time\u2014with mining patterns not pointing to Satoshi Nakamoto. Notably, the BTC were transferred from early Pay-to-Public-Key (P2PK) outputs, which directly expose public keys onchain, to addresses using public key hashes, thereby reducing their exposure to potential quantum computing attacks.\n\nHunter Beast, one of the authors of the Bitcoin quantum-resistant upgrade proposal BIP-360, posted that he has sold a portion of his Bitcoin, citing that he relies on Bitcoin for his living expenses and cannot afford the current price volatility risks. Previously, prominent Bitcoin community figure Bit Paine revealed that he had sold roughly 50% of his BTC holdings, stating that he had previously underestimated the near-term risks that AI and quantum computing could pose. \u2014 link",
 "title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M). Over the past 3 hours, 6 miner wallets holding 300 BTC ($17M) woke up after nearly 17 yea",
@@ -1705,7 +1718,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305207.3781002,
 "t0": 1796293228.0,
 "tgtext": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 $BTC ($52.98M)!\n\nDuring the previous market downturn, Abraxas Capital accumulated 21,520 $BTC ($1.285B) at an average price of $59,739.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds\nhttps://x.com/lookonchain/status/2126122724439490995",
 "title": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 BTC ($52.98M)!",
@@ -2236,7 +2249,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796294076.0,
 "tgtext": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 $BTC ($10.44M)!  Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M.  He's completed over 100 trades in the past month, with a win rate\u2026",
 "title": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 BTC ($10.44M)! Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M. He's completed over 100 trades",
@@ -2778,7 +2791,7 @@
 "Crypto Headlines",
 "Watcher.Guru"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796290740.0,
 "tgtext": "\ud83d\udc47 \u0411\u0438\u0442\u043a\u043e\u0438\u043d \u043d\u0438\u0436\u0435 $55,000 \u2013 \u0432\u043f\u0435\u0440\u0432\u044b\u0435 \u0441 9 \u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f 2024 \u0433\u043e\u0434\u0430.\n\n\u0417\u0430 24 \u0447\u0430\u0441\u0430 \u043b\u0438\u043a\u0432\u0438\u0434\u0438\u0440\u043e\u0432\u0430\u043d\u043e LONG-\u043f\u043e\u0437\u0438\u0446\u0438\u0439 \u043d\u0430 1,4 \u043c\u0438\u043b\u043b\u0438\u0430\u0440\u0434\u0430 \u0434\u043e\u043b\u043b\u0430\u0440\u043e\u0432!\n\nUPD: BTC < $53,000.\n\n\u0420\u0430\u043d\u0435\u0435: \u0443\u0433\u0440\u043e\u0437\u0430 \u043a\u0440\u0438\u043f\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438\n\nCrypto Headlines\n\ud83d\udea8 JUST IN: Bitcoin drops below $55,000. \n\nNews | Markets | YouTube\n\ud83d\udea8 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Bitcoin falls below $52,000.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $52,000\n\n$150,000,000 worth of crypto longs liquidated in the past 10 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin drops below $55,000.",
@@ -3045,6 +3058,19 @@
 "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
 ]
 },
+"d288617c40cd": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796305512.6696591,
+"t0": 1796305268.0,
+"tgtext": "US Initial Jobless Claims Fall to 181,000, the Lowest Level in 58 Years\n\nThe number of people filing new claims for unemployment benefits in the US fell by 10,000 to 181,000 in the fourth week of November, the lowest in 58 years, and firmly below market expectations of 195,000. Continuing claims, a gauge of outstanding unemployment in the country, rose by 44,000 to 1,730,000 in the earlier week, loosely aligned with market expectations and remaining well under the post-pandemic average. \u2014 link",
+"title": "US Initial Jobless Claims Fall to 181,000, the Lowest Level in 58 Years",
+"url": "https://t.me/wublockchainenglish/27039",
+"urls": []
+},
 "d3736c3719ba": {
 "coin": "",
 "src": "Lookonchain",
@@ -3292,7 +3318,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796304898.5113306,
+"t": 1796305512.6696591,
 "t0": 1796299459.0,
 "tgtext": "7 Siblings, known for buying the dip during market crashes, are back again!\n\nOver the past 2 hours, they bought 11,392 $ETH ($17.36M) at $1,524.\n\nhttps://arkm.com/explorer/address/0x5fFcDB28B8cC958aFe052947D43CB6aF04833c37",
 "title": "7 Siblings, known for buying the dip during market crashes, are back again!",
@@ -3523,25 +3549,6 @@
 "url": "https://t.me/wublockchainenglish/27025",
 "urls": []
 },
-"f1f696ca8726": {
-"coin": "",
-"src": "Crypto Briefing",
-"srcs": [
-"Cointelegraph",
-"Cointribune",
-"Crypto Briefing",
-"TradingView",
-"bloomingbit"
-],
-"t": 1796132675.3572488,
-"t0": 1796115900.0,
-"tgtext": "",
-"title": "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQzBYWVNDbUZJUmFueXljeGdYU0gzQ1FuSjNYY3J0N21RYUhEZUpySm1IclRxQ2VSbkV1ZjF4RXhGVUdnTzlGUzVYa0xXUjZ3cjVmXzBRYkdFUzdOcUo4ck1EMHg3QWJtdnczeGNRQkFyOTQ?oc=5",
-"urls": [
-"https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "f21dcf2a9db9": {
 "coin": "",
 "src": "Binance",
@@ -3721,31 +3728,32 @@
 "134989f09f23": 0.325,
 "1833246c5fde": 0.491,
 "1c5ed97eae30": 0.074,
+"2c4b207071e3": 0.06,
 "2dfc5a44c040": 0.181,
-"35fb3a9520aa": 0.243,
-"3802e96480df": 0.343,
-"3d3e9d37b57e": 0.494,
-"53dfe68f8786": 0.979,
+"35fb3a9520aa": 0.196,
+"3802e96480df": 0.118,
+"4edd9c09f9d8": 0.468,
+"53dfe68f8786": 0.99,
+"61f14a086f70": 0.336,
 "63dd00bee34b": 0.894,
 "65172baca1b6": 0.119,
 "6b0ee7e33f5a": 0.633,
-"729ed0bcb066": 0.391,
 "77d761a1a320": 0.146,
 "77d92fffe3f9": 0.549,
 "795aae535e71": 0.292,
 "7b776cc674de": 0.998,
 "802ea3e00852": 0.034,
 "81ad3069b527": 0.601,
-"823d7b47ae6d": 0.948,
+"823d7b47ae6d": 0.798,
 "878d2489d80c": 0.037,
+"9990ceac6254": 0.391,
 "9d7639d868c3": 0.599,
 "a2b12a9d0704": 0.996,
-"a9e052728af3": 0.235,
-"ad7c81d71697": 0.53,
-"b0615768700e": 0.713,
+"a9e052728af3": 0.285,
+"b0615768700e": 0.352,
 "b4a075c0a64f": 0.327,
-"c086ee6a182c": 0.162,
-"c3b387921407": 0.348,
+"bd70dedecaf4": 0.287,
+"c086ee6a182c": 0.178,
 "c5835e3c691a": 0.982,
 "c5fd5565657c": 0.386,
 "d97bfad70f7d": 0.075,
@@ -3753,7 +3761,6 @@
 "ed4facf36922": 0.271,
 "ef52d49d9605": 0.783,
 "f22d38ad8b90": 0.027,
-"f38d67e9f2da": 0.31,
 "ff5e5efd7625": 0.178,
 "fff8033e8e20": 0.558
 },
@@ -5775,6 +5782,30 @@
 "half",
 "remains"
 ]
+},
+{
+"e": [
+"could"
+],
+"k": [
+"hack",
+"crash"
+],
+"t": 1796305207.3781002,
+"u": [
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDRXLWhrVXRxRUdIVkVQNGxzcHJNT01FR05VYXg0dEVxVmIzT2d1LTAwWW1LYmRSVmVkRmNUYWZ6SmpJQ0kzZDVTNUwybk42WGRsakIxNlI5ZXdfa1N4bGlEVEdBM1J5NV85OGtnWDJra3U5VTBkRlVpZDNWc1pMSDZOVjB1QTdaVU5FcWdWLXJsY2c?oc=5"
+],
+"w": [
+"bitcoin",
+"btc",
+"computers",
+"could",
+"crashing",
+"hack",
+"quantum",
+"today",
+"why"
+]
 }
 ],
 "stories": {},
@@ -5782,64 +5813,64 @@
 "top": [
 [
 "7b776cc674de",
-43,
-322,
+41,
+333,
 3
 ],
 [
 "a2b12a9d0704",
-56,
-180,
+55,
+191,
 1
-],
-[
-"16c9845cae85",
-20,
-34,
-1
-],
-[
-"c5835e3c691a",
-48,
-236,
-3
 ],
 [
 "53dfe68f8786",
 41,
-25,
+36,
 1
 ],
 [
-"823d7b47ae6d",
-40,
-195,
+"c5835e3c691a",
+47,
+246,
+3
+],
+[
+"671e2be472f4",
+33,
+6,
 1
 ],
 [
 "e28768ee771c",
 20,
-91,
+101,
 1
 ],
 [
 "4bf0f3141458",
-12,
-327,
+10,
+338,
 1
 ],
 [
 "63dd00bee34b",
-99,
-229,
+98,
+239,
 7
 ],
 [
-"70245fa3f0af",
-22,
-354,
-3
+"16c9845cae85",
+20,
+44,
+1
+],
+[
+"d288617c40cd",
+10,
+4,
+1
 ]
 ],
-"top_at": 1796304898.5113306
+"top_at": 1796305512.6696591
 }
