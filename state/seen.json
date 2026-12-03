@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796175698.7456663,
 1796180805.0364418,
 1796198585.9480658,
 1796205209.881607,
@@ -15,7 +14,8 @@
 1796235490.3872066,
 1796236722.2435615,
 1796238569.2797418,
-1796250017.3198242
+1796250017.3198242,
+1796262137.261012
 ],
 "menu": {
 "06c8dc950f21": {
@@ -217,7 +217,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796249383.0,
 "tgtext": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance\n\nEthereum treasury company Bit Digital (Nasdaq: BTBT) announced that it received a Nasdaq deficiency notice on November 30 after its closing bid price remained below $1 for 30 consecutive business days. The notice has no immediate effect on the listing or trading of its shares. Bit Digital has until June 1, 2027, to regain compliance by maintaining a closing bid price of at least $1 for a minimum of 10 consecutive business days. If it fails to do so, the company may qualify for an additional 180-day compliance period and may implement a reverse stock split if necessary. Failure to regain compliance could result in delisting. \u2014 link",
 "title": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance",
@@ -518,7 +518,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796247740.0,
 "tgtext": "",
 "title": "\u2018Our focus right now is with the regulators,\u2019 Ripple\u2019s Alderoty says as crypto recalibrates its Washington strategy",
@@ -641,19 +641,6 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: The US Federal Reserve finalizes a rule allowing banks and credit unions to use intermediaries for instant payments through FedNow, expanding its capabilities to support cross-border transactions.\n\nNews | Markets | YouTube",
 "title": "The US Federal Reserve finalizes a rule allowing banks and credit unions to use intermediaries for instant payments through FedNow, expanding its capabilities to support cross-border transactions.",
 "url": "https://t.me/cointelegraph/73659",
-"urls": []
-},
-"2f910ea09360": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796089182.8302379,
-"t0": 1796068476.0,
-"tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran threatens to strike AI data centers if the US resumes the war, warning the \"greatest economic crisis of the century will begin in the United States.\"\n\n\"The US capital market will suffer a massive collapse.\"\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran threatens to strike AI data centers if the US resumes the war, warning the \"greatest economic crisis of the century will begin in the United States.\"",
-"url": "https://t.me/WatcherGuru/16424",
 "urls": []
 },
 "3220ee9ead59": {
@@ -1176,6 +1163,19 @@
 "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"5a030617fde4": {
+"coin": "bitcoin",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796262137.261012,
+"t0": 1796261759.0,
+"tgtext": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 $BTC ($10.44M)!\n\nOver the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M.\n\nHe's completed over 100 trades in the past month, with a win rate of only 37%.\n\nhttps://hypurrscan.io/address/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925#txs",
+"title": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 BTC ($10.44M)!",
+"url": "https://t.me/lookonchainchannel/11382",
+"urls": []
+},
 "5afbb6a30313": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -1367,6 +1367,22 @@
 "urls": [
 "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
 "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"704772664b32": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Cointelegraph",
+"Lookonchain"
+],
+"t": 1796262137.261012,
+"t0": 1796253569.0,
+"tgtext": "ApeCoin was exploited, with the hacker stealing 138M $APE ($9.89M)!\n\nThe hacker then dumped 136.8M $APE onchain for 4,432 $ETH ($7.3M) and deposited another 1M $APE ($60K) into #Gate and #KuCoin.\n\nhttps://arkm.com/explorer/address/0x484651FFAcF3f43fC4861b4190b880a4e15f3DB7",
+"title": "ApeCoin was exploited, with the hacker stealing 138M APE ($9.89M)!",
+"url": "https://t.me/lookonchainchannel/11379",
+"urls": [
+"https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "714f0f25de46": {
@@ -1602,6 +1618,22 @@
 "tgtext": "JUST IN: \ud83c\uddf7\ud83c\uddfa Russian President Putin says \"digital currencies are becoming an important element of the modern financial system.\"\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddf7\ud83c\uddfa Russian President Putin says \"digital currencies are becoming an important element of the modern financial system.\"",
 "url": "https://t.me/WatcherGuru/16442",
+"urls": []
+},
+"884cc8ef8427": {
+"coin": "",
+"src": "The Crypto Times",
+"srcs": [
+"Bitcoin Foundation",
+"Cryptonews.net",
+"The Crypto Times",
+"Wisevoter"
+],
+"t": 1796262137.261012,
+"t0": 1796242455.0,
+"tgtext": "",
+"title": "ApeCoin Exploit Reportedly Drains 138M APE From Staking as Token Slides 21%",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUFdCZ1VCbEJVT3VhLVBwdnMtTUY2ZTIxN1lYOG5mRERmM3pTZXpmYUVhc1RKeDUxUy05LXZ2QTd1QVByNWQycFdzYXhBSXBseXlqbHliTGtRVEdFaVpSVFMxdlhicHloYWtHcndvcWJTN0dYRHR6NkhUa0ZfYkNZYWRNeWZpTGpqdFdrQ25YTm5iSXplZUYxb1JLMnhFQWt6anZYN2lNZjNnNng3dktlVHpFTQ?oc=5",
 "urls": []
 },
 "889a102d60d2": {
@@ -1903,25 +1935,6 @@
 "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"9a0f32559200": {
-"coin": "bitcoin",
-"src": "Pluang",
-"srcs": [
-"BigGo Finance",
-"Cointelegraph",
-"Cryptonews.net",
-"Pluang",
-"The Defiant"
-],
-"t": 1796088872.8027315,
-"t0": 1796067769.0,
-"tgtext": "",
-"title": "Mercado Bitcoin resumes order-book trading but keeps crypto deposits and withdrawals suspended after hack.",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjZRT0ptYnMzT1dWWi1qelJGNjdXbWNLbHVMN0lRYlNaUW9zaXFxZFY2ZERuVmFwSlFJdFV2YlZIU3pRWHlWdW04MllGX0o1SC1YWE56SUk4eDRZdzNDS2IxX3A0LVFqdEV3YUR2V3FYbFVlcTM5clhqQkNVWnoyWmdFSnlXazl3endDTkFoeGVxYXo0dXVSaGZYUWFlbGRPdmkxVHdtRGdmaHo3T2Jwc21B?oc=5",
-"urls": [
-"https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "9a3cac1ddba8": {
 "coin": "",
 "src": "menafn",
@@ -2003,7 +2016,7 @@
 "CryptoSlate",
 "Cryptopolitan"
 ],
-"t": 1796260731.1536524,
+"t": 1796262137.261012,
 "t0": 1796245191.0,
 "tgtext": "",
 "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
@@ -2459,7 +2472,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796244056.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.\n\n\u2022 Judicial\n\u2022 Executive\n\u2022 Legislative\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.",
@@ -2490,7 +2503,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796261644.572901,
+"t": 1796261833.982997,
 "t0": 1796247220.0,
 "tgtext": "",
 "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
@@ -2560,7 +2573,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796255556.0,
 "tgtext": "JUST IN: OpenAI and SpaceX $SPCX reach agreement to bring OpenAI models to Grok Build, formerly known as Cursor.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.\n\nNews | Markets | YouTube",
 "title": "OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.",
@@ -2695,7 +2708,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796251688.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump considers cutting capital gains taxes to adjust for inflation.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.\n\nNews | Markets | YouTube",
 "title": "President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.",
@@ -3355,7 +3368,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796261644.572901,
+"t": 1796262137.261012,
 "t0": 1796244001.0,
 "tgtext": "\ud83d\udea8 TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.\n\nNews | Markets | YouTube",
 "title": "TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.",
@@ -3435,38 +3448,38 @@
 },
 "probs": {
 "03c9171059a4": 0.028,
-"0feb58733a2f": 0.04,
-"11875f05fb20": 0.376,
-"2482cde33ca3": 0.089,
-"2685afce9870": 0.142,
+"15a2ed7a572a": 0.027,
+"22324357afaf": 0.029,
+"2685afce9870": 0.234,
 "26c75ee79ed7": 0.005,
-"3123c93187ff": 0.1,
 "33e9d93cf14e": 0.058,
 "39886d703e15": 0.295,
-"5c76a7960b7c": 0.998,
+"3e3bf0554f27": 0.056,
+"5a030617fde4": 0.973,
 "64a86ab6961a": 0.092,
-"682b9dfb03c6": 0.117,
+"682b9dfb03c6": 0.064,
 "6901777e5b6f": 0.061,
-"70798a6e4faa": 0.042,
-"78f7a83e386d": 0.086,
+"704772664b32": 0.953,
+"720def5d960a": 0.138,
 "79294a80aea2": 0.033,
 "7b3cb7718c26": 0.047,
+"7bdd9eaf7f50": 0.154,
 "7fcf793f6f6d": 0.027,
-"7ff4ef00fba0": 0.078,
+"884cc8ef8427": 0.625,
 "8e2456a2ff55": 0.029,
 "9c0c8b63318e": 0.029,
-"a24b1fa98af8": 0.21,
-"ad4a82ba9531": 0.038,
+"9dff3bbf8e94": 0.122,
+"a24b1fa98af8": 0.298,
+"a98b328f92bb": 0.153,
 "adc020116a0d": 0.021,
-"b394661a9e17": 0.053,
+"ae9874cb2560": 0.128,
+"b394661a9e17": 0.228,
 "b85dbcbcd8b5": 0.059,
-"c61e19969c27": 0.306,
+"c61e19969c27": 0.19,
 "c8a727c855e6": 0.239,
-"c8f4e4dabd87": 0.774,
+"c8f4e4dabd87": 0.713,
 "cd9f4ed25158": 0.886,
-"cfebb464938f": 0.014,
-"d1605f0f58ed": 0.036,
-"dfb65b1e7250": 0.028,
+"cdea3dbf6a86": 0.073,
 "e26d8b707bfe": 0.084,
 "e9c6280ae4a8": 0.116,
 "ea276173c7c0": 0.087,
@@ -3476,28 +3489,6 @@
 "ff2d8e79f23a": 0.043
 },
 "sent": [
-{
-"e": [
-"aguila",
-"aguilatrades",
-"trades"
-],
-"k": [],
-"t": 1796089182.8302379,
-"u": [
-"https://t.me/lookonchainchannel/11345"
-],
-"w": [
-"aguila",
-"aguilatrades",
-"frequency",
-"gone",
-"high",
-"mode",
-"trades",
-"trading"
-]
-},
 {
 "e": [
 "whales"
@@ -5062,71 +5053,121 @@
 "spacex",
 "tool"
 ]
+},
+{
+"e": [
+"ape",
+"apecoin"
+],
+"k": [
+"hack"
+],
+"t": 1796261833.982997,
+"u": [
+"https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://t.me/lookonchainchannel/11379"
+],
+"w": [
+"138m",
+"89m",
+"ape",
+"apecoin",
+"exploited",
+"hacker",
+"stealing",
+"was"
+]
+},
+{
+"e": [
+"aguila",
+"aguilatrades",
+"trades"
+],
+"k": [
+"crash"
+],
+"t": 1796262137.261012,
+"u": [
+"https://t.me/lookonchainchannel/11382"
+],
+"w": [
+"$10",
+"173",
+"44m",
+"aguila",
+"aguilatrades",
+"btc",
+"fully",
+"got",
+"liquidated",
+"trades"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"5c76a7960b7c",
-58,
-360,
-8
+"5a030617fde4",
+31,
+6,
+1
+],
+[
+"704772664b32",
+51,
+143,
+2
 ],
 [
 "cd9f4ed25158",
 28,
-166,
-2
-],
-[
-"c8f4e4dabd87",
-20,
-101,
+174,
 2
 ],
 [
 "f750f91a2d17",
-3,
-294,
+2,
+302,
 1
+],
+[
+"c8f4e4dabd87",
+20,
+110,
+2
+],
+[
+"884cc8ef8427",
+62,
+328,
+4
 ],
 [
 "c4244933b932",
 0,
-293,
+301,
 1
 ],
 [
 "23906ee3ab7e",
-4,
-232,
-1
-],
-[
-"11875f05fb20",
-7,
-204,
-1
-],
-[
-"c61e19969c27",
-20,
+3,
 240,
 1
 ],
 [
-"39886d703e15",
-9,
-339,
-3
+"11875f05fb20",
+6,
+213,
+1
 ],
 [
-"c8a727c855e6",
-18,
-24,
-1
+"a24b1fa98af8",
+62,
+282,
+3
 ]
 ],
-"top_at": 1796261644.572901
+"top_at": 1796262137.261012
 }
