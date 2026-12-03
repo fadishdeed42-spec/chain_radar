@@ -206,22 +206,6 @@
 "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
 ]
 },
-"0f4c7f2a44f9": {
-"coin": "bitcoin",
-"src": "CoinDesk",
-"srcs": [
-"24/7 Wall St.",
-"Bitbo",
-"CoinDesk",
-"Yahoo Finance"
-],
-"t": 1796144235.7017908,
-"t0": 1796126700.0,
-"tgtext": "",
-"title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
-"urls": []
-},
 "0f85bc9d3823": {
 "coin": "zcash",
 "src": "www.tokenpost.com",
@@ -455,15 +439,18 @@
 "coin": "bitcoin",
 "src": "Watcher.Guru",
 "srcs": [
+"Bitcoin Magazine",
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796315348.5163813,
+"t": 1796317192.9763634,
 "t0": 1796308685.0,
 "tgtext": "JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.\n\n@WatcherGuru\n\u26a1\ufe0f JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the post-quantum era.\n\n\u201cNo practical AI or quantum attack on Bitcoin\u2019s cryptography has been publicly demonstrated.\u201d\n\nNews | Markets | YouTube",
 "title": "Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.",
 "url": "https://t.me/WatcherGuru/16498",
-"urls": []
+"urls": [
+"https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin"
+]
 },
 "1f46b1de94fa": {
 "coin": "bitcoin",
@@ -588,16 +575,19 @@
 },
 "26cfe426c5aa": {
 "coin": "bitcoin",
-"src": "Pluang",
+"src": "Yahoo Finance",
 "srcs": [
+"Coinpaper",
+"Cointelegraph",
+"FXStreet",
 "Pluang",
-"www.tmgm.com"
+"Watcher.Guru"
 ],
-"t": 1796314734.1100988,
+"t": 1796317192.9763634,
 "t0": 1796296276.0,
-"tgtext": "",
-"title": "Bitcoin fell below $53,000 to a 27-month low as crypto liquidations topped $1.76 billion in 24 hours.",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVEyWXl3ODhpZGt6NS00eTI2VzYzczk2MXJYc2ZmQmJ3VEZZU0lCdVZIQXFWVGx2TV9TdDJsSWhrNmx5TENseWFrYnJBNEFWaF9ONmNVNzdsOUNEMjZMWWtKTWFtSG9zVFJlRVoxYjlCUGlyZHpFRnhvdHFSajdvV0dyN3dHTFY0RnlvbkhaWXVBZW5xYmc?oc=5",
+"tgtext": "\ud83d\udea8 JUST IN: Bitcoin falls below $52,000.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $52,000\n\n$150,000,000 worth of crypto longs liquidated in the past 10 minutes.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: 59% chance Bitcoin falls below $50,000 by the end of this month.\n\n@WatcherGuru",
+"title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says \u2018Rip Up Your Charts\u2019",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamNtb3h6SFIxNHViWmQ3WDFpblhlYnRNRFM2VmtiV0M3YkVBSVFpdTg0dDVILTRUaGl2cGJadkxFczNyeXZ2T1FIMzlZcEd2VzZ0SVNuNXFQdFF1enVEUWw1YnNXdHFSNTkyaTJkcjNLZTUtMFVnNzlJSFBSZ3g0MDkzeHNlVTl5NWZxNUJfa1BLZTRISkE3SlBB?oc=5",
 "urls": []
 },
 "273e1a5dd0ea": {
@@ -714,7 +704,7 @@
 "Cryptonews.net",
 "Watcher.Guru"
 ],
-"t": 1796316577.5852985,
+"t": 1796316887.7480621,
 "t0": 1796300047.0,
 "tgtext": "JUST IN: Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.\n\n@WatcherGuru",
 "title": "Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.",
@@ -1394,7 +1384,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796305131.0,
 "tgtext": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515.\n\nhttps://arkm.com/explorer/address/0x9196E42E79a3B70cD79687E77b03F8a6FBD49C4E\nhttps://arkm.com/explorer/address/0xa6A18f6176C8158D7A7fC4f6B55b8e5df7F56b6d",
 "title": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M DAI to buy 11,991 ETH at $1,515.",
@@ -1650,7 +1640,7 @@
 "CNBC",
 "Watcher.Guru"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796310026.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $19,700,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $10,700,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -1830,7 +1820,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796305944.0,
 "tgtext": "A whale who previously bought 736 $BTC ($52.12M) at $70,776 deposited 500 $BTC ($25.54M) into #Binance to cut his losses.\n\nHe's now down over $14M!\n\nhttps://arkm.com/explorer/address/1HuUjfVpUBKLD2nSzUGwGDuGCLw7L5qg5Z",
 "title": "A whale who previously bought 736 BTC ($52.12M) at $70,776 deposited 500 BTC ($25.54M) into Binance to cut his losses.",
@@ -3035,7 +3025,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796313502.4645226,
+"t": 1796317192.9763634,
 "t0": 1796312563.0,
 "tgtext": "JUST IN: Spot Bitcoin ETF volume surpasses $4.5 billion in the first hour of trading today.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETF volume surpasses $4.5 billion in the first hour of trading today.",
@@ -3154,7 +3144,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796315490.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing. \n\nTrump called Huang the \u201cBabe Ruth\u201d of the chip industry. \n\nHe urged Congress to end its investigation if no significant findings emerge, allowing Nvidia to maintain its technological lead over China.\n\nNews | Markets | YouTube",
 "title": "President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing.",
@@ -3214,7 +3204,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796309579.0,
 "tgtext": "Trump Media just moved 481.3 $BTC($25.49M) out.\n\nhttps://arkm.com/explorer/entity/trump-media",
 "title": "Trump Media just moved 481.3 BTC($25.49M) out.",
@@ -3359,7 +3349,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796299459.0,
 "tgtext": "7 Siblings, known for buying the dip during market crashes, are back again!\n\nOver the past 2 hours, they bought 11,392 $ETH ($17.36M) at $1,524.\n\nhttps://arkm.com/explorer/address/0x5fFcDB28B8cC958aFe052947D43CB6aF04833c37",
 "title": "7 Siblings, known for buying the dip during market crashes, are back again!",
@@ -3666,7 +3656,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796316577.5852985,
+"t": 1796317192.9763634,
 "t0": 1796311058.0,
 "tgtext": "JUST IN: Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.\n\nLongs: $1.02 billion\nShorts: $153 million\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru",
 "title": "Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.",
@@ -3728,7 +3718,7 @@
 "CryptoPotato",
 "CryptoRank"
 ],
-"t": 1796316272.7752416,
+"t": 1796316887.7480621,
 "t0": 1796298698.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next",
@@ -3799,39 +3789,39 @@
 "060ab65aabf1": 0.652,
 "093b171dcd87": 0.111,
 "0c833bc2f341": 0.214,
-"19c4e4119e38": 0.403,
+"19c4e4119e38": 0.323,
 "1b3250d9cf5b": 0.116,
-"1e20a6659ccd": 0.687,
-"26cfe426c5aa": 0.687,
-"28cec748aa0e": 0.351,
+"1e20a6659ccd": 0.812,
+"26cfe426c5aa": 0.995,
+"28cec748aa0e": 0.581,
 "2a00c2adef10": 0.134,
 "2fad6f1be93d": 0.382,
 "2fb72b456a41": 0.363,
-"30c00a66bd34": 0.838,
+"30c00a66bd34": 0.531,
 "4273f37c3425": 0.066,
 "45b20b4e7448": 0.223,
 "4b7dfe8a53d4": 0.015,
 "51c02a9329db": 0.18,
+"53d2dac33d7b": 0.155,
 "53dfe68f8786": 0.609,
 "54ba187c3fa0": 0.145,
 "5878d4d1dbbf": 0.52,
 "61f14a086f70": 0.289,
 "6b0ee7e33f5a": 0.581,
-"7dbf6b5a1f48": 0.21,
+"7dbf6b5a1f48": 0.406,
 "802ea3e00852": 0.282,
 "825fe8aba629": 0.972,
-"878d2489d80c": 0.031,
 "887d41d00e09": 0.261,
 "9990ceac6254": 0.254,
 "9b7f5667d491": 0.016,
 "abbf9386bec6": 0.158,
-"ad31550cca8c": 0.982,
 "c32ed1d5d22b": 0.008,
 "c6c0aba0203e": 0.159,
-"cadecf1d90d5": 0.213,
+"cadecf1d90d5": 0.056,
 "cd0f985e0f65": 0.717,
 "ce421e92b10f": 0.367,
-"d537609050fc": 0.745,
+"d4c3a0c3ee86": 0.145,
+"d537609050fc": 0.661,
 "d5d3d3dd11ba": 0.987,
 "e15adda43678": 0.015
 },
@@ -5891,65 +5881,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"d5d3d3dd11ba",
-36,
-18,
-2
+"26cfe426c5aa",
+83,
+349,
+7
 ],
 [
-"ad31550cca8c",
-78,
-277,
-3
+"d5d3d3dd11ba",
+36,
+28,
+2
 ],
 [
 "825fe8aba629",
 57,
-177,
+187,
 1
 ],
 [
 "671e2be472f4",
-27,
-191,
+26,
+201,
 1
 ],
 [
 "da3403bd5b2a",
 24,
-117,
+127,
 1
 ],
 [
 "f60ea2f52f67",
 25,
-92,
+102,
 1
 ],
 [
 "741040d88ca1",
 28,
-109,
-2
-],
-[
-"30c00a66bd34",
-41,
-276,
+119,
 2
 ],
 [
 "e28768ee771c",
-6,
-285,
+5,
+296,
 1
 ],
 [
-"d537609050fc",
-76,
-296,
+"1e20a6659ccd",
+71,
+142,
 3
+],
+[
+"cd0f985e0f65",
+64,
+77,
+1
 ]
 ],
-"top_at": 1796316577.5852985
+"top_at": 1796317192.9763634
 }
