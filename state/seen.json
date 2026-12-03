@@ -217,7 +217,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796249383.0,
 "tgtext": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance\n\nEthereum treasury company Bit Digital (Nasdaq: BTBT) announced that it received a Nasdaq deficiency notice on November 30 after its closing bid price remained below $1 for 30 consecutive business days. The notice has no immediate effect on the listing or trading of its shares. Bit Digital has until June 1, 2027, to regain compliance by maintaining a closing bid price of at least $1 for a minimum of 10 consecutive business days. If it fails to do so, the company may qualify for an additional 180-day compliance period and may implement a reverse stock split if necessary. Failure to regain compliance could result in delisting. \u2014 link",
 "title": "Bit Digital Receives Nasdaq Minimum Bid Price Deficiency Notice, Has Until June 1 to Regain Compliance",
@@ -304,19 +304,6 @@
 "tgtext": "A gambler opened 20x shorts on a total of 116,355 $AMZN ($30.5M) across 2 wallets.\n\nHe's already down $837K and is on the verge of liquidation!\n\nLiquidation prices: $266.27 and $266.35.\n\nhttps://hypurrscan.io/address/0x044ab66014ae8c747ea89313c9400953bc65464a#perps\nhttps://hypurrscan.io/address/0xdfb690eaae46e19c459d7a79af4844bc0d57294d#perps",
 "title": "A gambler opened 20x shorts on a total of 116,355 AMZN ($30.5M) across 2 wallets.",
 "url": "https://t.me/lookonchainchannel/11369",
-"urls": []
-},
-"157ee54e42d5": {
-"coin": "bitcoin",
-"src": "CryptoTicker.io",
-"srcs": [
-"CryptoTicker.io"
-],
-"t": 1796087640.5949447,
-"t0": 1796066555.0,
-"tgtext": "",
-"title": "Bitcoin price falls below $59,000 as Strategy exits the MSCI indices",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVAyVDhRSTdIOF9fLXlXcm9sMmphdHNXU3JmYWVtZTVXanN0dkJ6ZjBsX3Btc0dzRFN2eGFfY3ZRbnhVMkFLcVpUTnhNaFp6ZEdybXlrY0JqVkY0VjMxYnlDZXV1Z2ZMaHBidjRzQ3pCcWpJVHpJbURRbF9wdmJHRDNGSlY?oc=5",
 "urls": []
 },
 "176bb665bc49": {
@@ -493,19 +480,6 @@
 "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
 ]
 },
-"1c681f8cd8ab": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796087950.7787297,
-"t0": 1796066516.0,
-"tgtext": "\ud83d\udd25\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f TODAY: Jim Cramer calls Anthropic CEO Dario Amodei \u201cthe best friend of the cybersecurity companies.\u201d\n\nNews | Markets | YouTube",
-"title": "TODAY: Jim Cramer calls Anthropic CEO Dario Amodei \u201cthe best friend of the cybersecurity companies.\u201d",
-"url": "https://t.me/cointelegraph/73623",
-"urls": []
-},
 "1d32d48b3bb5": {
 "coin": "solana",
 "src": "Lookonchain",
@@ -558,7 +532,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796247740.0,
 "tgtext": "",
 "title": "\u2018Our focus right now is with the regulators,\u2019 Ripple\u2019s Alderoty says as crypto recalibrates its Washington strategy",
@@ -815,7 +789,7 @@
 "Decrypt",
 "The Block"
 ],
-"t": 1796260082.549123,
+"t": 1796261034.461434,
 "t0": 1796241330.0,
 "tgtext": "",
 "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic\u2019s lattice research",
@@ -1269,9 +1243,9 @@
 "Cointelegraph",
 "Cryptonews.net",
 "The Crypto Times",
-"Wisevoter"
+"The Defiant"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796240069.0,
 "tgtext": "ApeCoin Exploit Unlocks $9.87M Worth of APE on Ethereum\n\nAccording to Blockaid, ApeCoin is facing an ongoing exploit. The attacker used a CREATE2/SELFDESTRUCT loop to inflate 1 APE on ApeChain into approximately 268 million native APE, then bridged 138 million APE through the official LayerZero OFT, unlocking approximately 138 million real APE worth $9.87 million from ApeCoin Staking on Ethereum. APE has fallen approximately 15.98%, possibly as a result of the exploit.\n\nYuga Labs VP of Blockchain @0xQuit later confirmed that ApeChain has been paused and approximately 130 million APE have been frozen on the network, while the attacker continues to sell the bridged funds on Ethereum. The vulnerability was in ApeChain\u2019s native yield mechanism, rather than the token or bridge contracts. The team is working with Caldera to patch the vulnerability and resume operations, coordinating with SEAL911 and exchanges to mitigate losses, and has offered the attacker a bounty of 10% of the stolen value in exchange for returning the stolen APE or sale proceeds. A full postmortem will follow. \u2014 link",
 "title": "ApeCoin Exploit Reportedly Drains 138M APE From Staking as Token Slides 21%",
@@ -2058,7 +2032,7 @@
 "CryptoSlate",
 "Cryptopolitan"
 ],
-"t": 1796260406.5892758,
+"t": 1796260731.1536524,
 "t0": 1796245191.0,
 "tgtext": "",
 "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
@@ -2250,7 +2224,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796260406.5892758,
+"t": 1796260731.1536524,
 "t0": 1796239348.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs sees signs of AI replacing US jobs.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs sees signs of AI replacing US jobs.",
@@ -2459,19 +2433,6 @@
 "url": "https://t.me/cointelegraph/73626",
 "urls": []
 },
-"c058e6c4736e": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796087950.7787297,
-"t0": 1796066418.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Democrats expected to investigate Trump family's World Liberty Financial $WLFI cryptocurrency after it crashed 69% in a week.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 Democrats expected to investigate Trump family's World Liberty Financial WLFI cryptocurrency after it crashed 69% in a week.",
-"url": "https://t.me/WatcherGuru/16422",
-"urls": []
-},
 "c22f28e607a6": {
 "coin": "",
 "src": "CoinDesk",
@@ -2527,7 +2488,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796244056.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.\n\n\u2022 Judicial\n\u2022 Executive\n\u2022 Legislative\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US House to vote next week on banning members of Congress and officials in all 3 branches of government from trading stocks.",
@@ -2558,7 +2519,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796247220.0,
 "tgtext": "",
 "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
@@ -2614,7 +2575,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796260204.0,
 "tgtext": "Highlight Clip: Coinbase CEO: Bitcoin May Have Already Bottomed This Cycle\n\nCoinbase CEO: Bitcoin May Have Already Bottomed This Cycle\n\nOn November 25, 2026, Coinbase CEO Brian Armstrong said in an interview with WOLF Financial that he remains bullish on Bitcoin and believes the current market cycle may have already bottomed out based on the four-year cycle, with the bottom approximately four times higher than that of the previous cycle. He is optimistic about the year ahead and predicts that Bitcoin could reach $400,000 or more by 2030. Discussing agentic trading, he said users will be able to set portfolio goals and have AI agents execute trades based on price movements, as well as use investment losses for tax-loss harvesting. However, automated tax filing remains a feature Coinbase hopes to deliver and has not yet been implemented. \u2014 link",
 "title": "Highlight Clip: Coinbase CEO: Bitcoin May Have Already Bottomed This Cycle",
@@ -2623,15 +2584,16 @@
 },
 "c8f4e4dabd87": {
 "coin": "",
-"src": "Watcher.Guru",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796260082.549123,
+"t": 1796261034.461434,
 "t0": 1796255556.0,
-"tgtext": "JUST IN: OpenAI and SpaceX $SPCX reach agreement to bring OpenAI models to Grok Build, formerly known as Cursor.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "OpenAI and SpaceX SPCX reach agreement to bring OpenAI models to Grok Build, formerly known as Cursor.",
-"url": "https://t.me/WatcherGuru/16470",
+"tgtext": "JUST IN: OpenAI and SpaceX $SPCX reach agreement to bring OpenAI models to Grok Build, formerly known as Cursor.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.\n\nNews | Markets | YouTube",
+"title": "OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.",
+"url": "https://t.me/cointelegraph/73687",
 "urls": []
 },
 "c95a44ea450a": {
@@ -2775,7 +2737,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796251688.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump considers cutting capital gains taxes to adjust for inflation.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.\n\nNews | Markets | YouTube",
 "title": "President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.",
@@ -3435,7 +3397,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796260406.5892758,
+"t": 1796261034.461434,
 "t0": 1796244001.0,
 "tgtext": "\ud83d\udea8 TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.\n\nNews | Markets | YouTube",
 "title": "TODAY: President Trump urges Congress to approve a $1.5 trillion military budget, citing China\u2019s alleged military spending of over $4 trillion.",
@@ -3515,43 +3477,43 @@
 },
 "probs": {
 "03c9171059a4": 0.028,
-"11875f05fb20": 0.323,
-"22324357afaf": 0.023,
-"2685afce9870": 0.103,
+"11875f05fb20": 0.376,
+"1d812eb3cd11": 0.078,
+"2685afce9870": 0.234,
 "26c75ee79ed7": 0.005,
 "3123c93187ff": 0.1,
-"31c2c32d3563": 0.046,
 "33e9d93cf14e": 0.058,
 "39886d703e15": 0.248,
-"3e3bf0554f27": 0.056,
-"5c76a7960b7c": 0.95,
+"56e0ea31e944": 0.028,
+"5c76a7960b7c": 0.906,
 "64a86ab6961a": 0.092,
 "682b9dfb03c6": 0.117,
 "6901777e5b6f": 0.061,
-"720def5d960a": 0.095,
+"70798a6e4faa": 0.042,
+"74b402652cc9": 0.091,
 "78f7a83e386d": 0.07,
 "79294a80aea2": 0.033,
 "7b3cb7718c26": 0.047,
 "7fcf793f6f6d": 0.027,
-"86e56b8c9679": 0.061,
+"7ff4ef00fba0": 0.078,
 "8e2456a2ff55": 0.029,
 "9c0c8b63318e": 0.029,
-"a24b1fa98af8": 0.298,
-"a98b328f92bb": 0.153,
+"a24b1fa98af8": 0.21,
 "adc020116a0d": 0.021,
-"ae9874cb2560": 0.128,
 "b85dbcbcd8b5": 0.059,
 "c61e19969c27": 0.306,
-"c8a727c855e6": 0.365,
-"c8f4e4dabd87": 0.263,
+"c8a727c855e6": 0.302,
+"c8f4e4dabd87": 0.713,
+"cb5ac3abdcfc": 0.042,
 "cd9f4ed25158": 0.886,
-"d1605f0f58ed": 0.028,
-"dfb65b1e7250": 0.022,
+"cfebb464938f": 0.014,
+"d0e0f1c50696": 0.125,
+"d1605f0f58ed": 0.036,
+"dfb65b1e7250": 0.028,
 "e26d8b707bfe": 0.084,
 "e9c6280ae4a8": 0.116,
 "ea276173c7c0": 0.07,
 "ebecff22fe3a": 0.052,
-"ecf350e84bdf": 0.06,
 "ef1db6e9507e": 0.169,
 "ff2d8e79f23a": 0.043
 },
@@ -5144,64 +5106,64 @@
 "top": [
 [
 "5c76a7960b7c",
-60,
-339,
-6
+59,
+349,
+7
 ],
 [
 "cd9f4ed25158",
 28,
-145,
+156,
 2
 ],
 [
 "f750f91a2d17",
-6,
-273,
+5,
+284,
 1
+],
+[
+"c8f4e4dabd87",
+20,
+91,
+2
 ],
 [
 "c4244933b932",
 0,
-273,
+283,
 1
 ],
 [
 "23906ee3ab7e",
-6,
-211,
+5,
+222,
+1
+],
+[
+"11875f05fb20",
+9,
+194,
+1
+],
+[
+"c61e19969c27",
+22,
+230,
 1
 ],
 [
 "c8a727c855e6",
 18,
-3,
+14,
 1
 ],
 [
-"11875f05fb20",
-10,
-184,
-1
-],
-[
-"c61e19969c27",
-23,
-220,
-1
-],
-[
-"aa63134a4e20",
-0,
-351,
-1
-],
-[
-"a24b1fa98af8",
-66,
-254,
+"39886d703e15",
+11,
+328,
 3
 ]
 ],
-"top_at": 1796260406.5892758
+"top_at": 1796261034.461434
 }
