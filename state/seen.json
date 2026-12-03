@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796238569.2797418,
 1796250017.3198242,
 1796262137.261012,
 1796273175.8484652,
@@ -17,7 +16,8 @@
 1796311041.1948934,
 1796319648.8252854,
 1796323102.4560409,
-1796324461.3872755
+1796324461.3872755,
+1796325345.846942
 ],
 "menu": {
 "022568beb9b9": {
@@ -451,7 +451,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796308685.0,
 "tgtext": "JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.\n\n@WatcherGuru\n\u26a1\ufe0f JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the post-quantum era.\n\n\u201cNo practical AI or quantum attack on Bitcoin\u2019s cryptography has been publicly demonstrated.\u201d\n\nNews | Markets | YouTube\nJUST IN: Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.\n\n@WatcherGuru",
 "title": "Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.",
@@ -585,16 +585,19 @@
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
+"Bitcoin Magazine",
 "Cointelegraph",
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796322035.0,
 "tgtext": "JUST IN: Coinbase $COIN declares \"Code Red\" to accelerate cryptography protections against quantum computing threats.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Coinbase CEO Brian Armstrong declares a \u201cCode Red\u201d to accelerate the company\u2019s post-quantum security protections.\n\nNews | Markets | YouTube\nCoinbase Declares Internal Code Red, Makes Post-Quantum Security a Top Priority\n\nCoinbase CEO Brian Armstrong announced an internal \u201cCode Red\u201d to accelerate the deployment of post-quantum security protections, making it the company\u2019s highest priority. Armstrong said Coinbase has been preparing for the transition to post-quantum cryptography for years, with system upgrades already underway and no immediate threat. The majority of BTC held in Coinbase custody is stored at addresses with undisclosed public keys, providing a degree of resistance to quantum attacks. Coinbase will further strengthen customer asset protections by year-end against potential cryptographic degradation and continue adopting new security measures as supported blockchain networks make them available. \u2014 link",
 "title": "Coinbase CEO Brian Armstrong declares a \u201cCode Red\u201d to accelerate the company\u2019s post-quantum security protections.",
 "url": "https://t.me/cointelegraph/73710",
-"urls": []
+"urls": [
+"https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum"
+]
 },
 "26cfe426c5aa": {
 "coin": "bitcoin",
@@ -1246,7 +1249,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796305500.0,
 "tgtext": "JUST IN: $XRP falls below $0.85 for the first time since November 2024.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin Price Sinks Below Average Holder\u2019s Cost Basis, First Time Since 2023",
@@ -1397,7 +1400,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796305131.0,
 "tgtext": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515.\n\nhttps://arkm.com/explorer/address/0x9196E42E79a3B70cD79687E77b03F8a6FBD49C4E\nhttps://arkm.com/explorer/address/0xa6A18f6176C8158D7A7fC4f6B55b8e5df7F56b6d",
 "title": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M DAI to buy 11,991 ETH at $1,515.",
@@ -1853,7 +1856,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796305944.0,
 "tgtext": "A whale who previously bought 736 $BTC ($52.12M) at $70,776 deposited 500 $BTC ($25.54M) into #Binance to cut his losses.\n\nHe's now down over $14M!\n\nhttps://arkm.com/explorer/address/1HuUjfVpUBKLD2nSzUGwGDuGCLw7L5qg5Z",
 "title": "A whale who previously bought 736 BTC ($52.12M) at $70,776 deposited 500 BTC ($25.54M) into Binance to cut his losses.",
@@ -2208,6 +2211,19 @@
 "url": "https://t.me/lookonchainchannel/11362",
 "urls": []
 },
+"983052291812": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796325345.846942,
+"t0": 1796324040.0,
+"tgtext": "JUST IN: Bitcoin cryptographer and early contributor Adam Back says he is buying more $BTC.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
+"title": "Bitcoin cryptographer and early contributor Adam Back says he is buying more BTC.",
+"url": "https://t.me/WatcherGuru/16513",
+"urls": []
+},
 "985004435d35": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
@@ -2515,7 +2531,7 @@
 "TradingView",
 "Watcher.Guru"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796315460.0,
 "tgtext": "JUST IN: 59% chance Bitcoin falls below $50,000 by the end of this month.\n\n@WatcherGuru",
 "title": "\u201cDo Not Ignore This\u201d: AI Security Warnings Rattle Bitcoin as It Falls Below $51,000",
@@ -3232,7 +3248,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796315490.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing. \n\nTrump called Huang the \u201cBabe Ruth\u201d of the chip industry. \n\nHe urged Congress to end its investigation if no significant findings emerge, allowing Nvidia to maintain its technological lead over China.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing.",
@@ -3292,7 +3308,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796309579.0,
 "tgtext": "Trump Media just moved 481.3 $BTC($25.49M) out.\n\nhttps://arkm.com/explorer/entity/trump-media",
 "title": "Trump Media just moved 481.3 BTC($25.49M) out.",
@@ -3711,7 +3727,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796324720.7203894,
+"t": 1796325345.846942,
 "t0": 1796311058.0,
 "tgtext": "JUST IN: Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.\n\nLongs: $1.02 billion\nShorts: $153 million\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru",
 "title": "Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.",
@@ -3842,43 +3858,43 @@
 "020b0c753ab5": 0.147,
 "021037c77a28": 0.282,
 "060ab65aabf1": 0.239,
-"11510fa3a30c": 0.047,
-"19c4e4119e38": 0.044,
 "1b3250d9cf5b": 0.063,
-"1e20a6659ccd": 0.675,
-"2640f9186f52": 0.959,
+"1e20a6659ccd": 0.76,
+"234c5884e7a0": 0.018,
+"2640f9186f52": 0.87,
 "2875c5a09a15": 0.158,
 "2a00c2adef10": 0.01,
-"2fb72b456a41": 0.086,
+"2fb72b456a41": 0.126,
 "4273f37c3425": 0.015,
+"432945b46eae": 0.118,
 "54ba187c3fa0": 0.011,
 "566b7cf23b43": 0.037,
-"5878d4d1dbbf": 0.982,
+"5878d4d1dbbf": 0.991,
 "5c20afa9ff41": 0.191,
-"61f14a086f70": 0.112,
+"61f14a086f70": 0.027,
 "6da5a0944a5b": 0.01,
-"7f56182effe4": 0.075,
-"825fe8aba629": 0.769,
+"7dbf6b5a1f48": 0.078,
+"825fe8aba629": 0.899,
 "887d41d00e09": 0.023,
 "89b8c0cf6b07": 0.139,
-"8a8270e64515": 0.196,
 "933013e1b87c": 0.013,
 "958f7003cdaa": 0.023,
-"983052291812": 0.509,
+"983052291812": 0.809,
 "99b8799bbf92": 0.002,
 "99bdf1a63623": 0.02,
+"a089edfb0463": 0.163,
 "a951b8f47eac": 0.876,
 "b16a0e14781d": 0.103,
 "b42f9f5146bc": 0.053,
 "bfa2f7c77f82": 0.022,
 "c4176d998dc1": 0.026,
 "cadecf1d90d5": 0.017,
-"cbd40cbfa73c": 0.017,
 "cd0f985e0f65": 0.384,
 "ce125dd0df2c": 0.019,
+"d4c3a0c3ee86": 0.057,
 "d5d3d3dd11ba": 0.883,
 "d65d2843a4ff": 0.035,
-"ed305dbd7da1": 0.087
+"ed305dbd7da1": 0.127
 },
 "sent": [
 {
@@ -5943,6 +5959,27 @@
 "sinks",
 "time"
 ]
+},
+{
+"e": [
+"adam",
+"back"
+],
+"k": [],
+"t": 1796325345.846942,
+"u": [
+"https://t.me/WatcherGuru/16513"
+],
+"w": [
+"adam",
+"back",
+"bitcoin",
+"btc",
+"buying",
+"contributor",
+"cryptographer",
+"early"
+]
 }
 ],
 "stories": {},
@@ -5950,64 +5987,64 @@
 "top": [
 [
 "5878d4d1dbbf",
-45,
-320,
+43,
+331,
 3
 ],
 [
-"2640f9186f52",
-46,
-45,
-3
+"825fe8aba629",
+28,
+323,
+1
 ],
 [
 "d5d3d3dd11ba",
 28,
-154,
+164,
 2
 ],
 [
 "a951b8f47eac",
 45,
-154,
+165,
 3
+],
+[
+"2640f9186f52",
+56,
+55,
+4
+],
+[
+"983052291812",
+25,
+22,
+1
 ],
 [
 "671e2be472f4",
 0,
-326,
-1
-],
-[
-"825fe8aba629",
-30,
-313,
-1
-],
-[
-"da3403bd5b2a",
-15,
-252,
-1
-],
-[
-"741040d88ca1",
-20,
-245,
-2
-],
-[
-"f60ea2f52f67",
-19,
-228,
+337,
 1
 ],
 [
 "1e20a6659ccd",
-50,
-267,
+48,
+278,
 3
+],
+[
+"da3403bd5b2a",
+13,
+263,
+1
+],
+[
+"f60ea2f52f67",
+18,
+238,
+1
 ]
 ],
-"top_at": 1796324720.7203894
+"top_at": 1796325345.846942
 }
