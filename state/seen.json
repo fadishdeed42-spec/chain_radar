@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796236722.2435615,
 1796238569.2797418,
 1796250017.3198242,
 1796262137.261012,
@@ -17,7 +16,8 @@
 1796310427.3817177,
 1796311041.1948934,
 1796319648.8252854,
-1796323102.4560409
+1796323102.4560409,
+1796324461.3872755
 ],
 "menu": {
 "022568beb9b9": {
@@ -451,7 +451,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796308685.0,
 "tgtext": "JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the quantum computing era.\n\n@WatcherGuru\n\u26a1\ufe0f JUST IN: Michael Saylor says Bitcoin can upgrade its cryptography and developers are already preparing for the post-quantum era.\n\n\u201cNo practical AI or quantum attack on Bitcoin\u2019s cryptography has been publicly demonstrated.\u201d\n\nNews | Markets | YouTube\nJUST IN: Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.\n\n@WatcherGuru",
 "title": "Binance founder CZ pledges to help Bitcoin and other crypto projects upgrade their security against quantum computing threats.",
@@ -589,7 +589,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796322035.0,
 "tgtext": "JUST IN: Coinbase $COIN declares \"Code Red\" to accelerate cryptography protections against quantum computing threats.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Coinbase CEO Brian Armstrong declares a \u201cCode Red\u201d to accelerate the company\u2019s post-quantum security protections.\n\nNews | Markets | YouTube\nCoinbase Declares Internal Code Red, Makes Post-Quantum Security a Top Priority\n\nCoinbase CEO Brian Armstrong announced an internal \u201cCode Red\u201d to accelerate the deployment of post-quantum security protections, making it the company\u2019s highest priority. Armstrong said Coinbase has been preparing for the transition to post-quantum cryptography for years, with system upgrades already underway and no immediate threat. The majority of BTC held in Coinbase custody is stored at addresses with undisclosed public keys, providing a degree of resistance to quantum attacks. Coinbase will further strengthen customer asset protections by year-end against potential cryptographic degradation and continue adopting new security measures as supported blockchain networks make them available. \u2014 link",
 "title": "Coinbase CEO Brian Armstrong declares a \u201cCode Red\u201d to accelerate the company\u2019s post-quantum security protections.",
@@ -1243,15 +1243,17 @@
 "src": "Bitcoin Magazine",
 "srcs": [
 "Bitcoin Magazine",
+"The Block",
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796305500.0,
 "tgtext": "JUST IN: $XRP falls below $0.85 for the first time since November 2024.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin Price Sinks Below Average Holder\u2019s Cost Basis, First Time Since 2023",
 "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
 "urls": [
-"https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price"
+"https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
+"https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656"
 ]
 },
 "58920528eab0": {
@@ -1395,7 +1397,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796305131.0,
 "tgtext": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515.\n\nhttps://arkm.com/explorer/address/0x9196E42E79a3B70cD79687E77b03F8a6FBD49C4E\nhttps://arkm.com/explorer/address/0xa6A18f6176C8158D7A7fC4f6B55b8e5df7F56b6d",
 "title": "Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M DAI to buy 11,991 ETH at $1,515.",
@@ -1671,7 +1673,7 @@
 "CNBC",
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796310026.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $19,700,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $10,700,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -1851,7 +1853,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796305944.0,
 "tgtext": "A whale who previously bought 736 $BTC ($52.12M) at $70,776 deposited 500 $BTC ($25.54M) into #Binance to cut his losses.\n\nHe's now down over $14M!\n\nhttps://arkm.com/explorer/address/1HuUjfVpUBKLD2nSzUGwGDuGCLw7L5qg5Z",
 "title": "A whale who previously bought 736 BTC ($52.12M) at $70,776 deposited 500 BTC ($25.54M) into Binance to cut his losses.",
@@ -2513,7 +2515,7 @@
 "TradingView",
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796315460.0,
 "tgtext": "JUST IN: 59% chance Bitcoin falls below $50,000 by the end of this month.\n\n@WatcherGuru",
 "title": "\u201cDo Not Ignore This\u201d: AI Security Warnings Rattle Bitcoin as It Falls Below $51,000",
@@ -3079,21 +3081,6 @@
 "url": "https://t.me/WatcherGuru/16460",
 "urls": []
 },
-"cc16e8f0c7d3": {
-"coin": "bitcoin",
-"src": "CoinDesk",
-"srcs": [
-"24/7 Wall St.",
-"CoinDesk",
-"Yahoo Finance"
-],
-"t": 1796151652.593853,
-"t0": 1796130712.0,
-"tgtext": "",
-"title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
-"urls": []
-},
 "ccb74b04731e": {
 "coin": "ethereum",
 "src": "Lookonchain",
@@ -3245,9 +3232,9 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796315490.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing. \n\nTrump called Huang the \u201cBabe Ruth\u201d of the chip industry. \n\nHe urged Congress to end its investigation if no significant findings emerge, allowing Nvidia to maintain its technological lead over China.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls Nvidia $NVDA CEO Jensen Huang the \"Babe Ruth\" of the chip industry.\n\nNvidia is making chips \"far superior to the vaunted 'Blackwell.'\"\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing. \n\nTrump called Huang the \u201cBabe Ruth\u201d of the chip industry. \n\nHe urged Congress to end its investigation if no significant findings emerge, allowing Nvidia to maintain its technological lead over China.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Jensen Huang says Nvidia $NVDA will investigate how its chips ended up in Iran.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "President Trump criticized Senator Elizabeth Warren over her questioning of Nvidia CEO Jensen Huang at a Senate Banking Committee hearing.",
 "url": "https://t.me/cointelegraph/73708",
 "urls": []
@@ -3305,7 +3292,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796309579.0,
 "tgtext": "Trump Media just moved 481.3 $BTC($25.49M) out.\n\nhttps://arkm.com/explorer/entity/trump-media",
 "title": "Trump Media just moved 481.3 BTC($25.49M) out.",
@@ -3524,26 +3511,6 @@
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2pIcXA0Q0xNb2pSUTl5SDhoYlBWTFI5WWYxV2Z5THZTTFNYME1Jbk40WkpiMV9ZY2x0ekxlXzh3ckRGSTJBWDZROEhTVllPWEJtM0lHSk43NmpYcXhNWEVpVFQzUlRvNjNUaUJlWDU1S2k1eUcweDJfQTlYV2RfVnVFU2hBbmFibmdQNHdab2J4cGUwc1NoSUFCTXgyMkVRR1VfZUo2RWFKbkU4U2pPM2VTUktBd1M1YkoyRURxbw?oc=5",
 "urls": []
 },
-"e8a20724f826": {
-"coin": "",
-"src": "Crypto Briefing",
-"srcs": [
-"Cointelegraph",
-"Crypto Briefing",
-"Crypto News",
-"MENAFN.com",
-"The Block"
-],
-"t": 1796151652.593853,
-"t0": 1796130343.0,
-"tgtext": "",
-"title": "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoQzBYWVNDbUZJUmFueXljeGdYU0gzQ1FuSjNYY3J0N21RYUhEZUpySm1IclRxQ2VSbkV1ZjF4RXhGVUdnTzlGUzVYa0xXUjZ3cjVmXzBRYkdFUzdOcUo4ck1EMHg3QWJtdnczeGNRQkFyOTQ?oc=5",
-"urls": [
-"https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314"
-]
-},
 "e966ec8266e4": {
 "coin": "",
 "src": "Facebook",
@@ -3744,7 +3711,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796324090.561222,
+"t": 1796324720.7203894,
 "t0": 1796311058.0,
 "tgtext": "JUST IN: Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.\n\nLongs: $1.02 billion\nShorts: $153 million\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru",
 "title": "Over $1,118,000,000 in leveraged crypto positions liquidated in the past 12 hours.",
@@ -3872,46 +3839,46 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"020b0c753ab5": 0.098,
+"020b0c753ab5": 0.147,
 "021037c77a28": 0.282,
-"049f329360ef": 0.05,
-"060ab65aabf1": 0.12,
+"060ab65aabf1": 0.239,
+"11510fa3a30c": 0.047,
 "19c4e4119e38": 0.044,
-"1b3250d9cf5b": 0.028,
-"1c5ed97eae30": 0.017,
-"1e20a6659ccd": 0.773,
-"2640f9186f52": 0.996,
-"2875c5a09a15": 0.125,
-"2a00c2adef10": 0.049,
-"2abc37f7e003": 0.22,
+"1b3250d9cf5b": 0.063,
+"1e20a6659ccd": 0.675,
+"2640f9186f52": 0.959,
+"2875c5a09a15": 0.158,
+"2a00c2adef10": 0.01,
 "2fb72b456a41": 0.086,
-"4273f37c3425": 0.072,
-"4a16b2911268": 0.018,
-"4e5dd36c113d": 0.01,
-"54ba187c3fa0": 0.054,
-"5884df8c0466": 0.03,
+"4273f37c3425": 0.015,
+"54ba187c3fa0": 0.011,
+"566b7cf23b43": 0.037,
+"5878d4d1dbbf": 0.982,
 "5c20afa9ff41": 0.191,
-"5d44ec2be2c2": 0.138,
-"61f14a086f70": 0.088,
-"6da5a0944a5b": 0.004,
-"825fe8aba629": 0.946,
-"887d41d00e09": 0.113,
-"89b8c0cf6b07": 0.065,
-"933013e1b87c": 0.006,
+"61f14a086f70": 0.112,
+"6da5a0944a5b": 0.01,
+"7f56182effe4": 0.075,
+"825fe8aba629": 0.769,
+"887d41d00e09": 0.023,
+"89b8c0cf6b07": 0.139,
+"8a8270e64515": 0.196,
+"933013e1b87c": 0.013,
 "958f7003cdaa": 0.023,
-"983052291812": 0.025,
+"983052291812": 0.509,
 "99b8799bbf92": 0.002,
-"99bdf1a63623": 0.009,
-"a951b8f47eac": 0.843,
-"b16a0e14781d": 0.048,
-"b42f9f5146bc": 0.024,
-"bfa2f7c77f82": 0.107,
-"c4176d998dc1": 0.012,
-"cadecf1d90d5": 0.083,
-"cd0f985e0f65": 0.38,
-"ce125dd0df2c": 0.009,
-"d65d2843a4ff": 0.016,
-"ed305dbd7da1": 0.136
+"99bdf1a63623": 0.02,
+"a951b8f47eac": 0.876,
+"b16a0e14781d": 0.103,
+"b42f9f5146bc": 0.053,
+"bfa2f7c77f82": 0.022,
+"c4176d998dc1": 0.026,
+"cadecf1d90d5": 0.017,
+"cbd40cbfa73c": 0.017,
+"cd0f985e0f65": 0.384,
+"ce125dd0df2c": 0.019,
+"d5d3d3dd11ba": 0.883,
+"d65d2843a4ff": 0.035,
+"ed305dbd7da1": 0.087
 },
 "sent": [
 {
@@ -5941,71 +5908,106 @@
 "red",
 "security"
 ]
+},
+{
+"e": [
+"average",
+"basis",
+"below",
+"cost",
+"first",
+"holder",
+"since",
+"sinks",
+"time"
+],
+"k": [],
+"t": 1796324410.073981,
+"u": [
+"https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTE83SmJDcWxieUJabV80Zzdmek9FaXVGbTI1ZDY4c3BJNjdSdFhOd2lsNFVuc1BFLTlFQ2JfRXJCU0Q4Uy1zTnFiTEJSRW94by1NOWp4dHRxc21BbGplU2dxeDRWUU1TdG1kT2ZLdWhCbmd0LWpJSWZDMFZn?oc=5",
+"https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+"https://t.me/WatcherGuru/16512"
+],
+"w": [
+"2023",
+"average",
+"basis",
+"below",
+"bitcoin",
+"cost",
+"first",
+"holder",
+"price",
+"since",
+"sinks",
+"time"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"2640f9186f52",
-46,
-34,
+"5878d4d1dbbf",
+45,
+320,
 3
 ],
 [
-"825fe8aba629",
-41,
-302,
-1
-],
-[
-"5878d4d1dbbf",
-28,
-310,
-2
+"2640f9186f52",
+46,
+45,
+3
 ],
 [
 "d5d3d3dd11ba",
 28,
-143,
+154,
 2
 ],
 [
 "a951b8f47eac",
-55,
-144,
+45,
+154,
 3
-],
-[
-"f60ea2f52f67",
-21,
-217,
-1
 ],
 [
 "671e2be472f4",
 0,
-316,
+326,
 1
 ],
 [
-"1e20a6659ccd",
-61,
-257,
-3
+"825fe8aba629",
+30,
+313,
+1
 ],
 [
 "da3403bd5b2a",
-16,
-242,
+15,
+252,
 1
 ],
 [
 "741040d88ca1",
-21,
-234,
+20,
+245,
 2
+],
+[
+"f60ea2f52f67",
+19,
+228,
+1
+],
+[
+"1e20a6659ccd",
+50,
+267,
+3
 ]
 ],
-"top_at": 1796324090.561222
+"top_at": 1796324720.7203894
 }
