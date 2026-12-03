@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796198585.9480658,
 1796205209.881607,
 1796207043.962362,
 1796218664.0551538,
@@ -17,7 +16,8 @@
 1796238569.2797418,
 1796250017.3198242,
 1796262137.261012,
-1796273175.8484652
+1796273175.8484652,
+1796290954.8996403
 ],
 "menu": {
 "022568beb9b9": {
@@ -465,6 +465,23 @@
 "url": "https://t.me/cointelegraph/73671",
 "urls": []
 },
+"1f6599ef0093": {
+"coin": "",
+"src": "NewsCord",
+"srcs": [
+"Altcoin Buzz",
+"Coinpedia",
+"Crypto News",
+"CryptoRank",
+"FinanceFeeds"
+],
+"t": 1796291260.7164772,
+"t0": 1796272695.0,
+"tgtext": "",
+"title": "ApeCoin Plunges After Suspected ApeChain Exploit Inflates 1 APE to 268 Million: 9 outlets compared",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdEZWX2xMMm1saC1UbVJ2Q2JKQmtMbU1aOUtMczY2U1loZEdBZ2ZNY1hxWlRXb1ZWVlpLOVp0X0ZFZS0wQ1E5M01JbWRWSnYwTGpLYzdSTDJFS29ocHJvZGJoY2RLREVObFRIMVJNbHJaTE5wX1h3SHZPbEl1eVN5emJTYzk1SlNzcHpPX2VTVXJFSm1KZ2JVaE12bGM0Q29WNTY5YUR6VGFFdlZUakRycTkya2FZOTZVT1o5dlZ5bDZwc0ZmQkFyQVhtMHVoTURweDFZTnNfRXNSZG9jV0dNRDZHWkRmTlE?oc=5",
+"urls": []
+},
 "217c47d2c670": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -533,7 +550,7 @@
 "Pluang",
 "bsinews.id"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796277744.0,
 "tgtext": "\ud83d\udea8 NOW: Over $309M in long positions were liquidated within an hour as $BTC fell below $57K.\n\nNews | Markets | YouTube",
 "title": "NOW: Over $309M in long positions were liquidated within an hour as BTC fell below $57K.",
@@ -580,7 +597,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796290501.0,
 "tgtext": "300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by Kairos Research notes that the coins set a record for the longest interval between being mined and their first transfer, and appear to belong to an unidentified early private mining entity that operated multiple CPUs\u2014accounting for roughly 10% to 15% of network blocks at the time\u2014with mining patterns not pointing to Satoshi Nakamoto. Notably, the BTC were transferred from early Pay-to-Public-Key (P2PK) outputs, which directly expose public keys onchain, to addresses using public key hashes, thereby reducing their exposure to potential quantum computing attacks. \u2014 link",
 "title": "300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns",
@@ -703,7 +720,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796278841.0,
 "tgtext": "JUST IN: Elon Musk says Bitcoin is \"safe (for now).\"\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\nCloudflare CEO Urges Swift Action on AI and Quantum Threats, Vitalik Calls for Transparency, Musk Says Bitcoin Is Safe \u201cFor Now\u201d\n\nCloudflare co-founder and CEO Matthew Prince warned of potentially serious cryptographic risks after receiving a confidential briefing, saying systems relying on RSA or elliptic-curve cryptography should be considered potentially vulnerable. He urged the industry to follow NSA guidance and migrate to post-quantum algorithms as soon as possible. Prince said researchers had handled the disclosure responsibly, leaving time to prepare before potential attack techniques become public, but stressed: \"This is no longer a drill.\" Ethereum co-founder Vitalik Buterin criticized the lack of transparency surrounding recent cryptographic research, calling for clarity on which algorithms are affected and to what extent. Elon Musk, meanwhile, shared Grok's remark that Bitcoin is safe \"for now.\" There is currently no public evidence that Bitcoin's cryptography has been broken. \u2014 link",
 "title": "Cloudflare CEO Urges Swift Action on AI and Quantum Threats, Vitalik Calls for Transparency, Musk Says Bitcoin Is Safe \u201cFor Now\u201d",
@@ -980,7 +997,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796285262.0,
 "tgtext": "James Fickel(@jamesfickel), who previously lost ~25K $ETH($40M now) on long ETH/BTC, deposited 15,074 $ETH ($23.78M) into #CoinbasePrime 1 hour ago.\n\nhttps://arkm.com/explorer/address/0xEfD48FFC2EA0D6ae5C72C441B84EeeFAF6e429dD\nhttps://x.com/lookonchain/status/1872845308037874119",
 "title": "James Fickel(@jamesfickel), who previously lost ~25K ETH($40M now) on long ETH/BTC, deposited 15,074 ETH ($23.78M) into CoinbasePrime 1 hour ago.",
@@ -2086,19 +2103,6 @@
 "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/"
 ]
 },
-"a2aac38562c2": {
-"coin": "venice-token",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796118091.2916367,
-"t0": 1796096558.0,
-"tgtext": "A $PEPE whale woke up after nearly 3 years of dormancy and transferred out all 1.06T $PEPE ($3.67M).\n\nThe whale spent $1.49M to buy 1.06T $PEPE in December 2023.\n\nAt the peak, he was up over $28M in unrealized profit, but now he's up just $2.18M!\n\nhttps://arkm.com/explorer/address/0x84Fa689f740aAa5FC5f5590f17abDb85a780cB10\nWhale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 $VVV ($13.05M), and deposited them into #CoinbasePrime, making a profit of $11.4M!\n\nhttps://arkm.com/explorer/address/0x677631345b7B04C65DBaF29A86DBA8Ec265D2aA6",
-"title": "Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 VVV ($13.05M), and deposited them into CoinbasePrime, making a profit of $11.4M!",
-"url": "https://t.me/lookonchainchannel/11358",
-"urls": []
-},
 "a2b130b4eb3f": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -2118,9 +2122,11 @@
 "srcs": [
 "CoinDesk",
 "CryptoRank",
-"Watcher.Guru"
+"ForkLog",
+"Watcher.Guru",
+"Yahoo! Finance Canada"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796276709.0,
 "tgtext": "JUST IN: Bitcoin crashes under $57,000 as ETH falls below $1,600\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\nJUST IN: Bitcoin falls under $56,000\n\n@WatcherGuru",
 "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
@@ -2295,10 +2301,10 @@
 "Around Prague",
 "CoinMarketCap",
 "Coinpedia",
-"cwibc.co.id",
-"www.tokenpost.com"
+"Limapagi",
+"cwibc.co.id"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796275575.0,
 "tgtext": "",
 "title": "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh",
@@ -2402,7 +2408,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796272794.0,
 "tgtext": "A Bitcoin miner wallet woke up after over 16 years of dormancy and transferred out $1.29 worth of $BTC!\n\nThe miner earned 50 $BTC ($2.95M) from mining on March 5, 2010.\n\nhttps://arkm.com/explorer/address/1MgMKpbBRb5MVhYs7Kj2RitwQ1bv1o6v6F\nAI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).\n\nOver the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts of $BTC.\n\nBitcoin OG \"1L6Y7B\" also moved all 800 $BTC ($45.6M) after more than 10 years of inactivity.\n\nhttps://arkm.com/explorer/entity/42315964-d192-4f47-a6d0-72b6b51e8006\nhttps://arkm.com/explorer/address/1L6Y7BWTJz4baG8EVD2VFSgcrWbM7Wuf9H\nAI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).  Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts\u2026",
 "title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M). Over the past 3 hours, 6 miner wallets holding 300 BTC ($17M) woke up after nearly 17 yea",
@@ -2415,7 +2421,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796290644.7942371,
+"t": 1796291260.7164772,
 "t0": 1796278172.0,
 "tgtext": "As $BTC dropped below $57,000, trader 0xbd90 got liquidated 8 times in just 40 minutes, with a total of 240.59 $BTC ($13.78M) liquidated!\n\nhttps://hypurrscan.io/address/0xbd906f69444f5c7b9ea92abea6b7bde2ad9e7664#txs",
 "title": "As BTC dropped below $57,000, trader 0xbd90 got liquidated 8 times in just 40 minutes, with a total of 240.59 BTC ($13.78M) liquidated!",
@@ -3298,7 +3304,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796290338.926495,
+"t": 1796291260.7164772,
 "t0": 1796285991.0,
 "tgtext": "Whale \"bc1q7g\" just deposited a total of 4,501 $BTC ($252.8M) into #FalconX and #Binance.\n\nhttps://arkm.com/explorer/address/bc1q7glqatxk6063pc0lrr6v2nv69xzxkc4c42p356",
 "title": "Whale \"bc1q7g\" just deposited a total of 4,501 BTC ($252.8M) into FalconX and Binance.",
@@ -3502,89 +3508,48 @@
 "ritual": 1796203986.3988569
 },
 "probs": {
-"049ca77bc5fc": 0.155,
-"081cb7dbd713": 0.231,
-"088c2d6243a4": 0.017,
-"1594c379a8cd": 0.537,
+"05f9e6d3cba9": 0.074,
+"081cb7dbd713": 0.169,
+"088c2d6243a4": 0.011,
 "1cc84c2b61af": 0.508,
-"200ae1e5d023": 0.103,
-"221a89d5682e": 0.053,
-"262317039894": 0.997,
+"1f6599ef0093": 0.784,
+"24d3c5b89026": 0.035,
+"262317039894": 0.996,
 "28d4d1e6ebb2": 0.21,
-"2b3e8fb2542d": 0.094,
-"2dfc5a44c040": 0.289,
-"31c2c32d3563": 0.094,
-"3470ef3dc909": 0.723,
-"4317206b9281": 0.589,
-"46cc65a01672": 0.046,
-"4bf0f3141458": 0.902,
-"4f2614c669f1": 0.134,
-"521dc8c66f8b": 0.09,
-"5e590657665c": 0.059,
-"688b65770fd5": 0.816,
-"68b970ee14f7": 0.057,
-"6d4540effd9c": 0.141,
-"6fc825552c2b": 0.058,
+"2aa23af77239": 0.917,
+"2b3e8fb2542d": 0.151,
+"2dfc5a44c040": 0.133,
+"3470ef3dc909": 0.861,
+"457ecca97c75": 0.029,
+"46cc65a01672": 0.126,
+"4f2614c669f1": 0.209,
+"521dc8c66f8b": 0.122,
+"561093cf3181": 0.095,
+"5fbfe92aa39e": 0.174,
+"688b65770fd5": 0.624,
+"68b970ee14f7": 0.022,
 "70245fa3f0af": 0.115,
-"8474ff1a88bb": 0.294,
-"990f8c9cbeff": 0.617,
-"9a241a2dc3d4": 0.109,
+"769b0d3fa12d": 0.046,
+"76b75a367131": 0.025,
+"7a4d98d0c8b3": 0.212,
+"80920e760cf3": 0.556,
+"8474ff1a88bb": 0.226,
+"84a41600e0e2": 0.408,
+"9a241a2dc3d4": 0.158,
+"9a35f5e2d847": 0.054,
 "9c4b6748be67": 0.26,
-"9fb0ba58a289": 0.08,
-"a31c4bda565f": 0.918,
-"aaa51d3f1bde": 0.845,
-"ad7c81d71697": 0.065,
-"b4618ddf15d6": 0.937,
-"b4a075c0a64f": 0.052,
-"b9dd334ee942": 0.115,
-"bbe1691a1ef2": 0.053,
+"a31c4bda565f": 0.928,
+"a4145c430cb7": 0.357,
+"aaa51d3f1bde": 0.794,
+"ad7c81d71697": 0.172,
+"b4618ddf15d6": 0.963,
+"b4a075c0a64f": 0.141,
 "c7c19b030d95": 0.015,
-"c8f06acec8fe": 0.034,
-"de79c325d403": 0.087,
-"ef52d49d9605": 0.649
+"c8f06acec8fe": 0.024,
+"ef52d49d9605": 0.894,
+"f07d965dc336": 0.08
 },
 "sent": [
-{
-"e": [
-"beijing",
-"china",
-"chinese",
-"jinping",
-"jong",
-"kim",
-"korea",
-"korean",
-"north",
-"president",
-"today"
-],
-"k": [],
-"t": 1796117479.8599265,
-"u": [
-"https://t.me/cointelegraph/73639"
-],
-"w": [
-"arrives",
-"beijing",
-"china",
-"chinese",
-"first",
-"jinping",
-"jong",
-"kim",
-"korea",
-"korean",
-"leader",
-"marking",
-"north",
-"president",
-"state",
-"talks",
-"today",
-"visit",
-"years"
-]
-},
 {
 "e": [
 "eurozone",
@@ -5410,6 +5375,43 @@
 "solana",
 "targeting"
 ]
+},
+{
+"e": [
+"ago",
+"concerns",
+"due",
+"first",
+"likely",
+"mined",
+"move",
+"nearly",
+"quantum",
+"risk",
+"time",
+"years"
+],
+"k": [],
+"t": 1796290954.8996403,
+"u": [
+"https://t.me/wublockchainenglish/27036"
+],
+"w": [
+"300",
+"ago",
+"bitcoin",
+"concerns",
+"due",
+"first",
+"likely",
+"mined",
+"move",
+"nearly",
+"quantum",
+"risk",
+"time",
+"years"
+]
 }
 ],
 "stories": {},
@@ -5417,64 +5419,64 @@
 "top": [
 [
 "262317039894",
-47,
-215,
+60,
+225,
 3
 ],
 [
 "b4618ddf15d6",
-28,
-208,
+41,
+218,
 1
 ],
 [
 "a31c4bda565f",
-48,
-232,
-3
+71,
+243,
+5
+],
+[
+"2aa23af77239",
+25,
+13,
+1
 ],
 [
 "4bf0f3141458",
 16,
-90,
+100,
 1
 ],
 [
-"2aa23af77239",
-10,
-2,
-1
-],
-[
-"aaa51d3f1bde",
-72,
-251,
-5
-],
-[
-"688b65770fd5",
-22,
-215,
-2
-],
-[
-"ae1890f22605",
-1,
-298,
-1
-],
-[
-"46a680769224",
-2,
-306,
+"ef52d49d9605",
+47,
+88,
 1
 ],
 [
 "3470ef3dc909",
-26,
-197,
+40,
+207,
 2
+],
+[
+"aaa51d3f1bde",
+86,
+261,
+6
+],
+[
+"1f6599ef0093",
+68,
+309,
+7
+],
+[
+"ae1890f22605",
+14,
+308,
+1
 ]
 ],
-"top_at": 1796290644.7942371
+"top_at": 1796291260.7164772
 }
