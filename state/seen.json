@@ -33,6 +33,23 @@
 "url": "https://t.me/cointelegraph/73686",
 "urls": []
 },
+"05d3a03b5bc0": {
+"coin": "",
+"src": "NewsCord",
+"srcs": [
+"Coinpedia",
+"Crypto News",
+"CryptoRank",
+"Cryptonews.net",
+"Cryptopolitan"
+],
+"t": 1796294959.6641304,
+"t0": 1796274180.0,
+"tgtext": "",
+"title": "ApeCoin Plunges After Suspected ApeChain Exploit Inflates 1 APE to 268 Million: 9 outlets compared",
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdEZWX2xMMm1saC1UbVJ2Q2JKQmtMbU1aOUtMczY2U1loZEdBZ2ZNY1hxWlRXb1ZWVlpLOVp0X0ZFZS0wQ1E5M01JbWRWSnYwTGpLYzdSTDJFS29ocHJvZGJoY2RLREVObFRIMVJNbHJaTE5wX1h3SHZPbEl1eVN5emJTYzk1SlNzcHpPX2VTVXJFSm1KZ2JVaE12bGM0Q29WNTY5YUR6VGFFdlZUakRycTkya2FZOTZVT1o5dlZ5bDZwc0ZmQkFyQVhtMHVoTURweDFZTnNfRXNSZG9jV0dNRDZHWkRmTlE?oc=5",
+"urls": []
+},
 "06c8dc950f21": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -549,7 +566,7 @@
 "Cointelegraph",
 "Pluang"
 ],
-"t": 1796294341.6485987,
+"t": 1796294652.6756368,
 "t0": 1796277744.0,
 "tgtext": "\ud83d\udea8 NOW: Over $309M in long positions were liquidated within an hour as $BTC fell below $57K.\n\nNews | Markets | YouTube",
 "title": "NOW: Over $309M in long positions were liquidated within an hour as BTC fell below $57K.",
@@ -733,7 +750,7 @@
 "Cointelegraph",
 "Lookonchain"
 ],
-"t": 1796291570.7438488,
+"t": 1796294959.6641304,
 "t0": 1796278743.0,
 "tgtext": "\ud83d\udea8 NOW: Over $309M in long positions were liquidated within an hour as $BTC fell below $57K.\n\nNews | Markets | YouTube\nJames Fickel(@jamesfickel), who previously lost ~25K $ETH($40M now) on long ETH/BTC, deposited 15,074 $ETH ($23.78M) into #CoinbasePrime 1 hour ago.\n\nhttps://arkm.com/explorer/address/0xEfD48FFC2EA0D6ae5C72C441B84EeeFAF6e429dD\nhttps://x.com/lookonchain/status/1872845308037874119",
 "title": "James Fickel(@jamesfickel), who previously lost ~25K ETH($40M now) on long ETH/BTC, deposited 15,074 ETH ($23.78M) into CoinbasePrime 1 hour ago.",
@@ -744,15 +761,18 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"The Block",
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796294341.6485987,
+"t": 1796294959.6641304,
 "t0": 1796278841.0,
 "tgtext": "JUST IN: Elon Musk says Bitcoin is \"safe (for now).\"\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\nCloudflare CEO Urges Swift Action on AI and Quantum Threats, Vitalik Calls for Transparency, Musk Says Bitcoin Is Safe \u201cFor Now\u201d\n\nCloudflare co-founder and CEO Matthew Prince warned of potentially serious cryptographic risks after receiving a confidential briefing, saying systems relying on RSA or elliptic-curve cryptography should be considered potentially vulnerable. He urged the industry to follow NSA guidance and migrate to post-quantum algorithms as soon as possible. Prince said researchers had handled the disclosure responsibly, leaving time to prepare before potential attack techniques become public, but stressed: \"This is no longer a drill.\" Ethereum co-founder Vitalik Buterin criticized the lack of transparency surrounding recent cryptographic research, calling for clarity on which algorithms are affected and to what extent. Elon Musk, meanwhile, shared Grok's remark that Bitcoin is safe \"for now.\" There is currently no public evidence that Bitcoin's cryptography has been broken. \u2014 link",
 "title": "Cloudflare CEO Urges Swift Action on AI and Quantum Threats, Vitalik Calls for Transparency, Musk Says Bitcoin Is Safe \u201cFor Now\u201d",
 "url": "https://t.me/wublockchainenglish/27035",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614"
+]
 },
 "36dec96f8869": {
 "coin": "",
@@ -1024,7 +1044,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796294341.6485987,
+"t": 1796294652.6756368,
 "t0": 1796285262.0,
 "tgtext": "James Fickel(@jamesfickel), who previously lost ~25K $ETH($40M now) on long ETH/BTC, deposited 15,074 $ETH ($23.78M) into #CoinbasePrime 1 hour ago.\n\nhttps://arkm.com/explorer/address/0xEfD48FFC2EA0D6ae5C72C441B84EeeFAF6e429dD\nhttps://x.com/lookonchain/status/1872845308037874119",
 "title": "James Fickel(@jamesfickel), who previously lost ~25K ETH($40M now) on long ETH/BTC, deposited 15,074 ETH ($23.78M) into CoinbasePrime 1 hour ago.",
@@ -1504,24 +1524,6 @@
 "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"74b192926802": {
-"coin": "bitcoin",
-"src": "FXStreet",
-"srcs": [
-"Cointelegraph",
-"FXStreet",
-"The Block"
-],
-"t": 1796121993.799219,
-"t0": 1796101701.0,
-"tgtext": "",
-"title": "Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion",
-"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVg3b3lIZk1KQmRidzhEY0hQQ0NlNDRNWGEzY0lpZHhOMVB0eWxVeDBKOVdZdXZUM3RvSjYtT3FrM011bk9oQnZMWXF5VERwbnhnU2xqQ1ZGaWFwZmZ1aVZnTW9WR0FDMjI0Q1dzTlA3LTY2S0pBRzRjQzBmdWVfQXVwOE5ZSmZLYnEyTDNLelNkVk1Uc3FXX3cwZnp6ZVp3VVN6bEFvUTlJc2tLWFo3cldPUmtnUW9mWERhd0w1QlFNWUhRWUVZNDdFSlFyQURjU01sRFY5dEpiUXc0UkY5UHJxM2tLekpNdEl3bWdlcTh5a28?oc=5",
-"urls": [
-"https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-"https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "77c0e3eba71e": {
 "coin": "ethereum",
 "src": "Cointelegraph",
@@ -1578,7 +1580,7 @@
 "The Defiant",
 "Watcher.Guru"
 ],
-"t": 1796294341.6485987,
+"t": 1796294652.6756368,
 "t0": 1796278401.0,
 "tgtext": "\ud83d\udea8 JUST IN: Bitcoin drops below $55,000. \n\nNews | Markets | YouTube\n\ud83d\udea8 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin Drops Below $57,000 as Leveraged Longs Unwind",
@@ -1654,7 +1656,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796294341.6485987,
+"t": 1796294959.6641304,
 "t0": 1796293228.0,
 "tgtext": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 $BTC ($52.98M)!\n\nDuring the previous market downturn, Abraxas Capital accumulated 21,520 $BTC ($1.285B) at an average price of $59,739.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds\nhttps://x.com/lookonchain/status/2126122724439490995",
 "title": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 BTC ($52.98M)!",
@@ -2193,7 +2195,7 @@
 "Watcher.Guru",
 "Yahoo! Finance Canada"
 ],
-"t": 1796294341.6485987,
+"t": 1796294959.6641304,
 "t0": 1796276709.0,
 "tgtext": "JUST IN: Bitcoin crashes under $57,000 as ETH falls below $1,600\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\nJUST IN: Bitcoin falls under $56,000\n\n@WatcherGuru",
 "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
@@ -2362,20 +2364,20 @@
 "urls": []
 },
 "aaa51d3f1bde": {
-"coin": "",
-"src": "Pluang",
+"coin": "bitcoin",
+"src": "Around Prague",
 "srcs": [
 "Around Prague",
 "CoinMarketCap",
 "Coinpedia",
-"Pluang",
+"Limapagi",
 "cwibc.co.id"
 ],
-"t": 1796294035.8430283,
+"t": 1796294959.6641304,
 "t0": 1796275575.0,
 "tgtext": "",
-"title": "Ether fell 3.08% to $1,591 as long liquidations reached $65.14 million in one hour on three exchanges.",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalFJTExsTUhXZ3ZTbFBpcF81ZDRUcXBOM2pNVGxSU2Q0ZVpkaTlhMzFLUldNUnZROUZQalJ4UksweWNSMWdQTUxsTEVqTnlPZGZBX3Z4bzl4d2w0bHN3ODRVTkxpUW1hbjl0bUZXUUpjTjd1bklIUDJfNGxTYUxsdDhpRUNaLVlK?oc=5",
+"title": "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWJ2V3h3QzQwaXZmTVk4V0lhT2pXcnNndXIwam5VNkhjY3UyUkpBaVFIQ2hUbmhJcTRHUjYwWDRBSFRTRnVrM1pkX1hFVWV1V2U0M0RUNzJQaEpVRnNyM3N5LXY0LU41VmUtRE5HMktXUXRWUXVkUnpTZzN2R3NaMWNMcHdYWGZDLXVHZ192OFdSbXNMa1pxODdIVmNiazUyM0J2OURrTmVDM2M?oc=5",
 "urls": []
 },
 "ab1e7ba24008": {
@@ -2488,7 +2490,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796294341.6485987,
+"t": 1796294959.6641304,
 "t0": 1796278172.0,
 "tgtext": "As $BTC dropped below $57,000, trader 0xbd90 got liquidated 8 times in just 40 minutes, with a total of 240.59 $BTC ($13.78M) liquidated!\n\nhttps://hypurrscan.io/address/0xbd906f69444f5c7b9ea92abea6b7bde2ad9e7664#txs\nAguila Trades(@AguilaTrades) got fully liquidated on 173.6 $BTC ($10.44M)!  Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M.  He's completed over 100 trades in the past month, with a win rate\u2026",
 "title": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 BTC ($10.44M)! Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M. He's completed over 100 trades",
@@ -2576,14 +2578,18 @@
 "coin": "bitcoin",
 "src": "Lookonchain",
 "srcs": [
-"Lookonchain"
+"CoinDesk",
+"Lookonchain",
+"Wu Blockchain"
 ],
-"t": 1796285402.8670292,
+"t": 1796294959.6641304,
 "t0": 1796282389.0,
-"tgtext": "AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).\n\nOver the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts of $BTC.\n\nBitcoin OG \"1L6Y7B\" also moved all 800 $BTC ($45.6M) after more than 10 years of inactivity.\n\nhttps://arkm.com/explorer/entity/42315964-d192-4f47-a6d0-72b6b51e8006\nhttps://arkm.com/explorer/address/1L6Y7BWTJz4baG8EVD2VFSgcrWbM7Wuf9H",
-"title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M).",
-"url": "https://t.me/lookonchainchannel/11393",
-"urls": []
+"tgtext": "AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).\n\nOver the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts of $BTC.\n\nBitcoin OG \"1L6Y7B\" also moved all 800 $BTC ($45.6M) after more than 10 years of inactivity.\n\nhttps://arkm.com/explorer/entity/42315964-d192-4f47-a6d0-72b6b51e8006\nhttps://arkm.com/explorer/address/1L6Y7BWTJz4baG8EVD2VFSgcrWbM7Wuf9H\nAI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).  Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts\u2026\n300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by Kairos Research notes that the coins set a record for the longest interval between being mined and their first transfer, and appear to belong to an unidentified early private mining entity that operated multiple CPUs\u2014accounting for roughly 10% to 15% of network blocks at the time\u2014with mining patterns not pointing to Satoshi Nakamoto. Notably, the BTC were transferred from early Pay-to-Public-Key (P2PK) outputs, which directly expose public keys onchain, to addresses using public key hashes, thereby reducing their exposure to potential quantum computing attacks. \u2014 link",
+"title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M). Over the past 3 hours, 6 miner wallets holding 300 BTC ($17M) woke up after nearly 17 yea",
+"url": "https://t.me/lookonchainchannel/11397",
+"urls": [
+"https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+]
 },
 "baefcd14df8e": {
 "coin": "",
@@ -2703,11 +2709,12 @@
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
-"Crypto Headlines"
+"Crypto Headlines",
+"Watcher.Guru"
 ],
-"t": 1796291570.7438488,
+"t": 1796294959.6641304,
 "t0": 1796290740.0,
-"tgtext": "\ud83d\udc47 \u0411\u0438\u0442\u043a\u043e\u0438\u043d \u043d\u0438\u0436\u0435 $55,000 \u2013 \u0432\u043f\u0435\u0440\u0432\u044b\u0435 \u0441 9 \u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f 2024 \u0433\u043e\u0434\u0430.\n\n\u0417\u0430 24 \u0447\u0430\u0441\u0430 \u043b\u0438\u043a\u0432\u0438\u0434\u0438\u0440\u043e\u0432\u0430\u043d\u043e LONG-\u043f\u043e\u0437\u0438\u0446\u0438\u0439 \u043d\u0430 1,4 \u043c\u0438\u043b\u043b\u0438\u0430\u0440\u0434\u0430 \u0434\u043e\u043b\u043b\u0430\u0440\u043e\u0432!\n\nUPD: BTC \u0432 \u043c\u043e\u043c\u0435\u043d\u0442\u0435 < $54,000.\n\n\u0420\u0430\u043d\u0435\u0435: \u0443\u0433\u0440\u043e\u0437\u0430 \u043a\u0440\u0438\u043f\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438\n\nCrypto Headlines\n\ud83d\udea8 JUST IN: Bitcoin drops below $55,000. \n\nNews | Markets | YouTube",
+"tgtext": "\ud83d\udc47 \u0411\u0438\u0442\u043a\u043e\u0438\u043d \u043d\u0438\u0436\u0435 $55,000 \u2013 \u0432\u043f\u0435\u0440\u0432\u044b\u0435 \u0441 9 \u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f 2024 \u0433\u043e\u0434\u0430.\n\n\u0417\u0430 24 \u0447\u0430\u0441\u0430 \u043b\u0438\u043a\u0432\u0438\u0434\u0438\u0440\u043e\u0432\u0430\u043d\u043e LONG-\u043f\u043e\u0437\u0438\u0446\u0438\u0439 \u043d\u0430 1,4 \u043c\u0438\u043b\u043b\u0438\u0430\u0440\u0434\u0430 \u0434\u043e\u043b\u043b\u0430\u0440\u043e\u0432!\n\nUPD: BTC < $53,000.\n\n\u0420\u0430\u043d\u0435\u0435: \u0443\u0433\u0440\u043e\u0437\u0430 \u043a\u0440\u0438\u043f\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438\n\nCrypto Headlines\n\ud83d\udea8 JUST IN: Bitcoin drops below $55,000. \n\nNews | Markets | YouTube\n\ud83d\udea8 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin drops below $55,000.",
 "url": "https://t.me/cointelegraph/73699",
 "urls": []
@@ -2918,19 +2925,6 @@
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump considers cutting capital gains taxes to adjust for inflation.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.\n\nNews | Markets | YouTube",
 "title": "President Trump's top officials will meet Friday on executive options to index capital gains for inflation, per Washington Examiner.",
 "url": "https://t.me/cointelegraph/73686",
-"urls": []
-},
-"d11777fdf281": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796121993.799219,
-"t0": 1796100438.0,
-"tgtext": "\u26a1\ufe0f  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.\n\nNews | Markets | YouTube",
-"title": "Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.",
-"url": "https://t.me/cointelegraph/73634",
 "urls": []
 },
 "d13fa7251800": {
@@ -3372,7 +3366,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796294341.6485987,
+"t": 1796294959.6641304,
 "t0": 1796285991.0,
 "tgtext": "Whale \"bc1q7g\" just deposited a total of 4,501 $BTC ($252.8M) into #FalconX and #Binance.\n\nhttps://arkm.com/explorer/address/bc1q7glqatxk6063pc0lrr6v2nv69xzxkc4c42p356",
 "title": "Whale \"bc1q7g\" just deposited a total of 4,501 BTC ($252.8M) into FalconX and Binance.",
@@ -3578,46 +3572,46 @@
 "ritual": 1796203986.3988569
 },
 "probs": {
+"05d3a03b5bc0": 0.69,
 "081cb7dbd713": 0.237,
-"088c2d6243a4": 0.038,
-"262317039894": 0.983,
-"28d4d1e6ebb2": 0.235,
-"2aa23af77239": 0.551,
-"2b3e8fb2542d": 0.203,
+"088c2d6243a4": 0.012,
+"18721ce77e3b": 0.238,
+"2b3e8fb2542d": 0.491,
 "2dfc5a44c040": 0.394,
-"3470ef3dc909": 0.852,
-"3802e96480df": 0.085,
+"342ff06b48cc": 0.991,
+"3470ef3dc909": 0.969,
+"3802e96480df": 0.154,
 "4317206b9281": 0.539,
-"4bf0f3141458": 0.92,
 "4f2614c669f1": 0.139,
 "521dc8c66f8b": 0.096,
 "561093cf3181": 0.035,
 "5fbfe92aa39e": 0.185,
-"6115706ded0f": 0.333,
 "688b65770fd5": 0.682,
 "68b970ee14f7": 0.088,
 "70245fa3f0af": 0.098,
 "769b0d3fa12d": 0.016,
-"7a4d98d0c8b3": 0.197,
-"80920e760cf3": 0.998,
-"823d7b47ae6d": 0.953,
-"84a41600e0e2": 0.715,
+"823d7b47ae6d": 0.967,
 "8fe829a814cf": 0.083,
-"90c49fc760fc": 0.11,
-"9a241a2dc3d4": 0.168,
+"9d7639d868c3": 0.047,
 "a31c4bda565f": 0.941,
+"a3b6b548f96b": 0.238,
 "a4145c430cb7": 0.128,
+"aaa51d3f1bde": 0.782,
 "ab6ba42ee9a4": 0.099,
-"ad7c81d71697": 0.14,
+"ad7c81d71697": 0.162,
 "b0615768700e": 0.427,
-"b4618ddf15d6": 0.997,
+"b4618ddf15d6": 0.998,
+"babffb7c5113": 0.99,
 "bfad847418ec": 0.086,
+"c5835e3c691a": 0.995,
+"c5fd5565657c": 0.266,
 "cde080a8a7e9": 0.146,
 "d4631d446307": 0.132,
-"d7ee425723c3": 0.529,
-"e9cfeddf6b09": 0.218,
+"db847e519fd1": 0.034,
+"e1966900f723": 0.044,
+"e9cfeddf6b09": 0.317,
 "ef52d49d9605": 0.838,
-"f07d965dc336": 0.08
+"f07d965dc336": 0.116
 },
 "sent": [
 {
@@ -5544,65 +5538,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"80920e760cf3",
-44,
-266,
-3
-],
-[
 "b4618ddf15d6",
-45,
-269,
+43,
+280,
 1
 ],
 [
-"262317039894",
+"c5835e3c691a",
+55,
+70,
+3
+],
+[
+"342ff06b48cc",
 54,
-277,
+270,
 2
+],
+[
+"babffb7c5113",
+58,
+210,
+3
+],
+[
+"3470ef3dc909",
+52,
+269,
+3
 ],
 [
 "823d7b47ae6d",
 41,
-19,
+29,
 1
 ],
 [
 "a31c4bda565f",
-64,
-294,
+63,
+304,
 3
-],
-[
-"4fccea640582",
-10,
-22,
-1
-],
-[
-"4bf0f3141458",
-41,
-151,
-1
-],
-[
-"3470ef3dc909",
-43,
-258,
-2
 ],
 [
 "ef52d49d9605",
 57,
-139,
+149,
 1
 ],
 [
-"ae1890f22605",
-18,
-359,
-1
+"aaa51d3f1bde",
+87,
+323,
+6
+],
+[
+"05d3a03b5bc0",
+63,
+346,
+8
 ]
 ],
-"top_at": 1796294341.6485987
+"top_at": 1796294959.6641304
 }
