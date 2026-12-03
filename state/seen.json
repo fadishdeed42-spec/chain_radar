@@ -324,7 +324,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796302847.0,
 "tgtext": "JUST IN: Crypto continues to crash\n\n$BTC falls under $51,000\n$ETH falls under $1,500\n$XRP falls under $0.86\n$SOL falls under $63\n\n$760,000,000 in leveraged cryptocurrency positions liquidated in the past 4 hours.\n\n@WatcherGuru",
 "title": "Crypto continues to crash",
@@ -1126,7 +1126,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796303369.0,
 "tgtext": "Another #Bitcoin OG wallet \"1KEBcw\" just moved all 555.556 $BTC ($28.38M) after over 13 years of dormancy!\n\nhttps://arkm.com/explorer/address/1KEBcwq7JzggrqdWYEZR1mK2787fiV8hnD\nhttps://x.com/lookonchain/status/2128401900634775936",
 "title": "Another Bitcoin OG wallet \"1KEBcw\" just moved all 555.556 BTC ($28.38M) after over 13 years of dormancy!",
@@ -1460,7 +1460,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796303359.785309,
+"t": 1796304284.4553485,
 "t0": 1796283673.0,
 "tgtext": "JUST IN: Solana to add post-quantum cryptography and security to its mainnet by March, 2027.\n\n\u2757Source: WG News Terminal\n\u26a1\ufe0f JUST IN: Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet. \n\nNews | Markets | YouTube\nSolana Unveils Post-Quantum Security Roadmap, Targets Mainnet Protection by March 2027\n\nThe Solana Foundation announced a post-quantum security roadmap, targeting March 31, 2027, for quantum-resistant asset protection on its Layer 1 blockchain and the end of 2027 for a consensus upgrade. The plan allows users to pre-register recovery keys using multiple post-quantum signature schemes, enabling the network to switch algorithms if one is compromised. Anza is also developing Quantumglow to replace elliptic-curve signatures in consensus with hash-based alternatives. Solana said post-quantum signatures achieved 18,500 TPS in an October test, while existing assets remain secure against known attacks and users need not take action. \u2014 link",
 "title": "Solana developers are targeting March 31, 2027, to bring quantum-resistant asset security to mainnet.",
@@ -1484,21 +1484,6 @@
 "urls": [
 "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"714f0f25de46": {
-"coin": "",
-"src": "www.tokenpost.com",
-"srcs": [
-"ForkLog",
-"The Cryptonomist",
-"www.tokenpost.com"
-],
-"t": 1796131151.0423012,
-"t0": 1796110320.0,
-"tgtext": "",
-"title": "Binance Hack-Linked Wallets Move $55.7 Million Through THORChain",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XaElubnJwaUF0WmFhMHVVWGF3V2pGcm16cU12RUdESmRqd1pIU25WbUJrUUtCMmdRbkZ5R0xPU3VoOHJwN29GT3l3MTdTY245VFdPdW4tT3hvMUE?oc=5",
-"urls": []
 },
 "72f1f5db4583": {
 "coin": "bitcoin",
@@ -1578,6 +1563,23 @@
 "url": "https://t.me/cointelegraph/73680",
 "urls": [
 "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"7b776cc674de": {
+"coin": "bitcoin",
+"src": "Lookonchain",
+"srcs": [
+"CoinDesk",
+"Lookonchain",
+"Wu Blockchain"
+],
+"t": 1796304284.4553485,
+"t0": 1796285550.0,
+"tgtext": "AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).  Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts\u2026\n300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by Kairos Research notes that the coins set a record for the longest interval between being mined and their first transfer, and appear to belong to an unidentified early private mining entity that operated multiple CPUs\u2014accounting for roughly 10% to 15% of network blocks at the time\u2014with mining patterns not pointing to Satoshi Nakamoto. Notably, the BTC were transferred from early Pay-to-Public-Key (P2PK) outputs, which directly expose public keys onchain, to addresses using public key hashes, thereby reducing their exposure to potential quantum computing attacks.\n\nHunter Beast, one of the authors of the Bitcoin quantum-resistant upgrade proposal BIP-360, posted that he has sold a portion of his Bitcoin, citing that he relies on Bitcoin for his living expenses and cannot afford the current price volatility risks. Previously, prominent Bitcoin community figure Bit Paine revealed that he had sold roughly 50% of his BTC holdings, stating that he had previously underestimated the near-term risks that AI and quantum computing could pose. \u2014 link",
+"title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M). Over the past 3 hours, 6 miner wallets holding 300 BTC ($17M) woke up after nearly 17 yea",
+"url": "https://t.me/lookonchainchannel/11397",
+"urls": [
+"https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
 ]
 },
 "7e1ed6206bbb": {
@@ -1697,7 +1699,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796293228.0,
 "tgtext": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 $BTC ($52.98M)!\n\nDuring the previous market downturn, Abraxas Capital accumulated 21,520 $BTC ($1.285B) at an average price of $59,739.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds\nhttps://x.com/lookonchain/status/2126122724439490995",
 "title": "While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 BTC ($52.98M)!",
@@ -2228,7 +2230,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796294076.0,
 "tgtext": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 $BTC ($10.44M)!  Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M.  He's completed over 100 trades in the past month, with a win rate\u2026",
 "title": "Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 BTC ($10.44M)! Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M. He's completed over 100 trades",
@@ -2399,7 +2401,7 @@
 "UkrMedia News",
 "WSJ"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796290500.0,
 "tgtext": "\ud83d\udea8 JUST IN: Bitcoin drops below $55,000. \n\nNews | Markets | YouTube",
 "title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says \u2018Rip Up Your Charts\u2019",
@@ -2646,7 +2648,7 @@
 "Lookonchain",
 "Wu Blockchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796303979.4624064,
 "t0": 1796282389.0,
 "tgtext": "AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).\n\nOver the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts of $BTC.\n\nBitcoin OG \"1L6Y7B\" also moved all 800 $BTC ($45.6M) after more than 10 years of inactivity.\n\nhttps://arkm.com/explorer/entity/42315964-d192-4f47-a6d0-72b6b51e8006\nhttps://arkm.com/explorer/address/1L6Y7BWTJz4baG8EVD2VFSgcrWbM7Wuf9H\nAI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).  Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts\u2026\n300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by Kairos Research notes that the coins set a record for the longest interval between being mined and their first transfer, and appear to belong to an unidentified early private mining entity that operated multiple CPUs\u2014accounting for roughly 10% to 15% of network blocks at the time\u2014with mining patterns not pointing to Satoshi Nakamoto. Notably, the BTC were transferred from early Pay-to-Public-Key (P2PK) outputs, which directly expose public keys onchain, to addresses using public key hashes, thereby reducing their exposure to potential quantum computing attacks.\n\nHunter Beast, one of the authors of the Bitcoin quantum-resistant upgrade proposal BIP-360, posted that he has sold a portion of his Bitcoin, citing that he relies on Bitcoin for his living expenses and cannot afford the current price volatility risks. Previously, prominent Bitcoin community figure Bit Paine revealed that he had sold roughly 50% of his BTC holdings, stating that he had previously underestimated the near-term risks that AI and quantum computing could pose. \u2014 link",
 "title": "AI and quantum computing threats appear to be waking up long-dormant Bitcoin miners and OGs holding a combined 1,100 BTC ($62.6M). Over the past 3 hours, 6 miner wallets holding 300 BTC ($17M) woke up after nearly 17 yea",
@@ -3303,7 +3305,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796303979.4624064,
 "t0": 1796299459.0,
 "tgtext": "7 Siblings, known for buying the dip during market crashes, are back again!\n\nOver the past 2 hours, they bought 11,392 $ETH ($17.36M) at $1,524.\n\nhttps://arkm.com/explorer/address/0x5fFcDB28B8cC958aFe052947D43CB6aF04833c37",
 "title": "7 Siblings, known for buying the dip during market crashes, are back again!",
@@ -3488,7 +3490,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796285991.0,
 "tgtext": "Whale \"bc1q7g\" just deposited a total of 4,501 $BTC ($252.8M) into #FalconX and #Binance.\n\nhttps://arkm.com/explorer/address/bc1q7glqatxk6063pc0lrr6v2nv69xzxkc4c42p356",
 "title": "Whale \"bc1q7g\" just deposited a total of 4,501 BTC ($252.8M) into FalconX and Binance.",
@@ -3646,7 +3648,7 @@
 "Pluang",
 "Watcher.Guru"
 ],
-"t": 1796303664.6162906,
+"t": 1796304284.4553485,
 "t0": 1796282957.0,
 "tgtext": "JUST IN: Bitcoin falls under $56,000\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $53,000\n\n$400,000,000 worth of crypto longs liquidated in the past 30 minutes.\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Bitcoin falls below $52,000.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin falls under $52,000\n\n$150,000,000 worth of crypto longs liquidated in the past 10 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin fell below $53,000 to a 27-month low as crypto liquidations topped $1.76 billion in 24 hours.",
@@ -3660,10 +3662,11 @@
 "src": "Coinpedia",
 "srcs": [
 "Coinpedia",
-"CryptoPotato"
+"CryptoPotato",
+"CryptoRank"
 ],
-"t": 1796302988.2927713,
-"t0": 1796298338.0,
+"t": 1796304284.4553485,
+"t0": 1796298698.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction: 5 Reasons BTC Could Crash Below $50,000 Next",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUpkeFRnVWtjYTVnT3ExcFRiNUpyNkNUczA5ZFN1N2F0SEdqNTNNVy1ycGVmbzBOa05kYlRCRWdMNFdUakhtVkNtMVJiZ2ZEVjZMbV9jRVVEVVBhOG81LVdDZ1BmOGNXLWtBalNIdkdST0VPdVk3UXN1N0p2UXZuU1JrZ25LbUZXcjdadG1YTG52eUVzbVEwamlUZ9IBoAFBVV95cUxQYktiWG84dDZrSURBbEM4R2FJTG80Mnp6MXl1Z0hVb0dXWVZiMXFIODloM0RzVVozRnJxbFJwSDhvam1zTXF5WXNUMFRKX0RVT2J2VzZJajk0bV9RY3VWWFp4XzRTWVZOMFJ5VVp3akJJdkd6YTFZSFRLaHRIeHdtN0NSNXFXaVpvS0xlZS13dUcwWUZINWhDLUFOMTRqRXo5?oc=5",
@@ -3726,33 +3729,33 @@
 "ritual": 1796203986.3988569
 },
 "probs": {
-"06d130c7b624": 0.693,
+"06d130c7b624": 0.473,
 "081cb7dbd713": 0.598,
 "1c5ed97eae30": 0.074,
 "2c4b207071e3": 0.06,
 "34da5d2488c7": 0.173,
+"35fb3a9520aa": 0.243,
 "3802e96480df": 0.224,
 "3d3e9d37b57e": 0.494,
+"43fb9d834d54": 0.332,
 "4edd9c09f9d8": 0.468,
-"53dfe68f8786": 0.972,
+"53dfe68f8786": 0.98,
 "65172baca1b6": 0.119,
-"6b0ee7e33f5a": 0.531,
+"6b0ee7e33f5a": 0.633,
 "77d761a1a320": 0.146,
 "77d92fffe3f9": 0.498,
 "795aae535e71": 0.292,
+"7b776cc674de": 0.998,
 "802ea3e00852": 0.034,
-"81ad3069b527": 0.28,
 "823d7b47ae6d": 0.948,
 "878d2489d80c": 0.037,
-"9e6aac59219e": 0.214,
+"993ad69b723c": 0.02,
+"9e6aac59219e": 0.056,
 "a2b12a9d0704": 0.996,
-"a3b6b548f96b": 0.332,
-"a93febce2403": 0.7,
-"a9e052728af3": 0.961,
-"ad7c81d71697": 0.363,
+"a9e052728af3": 0.97,
+"ad7c81d71697": 0.465,
 "b0615768700e": 0.713,
 "b4a075c0a64f": 0.327,
-"babffb7c5113": 0.985,
 "bd70dedecaf4": 0.287,
 "bfad847418ec": 0.19,
 "c5fd5565657c": 0.386,
@@ -3760,11 +3763,11 @@
 "d97bfad70f7d": 0.075,
 "e15adda43678": 0.099,
 "eb9d663af23a": 0.385,
-"ece5e8e04a80": 0.36,
+"ece5e8e04a80": 0.11,
 "ef52d49d9605": 0.943,
 "f22d38ad8b90": 0.027,
-"f895ba30f76d": 1.0,
-"fc514cb2cc30": 0.848,
+"f895ba30f76d": 0.995,
+"fc514cb2cc30": 0.936,
 "ff5e5efd7625": 0.178
 },
 "sent": [
@@ -5765,65 +5768,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"f895ba30f76d",
-83,
-345,
-5
+"7b776cc674de",
+44,
+312,
+3
 ],
 [
 "a2b12a9d0704",
 56,
-160,
+170,
 1
 ],
 [
-"e28768ee771c",
-20,
-70,
-1
-],
-[
-"babffb7c5113",
-38,
+"f895ba30f76d",
+82,
 355,
+5
+],
+[
+"70245fa3f0af",
+24,
+344,
 3
 ],
 [
 "53dfe68f8786",
 41,
-5,
+15,
 1
-],
-[
-"a9e052728af3",
-100,
-219,
-6
 ],
 [
 "16c9845cae85",
 20,
-14,
+24,
 1
+],
+[
+"a9e052728af3",
+99,
+230,
+6
 ],
 [
 "823d7b47ae6d",
 41,
-174,
+184,
 1
 ],
 [
 "ef52d49d9605",
-42,
-295,
+41,
+305,
 1
 ],
 [
-"cec00921bf07",
-18,
-26,
-1
+"fc514cb2cc30",
+95,
+93,
+3
 ]
 ],
-"top_at": 1796303664.6162906
+"top_at": 1796304284.4553485
 }
