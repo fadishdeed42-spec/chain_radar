@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796310427.3817177,
-1796311041.1948934,
 1796319648.8252854,
 1796323102.4560409,
 1796324461.3872755,
@@ -17,7 +15,8 @@
 1796381728.911365,
 1796385632.8476717,
 1796392972.6380064,
-1796395434.020684
+1796395434.020684,
+1796401889.5819485
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -255,7 +254,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796392891.0,
 "tgtext": "Over the past 2 days, a total of 8,143.5 $BTC($427M) has been activated after more than 10 years of dormancy, including:\n\n4,400 $BTC ($231M) from 88 miner wallets.\n\n3,744 $BTC ($196M) from 4 Bitcoin OG wallets.",
 "title": "Over the past 2 days, a total of 8,143.5 BTC($427M) has been activated after more than 10 years of dormancy, including:",
@@ -434,7 +433,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796397634.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1 trillion erased from the US stock market in the first 45 minutes of trading today.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1 trillion erased from the US stock market in the first 45 minutes of trading today.",
@@ -531,10 +530,11 @@
 "coin": "",
 "src": "Lookonchain",
 "srcs": [
+"Coinpaper",
 "Crypto Headlines",
 "Lookonchain"
 ],
-"t": 1796399742.2664127,
+"t": 1796401889.5819485,
 "t0": 1796390625.0,
 "tgtext": "BlackRock just deposit 8,057 $BTC($418M) and 63,320 $ETH($99.8M) to #CoinbasePrime.\n\nhttps://arkm.com/explorer/entity/blackrock\n\ud83d\udc47 \u041a\u043e\u043c\u043f\u0430\u043d\u0438\u044f BlackRock \u0441\u0435\u0433\u043e\u0434\u043d\u044f \u043f\u0435\u0440\u0435\u0432\u0435\u043b\u0430 8057 BTC ($418m) \u0438 63,320 ETH ($99,8m) \u043d\u0430 \u0431\u0438\u0440\u0436\u0443 Coinbase Prime \u2013 \u043a\u043e\u0448\u0435\u043b\u0435\u043a\n\n\u0418\u043d\u0441\u0442\u0438\u0442\u0443\u0446\u0438\u043e\u043d\u0430\u043b\u044b (\u0438 \u0442\u043e\u043b\u043f\u0430) \u043f\u0440\u043e\u0434\u0430\u044e\u0442 Bitcoin \u0438 Ethereum ETF. \n\nCrypt\u043e Headlines",
 "title": "BlackRock just deposit 8,057 BTC($418M) and 63,320 ETH($99.8M) to CoinbasePrime.",
@@ -967,6 +967,19 @@
 "tgtext": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple \u2013 BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels",
 "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNMjk4ajZQeUtLVmF1b0lGeTBTV3g0R1VYZzdlYUVpeHNjR3g3VF9pQUltR2FzMFpwTTk0dnJUT1d5NGI1Z0w1V2oyWGFKZEVWV3ktaXpERDh4VGlXSzJJZi1oSnByWHFPNmpiOThiRS0weTlHTUlLc05IRWdIcC0yRXdLTS1LYWx3cXZzd1JXa0ZYNFpHZEdxeDNORXNURHZCaklKWnVNWFRXMXVBQ3daY09ESVFfdURMUW4wSVF1Nm9zOVEtRmlCUUJMQU5vcXFHaG16SWRSQlZBNUNpUVIxajExRW85V080QV84bmlfU3NBamJQTzVqZE56WGN0ZEZJSnJ6MDZDSUtJS0U2R29pYnZMQmJlVEpiSEFWRE9xYTczOFpjNFFFb1dVWnNiTWFW?oc=5",
+"urls": []
+},
+"3da012a6189b": {
+"coin": "usd1-wlfi",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796401889.5819485,
+"t0": 1796401561.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the $WLFI selloff and $USD1 depeg.\n\nNews | Markets | YouTube",
+"title": "House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the WLFI selloff and USD1 depeg.",
+"url": "https://t.me/cointelegraph/73735",
 "urls": []
 },
 "3dbf693ba781": {
@@ -1451,7 +1464,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796396400.0,
 "tgtext": "\ud83d\udea8 INSIGHT: \u201cThe world is facing the largest challenge to encryption since World War II,\u201d says Franklin Crypto Head Chris Perkins at Proof of Talk.\n\nNews | Markets | YouTube",
 "title": "INSIGHT: \u201cThe world is facing the largest challenge to encryption since World War II,\u201d says Franklin Crypto Head Chris Perkins at Proof of Talk.",
@@ -2169,7 +2182,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796386964.0,
 "tgtext": "Michael Saylor: Bitcoin Quantum Security Fears Are More of a Marketing Campaign for Anthropic and Cloudflare\n\nStrategy founder and executive chairman Michael Saylor said in a December 3 interview with RiskReversal Media that there is no credible quantum computing or cryptographic threat, describing the recent panic as a successful marketing campaign for Anthropic and Cloudflare. He said the NSA\u2019s post-quantum migration warning and Cloudflare\u2019s CEO\u2019s remarks amplified fears, prompting investors to shift from crypto to AI and cybersecurity stocks. Saylor warned that rushing software upgrades could introduce vulnerabilities exploitable by conventional cyberattacks, advocating cautious, orderly upgrades once specific threats are identified. \u2014 link\nJUST IN: Michael Saylor says Bitcoin's quantum-resistant upgrade will protect holders and keep lost coins permanently out of circulation.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Michael Saylor says Bitcoin's quantum-resistant upgrade will protect holders and keep lost coins permanently out of circulation.",
@@ -2972,7 +2985,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796390241.0,
 "tgtext": "This trader accumulated 301 $BTC ($23.07M) at an average price of $76,650 between 2023 and 2025.\n\nAt the peak, he was up $14.87M in unrealized profit.\n\nBut he recently gave up and sold all 301 $BTC ($16.25M) at an average price of $53,996, taking a $6.82M loss!\n\nhttps://arkm.com/explorer/address/bc1qksndt0m9cwqw9wrvtv8jmmxa8d7lr0p3f0mtmh",
 "title": "This trader accumulated 301 BTC ($23.07M) at an average price of $76,650 between 2023 and 2025.",
@@ -3339,7 +3352,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796401279.624796,
+"t": 1796401586.5215864,
 "t0": 1796380228.0,
 "tgtext": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 UPDATE: \u201cThere is no immediate risk to your bank account or cryptocurrency,\u201d Elon Musk says amid AI security concerns.\n\nNews | Markets | YouTube",
 "title": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
@@ -3489,7 +3502,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796381488.0,
 "tgtext": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings\n\nBillionaire investor and longtime crypto supporter Mark Cuban said Bitcoin and most cryptocurrencies have lost their way, arguing that smart contracts have failed to deliver innovative applications comparable to those enabled by Apple's App Store. Cuban revealed that he still holds millions of dollars worth of crypto, though only a fraction of his previous holdings, in case his assessment is wrong. He added that tokenized RWAs may continue to grow but offer only marginal improvements over existing financial services. \u2014 link",
 "title": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings",
@@ -3685,7 +3698,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796400810.0,
 "tgtext": "An #Ethereum ICO participant \"0xC033\" transferred all 3,000 $ETH($4.68M) out after being dormant for 11+ years.\n\nHe invested only $930 in the ICO and received 3,000 $ETH \u2014 now worth $4.68M, a 5,032x return!\n\nhttps://etherscan.io/address/0xC033bE10cb48613bd5eBcb33ed4902f38b583003",
 "title": "An Ethereum ICO participant \"0xC033\" transferred all 3,000 ETH($4.68M) out after being dormant for 11+ years.",
@@ -3889,7 +3902,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796401279.624796,
+"t": 1796401889.5819485,
 "t0": 1796399761.0,
 "tgtext": "\ud83d\udea8 LATEST: Nvidia repeatedly ignored warning signs that its customers had ties to China despite U.S. restrictions on advanced AI chip exports, according to The New York Times.\n\nNews | Markets | YouTube",
 "title": "Nvidia repeatedly ignored warning signs that its customers had ties to China despite U.S. restrictions on advanced AI chip exports, according to The New York Times.",
@@ -3972,78 +3985,47 @@
 },
 "probs": {
 "0252474922aa": 0.171,
-"0ae0a8a00c48": 0.097,
-"13480945c24d": 0.888,
+"13480945c24d": 0.852,
 "19f35563c044": 0.056,
 "1f436fd809bf": 0.717,
 "2088dee754f5": 0.051,
 "21c551e4f6ea": 0.193,
-"256ed362d88f": 0.731,
+"256ed362d88f": 0.981,
 "28b2a2cb0bca": 0.632,
-"2f5f077150e1": 0.043,
 "329ecd9cf44f": 0.277,
-"3e18885e3d72": 0.333,
+"32ed34e5adcb": 0.208,
+"3da012a6189b": 0.917,
+"3e18885e3d72": 0.231,
 "3eff1515fc56": 0.628,
-"48b410e3198f": 0.094,
-"501bc5219e88": 0.057,
+"41d089221e95": 0.097,
+"42a6d2435111": 0.418,
 "554c0cf478c6": 0.035,
 "5dc56fc31575": 0.64,
 "6b76e0d1bbd5": 0.335,
 "7db904f1f233": 0.041,
-"7f125c206d5a": 0.866,
-"824b392ec166": 0.059,
-"8da909851b49": 0.858,
+"824b392ec166": 0.138,
+"8da909851b49": 0.763,
 "8e3c78f4a674": 0.015,
 "94d5c3e1ed9c": 0.211,
 "9b8004b82c3a": 0.295,
-"9b8366b13c19": 0.016,
+"9b8366b13c19": 0.036,
 "9d338eece72d": 0.129,
+"9f37acb8920b": 0.18,
 "a0b714c0e915": 0.59,
 "a5f3712b999c": 0.054,
 "a6ac41ead171": 0.058,
 "b16885df3435": 0.413,
-"b7500b36037b": 0.066,
 "baf6b705cd6c": 0.798,
 "bebfe9c4d83c": 0.105,
-"c6f7f7636f85": 0.053,
-"cf7baa0e3691": 0.892,
+"c6f7f7636f85": 0.079,
 "e5309d062f0d": 0.063,
 "eb76b172180d": 0.174,
-"eec102134438": 0.886,
-"f339982b264f": 0.146
+"eec102134438": 0.955,
+"f339982b264f": 0.146,
+"f4b0dce10711": 0.357,
+"f57dfa59d24a": 0.034
 },
 "sent": [
-{
-"e": [
-"bybit",
-"exclusive",
-"thorchain"
-],
-"k": [
-"hack"
-],
-"t": 1796224121.5692852,
-"u": [
-"https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://t.me/cointelegraph/73680"
-],
-"w": [
-"bybit",
-"cast",
-"eth",
-"exclusive",
-"hack",
-"just",
-"nodes",
-"registered",
-"reopen",
-"swaps",
-"thorchain",
-"two",
-"voted",
-"wallets"
-]
-},
 {
 "e": [
 "bernie",
@@ -6202,71 +6184,110 @@
 "tests",
 "weekly"
 ]
+},
+{
+"e": [
+"democrats",
+"financial",
+"house",
+"liberty",
+"trump",
+"usd1",
+"wlfi",
+"world"
+],
+"k": [
+"ban"
+],
+"t": 1796401889.5819485,
+"u": [
+"https://t.me/cointelegraph/73735"
+],
+"w": [
+"approval",
+"backed",
+"bank",
+"calling",
+"charter",
+"delay",
+"democrats",
+"depeg",
+"financial",
+"following",
+"house",
+"investigation",
+"liberty",
+"selloff",
+"trump",
+"usd1",
+"wlfi",
+"world"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"cf7baa0e3691",
-16,
-351,
+"256ed362d88f",
+43,
+188,
 3
-],
-[
-"13480945c24d",
-16,
-140,
-1
 ],
 [
 "eec102134438",
 16,
-8,
+18,
 1
 ],
 [
-"7f125c206d5a",
-53,
-356,
-4
+"3da012a6189b",
+18,
+5,
+1
 ],
 [
-"8da909851b49",
-21,
-239,
-2
+"13480945c24d",
+16,
+150,
+1
 ],
 [
 "21636af84ded",
 10,
-61,
+71,
 1
 ],
 [
 "fb08f61e989b",
 10,
-25,
+35,
 1
 ],
 [
 "baf6b705cd6c",
-16,
-184,
+15,
+194,
 1
 ],
 [
 "d9b6a5e4bf40",
 0,
-330,
+340,
 1
+],
+[
+"8da909851b49",
+19,
+249,
+2
 ],
 [
 "614539a9dac7",
 10,
-81,
+91,
 1
 ]
 ],
-"top_at": 1796401279.624796
+"top_at": 1796401889.5819485
 }
