@@ -860,12 +860,12 @@
 "urls": []
 },
 "3a739a179e6b": {
-"coin": "hyperliquid",
+"coin": "",
 "src": "Watcher.Guru",
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796371897.0,
 "tgtext": "JUST IN: Hyperliquid announces it will upgrade its blockchain to quantum-resistant cryptography, citing it as a \"top priority.\"\n\n@WatcherGuru",
 "title": "Hyperliquid announces it will upgrade its blockchain to quantum-resistant cryptography, citing it as a \"top priority.\"",
@@ -1539,12 +1539,12 @@
 "urls": []
 },
 "6b76e0d1bbd5": {
-"coin": "bitcoin",
+"coin": "",
 "src": "The Block",
 "srcs": [
 "The Block"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796383919.0,
 "tgtext": "",
 "title": "Bitcoin ETFs shed $716 million as volume spikes amid \u2018largest capitulation day ever\u2019",
@@ -1756,12 +1756,12 @@
 ]
 },
 "7e0beeb0f468": {
-"coin": "bitcoin",
+"coin": "",
 "src": "Wu Blockchain",
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796377657.0,
 "tgtext": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price",
@@ -2116,12 +2116,12 @@
 ]
 },
 "8da909851b49": {
-"coin": "bitcoin",
+"coin": "",
 "src": "Wu Blockchain",
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796386964.0,
 "tgtext": "Michael Saylor: Bitcoin Quantum Security Fears Are More of a Marketing Campaign for Anthropic and Cloudflare\n\nStrategy founder and executive chairman Michael Saylor said in a December 3 interview with RiskReversal Media that there is no credible quantum computing or cryptographic threat, describing the recent panic as a successful marketing campaign for Anthropic and Cloudflare. He said the NSA\u2019s post-quantum migration warning and Cloudflare\u2019s CEO\u2019s remarks amplified fears, prompting investors to shift from crypto to AI and cybersecurity stocks. Saylor warned that rushing software upgrades could introduce vulnerabilities exploitable by conventional cyberattacks, advocating cautious, orderly upgrades once specific threats are identified. \u2014 link",
 "title": "Michael Saylor: Bitcoin Quantum Security Fears Are More of a Marketing Campaign for Anthropic and Cloudflare",
@@ -2598,7 +2598,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796387774.4220521,
+"t": 1796388080.6453953,
 "t0": 1796366779.0,
 "tgtext": "\ud83d\udea8 UPDATE: The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.\n\nNews | Markets | YouTube",
 "title": "The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.",
@@ -2850,13 +2850,13 @@
 "urls": []
 },
 "b07510f715f5": {
-"coin": "hyperliquid",
+"coin": "",
 "src": "Wu Blockchain",
 "srcs": [
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796371108.0,
 "tgtext": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases\n\nHyperliquid announced that it is transitioning to post-quantum cryptography as a top priority. Hyperliquid L1 currently uses secp256k1 ECDSA for both user and validator signatures, while HyperBFT consensus does not rely on BLS or other signature aggregation schemes. Hyperliquid plans to migrate to post-quantum signatures once testing is complete, aiming to remain compatible with post-quantum standards adopted by Ethereum and the broader EVM ecosystem. A technical proposal is expected in Q1 2027, followed by testnet and mainnet releases. Hyperliquid stated that assets on its L1 remain safe against known attacks today, and no action is required from users. \u2014 link\n\ud83d\udea8 JUST IN: Hyperliquid makes quantum-resistant security a top priority, with technical proposals expected in Q1 2027.\n\nNews | Markets | YouTube",
 "title": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases",
@@ -2903,6 +2903,21 @@
 "title": "Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.",
 "url": "https://t.me/WatcherGuru/16519",
 "urls": []
+},
+"b7500b36037b": {
+"coin": "",
+"src": "CryptoSlate",
+"srcs": [
+"CryptoSlate"
+],
+"t": 1796388387.2718008,
+"t0": 1796386842.0,
+"tgtext": "",
+"title": "Bitcoin\u2019s latest crash may not have flushed out as much speculative positioning as investors think",
+"url": "https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/",
+"urls": [
+"https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/"
+]
 },
 "babffb7c5113": {
 "coin": "bitcoin",
@@ -3011,14 +3026,14 @@
 "urls": []
 },
 "c204e7356759": {
-"coin": "bitcoin",
+"coin": "",
 "src": "The Block",
 "srcs": [
 "Cointelegraph",
 "Decrypt",
 "The Block"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796369125.0,
 "tgtext": "",
 "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
@@ -3283,14 +3298,17 @@
 "src": "Watcher.Guru",
 "srcs": [
 "Cointelegraph",
+"The Block",
 "Watcher.Guru"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796380228.0,
 "tgtext": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n@WatcherGuru\n\ud83d\udea8 UPDATE: \u201cThere is no immediate risk to your bank account or cryptocurrency,\u201d Elon Musk says amid AI security concerns.\n\nNews | Markets | YouTube",
 "title": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
 "url": "https://t.me/WatcherGuru/16535",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156"
+]
 },
 "d0b8c3a944f3": {
 "coin": "bitcoin",
@@ -3420,7 +3438,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796381488.0,
 "tgtext": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings\n\nBillionaire investor and longtime crypto supporter Mark Cuban said Bitcoin and most cryptocurrencies have lost their way, arguing that smart contracts have failed to deliver innovative applications comparable to those enabled by Apple's App Store. Cuban revealed that he still holds millions of dollars worth of crypto, though only a fraction of his previous holdings, in case his assessment is wrong. He added that tokenized RWAs may continue to grow but offer only marginal improvements over existing financial services. \u2014 link",
 "title": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings",
@@ -3476,7 +3494,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796387774.4220521,
+"t": 1796388387.2718008,
 "t0": 1796381541.0,
 "tgtext": "",
 "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
@@ -3980,34 +3998,33 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"028c9466db8f": 0.033,
+"028c9466db8f": 0.043,
 "03c2daa83f41": 0.169,
 "0526e9ed5a80": 0.144,
-"3189e1b46eb7": 0.064,
-"3a739a179e6b": 0.345,
-"42a6d2435111": 0.147,
+"3189e1b46eb7": 0.083,
+"3a739a179e6b": 0.535,
+"42a6d2435111": 0.184,
 "4ad1f7de5bab": 0.061,
-"4b1758d70ca8": 0.062,
-"4f2a43b17047": 0.162,
+"4b1758d70ca8": 0.077,
+"4f2a43b17047": 0.202,
 "6805a81c6cc4": 0.174,
 "68b9176814fa": 0.062,
-"6b76e0d1bbd5": 0.243,
-"7e0beeb0f468": 0.801,
+"6b76e0d1bbd5": 0.235,
+"7e0beeb0f468": 0.841,
 "84f7e478e81f": 0.073,
-"8da909851b49": 0.961,
-"93aa016569e2": 0.036,
+"8da909851b49": 0.76,
+"93aa016569e2": 0.06,
 "a3bd9c0b3357": 0.159,
-"a8a253c5cf47": 0.696,
-"b07510f715f5": 0.686,
-"b7500b36037b": 0.169,
+"b07510f715f5": 0.718,
+"b7500b36037b": 0.211,
 "b8ce0d24f2b3": 0.133,
 "bd9d1d411fb8": 0.062,
-"c204e7356759": 0.657,
-"cf7baa0e3691": 0.849,
-"d709d7f57ab9": 0.069,
+"c204e7356759": 0.715,
+"cf7baa0e3691": 0.899,
+"d709d7f57ab9": 0.138,
 "d9b6a5e4bf40": 0.817,
 "df40ac7688fc": 0.423,
-"fa3f8f80f022": 0.153
+"fa3f8f80f022": 0.192
 },
 "sent": [
 {
@@ -6147,65 +6164,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"8da909851b49",
-18,
-14,
-1
-],
-[
 "cf7baa0e3691",
-28,
-126,
-2
-],
-[
-"d9b6a5e4bf40",
-10,
-105,
-1
+38,
+136,
+3
 ],
 [
 "7e0beeb0f468",
 37,
-169,
+179,
 1
 ],
 [
-"a8a253c5cf47",
-0,
-350,
+"d9b6a5e4bf40",
+10,
+115,
+1
+],
+[
+"8da909851b49",
+18,
+24,
 1
 ],
 [
 "b07510f715f5",
-22,
-278,
+6,
+288,
 2
 ],
 [
 "c204e7356759",
-13,
-311,
+12,
+321,
 3
+],
+[
+"3a739a179e6b",
+0,
+275,
+1
 ],
 [
 "df40ac7688fc",
 24,
-104,
-1
-],
-[
-"3a739a179e6b",
-14,
-265,
+114,
 1
 ],
 [
 "6b76e0d1bbd5",
 16,
-64,
+74,
+1
+],
+[
+"b7500b36037b",
+20,
+26,
 1
 ]
 ],
-"top_at": 1796387774.4220521
+"top_at": 1796388387.2718008
 }
