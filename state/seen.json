@@ -750,7 +750,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796362736.0,
 "tgtext": "Whales keep accumulating $ZEC!\n\nAnother 3 newly created wallets withdrew a total of 9,189 $ZEC ($7.79M) from #Wintermute and #Binance.\n\nhttps://arkm.com/explorer/address/t1TesVFDXEFGxmpEPi3AmXx69Yg8VCZyvP6\nhttps://arkm.com/explorer/address/t1R6sMErb3VdsZ5wxhCKbjjF1jBZBQzSug7\nhttps://arkm.com/explorer/address/t1XiB4r1nh1hqna7tUTWt8WQUvdjABqPRLt\nhttps://x.com/lookonchain/status/2127974081714860366",
 "title": "Whales keep accumulating ZEC!",
@@ -946,9 +946,10 @@
 "src": "Forbes",
 "srcs": [
 "Bitcoin News",
+"Coinpedia",
 "Forbes"
 ],
-"t": 1796378366.0975237,
+"t": 1796379283.4637582,
 "t0": 1796360340.0,
 "tgtext": "",
 "title": "Coinbase CEO Suddenly Declares \u2018Code Red\u2019 As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic",
@@ -961,7 +962,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796358794.0,
 "tgtext": "\u26a1\ufe0f NOW: Vitalik Buterin says Ethereum's post-quantum shift on the execution layer is fairly simple.\n\nMost users will only need to switch to an upcoming leanSPHINCS wallet once it launches.\n\nNews | Markets | YouTube",
 "title": "NOW: Vitalik Buterin says Ethereum's post-quantum shift on the execution layer is fairly simple.",
@@ -1209,9 +1210,10 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Around Prague",
 "Wu Blockchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796361603.0,
 "tgtext": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days\n\nOn December 3 (ET), spot Bitcoin ETFs recorded total net outflows of $716 million, with Morgan Stanley\u2019s MSBT being the only ETF to record net inflows. Spot Ethereum ETFs recorded total net outflows of $155 million, marking the 14th consecutive day of net outflows. \u2014 link\nBitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days",
@@ -1279,7 +1281,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796360445.0,
 "tgtext": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 $ETH ($23.64M) 2 months ago, bought another 10,380 $ETH ($19.91M) just 1 hour ago.  The whale has now accumulated 25,498 $ETH ($49.44M) at an average price of $2,382 and is sitting on $11.3M\u2026",
 "title": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 ETH ($23.64M) 2 months ago, bought another 10,380 ETH ($19.91M) just 1 hour ago. The whale has now accumulated 25,498 ETH ($49.44M) at an average price ",
@@ -1299,19 +1301,6 @@
 "url": "https://t.me/lookonchainchannel/11382",
 "urls": []
 },
-"5afbb6a30313": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796206740.0594308,
-"t0": 1796185216.0,
-"tgtext": "Highlight Clip: Quantus CEO: Should Satoshi's Bitcoin Be Frozen?\n\nQuantus CEO: Should Satoshi's Bitcoin Be Frozen?\n\nChristopher Smith, founder and CEO of the post-quantum blockchain Quantus, said in an interview with Wu Blockchain that the public keys of Satoshi's early Bitcoin addresses sit directly on-chain, making those coins the easiest targets for a quantum attack. The holding is worth roughly $50 to $60 billion. A theft followed by a market dump would hit the whole market. He said freezing or burning those assets would set a dangerous precedent, but that if it were up to him he would freeze them, set a migration deadline for users, and raise the block size.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos\n\n(Christopher Smith is an early Bitcoin developer and the co-founder of a post-quantum blockchain project backed by Balaji Srinivasan and others.) \u2014 link",
-"title": "Highlight Clip: Quantus CEO: Should Satoshi's Bitcoin Be Frozen?",
-"url": "https://t.me/wublockchainenglish/27018",
-"urls": []
-},
 "5c5510181321": {
 "coin": "ethereum",
 "src": "Wu Blockchain",
@@ -1320,7 +1309,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796364288.0,
 "tgtext": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators\n\nEthereum\u2019s second post-quantum devnet (pq-devnet-2) is planned to launch on December 8, with 65,536 validators across 182 nodes and post-quantum mechanisms enabled from genesis. Compared with the first devnet\u2019s 10,000 validators and 20 nodes, the new devnet will derive post-quantum keys from mnemonics under ERC-8517, adopt the ERC-8519 keystore format, introduce rotating validator committee counts, and expand telemetry coverage to all clients. \u2014 link",
 "title": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators",
@@ -1754,7 +1743,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796360549.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05\n\nH.K. Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders on HK stocks.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05",
@@ -1782,7 +1771,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796364847.0,
 "tgtext": "A whale holding 16,350 $BTC ($874M) deposited 1,000 $BTC ($53.45M) into #Coinbase.\n\nhttps://arkm.com/explorer/tx/b7af34542d09b5d5736cfc907f875315c23aa4eed2383b40ee4bb08850f86bce",
 "title": "A whale holding 16,350 BTC ($874M) deposited 1,000 BTC ($53.45M) into Coinbase.",
@@ -2509,7 +2498,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796366779.0,
 "tgtext": "\ud83d\udea8 UPDATE: The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.\n\nNews | Markets | YouTube",
 "title": "The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.",
@@ -2796,7 +2785,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796378976.66345,
+"t": 1796379587.0330763,
 "t0": 1796371108.0,
 "tgtext": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases\n\nHyperliquid announced that it is transitioning to post-quantum cryptography as a top priority. Hyperliquid L1 currently uses secp256k1 ECDSA for both user and validator signatures, while HyperBFT consensus does not rely on BLS or other signature aggregation schemes. Hyperliquid plans to migrate to post-quantum signatures once testing is complete, aiming to remain compatible with post-quantum standards adopted by Ethereum and the broader EVM ecosystem. A technical proposal is expected in Q1 2027, followed by testnet and mainnet releases. Hyperliquid stated that assets on its L1 remain safe against known attacks today, and no action is required from users. \u2014 link\n\ud83d\udea8 JUST IN: Hyperliquid makes quantum-resistant security a top priority, with technical proposals expected in Q1 2027.\n\nNews | Markets | YouTube",
 "title": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases",
@@ -2922,6 +2911,19 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week\u2019s interest rate decision.\n\nNews | Markets | YouTube",
 "title": "Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week\u2019s interest rate decision.",
 "url": "https://t.me/cointelegraph/73712",
+"urls": []
+},
+"bfb2361b7d06": {
+"coin": "cardano",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796379587.0330763,
+"t0": 1796361803.0,
+"tgtext": "\u26a1\ufe0f TODAY: Cardano founder Charles Hoskinson says Satoshi's coins will get stolen.\n\n \"Bitcoin cannot handle this attack. It requires Satoshi to move his coins himself.\"\n\nNews | Markets | YouTube",
+"title": "TODAY: Cardano founder Charles Hoskinson says Satoshi's coins will get stolen.",
+"url": "https://t.me/cointelegraph/73723",
 "urls": []
 },
 "c1d6c2bda981": {
@@ -3157,7 +3159,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796378976.66345,
+"t": 1796379283.4637582,
 "t0": 1796357963.0,
 "tgtext": "JUST IN: Cardano founder Charles Hoskinson says Satoshi Nakamoto's Bitcoin will be stolen.\n\n\"Bitcoin cannot handle this attack. It requires Satoshi to move his coins.\"\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\n\u26a1\ufe0f TODAY: Cardano founder Charles Hoskinson says Satoshi's coins will get stolen.\n\n \"Bitcoin cannot handle this attack. It requires Satoshi to move his coins himself.\"\n\nNews | Markets | YouTube",
 "title": "TODAY: Cardano founder Charles Hoskinson says Satoshi's coins will get stolen.",
@@ -3880,44 +3882,44 @@
 "probs": {
 "002e2e23d7ea": 0.404,
 "0526e9ed5a80": 0.277,
-"05d7dbcffa47": 0.049,
-"162bef36842d": 0.038,
 "1743305fff69": 0.105,
-"23aca45d344d": 0.053,
 "27a4f5d26808": 0.198,
+"2e980b379c37": 0.066,
 "3189e1b46eb7": 0.031,
 "36bdbf953aed": 0.598,
 "3a739a179e6b": 0.239,
-"400396f8f95d": 0.481,
+"3af3174035b5": 0.322,
+"3dffd9c94b82": 0.208,
 "4b1758d70ca8": 0.038,
-"57b048c52f64": 0.824,
+"51a56749ba35": 0.13,
+"57b048c52f64": 0.714,
 "58bddeb90792": 0.958,
 "5c5510181321": 0.947,
 "64c96413cfcd": 0.089,
-"78f7a83e386d": 0.098,
-"802a0f3614de": 0.587,
+"764d855077c9": 0.084,
 "809655a969b6": 0.951,
 "84f7e478e81f": 0.036,
-"85ee13819b2d": 0.335,
-"881e4cb724ba": 0.067,
 "8a43fa5669f0": 0.054,
-"9114c698ecff": 0.031,
 "93aa016569e2": 0.017,
 "9858ed0e58b3": 0.028,
 "a212d3501263": 0.12,
-"a3bd9c0b3357": 0.101,
+"a3bd9c0b3357": 0.04,
 "a590113f2de7": 0.259,
 "a8a253c5cf47": 0.497,
 "b07510f715f5": 0.565,
 "b8ce0d24f2b3": 0.084,
+"bfb2361b7d06": 0.505,
+"c204e7356759": 0.363,
 "c2fc9c4eec7f": 0.059,
-"c859e2970baf": 0.056,
-"cb8471ae7817": 0.631,
+"d0a4c7d71246": 0.027,
 "d709d7f57ab9": 0.03,
-"d99859a5718a": 0.063,
+"d99859a5718a": 0.078,
+"e5ed970ad323": 0.196,
 "ec3d263d0523": 0.092,
+"f4cb311c96bb": 0.027,
 "f61c4366db73": 0.338,
-"fa3f8f80f022": 0.078
+"fa3f8f80f022": 0.078,
+"fef4cbb520b5": 0.217
 },
 "sent": [
 {
@@ -6074,64 +6076,64 @@
 "top": [
 [
 "58bddeb90792",
-7,
-309,
+6,
+319,
 1
 ],
 [
 "809655a969b6",
-25,
-235,
+24,
+246,
 1
 ],
 [
 "5c5510181321",
-22,
-245,
+21,
+255,
 3
 ],
 [
 "57b048c52f64",
-29,
-290,
-1
-],
-[
-"cb8471ae7817",
-23,
-350,
+50,
+300,
 2
 ],
 [
 "36bdbf953aed",
-6,
-271,
+5,
+281,
 1
 ],
 [
 "802a0f3614de",
-2,
-307,
+0,
+317,
 1
 ],
 [
 "b07510f715f5",
 20,
-131,
+141,
 2
 ],
 [
+"bfb2361b7d06",
+20,
+296,
+1
+],
+[
 "a8a253c5cf47",
-7,
-203,
+6,
+213,
 1
 ],
 [
 "41f669b03d9f",
 0,
-336,
+347,
 1
 ]
 ],
-"top_at": 1796378976.66345
+"top_at": 1796379587.0330763
 }
