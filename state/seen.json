@@ -227,7 +227,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796411967.0,
 "tgtext": "JUST IN: Binance founder CZ says \"a crisis is an opportunity\" following crypto market crash.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Binance founder CZ says \"a crisis is an opportunity\" following crypto market crash.",
@@ -235,14 +235,14 @@
 "urls": []
 },
 "10a953d9968f": {
-"coin": "bitcoin",
+"coin": "",
 "src": "New York Post",
 "srcs": [
 "Cointelegraph",
 "New York Post",
 "Yahoo Finance"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796407381.0,
 "tgtext": "\ud83d\udea8 BIG: Bitcoin falls below $50K for the first time in over two years.\n\nNews | Markets | YouTube",
 "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
@@ -377,22 +377,6 @@
 "title": "JPMorgan says Bitcoin and gold could soon recover as traders begin closing short positions.",
 "url": "https://t.me/WatcherGuru/16517",
 "urls": []
-},
-"1ab3fa8f25b0": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"Decrypt"
-],
-"t": 1796249406.2990365,
-"t0": 1796229601.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST:  Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, Axios reports\n\nNews | Markets | YouTube",
-"title": "Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday and call for immediate action, Axios reports",
-"url": "https://t.me/cointelegraph/73681",
-"urls": [
-"https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence"
-]
 },
 "1c2d6269dc30": {
 "coin": "",
@@ -832,6 +816,25 @@
 "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614"
 ]
 },
+"36afc0bebebd": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Bitcoin Magazine",
+"CoinDesk",
+"CryptoPotato",
+"CryptoRank",
+"Watcher.Guru"
+],
+"t": 1796421990.423251,
+"t0": 1796406466.0,
+"tgtext": "BREAKING: Bitcoin crashes below $50,000 for the first time since 2024.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nBTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell below $1,550 and is currently trading at $1,546, down 0.70% on the day. According to CoinGlass, total crypto liquidations over the past 24 hours reached $965.15 million, including $655.36 million in longs and $309.79 million in shorts. The largest single liquidation occurred on Binance\u2019s BTCUSDT pair, valued at $6.04 million. \u2014 link",
+"title": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours",
+"url": "https://t.me/wublockchainenglish/27060",
+"urls": [
+"https://bitcoinmagazine.com/markets/bitcoin-price-below-50000"
+]
+},
 "36bdbf953aed": {
 "coin": "",
 "src": "Lookonchain",
@@ -943,14 +946,14 @@
 "urls": []
 },
 "3da012a6189b": {
-"coin": "usd1-wlfi",
+"coin": "",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796401561.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the $WLFI selloff and $USD1 depeg.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddea\ud83c\uddfa European Central Bank President Christine Lagarde selected as next Chair of the World Economic Forum.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the WLFI selloff and USD1 depeg.",
@@ -1036,7 +1039,7 @@
 "urls": []
 },
 "4293225de339": {
-"coin": "bitcoin",
+"coin": "",
 "src": "BigGo Finance",
 "srcs": [
 "BigGo Finance",
@@ -1045,7 +1048,7 @@
 "Pluang",
 "Yahoo Finance"
 ],
-"t": 1796421379.8011937,
+"t": 1796422293.4983537,
 "t0": 1796404716.0,
 "tgtext": "",
 "title": "Bitcoin Slips Below $50,000 as Quantum Fears Rattle Crypto Markets; Schiff Sees Record Plunge",
@@ -1884,7 +1887,7 @@
 ]
 },
 "81e42f2c656b": {
-"coin": "hyperliquid",
+"coin": "",
 "src": "The Block",
 "srcs": [
 "Cryptonews.net",
@@ -1893,7 +1896,7 @@
 "Wu Blockchain",
 "www.tokenpost.com"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796416505.0,
 "tgtext": "Fidelity Files for Hyperliquid and NEAR ETFs\n\nBloomberg ETF analyst James Seyffart said Fidelity has filed applications to launch ETFs tracking Hyperliquid (HYPE) and NEAR Protocol (NEAR). \u2014 link",
 "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
@@ -2009,16 +2012,16 @@
 "urls": []
 },
 "88a62c6f3f7a": {
-"coin": "bitcoin",
+"coin": "",
 "src": "Wu Blockchain",
 "srcs": [
 "Bitcoin Magazine",
 "CoinDesk",
-"Watcher.Guru",
-"Wu Blockchain",
-"Yahoo Finance"
+"CryptoPotato",
+"CryptoRank",
+"Watcher.Guru"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796407273.0,
 "tgtext": "BREAKING: Bitcoin crashes below $50,000 for the first time since 2024.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nBTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell below $1,550 and is currently trading at $1,546, down 0.70% on the day. According to CoinGlass, total crypto liquidations over the past 24 hours reached $965.15 million, including $655.36 million in longs and $309.79 million in shorts. The largest single liquidation occurred on Binance\u2019s BTCUSDT pair, valued at $6.04 million. \u2014 link",
 "title": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours",
@@ -3477,18 +3480,20 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"Bloomberg.com",
 "CoinDesk",
 "Crypto Briefing",
-"Traders Union",
-"Watcher.Guru",
-"bloomingbit"
+"Decrypt",
+"Traders Union"
 ],
-"t": 1796421379.8011937,
+"t": 1796422293.4983537,
 "t0": 1796406286.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.",
 "url": "https://t.me/WatcherGuru/16553",
-"urls": []
+"urls": [
+"https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
+]
 },
 "e22e8a5b0ddc": {
 "coin": "binancecoin",
@@ -3622,7 +3627,7 @@
 "Cointelegraph",
 "CryptoSlate"
 ],
-"t": 1796421683.0738459,
+"t": 1796421990.423251,
 "t0": 1796406301.0,
 "tgtext": "\u26a1\ufe0f NEW: Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d\n\nNews | Markets | YouTube",
 "title": "Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d",
@@ -3661,12 +3666,12 @@
 "urls": []
 },
 "eec102134438": {
-"coin": "ethereum",
+"coin": "",
 "src": "Lookonchain",
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796400810.0,
 "tgtext": "An #Ethereum ICO participant \"0xC033\" transferred all 3,000 $ETH($4.68M) out after being dormant for 11+ years.\n\nHe invested only $930 in the ICO and received 3,000 $ETH \u2014 now worth $4.68M, a 5,032x return!\n\nhttps://etherscan.io/address/0xC033bE10cb48613bd5eBcb33ed4902f38b583003",
 "title": "An Ethereum ICO participant \"0xC033\" transferred all 3,000 ETH($4.68M) out after being dormant for 11+ years.",
@@ -3783,13 +3788,13 @@
 "urls": []
 },
 "f64f8dbc7d35": {
-"coin": "bitcoin",
+"coin": "",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796410162.0,
 "tgtext": "\ud83d\udea8 LATEST: Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin's market cap falls under $1 trillion.\n\n@WatcherGuru",
 "title": "Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.",
@@ -3827,15 +3832,15 @@
 "urls": []
 },
 "f83b6f1cc310": {
-"coin": "bitcoin",
+"coin": "",
 "src": "The Block",
 "srcs": [
 "CryptoSlate",
 "New York Post",
 "The Block",
-"Yahoo Finance"
+"Traders Union"
 ],
-"t": 1796421683.0738459,
+"t": 1796422293.4983537,
 "t0": 1796403240.0,
 "tgtext": "",
 "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
@@ -3973,45 +3978,45 @@
 },
 "probs": {
 "08dc2c78575d": 0.016,
-"0931f87ea543": 0.004,
-"0a0c450812d3": 0.015,
+"0931f87ea543": 0.008,
 "0e9cace169fd": 0.518,
-"10a953d9968f": 0.872,
-"1c522e192ee1": 0.091,
-"20164aa93834": 0.464,
-"27c2b66e123c": 0.095,
+"10a953d9968f": 0.886,
+"126bfc21d565": 0.034,
+"1c2d6269dc30": 0.204,
+"1c522e192ee1": 0.071,
+"27c2b66e123c": 0.024,
 "2acfd3f864a6": 0.122,
-"3013f2bc0524": 0.015,
-"3536a49c0d4e": 0.06,
-"4293225de339": 0.041,
-"5c8a568b81c6": 0.021,
-"6763c9903ead": 0.068,
-"689229663f50": 0.022,
-"6cd1def2ae4e": 0.007,
-"6e480da8fd38": 0.031,
-"81e42f2c656b": 0.797,
-"88a62c6f3f7a": 0.982,
-"8c1ffd283d9f": 0.037,
-"8f59abda20c0": 0.022,
+"3da012a6189b": 0.881,
+"4293225de339": 0.626,
+"42ffeb9571f2": 0.148,
+"60a0a31602a6": 0.165,
+"66b0fba55ca3": 0.23,
+"6763c9903ead": 0.093,
+"6cd1def2ae4e": 0.023,
+"81e42f2c656b": 0.854,
+"86533f0cacd5": 0.077,
+"88a62c6f3f7a": 0.978,
+"8abfdbd0fb1a": 0.02,
+"8c1ffd283d9f": 0.026,
+"8f59abda20c0": 0.042,
+"92c96c30ed6b": 0.287,
 "9948ec292789": 0.029,
-"9bac2091db59": 0.025,
-"ab924cd93476": 0.159,
-"b5a808d4c523": 0.039,
-"b84b02f244e6": 0.068,
-"c859e2970baf": 0.088,
+"a7207b5b53f3": 0.106,
+"ab924cd93476": 0.261,
+"b21e2f51cc0a": 0.02,
+"b378243d8bd2": 0.015,
+"b84b02f244e6": 0.203,
+"bb6b36d48c0a": 0.087,
 "cd3af1c6c013": 0.014,
-"cfa71255a84d": 0.022,
-"db6c7ef23d4d": 0.001,
-"dc2397c07605": 0.976,
+"db6c7ef23d4d": 0.007,
+"e007b41599c9": 0.92,
 "e30b8e100133": 0.158,
-"ea4d1cd600d7": 0.319,
-"ec58cc2daba7": 0.745,
+"ea4d1cd600d7": 0.398,
+"ec58cc2daba7": 0.456,
 "ecaef1e500ae": 0.015,
-"f471d91e77bd": 0.013,
-"f64f8dbc7d35": 0.964,
-"f83b6f1cc310": 0.786,
-"fa502d17e5c4": 0.045,
-"fb20b8609012": 0.013
+"f64f8dbc7d35": 0.781,
+"f83b6f1cc310": 0.943,
+"fa502d17e5c4": 0.045
 },
 "sent": [
 {
@@ -6201,64 +6206,64 @@
 "top": [
 [
 "88a62c6f3f7a",
-78,
-240,
-5
-],
-[
-"dc2397c07605",
 62,
-204,
-2
+250,
+6
 ],
 [
-"f64f8dbc7d35",
-34,
-192,
-2
+"f83b6f1cc310",
+67,
+318,
+4
+],
+[
+"e007b41599c9",
+74,
+267,
+7
 ],
 [
 "10a953d9968f",
-73,
-238,
+56,
+249,
 3
 ],
 [
 "3da012a6189b",
-18,
-335,
+16,
+346,
 3
 ],
 [
 "81e42f2c656b",
 54,
-86,
+96,
 5
 ],
 [
-"f83b6f1cc310",
-84,
-307,
-4
+"f64f8dbc7d35",
+18,
+202,
+2
 ],
 [
-"ec58cc2daba7",
-49,
-256,
-3
+"4293225de339",
+47,
+293,
+5
 ],
 [
 "eec102134438",
-19,
-348,
+0,
+358,
 1
 ],
 [
 "0e9cace169fd",
 28,
-162,
+172,
 1
 ]
 ],
-"top_at": 1796421683.0738459
+"top_at": 1796422293.4983537
 }
