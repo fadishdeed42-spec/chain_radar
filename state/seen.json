@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796308919.5280976,
 1796310427.3817177,
 1796311041.1948934,
 1796319648.8252854,
@@ -17,7 +16,8 @@
 1796380507.5707486,
 1796381728.911365,
 1796385632.8476717,
-1796392972.6380064
+1796392972.6380064,
+1796395434.020684
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -255,7 +255,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796392891.0,
 "tgtext": "Over the past 2 days, a total of 8,143.5 $BTC($427M) has been activated after more than 10 years of dormancy, including:\n\n4,400 $BTC ($231M) from 88 miner wallets.\n\n3,744 $BTC ($196M) from 4 Bitcoin OG wallets.",
 "title": "Over the past 2 days, a total of 8,143.5 BTC($427M) has been activated after more than 10 years of dormancy, including:",
@@ -404,7 +404,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796394938.0,
 "tgtext": "JUST IN: $900 billion asset manager Bernstein predicts SpaceX $SPCX stock will nearly double as it begins sending data centers into space.\n\n@WatcherGuru",
 "title": "$900 billion asset manager Bernstein predicts SpaceX SPCX stock will nearly double as it begins sending data centers into space.",
@@ -534,7 +534,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796390625.0,
 "tgtext": "BlackRock just deposit 8,057 $BTC($418M) and 63,320 $ETH($99.8M) to #CoinbasePrime.\n\nhttps://arkm.com/explorer/entity/blackrock",
 "title": "BlackRock just deposit 8,057 BTC($418M) and 63,320 ETH($99.8M) to CoinbasePrime.",
@@ -629,6 +629,19 @@
 "tgtext": "",
 "title": "XRP fell below $0.90 on Dec. 3 as tracked venues recorded over $21 million in liquidations, mostly from long positions.",
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmhRd0l2Vk9OVmNybzl4ZUx6ZmFyRTBrT0NBc0l4NnNNYUlWOW9rOWpTREpUMW5SQjF1LUhKLUpTQWMtUHB3S3AzXzctZGFlVWF0T3FGTFJfWEtDTHFLYkN3ZTZQeWFfZXJGVUFJWm5CeExrRTNPbGFfamtYYWdNdC1xVktIN3Jsa2RqcjROclY1WEk?oc=5",
+"urls": []
+},
+"28b2a2cb0bca": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796395737.1345274,
+"t0": 1796395243.0,
+"tgtext": "WuBlockchain Weekly: AI Cryptography Fears Trigger Bitcoin Slump, Trump-Linked Crypto Projects Cost Investors $5.6B, SEC Eyes Tokenized Securities Rules\n\nNew cryptographic findings from OpenAI and Anthropic triggered an NSA warning as Bitcoin fell toward $50,000. Trump signed a bill requiring data centers, including crypto mining facilities, to cover grid costs. USD1 reserves fall short of GENIUS Act requirements. The SEC plans broader rulemaking for tokenized securities, while California sued Kalshi over alleged illegal sports betting. Trump-linked crypto projects have caused over $5.6B in investor losses. For the full weekly roundup, subscribe to our Substack: \u2014 link",
+"title": "WuBlockchain Weekly: AI Cryptography Fears Trigger Bitcoin Slump, Trump-Linked Crypto Projects Cost Investors $5.6B, SEC Eyes Tokenized Securities Rules",
+"url": "https://t.me/wublockchainenglish/27058",
 "urls": []
 },
 "29b575efb7f2": {
@@ -1362,7 +1375,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796391161.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: U.S. nonfarm payrolls decline by 6,000 in November versus 90,000 expected.\n\nNews | Markets | YouTube\nU.S. November Nonfarm Payrolls Fall by 6,000, Far Below Expectations\n\nU.S. nonfarm payrolls fell by 6,000 in November, compared with expectations for an increase of 92,000. October's figure was revised down from 165,000 to 144,000. The unemployment rate came in at 4.0%, versus 4.1% expected and 4.1% previously. Average hourly earnings rose 3.0% YoY and 0.2% MoM, versus expectations of 3.0% and 0.3%, respectively. \u2014 link",
 "title": "BIG: U.S. nonfarm payrolls decline by 6,000 in November versus 90,000 expected.",
@@ -1785,13 +1798,29 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Coinpaper",
 "Wu Blockchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796377657.0,
 "tgtext": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price",
 "url": "https://t.me/wublockchainenglish/27053",
+"urls": []
+},
+"7f125c206d5a": {
+"coin": "ripple",
+"src": "Pluang",
+"srcs": [
+"BigGo Finance",
+"Pluang",
+"www.tokenpost.com"
+],
+"t": 1796395737.1345274,
+"t0": 1796379900.0,
+"tgtext": "",
+"title": "XRP fell below $0.90 on Dec. 3 as tracked venues recorded over $21 million in liquidations, mostly from long positions.",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmhRd0l2Vk9OVmNybzl4ZUx6ZmFyRTBrT0NBc0l4NnNNYUlWOW9rOWpTREpUMW5SQjF1LUhKLUpTQWMtUHB3S3AzXzctZGFlVWF0T3FGTFJfWEtDTHFLYkN3ZTZQeWFfZXJGVUFJWm5CeExrRTNPbGFfamtYYWdNdC1xVktIN3Jsa2RqcjROclY1WEk?oc=5",
 "urls": []
 },
 "802a0f3614de": {
@@ -2155,19 +2184,6 @@
 "tgtext": "\ud83d\udea8 TODAY: Telegram founder Pavel Durov introduces new Telegram News Feed feature.\n\nPremium users in most countries get access from today.\n\nOther announcements at Blockchain Life 2026 include AI translation in over 100 languages, a TON-based prediction market and native GRAM staking.\n\nNews | Markets | YouTube",
 "title": "TODAY: Telegram founder Pavel Durov introduces new Telegram News Feed feature.",
 "url": "https://t.me/cointelegraph/73691",
-"urls": []
-},
-"92de9d2b66b7": {
-"coin": "",
-"src": "Binance",
-"srcs": [
-"Binance"
-],
-"t": 1796222890.253812,
-"t0": 1796205326.0,
-"tgtext": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin\n\n\nBinance is excited to announce that Monad (MON) will be added to Binance Simple Earn, \"Buy Crypto\", Binance Margin, Binance Convert and VIP Loan at the respective dates and timings listed below.\n\n\ud83d\udc49\ud83c\udffb Learn more here",
-"title": "Binance Will Add Monad (MON) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
-"url": "https://t.me/binance_announcements/9196",
 "urls": []
 },
 "93917dd8664d": {
@@ -2942,7 +2958,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796390241.0,
 "tgtext": "This trader accumulated 301 $BTC ($23.07M) at an average price of $76,650 between 2023 and 2025.\n\nAt the peak, he was up $14.87M in unrealized profit.\n\nBut he recently gave up and sold all 301 $BTC ($16.25M) at an average price of $53,996, taking a $6.82M loss!\n\nhttps://arkm.com/explorer/address/bc1qksndt0m9cwqw9wrvtv8jmmxa8d7lr0p3f0mtmh",
 "title": "This trader accumulated 301 BTC ($23.07M) at an average price of $76,650 between 2023 and 2025.",
@@ -3296,7 +3312,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796380228.0,
 "tgtext": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n@WatcherGuru\n\ud83d\udea8 UPDATE: \u201cThere is no immediate risk to your bank account or cryptocurrency,\u201d Elon Musk says amid AI security concerns.\n\nNews | Markets | YouTube",
 "title": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
@@ -3433,7 +3449,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796395127.39284,
+"t": 1796395737.1345274,
 "t0": 1796381488.0,
 "tgtext": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings\n\nBillionaire investor and longtime crypto supporter Mark Cuban said Bitcoin and most cryptocurrencies have lost their way, arguing that smart contracts have failed to deliver innovative applications comparable to those enabled by Apple's App Store. Cuban revealed that he still holds millions of dollars worth of crypto, though only a fraction of his previous holdings, in case his assessment is wrong. He added that tokenized RWAs may continue to grow but offer only marginal improvements over existing financial services. \u2014 link",
 "title": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings",
@@ -3668,23 +3684,6 @@
 "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
 "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"ef36b4e781bd": {
-"coin": "",
-"src": "CryptoRank",
-"srcs": [
-"Cointelegraph",
-"Crypto Briefing",
-"Crypto News",
-"CryptoRank",
-"Dosya Haber"
-],
-"t": 1796222580.9032412,
-"t0": 1796201490.0,
-"tgtext": "\ud83d\udea8 JUST IN: Binance confirms receiving funds from BitGo as it begins recovering assets frozen after the hack.\n\nNews | Markets | YouTube",
-"title": "Binance Hack Update: Abu Dhabi Court Gives Holders 14 Days to Return $6.3B Stolen Crypto",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0pCb0syZW1CZC1GUFVXcFNteXBYUFNpN0pSa3JtcHRzRVhhOFZwU21DSm1xRDY4MDJULVFIS0NjZ3otOTNBSGVSVC1pQjZRMFFSM1lEaUJlV0lhVUFBNGRycVVqTk9JU1Zsbm5XVVhFbFpoZnpWWmRBQ3RldnNWQWtMNi1Ld3ZFRXkwQ0t1VUJNR3IxSmpWT0Y2bkpQeUNnVG5SM0hLQlZBbmZSMnBpN3hTWEg?oc=5",
-"urls": []
 },
 "ef52d49d9605": {
 "coin": "bitcoin",
@@ -3945,83 +3944,48 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"028c9466db8f": 0.041,
-"03c2daa83f41": 0.205,
-"0526e9ed5a80": 0.449,
-"0df36b679523": 0.105,
-"13480945c24d": 0.994,
-"1f436fd809bf": 0.908,
-"228694be78b0": 0.429,
-"23b37ec424eb": 0.069,
-"256ed362d88f": 0.992,
-"2a3356b0250e": 0.056,
-"3dbf693ba781": 0.665,
-"3eff1515fc56": 0.49,
-"40b7fff3f053": 0.045,
-"42a6d2435111": 0.116,
-"4ad1f7de5bab": 0.076,
-"4b1758d70ca8": 0.077,
+"0252474922aa": 0.371,
+"13480945c24d": 0.942,
+"19f35563c044": 0.196,
+"1f436fd809bf": 0.987,
+"21c551e4f6ea": 0.267,
+"234c5884e7a0": 0.367,
+"256ed362d88f": 0.925,
+"28b2a2cb0bca": 0.959,
+"2f5f077150e1": 0.115,
+"3e18885e3d72": 0.223,
+"3eff1515fc56": 0.721,
+"42a6d2435111": 0.336,
+"4601af5e9591": 0.081,
+"554c0cf478c6": 0.027,
+"5b82699a4691": 0.043,
 "5dc56fc31575": 0.79,
-"6311b44afcb4": 0.092,
 "6805a81c6cc4": 0.065,
-"68b9176814fa": 0.062,
-"6b76e0d1bbd5": 0.243,
-"78f7a83e386d": 0.126,
-"7e0beeb0f468": 0.915,
-"824b392ec166": 0.153,
+"6b76e0d1bbd5": 0.59,
+"6d83710dfbfd": 0.33,
+"718ad32963a1": 0.258,
+"7e0beeb0f468": 0.86,
+"7f125c206d5a": 0.907,
 "8da909851b49": 0.569,
+"8e3c78f4a674": 0.091,
+"94d5c3e1ed9c": 0.212,
+"9b8004b82c3a": 0.39,
+"9b8366b13c19": 0.054,
 "a0b714c0e915": 0.753,
-"a3bd9c0b3357": 0.092,
+"a2e4b5c83cd5": 0.389,
+"a5f3712b999c": 0.08,
 "b16885df3435": 0.598,
-"b45353ecc21b": 0.107,
 "b7500b36037b": 0.169,
 "baf6b705cd6c": 0.889,
-"bd9d1d411fb8": 0.077,
-"c98f02aef723": 0.082,
+"bebfe9c4d83c": 0.063,
+"c6f7f7636f85": 0.079,
 "cf7baa0e3691": 0.959,
-"d54176577f84": 0.062,
-"d9b6a5e4bf40": 0.849,
 "df40ac7688fc": 0.281,
-"e5309d062f0d": 0.052,
 "eb76b172180d": 0.244,
-"f0db25a7ffe9": 0.083
+"f339982b264f": 0.33,
+"f44d82589cb1": 0.135
 },
 "sent": [
-{
-"e": [
-"december",
-"liquidation",
-"losses",
-"near",
-"november",
-"raise",
-"risk",
-"starts"
-],
-"k": [
-"crash"
-],
-"t": 1796220499.9227233,
-"u": [
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMW1BaVFvQ2FfWUFpZkJEZ1BLemtwdFp0T3NxYm0xdk5LSGhwbmtUWWZsUHJJeHNYWWhpZThzMDB1YUtxY0dfZXdtWG1tMnJuc0RqcklEM0VWZw?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEM3k3b2V1cnBNVUdlOFIweDRJSWI5OE9vdDlMYkxEVmRIMFVLcDZkWWdfRjJTR25TQ21QUjdXOHR5U2VZc2Fka0VhNEdxUk1UWnBKekwxOGl5dw?oc=5",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3B2TlMySVRSY2lRMHEwYmVMTHNBN0VrNmtYb0JVclpVcHAzVmtUNk5odlJyM1JEWExsTUFRUGdXS1dRTXk5OHl6WEtINTZPUS05MGFHYlo0Qmk3cVZfY0NhMV9mQ3UxR0xVNUREcWhNdndiN0N1SjVIYk5SSGNVME0zS2FnaV8zdWJpNFFUb3Y3Ums2eS1YYmo0Z2hBQ0FCTTE4RmZkODV6M00?oc=5",
-"https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise"
-],
-"w": [
-"$60",
-"000",
-"bitcoin",
-"december",
-"liquidation",
-"losses",
-"near",
-"november",
-"raise",
-"risk",
-"starts"
-]
-},
 {
 "e": [
 "alpaca",
@@ -6185,71 +6149,113 @@
 "total",
 "years"
 ]
+},
+{
+"e": [
+"cost",
+"cryptography",
+"eyes",
+"fears",
+"linked",
+"projects",
+"rules",
+"securities",
+"slump",
+"tokenized",
+"trigger",
+"trump",
+"weekly",
+"wublockchain"
+],
+"k": [],
+"t": 1796395434.020684,
+"u": [
+"https://t.me/wublockchainenglish/27058"
+],
+"w": [
+"bitcoin",
+"cost",
+"cryptography",
+"eyes",
+"fears",
+"investors",
+"linked",
+"projects",
+"rules",
+"sec",
+"securities",
+"slump",
+"tokenized",
+"trigger",
+"trump",
+"weekly",
+"wublockchain"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"1f436fd809bf",
+25,
+13,
+1
+],
+[
+"cf7baa0e3691",
+28,
+258,
+3
+],
+[
+"28b2a2cb0bca",
+47,
+8,
+1
+],
+[
 "13480945c24d",
 16,
-37,
+47,
 1
 ],
 [
 "256ed362d88f",
 24,
-75,
+85,
 1
 ],
 [
-"cf7baa0e3691",
-29,
-248,
+"7f125c206d5a",
+55,
+264,
 3
-],
-[
-"7e0beeb0f468",
-23,
-291,
-1
-],
-[
-"1f436fd809bf",
-25,
-3,
-1
 ],
 [
 "baf6b705cd6c",
 16,
-81,
+92,
 1
 ],
 [
+"7e0beeb0f468",
+31,
+301,
+2
+],
+[
 "d9b6a5e4bf40",
-4,
-227,
+3,
+237,
 1
 ],
 [
 "5dc56fc31575",
 20,
-66,
+76,
 2
-],
-[
-"a0b714c0e915",
-18,
-48,
-1
-],
-[
-"3dbf693ba781",
-10,
-22,
-1
 ]
 ],
-"top_at": 1796395127.39284
+"top_at": 1796395737.1345274
 }
