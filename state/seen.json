@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796290954.8996403,
-1796293109.7566924,
 1796294341.6485987,
 1796305207.3781002,
 1796308919.5280976,
@@ -17,16 +15,19 @@
 1796325345.846942,
 1796342947.288579,
 1796348775.8755646,
-1796360702.765925
+1796360702.765925,
+1796380507.5707486
 ],
 "menu": {
 "002e2e23d7ea": {
 "coin": "bitcoin",
 "src": "Pluang",
 "srcs": [
-"Pluang"
+"Incrypted",
+"Pluang",
+"Traders Union"
 ],
-"t": 1796376229.731001,
+"t": 1796380507.5707486,
 "t0": 1796362618.0,
 "tgtext": "",
 "title": "Bitcoin fell toward $50,000 amid $2.81 billion in crypto liquidations, while STRK, ALGO and ZEC gained.",
@@ -219,22 +220,6 @@
 "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
 "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
-]
-},
-"0d4220c92084": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"The Block",
-"The Crypto Times"
-],
-"t": 1796207963.0558648,
-"t0": 1796191768.0,
-"tgtext": "",
-"title": "\u2018I am not going away\u2019: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-"url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-"urls": [
-"https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
 ]
 },
 "11875f05fb20": {
@@ -750,7 +735,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796362736.0,
 "tgtext": "Whales keep accumulating $ZEC!\n\nAnother 3 newly created wallets withdrew a total of 9,189 $ZEC ($7.79M) from #Wintermute and #Binance.\n\nhttps://arkm.com/explorer/address/t1TesVFDXEFGxmpEPi3AmXx69Yg8VCZyvP6\nhttps://arkm.com/explorer/address/t1R6sMErb3VdsZ5wxhCKbjjF1jBZBQzSug7\nhttps://arkm.com/explorer/address/t1XiB4r1nh1hqna7tUTWt8WQUvdjABqPRLt\nhttps://x.com/lookonchain/status/2127974081714860366",
 "title": "Whales keep accumulating ZEC!",
@@ -949,7 +934,7 @@
 "CCN.com",
 "Forbes"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796360340.0,
 "tgtext": "",
 "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
@@ -1197,9 +1182,10 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Around Prague",
 "Wu Blockchain"
 ],
-"t": 1796379894.4876652,
+"t": 1796380811.4323585,
 "t0": 1796361603.0,
 "tgtext": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days\n\nOn December 3 (ET), spot Bitcoin ETFs recorded total net outflows of $716 million, with Morgan Stanley\u2019s MSBT being the only ETF to record net inflows. Spot Ethereum ETFs recorded total net outflows of $155 million, marking the 14th consecutive day of net outflows. \u2014 link\nBitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days",
@@ -1267,7 +1253,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796360445.0,
 "tgtext": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 $ETH ($23.64M) 2 months ago, bought another 10,380 $ETH ($19.91M) just 1 hour ago.  The whale has now accumulated 25,498 $ETH ($49.44M) at an average price of $2,382 and is sitting on $11.3M\u2026",
 "title": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 ETH ($23.64M) 2 months ago, bought another 10,380 ETH ($19.91M) just 1 hour ago. The whale has now accumulated 25,498 ETH ($49.44M) at an average price ",
@@ -1295,7 +1281,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796364288.0,
 "tgtext": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators\n\nEthereum\u2019s second post-quantum devnet (pq-devnet-2) is planned to launch on December 8, with 65,536 validators across 182 nodes and post-quantum mechanisms enabled from genesis. Compared with the first devnet\u2019s 10,000 validators and 20 nodes, the new devnet will derive post-quantum keys from mnemonics under ERC-8517, adopt the ERC-8519 keystore format, introduce rotating validator committee counts, and expand telemetry coverage to all clients. \u2014 link",
 "title": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators",
@@ -1625,7 +1611,7 @@
 "Wu Blockchain",
 "www.tmgm.com"
 ],
-"t": 1796380198.2604508,
+"t": 1796380507.5707486,
 "t0": 1796361181.0,
 "tgtext": "Bitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple \u2013 BTC falls to lowest level since August 2024 as ETH retreats to April 2025 levels and XRP slides to November 2024 levels",
@@ -1746,7 +1732,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796360549.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05\n\nH.K. Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders on HK stocks.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05",
@@ -1774,7 +1760,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796364847.0,
 "tgtext": "A whale holding 16,350 $BTC ($874M) deposited 1,000 $BTC ($53.45M) into #Coinbase.\n\nhttps://arkm.com/explorer/tx/b7af34542d09b5d5736cfc907f875315c23aa4eed2383b40ee4bb08850f86bce",
 "title": "A whale holding 16,350 BTC ($874M) deposited 1,000 BTC ($53.45M) into Coinbase.",
@@ -2516,7 +2502,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796366779.0,
 "tgtext": "\ud83d\udea8 UPDATE: The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.\n\nNews | Markets | YouTube",
 "title": "The Crypto Fear & Greed Index sinks to 6, deep in \"Extreme Fear\" and its lowest reading since Feb. 12.",
@@ -2803,7 +2789,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796380198.2604508,
+"t": 1796380811.4323585,
 "t0": 1796371108.0,
 "tgtext": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases\n\nHyperliquid announced that it is transitioning to post-quantum cryptography as a top priority. Hyperliquid L1 currently uses secp256k1 ECDSA for both user and validator signatures, while HyperBFT consensus does not rely on BLS or other signature aggregation schemes. Hyperliquid plans to migrate to post-quantum signatures once testing is complete, aiming to remain compatible with post-quantum standards adopted by Ethereum and the broader EVM ecosystem. A technical proposal is expected in Q1 2027, followed by testnet and mainnet releases. Hyperliquid stated that assets on its L1 remain safe against known attacks today, and no action is required from users. \u2014 link\n\ud83d\udea8 JUST IN: Hyperliquid makes quantum-resistant security a top priority, with technical proposals expected in Q1 2027.\n\nNews | Markets | YouTube",
 "title": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases",
@@ -2965,7 +2951,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796377451.8317595,
+"t": 1796380507.5707486,
 "t0": 1796369125.0,
 "tgtext": "",
 "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
@@ -3236,6 +3222,20 @@
 "tgtext": "\ud83d\udea8 JUST IN: Cloudflare moves its deadline for full post-quantum cryptography adoption from 2029 to 2027. \n\nNews | Markets | YouTube",
 "title": "Cloudflare moves its deadline for full post-quantum cryptography adoption from 2029 to 2027.",
 "url": "https://t.me/cointelegraph/73704",
+"urls": []
+},
+"cf7baa0e3691": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Cointelegraph",
+"Watcher.Guru"
+],
+"t": 1796380811.4323585,
+"t0": 1796380228.0,
+"tgtext": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n@WatcherGuru\n\ud83d\udea8 UPDATE: \u201cThere is no immediate risk to your bank account or cryptocurrency,\u201d Elon Musk says amid AI security concerns.\n\nNews | Markets | YouTube",
+"title": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
+"url": "https://t.me/WatcherGuru/16535",
 "urls": []
 },
 "d0b8c3a944f3": {
@@ -3898,26 +3898,25 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
+"03c2daa83f41": 0.108,
 "0526e9ed5a80": 0.277,
 "0db634699b4a": 0.081,
 "1743305fff69": 0.105,
-"1f33564cc24d": 0.037,
-"27a4f5d26808": 0.273,
+"27a4f5d26808": 0.374,
 "3189e1b46eb7": 0.031,
 "36bdbf953aed": 0.598,
 "3a739a179e6b": 0.239,
-"3af3174035b5": 0.322,
 "400396f8f95d": 0.811,
-"41f669b03d9f": 0.483,
 "4b1758d70ca8": 0.038,
-"57b048c52f64": 0.138,
+"57b048c52f64": 0.792,
 "58bddeb90792": 0.958,
 "5c5510181321": 0.905,
 "64c96413cfcd": 0.089,
-"7330963ab1da": 0.837,
 "764d855077c9": 0.084,
 "809655a969b6": 0.951,
 "84f7e478e81f": 0.045,
+"89ff8dfaae5a": 0.043,
+"9011e293798b": 0.103,
 "93aa016569e2": 0.017,
 "9858ed0e58b3": 0.028,
 "9e3615539e07": 0.036,
@@ -3928,120 +3927,19 @@
 "a8a253c5cf47": 0.497,
 "b07510f715f5": 0.565,
 "b8ce0d24f2b3": 0.084,
+"bd9d1d411fb8": 0.038,
 "bfb2361b7d06": 0.353,
-"c204e7356759": 0.466,
+"c204e7356759": 0.318,
 "c2fc9c4eec7f": 0.059,
-"c859e2970baf": 0.056,
+"cf7baa0e3691": 0.853,
 "d0a4c7d71246": 0.027,
 "d709d7f57ab9": 0.076,
 "d99859a5718a": 0.078,
-"f4cb311c96bb": 0.027,
-"f61c4366db73": 0.338,
+"e5ed970ad323": 0.062,
+"ec3d263d0523": 0.092,
 "fa3f8f80f022": 0.078
 },
 "sent": [
-{
-"e": [
-"binance",
-"list",
-"mon",
-"monad",
-"other",
-"ritual",
-"tokens",
-"upbit"
-],
-"k": [],
-"t": 1796198510.0251667,
-"u": [
-"https://t.me/binance_announcements/9193",
-"https://t.me/wublockchainenglish/27021"
-],
-"w": [
-"binance",
-"list",
-"mon",
-"monad",
-"other",
-"ritual",
-"tokens",
-"upbit"
-]
-},
-{
-"e": [
-"binance"
-],
-"k": [],
-"t": 1796203070.7820895,
-"u": [
-"https://t.me/lookonchainchannel/11374"
-],
-"w": [
-"$121",
-"000",
-"binance",
-"btc",
-"deposited",
-"hours",
-"past",
-"whale"
-]
-},
-{
-"e": [
-"fight",
-"trader"
-],
-"k": [],
-"t": 1796205209.881607,
-"u": [
-"https://t.me/lookonchainchannel/11375"
-],
-"w": [
-"$140k",
-"0x4de4",
-"aster",
-"chased",
-"dex",
-"fight",
-"long",
-"opened",
-"pump",
-"trader"
-]
-},
-{
-"e": [
-"dec",
-"flows",
-"sol"
-],
-"k": [
-"etf",
-"record"
-],
-"t": 1796207043.962362,
-"u": [
-"https://t.me/cointelegraph/73671"
-],
-"w": [
-"btc",
-"dec",
-"etf",
-"etfs",
-"eth",
-"flows",
-"inflows",
-"net",
-"outflows",
-"recorded",
-"saw",
-"sol",
-"spot",
-"while"
-]
-},
 {
 "e": [
 "league",
@@ -6087,6 +5985,34 @@
 "holding",
 "whale"
 ]
+},
+{
+"e": [
+"elon",
+"musk"
+],
+"k": [
+"ban"
+],
+"t": 1796380507.5707486,
+"u": [
+"https://t.me/WatcherGuru/16535"
+],
+"w": [
+"account",
+"bank",
+"cryptocurrency",
+"cryptography",
+"elon",
+"following",
+"found",
+"immediate",
+"musk",
+"risk",
+"there",
+"vulnerability",
+"your"
+]
 }
 ],
 "stories": {},
@@ -6094,64 +6020,64 @@
 "top": [
 [
 "58bddeb90792",
-5,
-329,
+3,
+339,
 1
 ],
 [
 "809655a969b6",
-22,
-256,
+21,
+266,
 1
 ],
 [
 "5c5510181321",
-19,
-265,
+18,
+275,
 3
 ],
 [
-"7330963ab1da",
-57,
-317,
-5
+"cf7baa0e3691",
+36,
+10,
+2
 ],
 [
 "400396f8f95d",
-55,
-331,
+54,
+341,
 3
 ],
 [
+"57b048c52f64",
+47,
+320,
+2
+],
+[
 "36bdbf953aed",
-4,
-291,
+2,
+301,
 1
 ],
 [
 "802a0f3614de",
 0,
-327,
+338,
 1
 ],
 [
 "b07510f715f5",
 20,
-152,
+162,
 2
 ],
 [
 "a8a253c5cf47",
-5,
-224,
+3,
+234,
 1
-],
-[
-"a590113f2de7",
-59,
-265,
-3
 ]
 ],
-"top_at": 1796380198.2604508
+"top_at": 1796380811.4323585
 }
