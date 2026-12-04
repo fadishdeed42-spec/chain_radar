@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796294341.6485987,
 1796305207.3781002,
 1796308919.5280976,
 1796310427.3817177,
@@ -16,7 +15,8 @@
 1796342947.288579,
 1796348775.8755646,
 1796360702.765925,
-1796380507.5707486
+1796380507.5707486,
+1796381728.911365
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -27,7 +27,7 @@
 "Pluang",
 "Traders Union"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796362618.0,
 "tgtext": "",
 "title": "Bitcoin fell toward $50,000 amid $2.81 billion in crypto liquidations, while STRK, ALGO and ZEC gained.",
@@ -735,7 +735,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796362736.0,
 "tgtext": "Whales keep accumulating $ZEC!\n\nAnother 3 newly created wallets withdrew a total of 9,189 $ZEC ($7.79M) from #Wintermute and #Binance.\n\nhttps://arkm.com/explorer/address/t1TesVFDXEFGxmpEPi3AmXx69Yg8VCZyvP6\nhttps://arkm.com/explorer/address/t1R6sMErb3VdsZ5wxhCKbjjF1jBZBQzSug7\nhttps://arkm.com/explorer/address/t1XiB4r1nh1hqna7tUTWt8WQUvdjABqPRLt\nhttps://x.com/lookonchain/status/2127974081714860366",
 "title": "Whales keep accumulating ZEC!",
@@ -932,9 +932,10 @@
 "srcs": [
 "Bitcoin News",
 "CCN.com",
+"Coinpedia",
 "Forbes"
 ],
-"t": 1796381118.315882,
+"t": 1796381728.911365,
 "t0": 1796360340.0,
 "tgtext": "",
 "title": "Benjamin Cowen Warns of $30,000 Bitcoin Crash as ETFs Shed $716M Ahead of US Jobs Report",
@@ -1184,7 +1185,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796361603.0,
 "tgtext": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days\n\nOn December 3 (ET), spot Bitcoin ETFs recorded total net outflows of $716 million, with Morgan Stanley\u2019s MSBT being the only ETF to record net inflows. Spot Ethereum ETFs recorded total net outflows of $155 million, marking the 14th consecutive day of net outflows. \u2014 link\nBitcoin Realized Losses Hit Record $8B+ as BTC Falls Below Realized Price\n\nAccording to onchain analyst Darkfost, Bitcoin fell 10.3% on December 3 to a low near $50,800, while onchain realized losses exceeded $8 billion, the highest on record. More than $18 billion in UTXO consolidation activity may have inflated the loss figure. Exchange inflows also rose, with Binance\u2019s weekly average reaching 8,300 BTC, while Bitcoin fell below its realized price for the first time in more than three years. \u2014 link",
 "title": "Spot Bitcoin ETFs Record $716M in Net Outflows, Ethereum ETFs Extend Outflow Streak to 14 Days",
@@ -1252,7 +1253,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796360445.0,
 "tgtext": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 $ETH ($23.64M) 2 months ago, bought another 10,380 $ETH ($19.91M) just 1 hour ago.  The whale has now accumulated 25,498 $ETH ($49.44M) at an average price of $2,382 and is sitting on $11.3M\u2026",
 "title": "Whale 0x4cee, who made $3.66M buying low and selling high on 10,500 ETH ($23.64M) 2 months ago, bought another 10,380 ETH ($19.91M) just 1 hour ago. The whale has now accumulated 25,498 ETH ($49.44M) at an average price ",
@@ -1280,7 +1281,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796364288.0,
 "tgtext": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators\n\nEthereum\u2019s second post-quantum devnet (pq-devnet-2) is planned to launch on December 8, with 65,536 validators across 182 nodes and post-quantum mechanisms enabled from genesis. Compared with the first devnet\u2019s 10,000 validators and 20 nodes, the new devnet will derive post-quantum keys from mnemonics under ERC-8517, adopt the ERC-8519 keystore format, introduce rotating validator committee counts, and expand telemetry coverage to all clients. \u2014 link",
 "title": "Ethereum\u2019s Second Post-Quantum Devnet Planned for December 8 With 65,536 Validators",
@@ -1731,7 +1732,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796360549.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05\n\nH.K. Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders on HK stocks.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-05",
@@ -1759,7 +1760,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796364847.0,
 "tgtext": "A whale holding 16,350 $BTC ($874M) deposited 1,000 $BTC ($53.45M) into #Coinbase.\n\nhttps://arkm.com/explorer/tx/b7af34542d09b5d5736cfc907f875315c23aa4eed2383b40ee4bb08850f86bce",
 "title": "A whale holding 16,350 BTC ($874M) deposited 1,000 BTC ($53.45M) into Coinbase.",
@@ -2788,7 +2789,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796371108.0,
 "tgtext": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases\n\nHyperliquid announced that it is transitioning to post-quantum cryptography as a top priority. Hyperliquid L1 currently uses secp256k1 ECDSA for both user and validator signatures, while HyperBFT consensus does not rely on BLS or other signature aggregation schemes. Hyperliquid plans to migrate to post-quantum signatures once testing is complete, aiming to remain compatible with post-quantum standards adopted by Ethereum and the broader EVM ecosystem. A technical proposal is expected in Q1 2027, followed by testnet and mainnet releases. Hyperliquid stated that assets on its L1 remain safe against known attacks today, and no action is required from users. \u2014 link\n\ud83d\udea8 JUST IN: Hyperliquid makes quantum-resistant security a top priority, with technical proposals expected in Q1 2027.\n\nNews | Markets | YouTube",
 "title": "Hyperliquid to Transition to Post-Quantum Cryptography, With Technical Proposal Expected in Q1 2027, Followed by Testnet and Mainnet Releases",
@@ -3230,7 +3231,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796381421.7871234,
+"t": 1796382033.580494,
 "t0": 1796380228.0,
 "tgtext": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.\n\n@WatcherGuru\n\ud83d\udea8 UPDATE: \u201cThere is no immediate risk to your bank account or cryptocurrency,\u201d Elon Musk says amid AI security concerns.\n\nNews | Markets | YouTube",
 "title": "Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
@@ -3359,6 +3360,19 @@
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVEyWXl3ODhpZGt6NS00eTI2VzYzczk2MXJYc2ZmQmJ3VEZZU0lCdVZIQXFWVGx2TV9TdDJsSWhrNmx5TENseWFrYnJBNEFWaF9ONmNVNzdsOUNEMjZMWWtKTWFtSG9zVFJlRVoxYjlCUGlyZHpFRnhvdHFSajdvV0dyN3dHTFY0RnlvbkhaWXVBZW5xYmc?oc=5",
 "urls": []
 },
+"d9b6a5e4bf40": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796382033.580494,
+"t0": 1796381488.0,
+"tgtext": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings\n\nBillionaire investor and longtime crypto supporter Mark Cuban said Bitcoin and most cryptocurrencies have lost their way, arguing that smart contracts have failed to deliver innovative applications comparable to those enabled by Apple's App Store. Cuban revealed that he still holds millions of dollars worth of crypto, though only a fraction of his previous holdings, in case his assessment is wrong. He added that tokenized RWAs may continue to grow but offer only marginal improvements over existing financial services. \u2014 link",
+"title": "Mark Cuban Says Crypto Has Lost Its Way, Reveals He Has Significantly Reduced His Holdings",
+"url": "https://t.me/wublockchainenglish/27054",
+"urls": []
+},
 "da3403bd5b2a": {
 "coin": "",
 "src": "Lookonchain",
@@ -3449,20 +3463,6 @@
 "tgtext": "Whales keep accumulating $ETH!\n\nWhale 0x14A6 just withdrew another 3,047 $ETH ($5.09M) from #Binance.\n\nhttps://arkm.com/explorer/address/0x14A62731f3eCbb8c5Af4B8440DE056e9137f7d23\nhttps://x.com/lookonchain/status/2127587619085427005",
 "title": "Whales keep accumulating ETH!",
 "url": "https://t.me/lookonchainchannel/11376",
-"urls": []
-},
-"e1a947e90832": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"Wu Blockchain"
-],
-"t": 1796208878.368069,
-"t0": 1796187388.0,
-"tgtext": "Russian: Rules Out Adding Crypto Assets to Gold and Foreign Exchange Reserves Due to High Volatility\n\nAccording to TASS, Russian Deputy Prime Minister and Finance Minister Anton Siluanov stated in an interview with RBC TV on December 1 that the Ministry of Finance has no plans to include crypto assets in Russia\u2019s gold and foreign exchange reserves. Calling crypto assets \"quite volatile\" and likening their use in state reserves to a \"lottery,\" Siluanov noted that doing so would be \"extremely dangerous,\" adding that the Ministry of Finance and the Central Bank will maintain their current reserve allocation strategy focused on the Chinese yuan and gold with no plans to revise or add new asset classes in the near term. \u2014 link\n\ud83c\uddf7\ud83c\uddfa LATEST: Russia's Finance Minister Anton Siluanov says the country has no plans to add crypto to its gold and foreign exchange reserves, as the assets are too volatile, per TASS.\n\nNews | Markets | YouTube",
-"title": "Russia's Finance Minister Anton Siluanov says the country has no plans to add crypto to its gold and foreign exchange reserves, as the assets are too volatile, per TASS.",
-"url": "https://t.me/cointelegraph/73669",
 "urls": []
 },
 "e22e8a5b0ddc": {
@@ -3912,28 +3912,27 @@
 },
 "probs": {
 "002e2e23d7ea": 0.576,
+"02e10d48a19f": 0.188,
 "03c2daa83f41": 0.108,
-"0526e9ed5a80": 0.277,
+"0526e9ed5a80": 0.091,
 "1743305fff69": 0.105,
-"22fffcc06971": 0.096,
 "27a4f5d26808": 0.374,
 "3189e1b46eb7": 0.031,
-"36bdbf953aed": 0.598,
 "3a739a179e6b": 0.239,
 "4b1758d70ca8": 0.038,
 "51a56749ba35": 0.13,
-"57b048c52f64": 0.719,
+"57b048c52f64": 0.78,
 "58bddeb90792": 0.958,
 "5c5510181321": 0.905,
-"64c96413cfcd": 0.121,
+"64c96413cfcd": 0.089,
 "802a0f3614de": 0.587,
-"809655a969b6": 0.951,
+"809655a969b6": 0.913,
 "84f7e478e81f": 0.045,
 "85ee13819b2d": 0.503,
 "93aa016569e2": 0.017,
 "9858ed0e58b3": 0.028,
 "a212d3501263": 0.12,
-"a3bd9c0b3357": 0.04,
+"a3bd9c0b3357": 0.101,
 "a590113f2de7": 0.259,
 "a8a253c5cf47": 0.497,
 "b07510f715f5": 0.565,
@@ -3941,16 +3940,17 @@
 "bd9d1d411fb8": 0.038,
 "bfb2361b7d06": 0.353,
 "c2fc9c4eec7f": 0.059,
-"c859e2970baf": 0.056,
-"cf7baa0e3691": 0.96,
+"cf7baa0e3691": 0.697,
 "d0a4c7d71246": 0.027,
 "d709d7f57ab9": 0.076,
 "d99859a5718a": 0.078,
-"e277824229d3": 0.698,
+"d9b6a5e4bf40": 0.959,
+"df40ac7688fc": 0.304,
+"e277824229d3": 0.412,
 "e5ed970ad323": 0.062,
 "ec3d263d0523": 0.092,
 "f61c4366db73": 0.338,
-"fa3f8f80f022": 0.078
+"fa3f8f80f022": 0.097
 },
 "sent": [
 {
@@ -6026,71 +6026,100 @@
 "vulnerability",
 "your"
 ]
+},
+{
+"e": [
+"cuban",
+"his",
+"holdings",
+"lost",
+"mark",
+"reduced",
+"reveals",
+"significantly",
+"way"
+],
+"k": [],
+"t": 1796381728.911365,
+"u": [
+"https://t.me/wublockchainenglish/27054"
+],
+"w": [
+"cuban",
+"his",
+"holdings",
+"lost",
+"mark",
+"reduced",
+"reveals",
+"significantly",
+"way"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"cf7baa0e3691",
-36,
-20,
-2
+"d9b6a5e4bf40",
+10,
+9,
+1
 ],
 [
 "58bddeb90792",
-2,
-350,
+1,
+360,
 1
 ],
 [
 "809655a969b6",
-20,
-276,
+18,
+286,
 1
 ],
 [
 "5c5510181321",
-16,
-286,
+15,
+296,
 3
 ],
 [
 "57b048c52f64",
-23,
-330,
+22,
+341,
 1
 ],
 [
-"e277824229d3",
-44,
-130,
+"cf7baa0e3691",
+36,
+30,
 2
 ],
 [
 "36bdbf953aed",
-1,
-311,
+0,
+322,
 1
 ],
 [
 "802a0f3614de",
 0,
-348,
+358,
 1
 ],
 [
 "002e2e23d7ea",
-53,
-313,
+51,
+324,
 3
 ],
 [
 "b07510f715f5",
 20,
-172,
+182,
 2
 ]
 ],
-"top_at": 1796381421.7871234
+"top_at": 1796382033.580494
 }
