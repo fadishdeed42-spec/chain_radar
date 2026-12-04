@@ -227,7 +227,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796411967.0,
 "tgtext": "JUST IN: Binance founder CZ says \"a crisis is an opportunity\" following crypto market crash.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Binance founder CZ says \"a crisis is an opportunity\" following crypto market crash.",
@@ -239,9 +239,10 @@
 "src": "New York Post",
 "srcs": [
 "Cointelegraph",
-"New York Post"
+"New York Post",
+"Yahoo Finance"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796407381.0,
 "tgtext": "\ud83d\udea8 BIG: Bitcoin falls below $50K for the first time in over two years.\n\nNews | Markets | YouTube",
 "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
@@ -949,7 +950,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796401561.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the $WLFI selloff and $USD1 depeg.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddea\ud83c\uddfa European Central Bank President Christine Lagarde selected as next Chair of the World Economic Forum.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "House Democrats are calling for an investigation into Trump-backed World Liberty Financial and a delay in its bank charter approval following the WLFI selloff and USD1 depeg.",
@@ -1033,6 +1034,25 @@
 "title": "NOW: Vitalik Buterin says Ethereum's post-quantum shift on the execution layer is fairly simple.",
 "url": "https://t.me/cointelegraph/73721",
 "urls": []
+},
+"4293225de339": {
+"coin": "bitcoin",
+"src": "BigGo Finance",
+"srcs": [
+"BigGo Finance",
+"Bitcoin Magazine",
+"Bloomberg.com",
+"Pluang",
+"Yahoo Finance"
+],
+"t": 1796421379.8011937,
+"t0": 1796404716.0,
+"tgtext": "",
+"title": "Bitcoin Slips Below $50,000 as Quantum Fears Rattle Crypto Markets; Schiff Sees Record Plunge",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Z21YOEVRZm03UVFvMUVBRkpUR0tFaGRqcDhqY09jZmhZbDdZNGJkajV1Ymc2RkEzUkdNNTZGdzdabVFvMzVkMk5zOFoxUnJqNnF0aVNFWTRpWVV6Z2pqT3VuZjJubHVNSW9hZEl4M1hrRmZ3NFE?oc=5",
+"urls": [
+"https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide"
+]
 },
 "42fa9ba4c07a": {
 "coin": "",
@@ -1543,27 +1563,6 @@
 "https://cryptoslate.com/metaplanets-2100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings/"
 ]
 },
-"68bf1a4ed0e6": {
-"coin": "",
-"src": "CoinDesk",
-"srcs": [
-"CoinDesk",
-"CoinMarketCap",
-"Cointelegraph",
-"Crypto Briefing",
-"CryptoRank"
-],
-"t": 1796248795.8247728,
-"t0": 1796227301.0,
-"tgtext": "",
-"title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-"url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-"urls": [
-"https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-"https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/"
-]
-},
 "6982e7c3368b": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1890,10 +1889,11 @@
 "srcs": [
 "Cryptonews.net",
 "The Block",
+"Traders Union",
 "Wu Blockchain",
 "www.tokenpost.com"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796416505.0,
 "tgtext": "Fidelity Files for Hyperliquid and NEAR ETFs\n\nBloomberg ETF analyst James Seyffart said Fidelity has filed applications to launch ETFs tracking Hyperliquid (HYPE) and NEAR Protocol (NEAR). \u2014 link",
 "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
@@ -2014,11 +2014,11 @@
 "srcs": [
 "Bitcoin Magazine",
 "CoinDesk",
-"CryptoPotato",
-"CryptoRank",
-"Watcher.Guru"
+"Watcher.Guru",
+"Wu Blockchain",
+"Yahoo Finance"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796407273.0,
 "tgtext": "BREAKING: Bitcoin crashes below $50,000 for the first time since 2024.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nBTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell below $1,550 and is currently trading at $1,546, down 0.70% on the day. According to CoinGlass, total crypto liquidations over the past 24 hours reached $965.15 million, including $655.36 million in longs and $309.79 million in shorts. The largest single liquidation occurred on Binance\u2019s BTCUSDT pair, valued at $6.04 million. \u2014 link",
 "title": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours",
@@ -3418,9 +3418,10 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"CoinDesk",
 "Watcher.Guru"
 ],
-"t": 1796411285.7959316,
+"t": 1796421683.0738459,
 "t0": 1796409459.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.",
@@ -3482,7 +3483,7 @@
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1796421073.166002,
+"t": 1796421379.8011937,
 "t0": 1796406286.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.",
@@ -3621,7 +3622,7 @@
 "Cointelegraph",
 "CryptoSlate"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796406301.0,
 "tgtext": "\u26a1\ufe0f NEW: Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d\n\nNews | Markets | YouTube",
 "title": "Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d",
@@ -3665,7 +3666,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796420769.950569,
+"t": 1796421683.0738459,
 "t0": 1796400810.0,
 "tgtext": "An #Ethereum ICO participant \"0xC033\" transferred all 3,000 $ETH($4.68M) out after being dormant for 11+ years.\n\nHe invested only $930 in the ICO and received 3,000 $ETH \u2014 now worth $4.68M, a 5,032x return!\n\nhttps://etherscan.io/address/0xC033bE10cb48613bd5eBcb33ed4902f38b583003",
 "title": "An Ethereum ICO participant \"0xC033\" transferred all 3,000 ETH($4.68M) out after being dormant for 11+ years.",
@@ -3788,7 +3789,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796410162.0,
 "tgtext": "\ud83d\udea8 LATEST: Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin's market cap falls under $1 trillion.\n\n@WatcherGuru",
 "title": "Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.",
@@ -3832,10 +3833,9 @@
 "CryptoSlate",
 "New York Post",
 "The Block",
-"Traders Union",
 "Yahoo Finance"
 ],
-"t": 1796421073.166002,
+"t": 1796421683.0738459,
 "t0": 1796403240.0,
 "tgtext": "",
 "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
@@ -3972,46 +3972,46 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0564a5419936": 0.06,
 "08dc2c78575d": 0.016,
 "0931f87ea543": 0.004,
 "0a0c450812d3": 0.015,
-"0e9cace169fd": 0.597,
-"10a953d9968f": 0.835,
-"126bfc21d565": 0.034,
-"1c522e192ee1": 0.102,
+"0e9cace169fd": 0.518,
+"10a953d9968f": 0.872,
+"1c522e192ee1": 0.091,
 "20164aa93834": 0.464,
+"27c2b66e123c": 0.095,
 "2acfd3f864a6": 0.122,
-"39a9e534df31": 0.019,
-"4293225de339": 0.542,
-"4ff414fb7cc8": 0.127,
-"60a0a31602a6": 0.165,
-"66b0fba55ca3": 0.079,
+"3013f2bc0524": 0.015,
+"3536a49c0d4e": 0.06,
+"4293225de339": 0.041,
+"5c8a568b81c6": 0.021,
+"6763c9903ead": 0.068,
 "689229663f50": 0.022,
 "6cd1def2ae4e": 0.007,
-"74e6f8b4fd1c": 0.033,
-"81e42f2c656b": 0.667,
-"88a62c6f3f7a": 0.948,
+"6e480da8fd38": 0.031,
+"81e42f2c656b": 0.797,
+"88a62c6f3f7a": 0.982,
 "8c1ffd283d9f": 0.037,
 "8f59abda20c0": 0.022,
-"92c96c30ed6b": 0.167,
 "9948ec292789": 0.029,
 "9bac2091db59": 0.025,
 "ab924cd93476": 0.159,
-"b5a808d4c523": 0.034,
-"b84b02f244e6": 0.29,
-"bb6b36d48c0a": 0.179,
+"b5a808d4c523": 0.039,
+"b84b02f244e6": 0.068,
 "c859e2970baf": 0.088,
 "cd3af1c6c013": 0.014,
+"cfa71255a84d": 0.022,
 "db6c7ef23d4d": 0.001,
-"e007b41599c9": 0.974,
+"dc2397c07605": 0.976,
+"e30b8e100133": 0.158,
 "ea4d1cd600d7": 0.319,
-"ec58cc2daba7": 0.657,
+"ec58cc2daba7": 0.745,
 "ecaef1e500ae": 0.015,
-"f471d91e77bd": 0.03,
-"f64f8dbc7d35": 0.927,
-"f7506456bc93": 0.024,
-"f83b6f1cc310": 0.861
+"f471d91e77bd": 0.013,
+"f64f8dbc7d35": 0.964,
+"f83b6f1cc310": 0.786,
+"fa502d17e5c4": 0.045,
+"fb20b8609012": 0.013
 },
 "sent": [
 {
@@ -6200,65 +6200,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"e007b41599c9",
-77,
-246,
+"88a62c6f3f7a",
+78,
+240,
 5
 ],
 [
-"88a62c6f3f7a",
-80,
-230,
-6
+"dc2397c07605",
+62,
+204,
+2
 ],
 [
 "f64f8dbc7d35",
-35,
-182,
+34,
+192,
 2
-],
-[
-"f83b6f1cc310",
-85,
-297,
-5
 ],
 [
 "10a953d9968f",
-54,
-228,
-2
+73,
+238,
+3
 ],
 [
 "3da012a6189b",
-19,
-325,
+18,
+335,
 3
 ],
 [
 "81e42f2c656b",
 54,
-76,
+86,
+5
+],
+[
+"f83b6f1cc310",
+84,
+307,
 4
 ],
 [
 "ec58cc2daba7",
-51,
-246,
+49,
+256,
 3
+],
+[
+"eec102134438",
+19,
+348,
+1
 ],
 [
 "0e9cace169fd",
 28,
-152,
-1
-],
-[
-"fb08f61e989b",
-0,
-355,
+162,
 1
 ]
 ],
-"top_at": 1796421073.166002
+"top_at": 1796421683.0738459
 }
