@@ -214,26 +214,6 @@
 "url": "https://t.me/WatcherGuru/16567",
 "urls": []
 },
-"0c69206b2975": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Cointelegraph",
-"Decrypt",
-"The Block",
-"Watcher.Guru"
-],
-"t": 1796254289.398145,
-"t0": 1796232893.0,
-"tgtext": "\ud83d\udea8 BIG: The US National Security Agency (NSA) urges an immediate transition to post-quantum cryptography to protect national security systems.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.\n\n\ud83d\udcf0 https://watcherguru.com\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 NSA calls for \"immediate\" shift to quantum-resistant encryption following new discoveries that threaten existing US national security systems.",
-"url": "https://t.me/WatcherGuru/16466",
-"urls": [
-"https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-"https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
-]
-},
 "0e9cace169fd": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -254,7 +234,7 @@
 "Cointelegraph",
 "Yahoo Finance"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796407381.0,
 "tgtext": "\ud83d\udea8 BIG: Bitcoin falls below $50K for the first time in over two years.\n\nNews | Markets | YouTube",
 "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
@@ -410,7 +390,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796425022.0,
 "tgtext": "\ud83d\udea8 HUGE: Bitcoin plunges over 14% in 24 hours, hitting a low of $44,700.\n\nNews | Markets | YouTube",
 "title": "HUGE: Bitcoin plunges over 14% in 24 hours, hitting a low of $44,700.",
@@ -565,6 +545,19 @@
 "urls": [
 "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"24ef89614e3d": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796427102.5504482,
+"t0": 1796422994.0,
+"tgtext": "Trump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations\n\nArkham data shows that Trump Media transferred a total of 575.5 BTC worth approximately $27.68 million in two transactions, with 150 BTC ($7.24 million) sent to Binance and 425.5 BTC ($20.44 million) to an unlabeled address. Addresses associated with Trump Media currently hold approximately 8,773.5 BTC worth $425.24 million. The company previously said it would seek opportunities to sell unencumbered Bitcoin to raise cash for ongoing business operations.\n\nIn addition, Trump Media disclosed that it drew the $200 million loan on Nov. 30, 2026. The loan agreement required the initial bitcoin collateral to be transferred before 6 a.m. New York time on the drawdown date. If the lender issues a margin call, Trump Media has 12 hours from the time the notice is sent to bring the loan-to-value ratio back to 74% or lower by posting additional collateral, repaying some or all of the loan, or both. If the ratio reaches 87% or higher, the lender may liquidate some or all of the collateral without first issuing a margin call. \u2014 link",
+"title": "Trump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations",
+"url": "https://t.me/wublockchainenglish/27062",
+"urls": []
 },
 "256ed362d88f": {
 "coin": "",
@@ -1069,7 +1062,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796425501.0,
 "tgtext": "\ud83d\udea8 NOW: $1.47 billion in crypto positions liquidated in the past hour.\n\nNews | Markets | YouTube",
 "title": "NOW: $1.47 billion in crypto positions liquidated in the past hour.",
@@ -1784,6 +1777,23 @@
 "url": "https://t.me/cointelegraph/73716",
 "urls": []
 },
+"7a44fd509b1a": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"CoinDesk",
+"The Block",
+"WSJ"
+],
+"t": 1796427102.5504482,
+"t0": 1796411759.0,
+"tgtext": "",
+"title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+"url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+]
+},
 "7b776cc674de": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -1911,14 +1921,17 @@
 "coin": "hyperliquid",
 "src": "The Block",
 "srcs": [
+"Cryptonews.net",
+"MLQ.ai",
 "The Block",
+"Traders Union",
 "Wu Blockchain"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796416505.0,
 "tgtext": "Fidelity Files for Hyperliquid and NEAR ETFs\n\nBloomberg ETF analyst James Seyffart said Fidelity has filed applications to launch ETFs tracking Hyperliquid (HYPE) and NEAR Protocol (NEAR). \u2014 link",
 "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-"url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVB0WEljZjM5RkZEY21RdkgxNlZ1dDJTQmlrTTRwelB6MXBFWjZ1NEoyQ0tLY0ZsZzZhNV9BVk1XV0pVV0FMbm5OeURZdlNyNnRpSmttUmFTNXlDd3lVd05qdHRyN2tHUUJSTENIV3RLX2ZEZGVXOGdxZ1duZ3hSeHFCOGJBN2tGdnJpUnoyTlA1c3ZnTVlrT09JRlNGbEFjcFdxYVdmOUhzTVFTMHF4N2ZVZzJrTlFWak9UZQ?oc=5",
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
 ]
@@ -3070,24 +3083,6 @@
 "url": "https://t.me/WatcherGuru/16468",
 "urls": []
 },
-"c4bcbd3d53d0": {
-"coin": "usd1-wlfi",
-"src": "CryptoSlate",
-"srcs": [
-"CoinMarketCap",
-"Cointelegraph",
-"CryptoSlate"
-],
-"t": 1796254592.9135892,
-"t0": 1796233317.0,
-"tgtext": "",
-"title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
-"url": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
-"urls": [
-"https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/"
-]
-},
 "c5835e3c691a": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -3146,6 +3141,22 @@
 "urls": [
 "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"c859e2970baf": {
+"coin": "bitcoin",
+"src": "WSJ",
+"srcs": [
+"Bloomberg.com",
+"Pluang",
+"WSJ",
+"Watcher.Guru"
+],
+"t": 1796427408.047644,
+"t0": 1796410320.0,
+"tgtext": "BREAKING: Bitcoin crashes under $45,000 and ETH falls under $1,400\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru",
+"title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+"urls": []
 },
 "c867805f0824": {
 "coin": "",
@@ -3424,10 +3435,11 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"Bloomberg.com",
 "CoinDesk",
 "Watcher.Guru"
 ],
-"t": 1796421683.0738459,
+"t": 1796427102.5504482,
 "t0": 1796409459.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.",
@@ -3474,11 +3486,11 @@
 "CoinDesk",
 "Crypto Briefing",
 "Decrypt",
-"Watcher.Guru"
+"Traders Union"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796406286.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nTrump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations\n\nArkham data shows that Trump Media transferred a total of 575.5 BTC worth approximately $27.68 million in two transactions, with 150 BTC ($7.24 million) sent to Binance and 425.5 BTC ($20.44 million) to an unlabeled address. Addresses associated with Trump Media currently hold approximately 8,773.5 BTC worth $425.24 million. The company previously said it would seek opportunities to sell unencumbered Bitcoin to raise cash for ongoing business operations.\n\nIn addition, Trump Media disclosed that it drew the $200 million loan on Nov. 30, 2026. The loan agreement required the initial bitcoin collateral to be transferred before 6 a.m. New York time on the drawdown date. If the lender issues a margin call, Trump Media has 12 hours from the time the notice is sent to bring the loan-to-value ratio back to 74% or lower by posting additional collateral, repaying some or all of the loan, or both. If the ratio reaches 87% or higher, the lender may liquidate some or all of the collateral without first issuing a margin call. \u2014 link",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.\n\nThe Bitcoin backing one of those loans, worth $200,000,000, is now potentially at risk of liquidation after Bitcoin crashed to $49,500, according to CNBC.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nTrump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations\n\nArkham data shows that Trump Media transferred a total of 575.5 BTC worth approximately $27.68 million in two transactions, with 150 BTC ($7.24 million) sent to Binance and 425.5 BTC ($20.44 million) to an unlabeled address. Addresses associated with Trump Media currently hold approximately 8,773.5 BTC worth $425.24 million. The company previously said it would seek opportunities to sell unencumbered Bitcoin to raise cash for ongoing business operations.\n\nIn addition, Trump Media disclosed that it drew the $200 million loan on Nov. 30, 2026. The loan agreement required the initial bitcoin collateral to be transferred before 6 a.m. New York time on the drawdown date. If the lender issues a margin call, Trump Media has 12 hours from the time the notice is sent to bring the loan-to-value ratio back to 74% or lower by posting additional collateral, repaying some or all of the loan, or both. If the ratio reaches 87% or higher, the lender may liquidate some or all of the collateral without first issuing a margin call. \u2014 link\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Trump Media company receives margin call on its Bitcoin-backed loan and transfers $25,000,000 to cover it.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Trump Media recently took out $450 million in Bitcoin-backed loans to help pay off $883.5 million in debt ahead of its November 30 deadline.",
 "url": "https://t.me/WatcherGuru/16553",
 "urls": [
@@ -3557,9 +3569,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796410702.0,
-"tgtext": "JUST IN: Bitcoin crashes under $49,000\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: Bitcoin crashes under $48,000, now down 18% in 48 hours.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nBREAKING: Bitcoin crashes under $45,000 and ETH falls under $1,400\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: $1,000,000,000 liquidated from the crypto market in the past 5 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\nJUST IN: Bitcoin crashes under $42,000 as $1.9 billion is liquidated from the crypto market in the past 30 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru\nJUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $42,000\n\n@WatcherGuru",
+"tgtext": "JUST IN: Bitcoin crashes under $49,000\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: Bitcoin crashes under $48,000, now down 18% in 48 hours.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: $1,000,000,000 liquidated from the crypto market in the past 5 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\nJUST IN: Bitcoin crashes under $42,000 as $1.9 billion is liquidated from the crypto market in the past 30 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru\nJUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $42,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $42,000",
 "url": "https://t.me/WatcherGuru/16569",
 "urls": []
@@ -3602,7 +3614,7 @@
 "Cointelegraph",
 "CryptoSlate"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796406301.0,
 "tgtext": "\u26a1\ufe0f NEW: Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d\n\nNews | Markets | YouTube",
 "title": "Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto\u2019s Bitcoin wallet, calling it \u201cthe prize of the quantum hackathon.\u201d",
@@ -3672,11 +3684,11 @@
 "srcs": [
 "BigGo Finance",
 "Bitcoin Magazine",
-"CoinDesk",
 "CryptoPotato",
-"CryptoSlate"
+"CryptoSlate",
+"The Block"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796407800.0,
 "tgtext": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell below $1,550 and is currently trading at $1,546, down 0.70% on the day. According to CoinGlass, total crypto liquidations over the past 24 hours reached $965.15 million, including $655.36 million in longs and $309.79 million in shorts. The largest single liquidation occurred on Binance\u2019s BTCUSDT pair, valued at $6.04 million.\n\nAccording to Binance market data, BTC fell 4.28% over the past hour, hitting a low of $44,800 before recovering to $45,995.83. CoinGlass data shows that total crypto liquidations over the past hour reached $1.47 billion, including $1.33 billion in long positions and $140.35 million in short positions. \u2014 link",
 "title": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours",
@@ -3770,7 +3782,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796426795.8141603,
+"t": 1796427408.047644,
 "t0": 1796410162.0,
 "tgtext": "\ud83d\udea8 LATEST: Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.\n\nNews | Markets | YouTube\nJUST IN: Bitcoin's market cap falls under $1 trillion.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru",
 "title": "Bitcoin falls to the 19th spot among the world\u2019s largest assets with a market cap of $1.002 trillion.",
@@ -3933,46 +3945,46 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0931f87ea543": 0.004,
+"039420aa26a7": 0.01,
 "0a0c450812d3": 0.005,
 "10a953d9968f": 0.835,
-"1c9a015ce015": 0.96,
+"1c9a015ce015": 0.698,
 "266096077c6d": 0.158,
-"27c2b66e123c": 0.074,
+"27c2b66e123c": 0.089,
+"2819f86a4e6e": 0.056,
 "291061e77f4b": 0.066,
-"2acfd3f864a6": 0.11,
+"2acfd3f864a6": 0.026,
 "2b190b1fc241": 0.007,
 "3013f2bc0524": 0.005,
-"31cad1c75241": 0.171,
 "3fe09dd6b0c3": 0.115,
 "40d16cebab34": 0.007,
-"41bd23883f97": 0.987,
+"41bd23883f97": 0.88,
 "4340b1cbb318": 0.006,
 "50e896cac623": 0.083,
 "59ced86da118": 0.015,
 "61a220970744": 0.154,
-"66b0fba55ca3": 0.077,
 "6763c9903ead": 0.064,
 "6cd1def2ae4e": 0.028,
 "7109c84ffba3": 0.027,
 "772e79c0dfb0": 0.071,
 "7b7eb6caf21c": 0.014,
+"81e42f2c656b": 0.81,
 "8f59abda20c0": 0.028,
 "98bac167be67": 0.011,
-"9948ec292789": 0.029,
-"b3ea3ed7cb21": 0.088,
-"b84b02f244e6": 0.205,
+"a7207b5b53f3": 0.072,
+"b84b02f244e6": 0.237,
 "bb6b36d48c0a": 0.223,
-"c859e2970baf": 0.273,
+"c859e2970baf": 0.985,
 "cd3af1c6c013": 0.014,
 "cd416eccac90": 0.009,
-"e007b41599c9": 0.98,
+"d851784f4723": 0.008,
+"e007b41599c9": 0.952,
 "e9f31ca95863": 0.009,
-"ea4d1cd600d7": 0.892,
+"ea4d1cd600d7": 0.874,
 "ec58cc2daba7": 0.732,
 "ef853a39c4b3": 0.021,
-"f10e46a7a855": 0.868,
-"f9e1864bfc5a": 0.006
+"f10e46a7a855": 0.919,
+"ffcfa09ea28f": 0.124
 },
 "sent": [
 {
@@ -6148,71 +6160,135 @@
 "low",
 "plunges"
 ]
+},
+{
+"e": [
+"binance",
+"fund",
+"including",
+"media",
+"operations",
+"plans",
+"sell",
+"signaling",
+"transfers",
+"trump"
+],
+"k": [],
+"t": 1796427102.5504482,
+"u": [
+"https://t.me/wublockchainenglish/27062"
+],
+"w": [
+"150",
+"575",
+"binance",
+"bitcoin",
+"btc",
+"fund",
+"including",
+"media",
+"operations",
+"plans",
+"sell",
+"signaling",
+"transfers",
+"trump"
+]
+},
+{
+"e": [
+"concerns",
+"encryption",
+"falls",
+"mounting",
+"security",
+"under"
+],
+"k": [],
+"t": 1796427408.047644,
+"u": [
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+"https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVQ0REhUR3l0enpsLXBac3RGVld1NEZGZGNIUUtqY0VPXzBhMVF4UXR3aWJ0UmVMc0N4b2FHd0FMODNEMHRHT0J3d2U4UVhBczN2X2o0YThjaTBTT2RCamFQVjZ3LTdYMlFHWVFSdzJXbkFLbzNNNm1PdzR5YVhqYXNyOXdpcVJVLTVKbHpwSQ?oc=5",
+"https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
+"https://t.me/WatcherGuru/16565"
+],
+"w": [
+"$50",
+"000",
+"bitcoin",
+"concerns",
+"encryption",
+"falls",
+"mounting",
+"security",
+"under"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"41bd23883f97",
-40,
-22,
-1
+"c859e2970baf",
+62,
+285,
+4
 ],
 [
 "e007b41599c9",
-64,
-342,
+63,
+352,
+8
+],
+[
+"f10e46a7a855",
+91,
+327,
 7
 ],
 [
-"1c9a015ce015",
-45,
-30,
+"41bd23883f97",
+40,
+32,
 1
 ],
 [
 "ea4d1cd600d7",
-64,
-268,
+62,
+278,
 1
-],
-[
-"f10e46a7a855",
-92,
-317,
-7
 ],
 [
 "10a953d9968f",
-61,
-324,
+60,
+334,
 2
-],
-[
-"ec58cc2daba7",
-48,
-342,
-3
-],
-[
-"f64f8dbc7d35",
-33,
-277,
-2
-],
-[
-"0e9cace169fd",
-20,
-247,
-1
 ],
 [
 "81e42f2c656b",
-20,
-172,
+54,
+182,
+6
+],
+[
+"ec58cc2daba7",
+47,
+352,
+3
+],
+[
+"1c9a015ce015",
+45,
+40,
+1
+],
+[
+"f64f8dbc7d35",
+31,
+287,
 2
 ]
 ],
-"top_at": 1796426795.8141603
+"top_at": 1796427408.047644
 }
