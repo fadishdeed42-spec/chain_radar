@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796262137.261012,
 1796273175.8484652,
 1796290954.8996403,
 1796293109.7566924,
@@ -17,7 +16,8 @@
 1796323102.4560409,
 1796324461.3872755,
 1796325345.846942,
-1796342947.288579
+1796342947.288579,
+1796348775.8755646
 ],
 "menu": {
 "022568beb9b9": {
@@ -273,7 +273,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796348164.7257187,
+"t": 1796348471.9757864,
 "t0": 1796344990.0,
 "tgtext": "Sui Advances NIST Post-Quantum Signature Schemes, With ML-DSA-65 Live on Testnet and Mainnet Launch Planned for Q1 2027\n\nSui announced the introduction of two post-quantum signature schemes approved by the National Institute of Standards and Technology (NIST) for everyday accounts and high-value vaults, respectively. ML-DSA-65 went live on testnet in November. Native account authentication is scheduled to launch on mainnet in Q1 2027, followed by quantum-resistant vaults in H1 2027, subject to independent reviews. Users can migrate to quantum-resistant keys using their existing recovery phrases without changing account addresses or moving assets. \u2014 link",
 "title": "Sui Advances NIST Post-Quantum Signature Schemes, With ML-DSA-65 Live on Testnet and Mainnet Launch Planned for Q1 2027",
@@ -743,7 +743,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796335104.0,
 "tgtext": "",
 "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
@@ -796,6 +796,19 @@
 "tgtext": "",
 "title": "Bitcoin Below $58,000 Would Bring $840 Million in Long-Liquidation Intensity",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEM3k3b2V1cnBNVUdlOFIweDRJSWI5OE9vdDlMYkxEVmRIMFVLcDZkWWdfRjJTR25TQ21QUjdXOHR5U2VZc2Fka0VhNEdxUk1UWnBKekwxOGl5dw?oc=5",
+"urls": []
+},
+"3b290c5ae4bd": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796348775.8755646,
+"t0": 1796348389.0,
+"tgtext": "In the past 24 hours, 329,025 traders got liquidated for a total of $2.81B, making it one of the top 10 liquidation events in crypto history!\n\nhttps://www.coinglass.com/liquidations",
+"title": "In the past 24 hours, 329,025 traders got liquidated for a total of $2.81B, making it one of the top 10 liquidation events in crypto history!",
+"url": "https://t.me/lookonchainchannel/11415",
 "urls": []
 },
 "3cdd6a79f8a5": {
@@ -1428,19 +1441,6 @@
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalFJTExsTUhXZ3ZTbFBpcF81ZDRUcXBOM2pNVGxSU2Q0ZVpkaTlhMzFLUldNUnZROUZQalJ4UksweWNSMWdQTUxsTEVqTnlPZGZBX3Z4bzl4d2w0bHN3ODRVTkxpUW1hbjl0bUZXUUpjTjd1bklIUDJfNGxTYUxsdDhpRUNaLVlK?oc=5",
 "urls": []
 },
-"6cf053bfe1bc": {
-"coin": "",
-"src": "Pluang",
-"srcs": [
-"Pluang"
-],
-"t": 1796175390.9854405,
-"t0": 1796155581.0,
-"tgtext": "",
-"title": "Crypto liquidations reached $169.13 million in 24 hours, with long positions accounting for 82.1% of the total.",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOERKWTNpcUo2SWFXVjMydXgwcnNhdG5DSVUxdjF5OWtJaGhQMF9aaE55R2p0VGMxc3hiQm9wcjBqRFh3Q1ZJbjdrU3FlZmxzTU4tTHF6V0M5cWw3YWo2WFh6d3Jvd2pMNkVNSWdLMkFLX3NWMTlqblJkZ2xfMjRIbTMtdVVtQ3JmN1hqaUpPaDFDQW1HRDZ0UHFMSQ?oc=5",
-"urls": []
-},
 "6ff8ee8e059a": {
 "coin": "",
 "src": "Crypto Briefing",
@@ -1580,15 +1580,16 @@
 },
 "7a1bf4b8df60": {
 "coin": "",
-"src": "Watcher.Guru",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796347860.678316,
+"t": 1796348775.8755646,
 "t0": 1796347423.0,
-"tgtext": "JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.\n\n@WatcherGuru",
-"title": "Anthropic ANT to join Nasdaq 100 on December 21st.",
-"url": "https://t.me/WatcherGuru/16529",
+"tgtext": "JUST IN: Anthropic $ANT to join Nasdaq 100 on December 21st.\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Anthropic $ANT will join the Nasdaq-100 on December 21 through the index's fast-entry rules for new listings, per Nasdaq.\n\nNews | Markets | YouTube",
+"title": "Anthropic ANT will join the Nasdaq-100 on December 21 through the index's fast-entry rules for new listings, per Nasdaq.",
+"url": "https://t.me/cointelegraph/73716",
 "urls": []
 },
 "7b776cc674de": {
@@ -1667,7 +1668,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796332954.0,
 "tgtext": "JUST IN: Bitcoin developers plan to introduce proposals for quantum-resistant security in January 2027.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nBitcoin Developers Prioritize Post-Quantum Signatures, Plan Draft Proposals by January 2027\n\nNine Bitcoin developers, including Matt Corallo and Pieter Wuille, issued a joint statement making post-quantum signature support in Bitcoin their top priority. They plan to draft proposals by the end of January 2027 to enable secure Bitcoin transactions without relying solely on elliptic curve cryptography. The proposals will include a post-quantum signature scheme, its integration into Bitcoin Script, and at least one new output type. The developers said recent events, including the discoveries referenced by the U.S. government on December 2, have accelerated their timeline, though they are unaware of any concrete attacks and have no non-public information. The proposals will undergo public review, with adoption subject to Bitcoin users\u2019 decisions. All signatories participated in their individual capacities, representing no organizations or projects. \u2014 link",
 "title": "Bitcoin Developers Prioritize Post-Quantum Signatures, Plan Draft Proposals by January 2027",
@@ -2171,7 +2172,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796338307.0,
 "tgtext": "JUST IN: Elon Musk says \"welcome to the singularity.\"\n\n@WatcherGuru",
 "title": "Elon Musk says \"welcome to the singularity.\"",
@@ -2353,7 +2354,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796343229.0,
 "tgtext": "JUST IN: Ripple CEO says \"the quantum threat is real\" and accelerates plans to make $XRP quantum-resistant in 2027.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 NOW: Ripple CEO Brad Garlinghouse says the company is speeding up plans to make XRP quantum-safe, calling it a top priority for 2027 because 2028 is \"no longer soon enough.\"\n\nNews | Markets | YouTube",
 "title": "NOW: Ripple CEO Brad Garlinghouse says the company is speeding up plans to make XRP quantum-safe, calling it a top priority for 2027 because 2028 is \"no longer soon enough.\"",
@@ -2674,7 +2675,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796334003.0,
 "tgtext": "JUST IN: Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Billionaire Bill Gates says Elon Musk, OpenAI and Anthropic have too much power that must be limited by the government.",
@@ -2754,7 +2755,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796334301.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week\u2019s interest rate decision.\n\nNews | Markets | YouTube",
 "title": "Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week\u2019s interest rate decision.",
@@ -3106,7 +3107,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796328819.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: The NSA asks AI firms including OpenAI and Anthropic to halt and restrict cryptography research.\n\nNews | Markets | YouTube",
 "title": "BIG: The NSA asks AI firms including OpenAI and Anthropic to halt and restrict cryptography research.",
@@ -3579,7 +3580,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796348164.7257187,
+"t": 1796348775.8755646,
 "t0": 1796342577.0,
 "tgtext": "JUST IN: Bitcoin 'Fear & Greed Index' falls to 6, extreme fear.\n\n@WatcherGuru",
 "title": "Bitcoin 'Fear & Greed Index' falls to 6, extreme fear.",
@@ -3759,7 +3760,7 @@
 "probs": {
 "047df8e58c97": 0.04,
 "049f329360ef": 0.059,
-"167dfb1ceaac": 0.048,
+"167dfb1ceaac": 0.118,
 "184ccdb55c7b": 0.088,
 "19737f81df4c": 0.298,
 "1da1d40164d1": 0.05,
@@ -3768,121 +3769,37 @@
 "2e980b379c37": 0.009,
 "320141680872": 0.039,
 "37e49cfd8ca7": 0.277,
-"4264dede4636": 0.021,
+"3b290c5ae4bd": 0.98,
+"3b9f9a2a8326": 0.038,
+"467ea059b489": 0.32,
 "49523b111983": 0.042,
 "5080de611111": 0.052,
 "577e6e2e277b": 0.149,
-"59168da14e7d": 0.168,
-"5c9e1fc47747": 0.041,
+"59168da14e7d": 0.098,
 "65b2a9510d84": 0.169,
 "6dfc25297980": 0.05,
 "6eee50bb9f46": 0.06,
+"7a1bf4b8df60": 0.911,
 "8109ece29b89": 0.562,
-"8fc1195ac0b3": 0.026,
-"940213f13483": 0.402,
 "995c951c0b49": 0.404,
 "a412c8b92f73": 0.746,
 "a70d82c02056": 0.079,
-"a7a300296da6": 0.045,
 "b7518d228658": 0.193,
 "b7803f7e86b7": 0.037,
 "bf97d217b170": 0.589,
 "c42dce4f1cdd": 0.016,
 "cb77e2688080": 0.084,
-"cc4a26b11b1b": 0.127,
+"cc4a26b11b1b": 0.072,
 "d0b8c3a944f3": 0.169,
 "d26f8f80d504": 0.368,
 "d34d5e175274": 0.126,
 "dbdefd42a7de": 0.043,
 "e26bf507003b": 0.008,
 "e64f10c038ff": 0.286,
-"f626bd54329b": 0.562
+"f626bd54329b": 0.562,
+"f6aff4d50c9a": 0.179
 },
 "sent": [
-{
-"e": [
-"buffett",
-"called",
-"dies",
-"gambling",
-"once",
-"token",
-"warren"
-],
-"k": [],
-"t": 1796172637.7963219,
-"u": [
-"https://t.me/wublockchainenglish/27015"
-],
-"w": [
-"bitcoin",
-"buffett",
-"called",
-"dies",
-"gambling",
-"once",
-"token",
-"warren"
-]
-},
-{
-"e": [
-"binance",
-"korean",
-"north"
-],
-"k": [
-"hack",
-"legal"
-],
-"t": 1796175085.7747374,
-"u": [
-"https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE00ZTVrU1h0ZGlpcVg4T1RUTVZ2WVV1M0ZWcnVTWExRRTlSSDFCa1h2WnBmal9hNjZ1TTgxNzJzSHVOQlcwVHlFa0Q1TjRVNFdzckZpWUxNTzFSZWFwREVPa3Rsa2dKSWxuWEdIN05mdDBHSlBLYzdKRHpJTQ?oc=5",
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uRmVDSVA0SkREb3lvclNUSDZFd0hTWWZNVFNjR1haR1JQVThjT19kM0E3Y3R6cmZITy1TaUVyXzU2c1dIQkxmbUtjTmpfMWhvWlFpTUVIVUd6bDg?oc=5"
-],
-"w": [
-"billion",
-"binance",
-"bitcoin",
-"court",
-"hackers",
-"itself",
-"korean",
-"north",
-"order",
-"serve",
-"uses"
-]
-},
-{
-"e": [
-"sol",
-"wlfi"
-],
-"k": [],
-"t": 1796175698.7456663,
-"u": [
-"https://t.me/lookonchainchannel/11361"
-],
-"w": [
-"$29",
-"378",
-"392",
-"42m",
-"48m",
-"787",
-"days",
-"eth",
-"meth",
-"past",
-"sol",
-"sold",
-"total",
-"wlfi",
-"worldlibertyfi"
-]
-},
 {
 "e": [
 "james",
@@ -5891,71 +5808,129 @@
 "threat",
 "xrp"
 ]
+},
+{
+"e": [],
+"k": [
+"crash"
+],
+"t": 1796348471.9757864,
+"u": [
+"https://t.me/lookonchainchannel/11415"
+],
+"w": [
+"025",
+"329",
+"81b",
+"events",
+"got",
+"history",
+"hours",
+"liquidated",
+"liquidation",
+"making",
+"one",
+"past",
+"top",
+"total",
+"traders"
+]
+},
+{
+"e": [
+"ant",
+"anthropic",
+"december",
+"nasdaq"
+],
+"k": [
+"list"
+],
+"t": 1796348775.8755646,
+"u": [
+"https://t.me/WatcherGuru/16529",
+"https://t.me/cointelegraph/73716"
+],
+"w": [
+"100",
+"ant",
+"anthropic",
+"december",
+"entry",
+"fast",
+"index",
+"join",
+"listings",
+"nasdaq",
+"per",
+"rules",
+"through"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"3b290c5ae4bd",
+40,
+6,
+1
+],
+[
+"7a1bf4b8df60",
+28,
+23,
+2
+],
+[
 "a412c8b92f73",
 20,
-82,
+92,
 2
 ],
 [
 "bf97d217b170",
-26,
-231,
+24,
+241,
 1
 ],
 [
 "f626bd54329b",
 25,
-93,
+103,
 1
 ],
 [
 "8109ece29b89",
-36,
-254,
+34,
+264,
 3
 ],
 [
 "39021e374e31",
-5,
-218,
+4,
+228,
 1
 ],
 [
 "b6ebbb70a5d6",
-11,
-236,
+10,
+246,
 1
 ],
 [
 "995c951c0b49",
 18,
-164,
+174,
 1
-],
-[
-"940213f13483",
-55,
-334,
-3
 ],
 [
 "d26f8f80d504",
-14,
-322,
-1
-],
-[
-"16bfe30620f9",
-10,
-53,
+12,
+333,
 1
 ]
 ],
-"top_at": 1796348164.7257187
+"top_at": 1796348775.8755646
 }
