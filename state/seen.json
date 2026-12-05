@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796401889.5819485,
 1796406058.2717159,
 1796410037.253091,
 1796412519.007413,
@@ -17,7 +16,8 @@
 1796468569.8611205,
 1796475954.108278,
 1796479949.704583,
-1796484256.6162946
+1796484256.6162946,
+1796488989.1564565
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -54,7 +54,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796488373.1999848,
+"t": 1796488989.1564565,
 "t0": 1796473751.0,
 "tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin crashes under $42,000.",
@@ -728,7 +728,7 @@
 "Benzinga",
 "Watcher.Guru"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796481415.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $28,600,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $12,400,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin Price Eyes $40K as Top Analyst Points to Michael Saylor\u2019s Strategy as Key Risk",
@@ -963,7 +963,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796484632.0,
 "tgtext": "A newly created wallet, 0x8435, withdrew 21,960 $ETH ($28.69M) from #Binance in the past hour.\n\nhttps://arkm.com/explorer/address/0x8435F22055305407a6B059B4Bc1042110126FF84",
 "title": "A newly created wallet, 0x8435, withdrew 21,960 ETH ($28.69M) from Binance in the past hour.",
@@ -1387,7 +1387,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796475827.0,
 "tgtext": "7 dormant wallets transferred 456,452 $ETH($638M) to new wallets 1 hour ago.\n\nAll 7 wallets received their $ETH from #Bitfinex 4\u20135 years ago and may belong to the same entity.\n\n0x4A34fEdF244Fc3b38Ec51cB18a1672dFd46B96CE\n0x818D106086958246Cf57A6063EAA624481267d8E\n0x65f6db242a5eB6037eCbCcb9fDcD9666fbA8d1CC\n0x918fa381Cb534677BaD24aFB29cB3c2Acaf16385\n0x8AE880b5D35305Da48b63CE3e52B22D17859f293\n0x86a6a0080b1A4c9390416CF73FfB02738D94f8D6\n0xd9858d573A26Bca124282AfA21ca4f4A06EfF98A",
 "title": "7 dormant wallets transferred 456,452 ETH($638M) to new wallets 1 hour ago.",
@@ -1501,7 +1501,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796479179.0,
 "tgtext": "Highlight Clip: Solana Co-Founder Recalls How the Ecosystem Survived the FTX Crisis\n\nSolana Co-Founder Recalls How the Ecosystem Survived the FTX Crisis\n\nIn an interview with CoinDesk, Solana co-founder Anatoly Yakovenko recalled how he and fellow co-founder Raj Gokal called around 80 ecosystem companies after FTX collapsed to assess their exposure. Most had enough funds to keep operating, but some were forced to shut down. He recalled that Armani's team had roughly $15 million in Series A funding trapped on FTX, yet continued building and launched Mad Lads and Backpack. He said ecosystem teams bring in users, deliver value, and build customer relationships. Without them, the blockchain would be just \"a very boring database.\" \u2014 link",
 "title": "Highlight Clip: Solana Co-Founder Recalls How the Ecosystem Survived the FTX Crisis",
@@ -1798,7 +1798,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796477365.0,
 "tgtext": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage\n\nProminent trader GCR broke his nearly two-year silence\u2014having last posted in January 2025 with a $10,000 target for ETH by 2030\u2014on December 3, stating that a year from now, people will joke about the days when they thought \"AI would send us to zero.\" He noted that while no one can catch the exact bottom every time, the $50,000 level has consistently been viewed by many as a valuable buying zone since 2025, while reminding traders to manage risk, avoid leverage, and only buy when they genuinely believe in and understand the core thesis. Veteran crypto trader Light also stated that following the latest round of liquidations and panic-driven forced selling, BTC and ETH have fallen to levels that offer investment value, with current prices sufficiently compensating for the existing short-term risks. \u2014 link",
 "title": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage",
@@ -2136,11 +2136,12 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"The Defiant",
 "Watcher.Guru"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796488535.0,
-"tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.",
 "url": "https://t.me/WatcherGuru/16589",
 "urls": []
@@ -2253,7 +2254,7 @@
 "CryptoSlate",
 "Kriptofoni"
 ],
-"t": 1796487448.606901,
+"t": 1796489292.5337262,
 "t0": 1796468446.0,
 "tgtext": "",
 "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
@@ -2414,7 +2415,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796484031.0,
 "tgtext": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on $BTC price declines, with a 100% win rate.\n\nhttps://polymarket.com/0x216b0f7fb8cc78d5035ba8d4ee67a1e71d91d8a5",
 "title": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on BTC price declines, with a 100% win rate.",
@@ -3068,7 +3069,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796470093.0,
 "tgtext": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto\n\nArkham stated that an early Bitcoin address exhibiting Patoshi mining pattern characteristics broadcast a transaction moving 50 BTC today. Since December 3, an additional 130 block rewards of 50 BTC each\u2014dating back to 2009 and 2010\u2014have been transferred, with 124 of them displaying identical transaction behavior. Consequently, Arkham believes the movement likely belongs to the same entity rather than Satoshi Nakamoto. Additionally, Arkham denied rumors that its address labels were compromised, stating that given recent cybersecurity developments and advancements in AI technology, it will continue monitoring addresses linked to major entities in the crypto ecosystem and provide timely updates.\n\nBitcoin explorer developer mononaut posted that the 50 BTC transfer mistakenly attributed to Satoshi Nakamoto originated from the block reward of block 30178, which had been included in Jameson Lopp\u2019s widely circulated list of potential Patoshi blocks. Both the block and its spending transaction match the ongoing asset migration pattern of another early miner over the past few days, meaning Satoshi has not reappeared and there is no cause for market panic. \u2014 link\nReports claiming that Satoshi Nakamoto moved 50 $BTC are fake news. Satoshi has not moved any Bitcoin. \n\nOver the past few days approximately 6,550 BTC mined between 2009 and 2010 have been moved from dormant addresses.\n\nThese coins are referred to as \"Satoshi-era\" Bitcoin because they were mined during Bitcoin's earliest years, not because they belonged to Satoshi Nakamoto.\n\nTo date, Satoshi Nakamoto's 1.1 million BTC holdings remain untouched.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto",
@@ -3539,7 +3540,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796488682.2150486,
+"t": 1796489292.5337262,
 "t0": 1796481231.0,
 "tgtext": "\u26a1 LATEST: CryptoQuant's Axel Adler Jr. says the FTX panic had a clear cause and ended, but quantum fear could keep $BTC buyers on the sidelines longer.\n\nBTC is now below its CVDD cycle-bottom level near $47,491.\n\nNews | Markets | YouTube",
 "title": "CryptoQuant's Axel Adler Jr. says the FTX panic had a clear cause and ended, but quantum fear could keep BTC buyers on the sidelines longer.",
@@ -4003,30 +4004,33 @@
 },
 "probs": {
 "0170d855bade": 0.591,
-"0f62cdef7542": 0.072,
 "0fb92b536df0": 0.521,
-"1e7342bb3350": 0.152,
+"18e37228f40f": 0.076,
+"1e7342bb3350": 0.088,
 "24e3946fbd20": 0.335,
-"28325835a055": 0.987,
+"28325835a055": 0.884,
 "3515696b7d69": 0.756,
 "3869f7e251d9": 0.566,
-"49aee91c3838": 0.697,
+"49b1a7c05640": 0.099,
 "583b5323acdb": 0.592,
 "6084b4dfc76e": 0.044,
 "62927aaf75a5": 0.031,
 "72f7624ad50c": 0.835,
 "73d6f76ed32c": 0.54,
-"7b1a6321fe8b": 0.016,
-"88008b5d9efe": 0.293,
-"8c738b595a87": 0.465,
-"958d37de5935": 0.855,
+"7b1a6321fe8b": 0.023,
+"83a2fbc75683": 0.924,
+"88008b5d9efe": 0.166,
+"8c738b595a87": 0.714,
+"958d37de5935": 0.811,
 "98df0ccf0647": 0.132,
 "99772f5fc824": 0.091,
 "a0905b13dc4f": 0.086,
 "a7684dc94144": 0.303,
+"a940406767b2": 0.198,
+"ab379d47507d": 0.041,
 "ab4d3382eeb0": 0.06,
 "acde08ebf169": 0.083,
-"b1afcd393185": 0.329,
+"b1afcd393185": 0.223,
 "bcd8880af4a9": 0.033,
 "beee5fb1dcb8": 0.81,
 "bef4ef57f0ef": 0.069,
@@ -4034,57 +4038,13 @@
 "c2a1d03d7856": 0.165,
 "c5e176e35b01": 0.023,
 "dd833f6b8bdf": 0.555,
-"e379faf43ce7": 0.258,
 "e3ccc71f0376": 0.161,
 "e7a3ac141ccc": 0.679,
 "ebd632b6ae9c": 0.026,
-"f295422df96e": 0.052,
-"f3f9c4c6933e": 0.168,
 "fc6819a6f97f": 0.047,
-"fecbb627ed6e": 0.109
+"fecbb627ed6e": 0.273
 },
 "sent": [
-{
-"e": [
-"banking",
-"committee",
-"elizabeth",
-"huang",
-"jensen",
-"nvidia",
-"president",
-"senate",
-"senator",
-"trump",
-"warren"
-],
-"k": [
-"ban"
-],
-"t": 1796315963.8934422,
-"u": [
-"https://t.me/WatcherGuru/16505",
-"https://t.me/cointelegraph/73708"
-],
-"w": [
-"banking",
-"ceo",
-"committee",
-"criticized",
-"elizabeth",
-"hearing",
-"her",
-"huang",
-"jensen",
-"nvidia",
-"president",
-"questioning",
-"senate",
-"senator",
-"trump",
-"warren"
-]
-},
 {
 "e": [],
 "k": [
@@ -6046,71 +6006,100 @@
 "strategy",
 "top"
 ]
+},
+{
+"e": [
+"iran",
+"iranian"
+],
+"k": [
+"ban"
+],
+"t": 1796488989.1564565,
+"u": [
+"https://t.me/WatcherGuru/16589",
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXlWZ21DUmkwMHNqZTJ2Q0xkWlBrOVZubzNsTGVueC16LVpzdWdmZVQ5VFFrNENkY2tDTnE2MTQ1bGVHVnBzMjNGU0N6M2pqSGpkdzhfR2dnR3BuN3E2RzNBVVlsMkFDWGlmWldlVVMyYmVFbXFCd2ExUWs2Qjk2OUxGOXdmRzdsTG82UDhRMUJlXzBBWms2UjVpOUNaOERxd3ZORGFB?oc=5"
+],
+"w": [
+"against",
+"bank",
+"continues",
+"dollar",
+"eight",
+"exchanges",
+"iran",
+"iranian",
+"lose",
+"restricts",
+"rial",
+"value",
+"withdrawals"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"28325835a055",
-43,
-121,
+"83a2fbc75683",
+50,
+13,
 2
 ],
 [
-"83a2fbc75683",
-10,
-2,
+"28325835a055",
+43,
+131,
+2
+],
+[
+"4a2b5127f255",
+11,
+224,
+1
+],
+[
+"72f7624ad50c",
+23,
+199,
 1
 ],
 [
 "958d37de5935",
 25,
-78,
-1
-],
-[
-"4a2b5127f255",
-12,
-214,
-1
-],
-[
-"72f7624ad50c",
-24,
-189,
+88,
 1
 ],
 [
 "beee5fb1dcb8",
-18,
-310,
+17,
+320,
 2
 ],
 [
 "3515696b7d69",
 39,
-68,
+78,
 1
 ],
 [
-"49aee91c3838",
-45,
-113,
-1
+"8c738b595a87",
+53,
+347,
+3
 ],
 [
 "e7a3ac141ccc",
 25,
-124,
+134,
 1
 ],
 [
 "583b5323acdb",
 25,
-158,
+169,
 1
 ]
 ],
-"top_at": 1796488682.2150486
+"top_at": 1796489292.5337262
 }
