@@ -130,7 +130,7 @@
 "Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
@@ -181,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -364,14 +364,19 @@
 "coin": "",
 "src": "Wu Blockchain",
 "srcs": [
+"Bitcoin Magazine",
+"The Block",
 "Wu Blockchain"
 ],
-"t": 1796493300.5805058,
+"t": 1796513650.8873208,
 "t0": 1796492228.0,
 "tgtext": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public\n\nAnthropic and OpenAI said in a joint statement that, in recent months, their researchers had independently discovered weaknesses in the underlying mathematics of some of the cryptography used to protect the internet while testing unreleased AI models. These weaknesses have always existed, do not affect the National Institute of Standards and Technology\u2019s (NIST) post-quantum cryptography standards, pose no immediate threat to the public, and are unrelated to Anthropic\u2019s recent papers on lattice cryptography.\n\nBoth companies have reported their findings to the US government and support its call to accelerate the transition to post-quantum cryptography. They are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems completing the migration earlier. Both companies have restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines. They are also strengthening safeguards on their commercial and internal models to prevent them from helping develop new attacks on widely used cryptography. \u2014 link",
 "title": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public",
 "url": "https://t.me/wublockchainenglish/27073",
-"urls": []
+"urls": [
+"https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+"https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+]
 },
 "18822c345f97": {
 "coin": "bitcoin",
@@ -1342,7 +1347,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796500210.0,
 "tgtext": "",
 "title": "Solana DeFi sees $33M liquidations amid market selloff",
@@ -1413,7 +1418,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796498856.0,
 "tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
@@ -1484,11 +1489,24 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796496385.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
 "url": "https://t.me/WatcherGuru/16596",
+"urls": []
+},
+"518beb18480e": {
+"coin": "bitcoin",
+"src": "Coinpaper",
+"srcs": [
+"Coinpaper"
+],
+"t": 1796513954.4100287,
+"t0": 1796505955.0,
+"tgtext": "",
+"title": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHNyYlVjMEtfYmxRYURzYlpFc19fMDB2MllidHQ1UFFUdVJ6OXdnUmhhRm5rZ2s3Vlpfbm9tY1M5c1Z4MkJoSzRKaUV0cVRsTDVpVVBsM2xaNEE4aEVnZl84UlA1TEU3Ni1NS2h1QlBSaTN5ZDhqRTRwTHM1MnI4UHlFVkNScXJRYmd4OENTVWYtbGpoTmsyLXgtSWpJcFFNbW9YVkl4OXk?oc=5",
 "urls": []
 },
 "539fc4293b0b": {
@@ -1676,23 +1694,6 @@
 "url": "https://t.me/cointelegraph/73711",
 "urls": []
 },
-"5e2b862b6b4a": {
-"coin": "bitcoin",
-"src": "Watcher.Guru",
-"srcs": [
-"Clarin.com",
-"Decrypt",
-"Watcher.Guru"
-],
-"t": 1796341096.139093,
-"t0": 1796320635.0,
-"tgtext": "JUST IN: Numerous Satoshi-era and decade-old dormant Bitcoin wallets become active following NSA warning on quantum computing risks to cryptography.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
-"title": "Numerous Satoshi-era and decade-old dormant Bitcoin wallets become active following NSA warning on quantum computing risks to cryptography.",
-"url": "https://t.me/WatcherGuru/16508",
-"urls": [
-"https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move"
-]
-},
 "614539a9dac7": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1757,7 +1758,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2028,7 +2029,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796498781.0,
 "tgtext": "",
 "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -2275,7 +2276,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796513343.3992686,
+"t": 1796513954.4100287,
 "t0": 1796493777.0,
 "tgtext": "\ud83d\udd25 NEW: CZ says the next 1 billion crypto users will be machines, and every single one of them will need a wallet, via Eric Balchunas.\n\nNews | Markets | YouTube",
 "title": "CZ says the next 1 billion crypto users will be machines, and every single one of them will need a wallet, via Eric Balchunas.",
@@ -2939,7 +2940,7 @@
 "srcs": [
 "Benzinga"
 ],
-"t": 1796511817.9254365,
+"t": 1796513650.8873208,
 "t0": 1796495407.0,
 "tgtext": "",
 "title": "Crypto Fear and Greed Index Has Hit an All-Time Low as Liquidations Hit $4 Billion",
@@ -3457,6 +3458,19 @@
 "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"eb92eb5de29a": {
+"coin": "",
+"src": "Raw Story",
+"srcs": [
+"Raw Story"
+],
+"t": 1796513954.4100287,
+"t0": 1796497440.0,
+"tgtext": "",
+"title": "'I mean, just, wow': Strategist highlights key losses in Trump's 'bad week' from hell",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qbWpVbnZ2REhjWVpYWk5HankzU3E3Yl85ZTdGTlNmMEtGdXBBRlhDdXF5WG5FTHJQWUhoQTVaaXpja3VzQ1RoMGgxMzl5ZF9SdWl4ajNwbWRRWXVTMzBaRVFDNG1DZGPSAWdBVV95cUxOam1qVW52dkRIY1laWFpOR2p5M1NxN2JfOWU3Rk5TZjBLRnVwQUZYQ3VxeVhuRUxyUFlIaEE1Wml6Y2t1c0NUaDBoMTM5eWRfUnVpeGozcG1kUVl1UzMwWkVRQzRtQ2Rj?oc=5",
+"urls": []
+},
 "ebe280719442": {
 "coin": "bitcoin",
 "src": "CryptoPotato",
@@ -3784,43 +3798,43 @@
 "probs": {
 "0acdeb3d93d2": 0.869,
 "0e0425c72c47": 0.176,
-"14755ef0e695": 0.414,
-"177c07b13833": 0.095,
+"137e346daba5": 0.087,
 "23d20f57b17d": 0.026,
 "282148f8d3a8": 0.063,
 "2aafe307f59f": 0.009,
-"2d233dcfecd0": 0.019,
-"345e10a86a4c": 0.268,
-"3765bcfe10da": 0.051,
 "38ea89b3b2bd": 0.009,
 "43183ec0ca5a": 0.164,
-"49500937b368": 0.307,
+"49500937b368": 0.359,
 "4a6c7fdabc18": 0.035,
 "4e433732634d": 0.559,
 "518beb18480e": 0.101,
 "52cf424692e8": 0.017,
-"553a81c8de6d": 0.055,
+"553a81c8de6d": 0.08,
 "5e975e816634": 0.017,
-"6805d04de9ab": 0.064,
 "681022a3c67a": 0.415,
 "6d991d331e94": 0.012,
 "7021f9f71f73": 0.025,
 "7bc95cc65aec": 0.028,
 "7ddd7fb5cf18": 0.237,
-"83107ed4f452": 0.022,
+"83107ed4f452": 0.028,
+"8367cb04bca0": 0.021,
 "83c14b1f8001": 0.036,
 "855850e8c1e0": 0.021,
 "8cc361158bc2": 0.183,
 "9f6b34dc6a76": 0.015,
 "ac3f7c0a0b19": 0.013,
-"ae2503fe847c": 0.051,
+"afea36a17a4d": 0.008,
 "b4f08a6b10f0": 0.026,
 "be08c01fd4a2": 0.054,
 "c5cf947f19ab": 0.085,
 "c7b5014afcb0": 0.013,
+"cc1c1c1292e1": 0.036,
 "cdff7df527ca": 0.014,
+"d48b535e228f": 0.041,
+"d7bab4539ce9": 0.021,
 "e1536883624e": 0.011,
-"e56957d51925": 0.019,
+"e56957d51925": 0.01,
+"ea1fc0f0116c": 0.031,
 "eb92eb5de29a": 0.094
 },
 "sent": [
@@ -5791,63 +5805,63 @@
 [
 "0acdeb3d93d2",
 50,
-114,
+124,
 2
 ],
 [
 "4e433732634d",
-9,
-283,
+7,
+293,
 1
 ],
 [
 "681022a3c67a",
 10,
-148,
+158,
 1
-],
-[
-"14755ef0e695",
-5,
-358,
-2
 ],
 [
 "49500937b368",
-10,
-241,
-1
-],
-[
-"345e10a86a4c",
-10,
-355,
+9,
+252,
 1
 ],
 [
 "7ddd7fb5cf18",
-8,
-243,
+7,
+253,
 1
 ],
 [
 "8cc361158bc2",
-14,
-326,
+13,
+336,
 1
 ],
 [
 "0e0425c72c47",
 40,
-23,
+33,
 1
 ],
 [
 "43183ec0ca5a",
-26,
-219,
+25,
+229,
+1
+],
+[
+"518beb18480e",
+24,
+133,
+1
+],
+[
+"eb92eb5de29a",
+6,
+275,
 1
 ]
 ],
-"top_at": 1796513343.3992686
+"top_at": 1796513954.4100287
 }
