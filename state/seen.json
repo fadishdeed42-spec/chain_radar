@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796412519.007413,
 1796413129.8075683,
 1796419626.3859,
 1796431077.381109,
@@ -16,7 +15,8 @@
 1796479949.704583,
 1796484256.6162946,
 1796488989.1564565,
-1796496673.3974895
+1796496673.3974895,
+1796499152.082366
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -727,7 +727,7 @@
 "Benzinga",
 "Watcher.Guru"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796481415.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $28,600,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $12,400,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin Price Eyes $40K as Top Analyst Points to Michael Saylor\u2019s Strategy as Key Risk",
@@ -948,7 +948,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796484632.0,
 "tgtext": "A newly created wallet, 0x8435, withdrew 21,960 $ETH ($28.69M) from #Binance in the past hour.\n\nhttps://arkm.com/explorer/address/0x8435F22055305407a6B059B4Bc1042110126FF84",
 "title": "A newly created wallet, 0x8435, withdrew 21,960 ETH ($28.69M) from Binance in the past hour.",
@@ -1007,7 +1007,7 @@
 "Coinpaper",
 "Startup Fortune"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796481090.0,
 "tgtext": "",
 "title": "ApeCoin Crashes Nearly 50% Following $9.9 Million ApeChain Exploit",
@@ -1353,6 +1353,19 @@
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS15Zm5pN25tRDVnTnM4SE10NEZkcjNZN1VfNk5kZlZ3SVlqV0JlTjd0blROVXJFSFA2UGNoa3l4MmNUcmNEQUZoSEMtWXR3ZGlzX1NteC0xYjVfcE54NWNYNE1xVElNUU1GSG1qZmtuQ0lqVlVIQ0x3akYwajlQYWFmTUdGanpiQVZv?oc=5",
 "urls": []
 },
+"49500937b368": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796499152.082366,
+"t0": 1796498856.0,
+"tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n@WatcherGuru",
+"title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
+"url": "https://t.me/WatcherGuru/16597",
+"urls": []
+},
 "49aee91c3838": {
 "coin": "",
 "src": "Howl.Link",
@@ -1417,7 +1430,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796496385.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
@@ -1763,7 +1776,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796498537.0855072,
+"t": 1796498844.850671,
 "t0": 1796477365.0,
 "tgtext": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage\n\nProminent trader GCR broke his nearly two-year silence\u2014having last posted in January 2025 with a $10,000 target for ETH by 2030\u2014on December 3, stating that a year from now, people will joke about the days when they thought \"AI would send us to zero.\" He noted that while no one can catch the exact bottom every time, the $50,000 level has consistently been viewed by many as a valuable buying zone since 2025, while reminding traders to manage risk, avoid leverage, and only buy when they genuinely believe in and understand the core thesis. Veteran crypto trader Light also stated that following the latest round of liquidations and panic-driven forced selling, BTC and ETH have fallen to levels that offer investment value, with current prices sufficiently compensating for the existing short-term risks. \u2014 link",
 "title": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage",
@@ -2111,7 +2124,7 @@
 "The Defiant",
 "Watcher.Guru"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796488535.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.",
@@ -2383,7 +2396,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796484031.0,
 "tgtext": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on $BTC price declines, with a 100% win rate.\n\nhttps://polymarket.com/0x216b0f7fb8cc78d5035ba8d4ee67a1e71d91d8a5",
 "title": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on BTC price declines, with a 100% win rate.",
@@ -3309,7 +3322,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796482699.0,
 "tgtext": "Reports claiming that Satoshi Nakamoto moved 50 $BTC are fake news. Satoshi has not moved any Bitcoin. \n\nOver the past few days approximately 6,550 BTC mined between 2009 and 2010 have been moved from dormant addresses.\n\nThese coins are referred to as \"Satoshi-era\" Bitcoin because they were mined during Bitcoin's earliest years, not because they belonged to Satoshi Nakamoto.\n\nTo date, Satoshi Nakamoto's 1.1 million BTC holdings remain untouched.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Reports claiming that Satoshi Nakamoto moved 50 BTC are fake news. Satoshi has not moved any Bitcoin.",
@@ -3351,7 +3364,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796497593.575727,
+"t": 1796499152.082366,
 "t0": 1796479634.0,
 "tgtext": "JUST IN: Dozens of Satoshi-era and decade-old Bitcoin wallets continue to activate following NSA warning on quantum computing risks to cryptography.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: Crypto continues to dump following NSA warning on quantum computing risks to cryptography.\n\n$ETH falls under $1,285\n$XRP falls under $0.72\n$BNB falls under $415\n$SOL falls under $55\n\nYesterday, the cryptocurrency market recorded its fifth-largest single-day liquidation event in history, with $3,650,000,000 in leveraged positions liquidated within 24 hours.\n\nThe total crypto market cap has also fallen below $1.7 trillion.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Dozens of Satoshi-era and decade-old Bitcoin wallets continue to activate following NSA warning on quantum computing risks to cryptography.",
@@ -3393,7 +3406,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796498537.0855072,
+"t": 1796498844.850671,
 "t0": 1796479827.0,
 "tgtext": "pension-usdt.eth is back!\n\nHe previously lost $23.9M after getting liquidated on 50,000 $ETH ($106M).\n\nNow he has opened a 3x long on 218.42 $BTC ($9.34M) at an entry price of $41,872.3 and may add more to his position.\n\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps\nhttps://x.com/lookonchain/status/2090233185410097648",
 "title": "pension-usdt.eth is back!",
@@ -3602,7 +3615,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796498537.0855072,
+"t": 1796499152.082366,
 "t0": 1796490042.0,
 "tgtext": "\ud83d\udea8 JUST IN: Willy Woo dumped 80% of his $BTC.\n\nHe decides on the rest next week.\n\nNews | Markets | YouTube",
 "title": "Willy Woo dumped 80% of his BTC.",
@@ -3898,8 +3911,6 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"02ef6476e1b9": 0.016,
-"030ffb62bbd9": 0.02,
 "04304dd4b31b": 0.008,
 "0fb92b536df0": 0.208,
 "16f56bf5635d": 0.034,
@@ -3907,95 +3918,41 @@
 "1ebb346a225b": 0.007,
 "24e3946fbd20": 0.194,
 "28325835a055": 0.448,
+"2aafe307f59f": 0.005,
 "2d233dcfecd0": 0.009,
 "3515696b7d69": 0.767,
 "3869f7e251d9": 0.319,
+"49500937b368": 0.876,
 "4e433732634d": 0.45,
-"4eca430877f2": 0.035,
+"4eca430877f2": 0.019,
 "54c14e2ac782": 0.052,
 "62927aaf75a5": 0.028,
 "6ffb31d1234e": 0.046,
-"73d6f76ed32c": 0.221,
 "7a41db7bba8b": 0.009,
-"8282c235811b": 0.012,
+"7ddd7fb5cf18": 0.171,
+"83107ed4f452": 0.035,
 "83a2fbc75683": 0.88,
-"8acbdd674f42": 0.049,
+"8acbdd674f42": 0.064,
 "8bae92494914": 0.04,
 "8cc361158bc2": 0.117,
+"9270feb676f8": 0.116,
 "958d37de5935": 0.433,
-"9dbfd9d5ec79": 0.027,
-"a9528fb207e2": 0.037,
+"9dbfd9d5ec79": 0.014,
 "ab4d3382eeb0": 0.024,
 "ac3f7c0a0b19": 0.008,
 "ae8d52a85468": 0.028,
-"c2a1d03d7856": 0.092,
-"c5e176e35b01": 0.008,
-"ccb28a2d946b": 0.023,
+"b5140c95ff3b": 0.088,
+"be08c01fd4a2": 0.205,
+"c2a1d03d7856": 0.022,
+"c5e176e35b01": 0.022,
+"ccb28a2d946b": 0.132,
 "db6770aa5847": 0.29,
-"dd833f6b8bdf": 0.186,
+"dd833f6b8bdf": 0.702,
 "e1536883624e": 0.014,
-"e56957d51925": 0.024,
-"e7a3ac141ccc": 0.273,
-"f0e4f5a694ed": 0.319,
-"f3f9c4c6933e": 0.126
+"e379faf43ce7": 0.022,
+"f0e4f5a694ed": 0.319
 },
 "sent": [
-{
-"e": [
-"average",
-"basis",
-"below",
-"cost",
-"first",
-"holder",
-"since",
-"sinks",
-"time"
-],
-"k": [],
-"t": 1796324410.073981,
-"u": [
-"https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE83SmJDcWxieUJabV80Zzdmek9FaXVGbTI1ZDY4c3BJNjdSdFhOd2lsNFVuc1BFLTlFQ2JfRXJCU0Q4Uy1zTnFiTEJSRW94by1NOWp4dHRxc21BbGplU2dxeDRWUU1TdG1kT2ZLdWhCbmd0LWpJSWZDMFZn?oc=5",
-"https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-"https://t.me/WatcherGuru/16512"
-],
-"w": [
-"2023",
-"average",
-"basis",
-"below",
-"bitcoin",
-"cost",
-"first",
-"holder",
-"price",
-"since",
-"sinks",
-"time"
-]
-},
-{
-"e": [
-"adam",
-"back"
-],
-"k": [],
-"t": 1796325345.846942,
-"u": [
-"https://t.me/WatcherGuru/16513"
-],
-"w": [
-"adam",
-"back",
-"bitcoin",
-"btc",
-"buying",
-"contributor",
-"cryptographer",
-"early"
-]
-},
 {
 "e": [
 "anthropic",
@@ -5940,6 +5897,34 @@
 "spot",
 "worth"
 ]
+},
+{
+"e": [
+"elon",
+"money",
+"musk"
+],
+"k": [
+"hack"
+],
+"t": 1796499152.082366,
+"u": [
+"https://t.me/WatcherGuru/16597"
+],
+"w": [
+"attacks",
+"computer",
+"cryptographic",
+"designed",
+"elon",
+"encryption",
+"money",
+"musk",
+"post",
+"quantum",
+"ready",
+"resist"
+]
 }
 ],
 "stories": {},
@@ -5948,63 +5933,63 @@
 [
 "83a2fbc75683",
 62,
-167,
+177,
 4
 ],
 [
-"3515696b7d69",
-43,
-232,
+"49500937b368",
+18,
+5,
 1
 ],
 [
-"72f7624ad50c",
-2,
-353,
+"3515696b7d69",
+41,
+242,
+1
+],
+[
+"dd833f6b8bdf",
+16,
+325,
 1
 ],
 [
 "4e433732634d",
 37,
-36,
+46,
 1
 ],
 [
 "28325835a055",
-29,
-285,
+28,
+296,
 2
 ],
 [
 "958d37de5935",
-17,
-242,
+16,
+252,
 1
 ],
 [
 "3869f7e251d9",
-47,
-291,
+45,
+301,
 2
 ],
 [
 "f0e4f5a694ed",
 35,
-142,
+152,
 1
 ],
 [
 "db6770aa5847",
-14,
-264,
-1
-],
-[
-"dff8573b1ef7",
-0,
-312,
+13,
+274,
 1
 ]
 ],
-"top_at": 1796498537.0855072
+"top_at": 1796499152.082366
 }
