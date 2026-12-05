@@ -54,7 +54,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796474108.894762,
+"t": 1796475029.4274447,
 "t0": 1796473751.0,
 "tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n@WatcherGuru",
 "title": "Bitcoin crashes under $42,000.",
@@ -69,7 +69,7 @@
 "Crypto Briefing",
 "Pluang"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796454668.0,
 "tgtext": "",
 "title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
@@ -145,26 +145,6 @@
 "title": "Bitcoin falls below $51,000 after BlackRock-led ETF inflow",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3F6M25uMEVvSmVmc3Z0ZWpLczdDRjVJeVNLeGNCdUl4MTRtUUdXYl9ZV0FLaG5vSzRVaV9mdHNuWTkzbXpSN2dkaTlfbkgtakwxeFZjbHNmdE5XYXRWSHdKbldWakYzMG5FejFPMktlVTAwQ3N1eWtjS0xsQTU0cnZZSDBwbVZzTzh2dVJGTEo1R2VfeFVsS21iMXE4LWJqb1VqZUkwX0hwTU1qa2dLNEN5ODB5NlB6RHJrYWtuOA?oc=5",
 "urls": []
-},
-"0b36d1810912": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"CoinDesk",
-"Cointelegraph",
-"Decrypt",
-"Wu Blockchain",
-"Yahoo Finance"
-],
-"t": 1796301763.523931,
-"t0": 1796280431.0,
-"tgtext": "\ud83d\udea8 JUST IN: Cloudflare CEO Matthew Prince says his team was briefed on a \"big deal\" threat and urges an urgent move to post-quantum encryption. \n\nOn which systems are affected, he said: \"Assume anything that uses RSA or Elliptic Curve cryptography.\"\n\nNews | Markets | YouTube\nCloudflare CEO Urges Swift Action on AI and Quantum Threats, Vitalik Calls for Transparency, Musk Says Bitcoin Is Safe \u201cFor Now\u201d\n\nCloudflare co-founder and CEO Matthew Prince warned of potentially serious cryptographic risks after receiving a confidential briefing, saying systems relying on RSA or elliptic-curve cryptography should be considered potentially vulnerable. He urged the industry to follow NSA guidance and migrate to post-quantum algorithms as soon as possible. Prince said researchers had handled the disclosure responsibly, leaving time to prepare before potential attack techniques become public, but stressed: \"This is no longer a drill.\" Ethereum co-founder Vitalik Buterin criticized the lack of transparency surrounding recent cryptographic research, calling for clarity on which algorithms are affected and to what extent. Elon Musk, meanwhile, shared Grok's remark that Bitcoin is safe \"for now.\" There is currently no public evidence that Bitcoin's cryptography has been broken. \u2014 link",
-"title": "Cloudflare CEO Matthew Prince says his team was briefed on a \"big deal\" threat and urges an urgent move to post-quantum encryption.",
-"url": "https://t.me/cointelegraph/73695",
-"urls": [
-"https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-"https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
-]
 },
 "0b584958bfb5": {
 "coin": "",
@@ -351,6 +331,25 @@
 "title": "Maverick Protocol suffers suspected $180K exploit across two chains",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2VwLXpCSi0wdV91cVFzUmhDUTRXOUNHdXdieTdrdjdzOXVnbW91eURCUTdrMmYtWXhBS1I1LTQ5dWZoc181VjUyaWtQZ0xuLUp5OHBQaGNFQ0FFLUo5T0Y2MndReDVZdTFNdFNiTFNtYnJIN1N3Yk16dVBRc0FqaUsxSnNIeVFVTExEeUVhUzk?oc=5",
 "urls": []
+},
+"18822c345f97": {
+"coin": "bitcoin",
+"src": "BigGo Finance",
+"srcs": [
+"BigGo Finance",
+"CryptoSlate",
+"ForkLog",
+"cwibc.co.id",
+"logos-pres.md"
+],
+"t": 1796475029.4274447,
+"t0": 1796457300.0,
+"tgtext": "",
+"title": "Bitcoin Slides Under $45,000 as Quantum Fears Trigger $3.6 Billion in Liquidations",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BLVZsbTM3bnlDN2RTSUlqaElhZF9qVlN2RE1oQ3RBenhWWWljVkFNT2ZYMm9tXzFmRVIycnNQY3ZHMHRDNjZidUxyTXBYZnVYRkpobTBmcXNLd0ZQTUZoZmhLZXEyVkFHcjg1cFpPaFVDVkVpcWc?oc=5",
+"urls": [
+"https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+]
 },
 "18c94b73b089": {
 "coin": "bitcoin",
@@ -1801,23 +1800,6 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVljWVkxMmdUaDRVNDNxbW9kZTRseW8wb3VxRUIybmZCX21adEhFOEF2aUprVzNVTDEyaDljVG5rQTVQYmFucmEzWENwMUZZUXkwRnZ6OVdnUlgzWXdJZHBmYnlzSWRVOURfZmNzcjBFbWVhcWhPWllpd1ktWTlMb1dmV0hCTEJpUUZjTUJPbXlzd2h5Vm0xVTdWaGhYNEhxd0hTZ0t1NFNjNllTWXI3UjBoQ09Gdi1paUpDZEl1OEdkVTdq?oc=5",
 "urls": []
 },
-"6c141b77e523": {
-"coin": "",
-"src": "Pluang",
-"srcs": [
-"KuCoin",
-"Pluang",
-"bsinews.id",
-"cwibc.co.id",
-"www.tokenpost.com"
-],
-"t": 1796302073.9434934,
-"t0": 1796283054.0,
-"tgtext": "",
-"title": "Ether fell 3.08% to $1,591 as long liquidations reached $65.14 million in one hour on three exchanges.",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalFJTExsTUhXZ3ZTbFBpcF81ZDRUcXBOM2pNVGxSU2Q0ZVpkaTlhMzFLUldNUnZROUZQalJ4UksweWNSMWdQTUxsTEVqTnlPZGZBX3Z4bzl4d2w0bHN3ODRVTkxpUW1hbjl0bUZXUUpjTjd1bklIUDJfNGxTYUxsdDhpRUNaLVlK?oc=5",
-"urls": []
-},
 "70245fa3f0af": {
 "coin": "solana",
 "src": "Cointelegraph",
@@ -2196,7 +2178,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796460097.0,
 "tgtext": "\ud83d\udd25 REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 $BTC.\n\nBitMine is down $11.8B on its 6.09M $ETH.\n\nNews | Markets | YouTube",
 "title": "REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 BTC.",
@@ -2353,7 +2335,7 @@
 "srcs": [
 "Bit2Me News"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796454000.0,
 "tgtext": "",
 "title": "The US Senate is moving forward with nominations for the SEC and CFTC",
@@ -2777,7 +2759,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796467935.0,
 "tgtext": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter\n\nSeveral crypto industry figures recently engaged in a public debate on X over the pace of Bitcoin\u2019s post-quantum readiness. The exchange began during a discussion on Bitcoin quantum security, where Solana co-founder toly remarked that the inability to finalize this routine protocol upgrade within a reasonable timeframe is the single factor undermining Bitcoin. Cryptographer and Blockstream CEO Adam Back pushed back strongly, dismissing rival blockchains as \"centralized marketing coins\" and stating that outsiders should show decorum while builders are at work. On December 5, Castle Island Ventures partner Nic Carter quote-posted Back\u2019s response to directly criticize him, asserting that teams behind networks such as ETH, SOL, and ZEC acted responsibly by planning post-quantum roadmaps early, and attributing Bitcoin\u2019s current sluggishness and predicament on quantum readiness to Back\u2019s prolonged denial, delay, and obfuscation. \u2014 link",
 "title": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter",
@@ -3152,7 +3134,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796470093.0,
 "tgtext": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto\n\nArkham stated that an early Bitcoin address exhibiting Patoshi mining pattern characteristics broadcast a transaction moving 50 BTC today. Since December 3, an additional 130 block rewards of 50 BTC each\u2014dating back to 2009 and 2010\u2014have been transferred, with 124 of them displaying identical transaction behavior. Consequently, Arkham believes the movement likely belongs to the same entity rather than Satoshi Nakamoto. Additionally, Arkham denied rumors that its address labels were compromised, stating that given recent cybersecurity developments and advancements in AI technology, it will continue monitoring addresses linked to major entities in the crypto ecosystem and provide timely updates.\n\nBitcoin explorer developer mononaut posted that the 50 BTC transfer mistakenly attributed to Satoshi Nakamoto originated from the block reward of block 30178, which had been included in Jameson Lopp\u2019s widely circulated list of potential Patoshi blocks. Both the block and its spending transaction match the ongoing asset migration pattern of another early miner over the past few days, meaning Satoshi has not reappeared and there is no cause for market panic. \u2014 link",
 "title": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto",
@@ -3536,10 +3518,11 @@
 "srcs": [
 "Cointelegraph",
 "Crypto News",
+"Mena FN",
 "NewsCord",
 "TradingView"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796466180.0,
 "tgtext": "",
 "title": "Federal Prosecutors Charge Christian Nieves With $6 Million Coinbase Impersonation Fraud: 8 outlets compared",
@@ -3802,7 +3785,7 @@
 "Cointelegraph",
 "CryptoPotato"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796456760.0,
 "tgtext": "",
 "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -4160,7 +4143,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796474414.4036584,
+"t": 1796475029.4274447,
 "t0": 1796468905.0,
 "tgtext": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.\n\nOnchain data shows that the wallet mined 50 $BTC in block #30178, but there is no evidence linking it to Satoshi.\n\nAccording to market reports, hackers breached Arkham's system and added fake wallet labels.\n\nArkham has since removed the Satoshi Nakamoto label from the wallet.\n\nhttps://arkm.com/explorer/tx/dc8439aaa56d0b1046ead384c8fb4aed3c601d45c152c13695a5795ceba76051\nhttps://arkm.com/explorer/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140",
 "title": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.",
@@ -4177,22 +4160,24 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"02ef6476e1b9": 0.674,
+"0170d855bade": 0.94,
+"02ef6476e1b9": 0.759,
 "0bde7c2ba639": 0.132,
 "119d39dbce7f": 0.241,
 "13a6142bba42": 0.043,
-"1e02c852b1ea": 0.57,
+"158f476a2d15": 0.11,
+"1622b7b781ee": 0.185,
+"18822c345f97": 0.434,
 "25b60edae964": 0.025,
 "362ce3f9ca34": 0.118,
 "478cce40ed79": 0.162,
-"48a519e7bd09": 0.231,
 "53feeb080afa": 0.132,
 "5d2cf0b2f59b": 0.099,
-"63be0a2821dd": 0.049,
-"644f2e07687b": 0.999,
 "7339bdea532e": 0.047,
 "84c9a2807013": 0.126,
 "84e1af76f7c0": 0.359,
+"885447b86203": 0.062,
+"8e614c4e4485": 0.225,
 "8e8de19e36e3": 0.059,
 "8f7be37a8be5": 0.312,
 "9905fd1aa26a": 0.045,
@@ -4200,12 +4185,11 @@
 "a7684dc94144": 0.55,
 "b1c223a1e3db": 0.106,
 "bcd8880af4a9": 0.08,
-"bd88ab3d3b19": 0.187,
 "beee5fb1dcb8": 0.834,
 "bf3426dca24a": 0.147,
 "cb41daa227a6": 0.209,
 "ce6fa51cc042": 0.186,
-"d6631b8bbebd": 0.345,
+"d6631b8bbebd": 0.502,
 "e24995810020": 0.228,
 "ec53f97e4b85": 0.676,
 "f440a1d99739": 0.048,
@@ -6303,65 +6287,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"644f2e07687b",
-79,
-338,
-7
+"0170d855bade",
+35,
+21,
+1
 ],
 [
 "beee5fb1dcb8",
 25,
-72,
+82,
 1
 ],
 [
-"ec53f97e4b85",
-29,
-294,
-2
+"02ef6476e1b9",
+49,
+339,
+3
 ],
 [
-"02ef6476e1b9",
-51,
-329,
-3
+"ec53f97e4b85",
+28,
+304,
+2
 ],
 [
 "fe9944a1020b",
 10,
-92,
-1
-],
-[
-"1e02c852b1ea",
-2,
-356,
+102,
 1
 ],
 [
 "a7684dc94144",
 25,
-108,
-1
-],
-[
-"84e1af76f7c0",
-33,
-239,
+118,
 1
 ],
 [
 "d6631b8bbebd",
 72,
-137,
-4
+147,
+5
+],
+[
+"18822c345f97",
+80,
+295,
+5
+],
+[
+"84e1af76f7c0",
+31,
+249,
+1
 ],
 [
 "8f7be37a8be5",
-3,
-340,
+2,
+350,
 1
 ]
 ],
-"top_at": 1796474414.4036584
+"top_at": 1796475029.4274447
 }
