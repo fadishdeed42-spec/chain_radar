@@ -50,16 +50,20 @@
 },
 "0170d855bade": {
 "coin": "bitcoin",
-"src": "Watcher.Guru",
+"src": "CryptoSlate",
 "srcs": [
+"CryptoSlate",
+"FinanceFeeds",
 "Watcher.Guru"
 ],
-"t": 1796488989.1564565,
+"t": 1796492381.8704581,
 "t0": 1796473751.0,
 "tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
-"title": "Bitcoin crashes under $42,000.",
-"url": "https://t.me/WatcherGuru/16582",
-"urls": []
+"title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
+"url": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
+"urls": [
+"https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/"
+]
 },
 "02ef6476e1b9": {
 "coin": "bitcoin",
@@ -242,6 +246,19 @@
 "tgtext": "Over the past 2 days, a total of 8,143.5 $BTC($427M) has been activated after more than 10 years of dormancy, including:\n\n4,400 $BTC ($231M) from 88 miner wallets.\n\n3,744 $BTC ($196M) from 4 Bitcoin OG wallets.",
 "title": "Over the past 2 days, a total of 8,143.5 BTC($427M) has been activated after more than 10 years of dormancy, including:",
 "url": "https://t.me/lookonchainchannel/11436",
+"urls": []
+},
+"14755ef0e695": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796492381.8704581,
+"t0": 1796491884.0,
+"tgtext": "JUST IN: OpenAI & Anthropic $ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.\n\n@WatcherGuru",
+"title": "OpenAI & Anthropic ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.",
+"url": "https://t.me/WatcherGuru/16594",
 "urls": []
 },
 "1568fc3a686e": {
@@ -579,16 +596,21 @@
 },
 "24e3946fbd20": {
 "coin": "",
-"src": "Gulf News",
+"src": "NewsCord",
 "srcs": [
-"Gulf News"
+"Cointelegraph",
+"Gulf News",
+"NewsCord",
+"TradingView"
 ],
-"t": 1796479644.1620355,
+"t": 1796492381.8704581,
 "t0": 1796477704.0,
 "tgtext": "",
-"title": "Binance to move crypto assets to new wallets, commits $10 million to security",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUw2UTJSa2VrUjh5dTJEcU5STkdDcnpDMHlwUFBkZDBMVkhBVDdXV2tfSlBreTJqTldRcURRMHNfbGhKaWtJTWRZR05JZXZZRl9VSkJia3J3N24yOXBOSFRxd3VNVXE1WExvc2h4bGtFZFdHc3VJWktyZkNhdTZGVl9LWWFOMEhDajRvVnd4dkFpT1ZRdUljM3BNSGhtVnV3ak5CaWxXU3UtMUZGMko3elhlY1NRZDlBVWlOem1zTEN5LUXSAdYBQVVfeXFMTkFObDBaekcxZ0xLMWpvNXF5ZEpUTzkzMDFFQnlRUEUwaEdtWkNscDNoMWVJWEtLS1BkZUU1QmVNaUVGNU9PYTYyMlUtWEl3WTRZdnpoeGlXbUMtN0Q2M1lPWDQ0NlhWSnoxMi1QSFEycEVVZVphZDgxMkJGamJEVl9Lbi1Jb3RwX0FOR19qa3NpVktzYTNTcmtEM3ZNb2taSHVFWGFBdlVTekUwY2w0NV9FX1BJS2xUUmRrS1hxYnc5TlVnWllIeGtET0pwdkloanJXXzV3QQ?oc=5",
-"urls": []
+"title": "Binance Announces Post-Quantum Security Upgrade, Commits At Least US$10 Million: 9 outlets compared",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY3Y0REg3TWlyRzJHaEhSSUFwNzB0cTFQNkpfRzdfMkpZdVdhZkk1TVF1ZHhtTEd3eDQ2bjZ5b3RUdFpPajI0ZGFhX3FCT2lLVXJySHhhYWtlRm9ocG1vV0UzRGFXNjBTdFpWUWVYQkRpa2JjMEQ5d2RvaXJ4dGJfa29KV3pIMFp2Mi1nMGFtc0JPaHZmMlFjVFhpMnA4Tk5mYVBtWjI2ejFEYlFfU0d3bHRyV1hXSFVreHlwc2VHSDN5U3V2eXdFcXVEd0NWTGxINzRydXBxRi1FSXIzVTVkQmc5YVBYQQ?oc=5",
+"urls": [
+"https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "24ef89614e3d": {
 "coin": "bitcoin",
@@ -711,7 +733,7 @@
 "Benzinga",
 "Watcher.Guru"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796481415.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $28,600,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $12,400,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin Price Eyes $40K as Top Analyst Points to Michael Saylor\u2019s Strategy as Key Risk",
@@ -932,7 +954,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796484632.0,
 "tgtext": "A newly created wallet, 0x8435, withdrew 21,960 $ETH ($28.69M) from #Binance in the past hour.\n\nhttps://arkm.com/explorer/address/0x8435F22055305407a6B059B4Bc1042110126FF84",
 "title": "A newly created wallet, 0x8435, withdrew 21,960 ETH ($28.69M) from Binance in the past hour.",
@@ -1343,7 +1365,7 @@
 "srcs": [
 "Howl.Link"
 ],
-"t": 1796491460.7047005,
+"t": 1796492078.4298177,
 "t0": 1796481911.0,
 "tgtext": "",
 "title": "Did Satoshi Just Move His Coins!?!? Record Liquidations! Trump Margin Call!?! The Birth Of Altcoins?",
@@ -1356,7 +1378,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796475827.0,
 "tgtext": "7 dormant wallets transferred 456,452 $ETH($638M) to new wallets 1 hour ago.\n\nAll 7 wallets received their $ETH from #Bitfinex 4\u20135 years ago and may belong to the same entity.\n\n0x4A34fEdF244Fc3b38Ec51cB18a1672dFd46B96CE\n0x818D106086958246Cf57A6063EAA624481267d8E\n0x65f6db242a5eB6037eCbCcb9fDcD9666fbA8d1CC\n0x918fa381Cb534677BaD24aFB29cB3c2Acaf16385\n0x8AE880b5D35305Da48b63CE3e52B22D17859f293\n0x86a6a0080b1A4c9390416CF73FfB02738D94f8D6\n0xd9858d573A26Bca124282AfA21ca4f4A06EfF98A",
 "title": "7 dormant wallets transferred 456,452 ETH($638M) to new wallets 1 hour ago.",
@@ -1767,7 +1789,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796477365.0,
 "tgtext": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage\n\nProminent trader GCR broke his nearly two-year silence\u2014having last posted in January 2025 with a $10,000 target for ETH by 2030\u2014on December 3, stating that a year from now, people will joke about the days when they thought \"AI would send us to zero.\" He noted that while no one can catch the exact bottom every time, the $50,000 level has consistently been viewed by many as a valuable buying zone since 2025, while reminding traders to manage risk, avoid leverage, and only buy when they genuinely believe in and understand the core thesis. Veteran crypto trader Light also stated that following the latest round of liquidations and panic-driven forced selling, BTC and ETH have fallen to levels that offer investment value, with current prices sufficiently compensating for the existing short-term risks. \u2014 link",
 "title": "Prominent Traders GCR and Light Break Silence: Current Levels Offer Value for BTC and ETH, Avoid Leverage",
@@ -2113,7 +2135,7 @@
 "MLQ.ai",
 "Watcher.Guru"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796488535.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.",
@@ -2389,7 +2411,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796491769.9134123,
+"t": 1796492078.4298177,
 "t0": 1796484031.0,
 "tgtext": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on $BTC price declines, with a 100% win rate.\n\nhttps://polymarket.com/0x216b0f7fb8cc78d5035ba8d4ee67a1e71d91d8a5",
 "title": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on BTC price declines, with a 100% win rate.",
@@ -2440,28 +2462,6 @@
 "url": "https://t.me/WatcherGuru/16508",
 "urls": [
 "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc"
-]
-},
-"9943541668ce": {
-"coin": "bitcoin",
-"src": "Yahoo Finance",
-"srcs": [
-"Bitcoin Magazine",
-"CoinDesk",
-"Coinpaper",
-"CryptoPotato",
-"CryptoRank"
-],
-"t": 1796319035.2353354,
-"t0": 1796297648.0,
-"tgtext": "",
-"title": "Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says \u2018Rip Up Your Charts\u2019",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamNtb3h6SFIxNHViWmQ3WDFpblhlYnRNRFM2VmtiV0M3YkVBSVFpdTg0dDVILTRUaGl2cGJadkxFczNyeXZ2T1FIMzlZcEd2VzZ0SVNuNXFQdFF1enVEUWw1YnNXdHFSNTkyaTJkcjNLZTUtMFVnNzlJSFBSZ3g0MDkzeHNlVTl5NWZxNUJfa1BLZTRISkE3SlBB?oc=5",
-"urls": [
-"https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
-"https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
-"https://cryptoslate.com/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled/",
-"https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
 ]
 },
 "995c951c0b49": {
@@ -3398,7 +3398,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796479634.0,
 "tgtext": "JUST IN: Dozens of Satoshi-era and decade-old Bitcoin wallets continue to activate following NSA warning on quantum computing risks to cryptography.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: Crypto continues to dump following NSA warning on quantum computing risks to cryptography.\n\n$ETH falls under $1,285\n$XRP falls under $0.72\n$BNB falls under $415\n$SOL falls under $55\n\nYesterday, the cryptocurrency market recorded its fifth-largest single-day liquidation event in history, with $3,650,000,000 in leveraged positions liquidated within 24 hours.\n\nThe total crypto market cap has also fallen below $1.7 trillion.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Dozens of Satoshi-era and decade-old Bitcoin wallets continue to activate following NSA warning on quantum computing risks to cryptography.",
@@ -3662,7 +3662,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796491769.9134123,
+"t": 1796492381.8704581,
 "t0": 1796490042.0,
 "tgtext": "\ud83d\udea8 JUST IN: Willy Woo dumped 80% of his $BTC.\n\nHe decides on the rest next week.\n\nNews | Markets | YouTube",
 "title": "Willy Woo dumped 80% of his BTC.",
@@ -3975,46 +3975,46 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0170d855bade": 0.626,
+"0170d855bade": 0.835,
 "02ef6476e1b9": 0.191,
 "04304dd4b31b": 0.111,
 "055c4380eeb8": 0.286,
 "0fb92b536df0": 0.255,
-"16f56bf5635d": 0.283,
-"18e37228f40f": 0.034,
+"16f56bf5635d": 0.274,
 "1e7342bb3350": 0.173,
-"24e3946fbd20": 0.212,
-"28325835a055": 0.814,
+"1ebb346a225b": 0.022,
+"24e3946fbd20": 0.767,
+"28325835a055": 0.76,
 "3515696b7d69": 0.691,
 "3869f7e251d9": 0.566,
 "436e0bf427bf": 0.116,
+"4eca430877f2": 0.045,
+"54c14e2ac782": 0.067,
 "583b5323acdb": 0.627,
+"5e37c4634c35": 0.219,
 "6084b4dfc76e": 0.019,
 "62927aaf75a5": 0.145,
 "72f7624ad50c": 0.854,
-"734654598a11": 0.731,
-"7a41db7bba8b": 0.091,
-"83a2fbc75683": 0.908,
-"88008b5d9efe": 0.166,
+"83a2fbc75683": 0.938,
+"9270feb676f8": 0.296,
 "958d37de5935": 0.65,
-"98df0ccf0647": 0.227,
+"98df0ccf0647": 0.06,
 "99772f5fc824": 0.042,
+"9dbfd9d5ec79": 0.035,
 "ab4d3382eeb0": 0.06,
+"b5140c95ff3b": 0.224,
 "bef4ef57f0ef": 0.069,
 "c2a1d03d7856": 0.245,
 "c5e176e35b01": 0.023,
-"ce6d83e45cf7": 0.086,
-"d4d4d5d562c2": 0.267,
 "db6770aa5847": 0.499,
 "dd833f6b8bdf": 0.658,
-"df93fbd7bd93": 0.029,
 "e379faf43ce7": 0.258,
-"e3ccc71f0376": 0.161,
+"e3ccc71f0376": 0.093,
 "e7a3ac141ccc": 0.479,
 "ebd632b6ae9c": 0.03,
-"f0e4f5a694ed": 0.931,
-"f295422df96e": 0.059,
-"f3f9c4c6933e": 0.249
+"f0e4f5a694ed": 0.911,
+"f3f9c4c6933e": 0.249,
+"fecbb627ed6e": 0.387
 },
 "sent": [
 {
@@ -6027,71 +6027,106 @@
 "willy",
 "woo"
 ]
+},
+{
+"e": [
+"announces",
+"binance",
+"commits",
+"least",
+"million",
+"post",
+"quantum",
+"security",
+"upgrade"
+],
+"k": [],
+"t": 1796492381.8704581,
+"u": [
+"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUw2UTJSa2VrUjh5dTJEcU5STkdDcnpDMHlwUFBkZDBMVkhBVDdXV2tfSlBreTJqTldRcURRMHNfbGhKaWtJTWRZR05JZXZZRl9VSkJia3J3N24yOXBOSFRxd3VNVXE1WExvc2h4bGtFZFdHc3VJWktyZkNhdTZGVl9LWWFOMEhDajRvVnd4dkFpT1ZRdUljM3BNSGhtVnV3ak5CaWxXU3UtMUZGMko3elhlY1NRZDlBVWlOem1zTEN5LUXSAdYBQVVfeXFMTkFObDBaekcxZ0xLMWpvNXF5ZEpUTzkzMDFFQnlRUEUwaEdtWkNscDNoMWVJWEtLS1BkZUU1QmVNaUVGNU9PYTYyMlUtWEl3WTRZdnpoeGlXbUMtN0Q2M1lPWDQ0NlhWSnoxMi1QSFEycEVVZVphZDgxMkJGamJEVl9Lbi1Jb3RwX0FOR19qa3NpVktzYTNTcmtEM3ZNb2taSHVFWGFBdlVTekUwY2w0NV9FX1BJS2xUUmRrS1hxYnc5TlVnWllIeGtET0pwdkloanJXXzV3QQ?oc=5",
+"https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTdBZnNMN2hYU3ZoYlZCdEFEbFVtYzNtcnk3UHhKTFNrdTF0UkM2aWVZaGJzUXlweGxYSThsbGYtQ2FSWV9hLUFLQnFrNkxBUEFjSjNBV2g4TDR0LVlOTHF2RG5aWnVGM1VSSnJVV3p1Tmhnd1dCVkNmaHVzUnUtQTZnMFRWRFAyRE81c1lSVGY0emNpSHctUE9EZ2NLeHd6M3I0Y2pJYk9VVjlsdXczZU9jcnpTUG9faHpuaGRfdEloS2oy?oc=5",
+"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY3Y0REg3TWlyRzJHaEhSSUFwNzB0cTFQNkpfRzdfMkpZdVdhZkk1TVF1ZHhtTEd3eDQ2bjZ5b3RUdFpPajI0ZGFhX3FCT2lLVXJySHhhYWtlRm9ocG1vV0UzRGFXNjBTdFpWUWVYQkRpa2JjMEQ5d2RvaXJ4dGJfa29KV3pIMFp2Mi1nMGFtc0JPaHZmMlFjVFhpMnA4Tk5mYVBtWjI2ejFEYlFfU0d3bHRyV1hXSFVreHlwc2VHSDN5U3V2eXdFcXVEd0NWTGxINzRydXBxRi1FSXIzVTVkQmc5YVBYQQ?oc=5"
+],
+"w": [
+"announces",
+"binance",
+"commits",
+"compared",
+"least",
+"million",
+"outlets",
+"post",
+"quantum",
+"security",
+"upgrade",
+"us$10"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"f0e4f5a694ed",
-45,
-29,
-1
-],
-[
 "83a2fbc75683",
-50,
-54,
+42,
+64,
 2
 ],
 [
+"14755ef0e695",
+10,
+8,
+1
+],
+[
+"f0e4f5a694ed",
+45,
+39,
+1
+],
+[
 "4a2b5127f255",
-5,
-266,
+4,
+276,
 1
 ],
 [
 "72f7624ad50c",
-27,
-240,
+26,
+250,
 1
+],
+[
+"0170d855bade",
+63,
+311,
+3
+],
+[
+"24e3946fbd20",
+46,
+245,
+4
 ],
 [
 "28325835a055",
 53,
-173,
+183,
 2
-],
-[
-"734654598a11",
-71,
-354,
-5
 ],
 [
 "3515696b7d69",
 39,
-119,
-1
-],
-[
-"dd833f6b8bdf",
-43,
-202,
-1
-],
-[
-"958d37de5935",
-35,
 129,
 1
 ],
 [
-"583b5323acdb",
-22,
-210,
+"dd833f6b8bdf",
+41,
+212,
 1
 ]
 ],
-"top_at": 1796491769.9134123
+"top_at": 1796492381.8704581
 }
