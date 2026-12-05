@@ -130,7 +130,7 @@
 "Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
@@ -181,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -799,6 +799,19 @@
 "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
 ]
 },
+"2e26b3cdb0f0": {
+"coin": "dogecoin",
+"src": "Pluang",
+"srcs": [
+"Pluang"
+],
+"t": 1796514565.3625019,
+"t0": 1796514127.0,
+"tgtext": "",
+"title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%.",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXFPZHpra2dWWlhPWU5CdXhaeU42ajhGTVdDeUh2R2ROTHg3YWd3T0ZWTFBWNlV6LXJqUnNaMGVydmdXT1pZSDBnSWVzMXJTNkpIalB3R2ladEg3bkVxS0hGRU5jSDZJejIzZ0ozbFl1VjgwTDY0RHdfME95ektTT281dDl1cm9ON1NNN2NFdjI5dw?oc=5",
+"urls": []
+},
 "2e26ef17ab05": {
 "coin": "ethereum",
 "src": "Lookonchain",
@@ -1347,7 +1360,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796500210.0,
 "tgtext": "",
 "title": "Solana DeFi sees $33M liquidations amid market selloff",
@@ -1418,7 +1431,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796498856.0,
 "tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
@@ -1489,7 +1502,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796496385.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
@@ -1502,7 +1515,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796505955.0,
 "tgtext": "",
 "title": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value",
@@ -1758,7 +1771,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2029,7 +2042,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796498781.0,
 "tgtext": "",
 "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -2276,7 +2289,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796513954.4100287,
+"t": 1796514565.3625019,
 "t0": 1796493777.0,
 "tgtext": "\ud83d\udd25 NEW: CZ says the next 1 billion crypto users will be machines, and every single one of them will need a wallet, via Eric Balchunas.\n\nNews | Markets | YouTube",
 "title": "CZ says the next 1 billion crypto users will be machines, and every single one of them will need a wallet, via Eric Balchunas.",
@@ -3464,7 +3477,7 @@
 "srcs": [
 "Raw Story"
 ],
-"t": 1796513954.4100287,
+"t": 1796514261.8707368,
 "t0": 1796497440.0,
 "tgtext": "",
 "title": "'I mean, just, wow': Strategist highlights key losses in Trump's 'bad week' from hell",
@@ -3798,10 +3811,10 @@
 "probs": {
 "0acdeb3d93d2": 0.869,
 "0e0425c72c47": 0.176,
-"137e346daba5": 0.087,
-"23d20f57b17d": 0.026,
-"282148f8d3a8": 0.063,
+"23d20f57b17d": 0.014,
 "2aafe307f59f": 0.009,
+"2e26b3cdb0f0": 0.088,
+"3591a570a726": 0.028,
 "38ea89b3b2bd": 0.009,
 "43183ec0ca5a": 0.164,
 "49500937b368": 0.359,
@@ -3809,10 +3822,10 @@
 "4e433732634d": 0.559,
 "518beb18480e": 0.101,
 "52cf424692e8": 0.017,
-"553a81c8de6d": 0.08,
-"5e975e816634": 0.017,
+"5e975e816634": 0.021,
 "681022a3c67a": 0.415,
 "6d991d331e94": 0.012,
+"6dc90a23e1b0": 0.029,
 "7021f9f71f73": 0.025,
 "7bc95cc65aec": 0.028,
 "7ddd7fb5cf18": 0.237,
@@ -3822,7 +3835,8 @@
 "855850e8c1e0": 0.021,
 "8cc361158bc2": 0.183,
 "9f6b34dc6a76": 0.015,
-"ac3f7c0a0b19": 0.013,
+"a7a6c1124e50": 0.04,
+"ac3f7c0a0b19": 0.016,
 "afea36a17a4d": 0.008,
 "b4f08a6b10f0": 0.026,
 "be08c01fd4a2": 0.054,
@@ -3831,11 +3845,10 @@
 "cc1c1c1292e1": 0.036,
 "cdff7df527ca": 0.014,
 "d48b535e228f": 0.041,
-"d7bab4539ce9": 0.021,
 "e1536883624e": 0.011,
 "e56957d51925": 0.01,
-"ea1fc0f0116c": 0.031,
-"eb92eb5de29a": 0.094
+"e83ce7298561": 0.048,
+"ea1fc0f0116c": 0.039
 },
 "sent": [
 {
@@ -5805,63 +5818,63 @@
 [
 "0acdeb3d93d2",
 50,
-124,
+134,
 2
 ],
 [
 "4e433732634d",
-7,
-293,
+6,
+303,
 1
 ],
 [
 "681022a3c67a",
 10,
-158,
+168,
 1
 ],
 [
 "49500937b368",
-9,
-252,
+8,
+262,
 1
 ],
 [
 "7ddd7fb5cf18",
-7,
-253,
+5,
+263,
 1
 ],
 [
 "8cc361158bc2",
-13,
-336,
+11,
+346,
 1
 ],
 [
 "0e0425c72c47",
 40,
-33,
+43,
 1
 ],
 [
 "43183ec0ca5a",
-25,
-229,
+24,
+239,
 1
 ],
 [
 "518beb18480e",
 24,
-133,
+144,
 1
 ],
 [
-"eb92eb5de29a",
-6,
-275,
+"2e26b3cdb0f0",
+25,
+7,
 1
 ]
 ],
-"top_at": 1796513954.4100287
+"top_at": 1796514565.3625019
 }
