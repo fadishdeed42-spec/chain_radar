@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796385632.8476717,
 1796392972.6380064,
 1796395434.020684,
 1796401889.5819485,
@@ -17,7 +16,8 @@
 1796438431.8109338,
 1796453324.6444287,
 1796468260.2909312,
-1796468569.8611205
+1796468569.8611205,
+1796475954.108278
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -54,7 +54,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796473751.0,
 "tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n@WatcherGuru",
 "title": "Bitcoin crashes under $42,000.",
@@ -66,10 +66,9 @@
 "src": "BeInCrypto",
 "srcs": [
 "BeInCrypto",
-"Crypto Briefing",
-"Pluang"
+"Crypto Briefing"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796454668.0,
 "tgtext": "",
 "title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
@@ -352,9 +351,10 @@
 "BigGo Finance",
 "CryptoSlate",
 "ForkLog",
+"Investing.com",
 "logos-pres.md"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796457300.0,
 "tgtext": "",
 "title": "Bitcoin Slides Under $45,000 as Quantum Fears Trigger $3.6 Billion in Liquidations",
@@ -1353,6 +1353,19 @@
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVS15Zm5pN25tRDVnTnM4SE10NEZkcjNZN1VfNk5kZlZ3SVlqV0JlTjd0blROVXJFSFA2UGNoa3l4MmNUcmNEQUZoSEMtWXR3ZGlzX1NteC0xYjVfcE54NWNYNE1xVElNUU1GSG1qZmtuQ0lqVlVIQ0x3akYwajlQYWFmTUdGanpiQVZv?oc=5",
 "urls": []
 },
+"4a2b5127f255": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796476259.6331275,
+"t0": 1796475827.0,
+"tgtext": "7 dormant wallets transferred 456,452 $ETH($638M) to new wallets 1 hour ago.\n\nAll 7 wallets received their $ETH from #Bitfinex 4\u20135 years ago and may belong to the same entity.\n\n0x4A34fEdF244Fc3b38Ec51cB18a1672dFd46B96CE\n0x818D106086958246Cf57A6063EAA624481267d8E\n0x65f6db242a5eB6037eCbCcb9fDcD9666fbA8d1CC\n0x918fa381Cb534677BaD24aFB29cB3c2Acaf16385\n0x8AE880b5D35305Da48b63CE3e52B22D17859f293\n0x86a6a0080b1A4c9390416CF73FfB02738D94f8D6\n0xd9858d573A26Bca124282AfA21ca4f4A06EfF98A",
+"title": "7 dormant wallets transferred 456,452 ETH($638M) to new wallets 1 hour ago.",
+"url": "https://t.me/lookonchainchannel/11459",
+"urls": []
+},
 "4ad5ab980fff": {
 "coin": "ethereum",
 "src": "Lookonchain",
@@ -2190,7 +2203,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796460097.0,
 "tgtext": "\ud83d\udd25 REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 $BTC.\n\nBitMine is down $11.8B on its 6.09M $ETH.\n\nNews | Markets | YouTube",
 "title": "REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 BTC.",
@@ -2591,6 +2604,19 @@
 "tgtext": "BNB Chain Announces Post-Quantum Security Roadmap BEP-713, Targets Testnet Launch Around January 2027\n\nBNB Chain announced BEP-713, its post-quantum security roadmap for BSC, targeting a testnet rollout within four to eight weeks (around January 2027), with no mainnet date confirmed. The roadmap comprises four phases: Phase 0 introduces a signature verification precompile via BEP-736, initially supporting ERC-4337 smart accounts; Phase 1 strengthens network communications and peer discovery through client upgrades without a hard fork; Phase 2 enables optional post-quantum key registration while preserving existing addresses and upgrades node keys through a hard fork; and Phase 3 replaces consensus vote aggregation, storage proof and cross-chain message verification systems through a hard fork. BNB Chain said existing onchain assets remain secure, and users and developers do not need to migrate funds or switch wallets. Wallet providers can review BEP-736 to assess integration requirements. \u2014 link\nJUST IN: Bitcoin developers plan to introduce proposals for quantum-resistant security in January 2027.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru\nBitcoin Developers Prioritize Post-Quantum Signatures, Plan Draft Proposals by January 2027\n\nNine Bitcoin developers, including Matt Corallo and Pieter Wuille, issued a joint statement making post-quantum signature support in Bitcoin their top priority. They plan to draft proposals by the end of January 2027 to enable secure Bitcoin transactions without relying solely on elliptic curve cryptography. The proposals will include a post-quantum signature scheme, its integration into Bitcoin Script, and at least one new output type. The developers said recent events, including the discoveries referenced by the U.S. government on December 2, have accelerated their timeline, though they are unaware of any concrete attacks and have no non-public information. The proposals will undergo public review, with adoption subject to Bitcoin users\u2019 decisions. All signatories participated in their individual capacities, representing no organizations or projects. \u2014 link",
 "title": "BNB Chain Announces Post-Quantum Security Roadmap BEP-713, Targets Testnet Launch Around January 2027",
 "url": "https://t.me/wublockchainenglish/27040",
+"urls": []
+},
+"a0905b13dc4f": {
+"coin": "bitcoin",
+"src": "Inshorts",
+"srcs": [
+"Inshorts"
+],
+"t": 1796476259.6331275,
+"t0": 1796468494.0,
+"tgtext": "",
+"title": "Bitcoin crashes further, loses 65% of its value from peak",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmhXNXVnaTM0Y0JXUkdkUUk4alZWcTdSdVp4OWUwbUtGdWJyWnpMdmE4bUxnclZFV3hydVhxZHo3b21UZEtoWG9JbkxwUFk4Q0lWRlNxMHFHV3FvbmdJNlJaakh5SFE5c1dOTlBhd2xqSE9ZbjVacUIyQUxqVGhQdk5nWDVwZktYSmtxUkptLTRzS1QwV2dreVI3czlUanFCSXBwR21SNA?oc=5",
 "urls": []
 },
 "a0b714c0e915": {
@@ -3114,7 +3140,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796470093.0,
 "tgtext": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto\n\nArkham stated that an early Bitcoin address exhibiting Patoshi mining pattern characteristics broadcast a transaction moving 50 BTC today. Since December 3, an additional 130 block rewards of 50 BTC each\u2014dating back to 2009 and 2010\u2014have been transferred, with 124 of them displaying identical transaction behavior. Consequently, Arkham believes the movement likely belongs to the same entity rather than Satoshi Nakamoto. Additionally, Arkham denied rumors that its address labels were compromised, stating that given recent cybersecurity developments and advancements in AI technology, it will continue monitoring addresses linked to major entities in the crypto ecosystem and provide timely updates.\n\nBitcoin explorer developer mononaut posted that the 50 BTC transfer mistakenly attributed to Satoshi Nakamoto originated from the block reward of block 30178, which had been included in Jameson Lopp\u2019s widely circulated list of potential Patoshi blocks. Both the block and its spending transaction match the ongoing asset migration pattern of another early miner over the past few days, meaning Satoshi has not reappeared and there is no cause for market panic. \u2014 link",
 "title": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto",
@@ -3489,7 +3515,7 @@
 "NewsCord",
 "TradingView"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796466180.0,
 "tgtext": "",
 "title": "Federal Prosecutors Charge Christian Nieves With $6 Million Coinbase Impersonation Fraud: 8 outlets compared",
@@ -3752,7 +3778,7 @@
 "Cointelegraph",
 "CryptoPotato"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796456760.0,
 "tgtext": "",
 "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -4124,7 +4150,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796475644.4450195,
+"t": 1796476259.6331275,
 "t0": 1796468905.0,
 "tgtext": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.\n\nOnchain data shows that the wallet mined 50 $BTC in block #30178, but there is no evidence linking it to Satoshi.\n\nAccording to market reports, hackers breached Arkham's system and added fake wallet labels.\n\nArkham has since removed the Satoshi Nakamoto label from the wallet.\n\nhttps://arkm.com/explorer/tx/dc8439aaa56d0b1046ead384c8fb4aed3c601d45c152c13695a5795ceba76051\nhttps://arkm.com/explorer/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140",
 "title": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.",
@@ -4133,224 +4159,56 @@
 }
 },
 "movers": {
-"bitcoin": 1796316272.7752416,
+"bitcoin": 1796475954.108278,
 "bitway": 1796292187.2169065,
-"ethereum": 1796307049.4692771,
+"ethereum": 1796475954.108278,
 "memecore": 1796316272.7752416,
 "near": 1796245436.9240928,
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0170d855bade": 0.602,
-"02ef6476e1b9": 0.759,
-"0731b6807d14": 0.055,
-"0bde7c2ba639": 0.132,
-"119d39dbce7f": 0.241,
-"158f476a2d15": 0.093,
-"1622b7b781ee": 0.378,
-"18822c345f97": 0.401,
-"25b60edae964": 0.064,
-"354ff228a62a": 0.25,
+"0170d855bade": 0.866,
+"02ef6476e1b9": 0.455,
+"0731b6807d14": 0.052,
+"0bde7c2ba639": 0.051,
+"1622b7b781ee": 0.175,
+"18822c345f97": 0.469,
+"220dad65774a": 0.075,
+"25b60edae964": 0.073,
 "362ce3f9ca34": 0.118,
-"478cce40ed79": 0.162,
+"478cce40ed79": 0.203,
+"4a2b5127f255": 0.951,
 "4d8434ba278b": 0.262,
-"53feeb080afa": 0.132,
-"5d2cf0b2f59b": 0.099,
-"63be0a2821dd": 0.049,
-"7339bdea532e": 0.047,
+"53feeb080afa": 0.05,
+"5d2cf0b2f59b": 0.077,
+"7339bdea532e": 0.059,
+"734654598a11": 0.276,
 "84c9a2807013": 0.126,
-"84e1af76f7c0": 0.359,
-"8e8de19e36e3": 0.059,
-"9905fd1aa26a": 0.045,
-"a0905b13dc4f": 0.092,
-"a7684dc94144": 0.55,
-"b1c223a1e3db": 0.106,
+"84e1af76f7c0": 0.343,
+"885447b86203": 0.103,
+"8e8de19e36e3": 0.212,
+"9905fd1aa26a": 0.166,
+"99772f5fc824": 0.197,
+"a0905b13dc4f": 0.301,
+"a7684dc94144": 0.3,
+"b1c223a1e3db": 0.04,
 "bcd8880af4a9": 0.08,
-"bd88ab3d3b19": 0.225,
-"beee5fb1dcb8": 0.784,
-"bf3426dca24a": 0.147,
+"bd88ab3d3b19": 0.182,
+"beee5fb1dcb8": 0.56,
+"bf3426dca24a": 0.057,
 "c2accd79ad09": 0.071,
 "cb41daa227a6": 0.209,
-"ce6fa51cc042": 0.186,
+"ce6fa51cc042": 0.109,
 "d6631b8bbebd": 0.502,
 "e24995810020": 0.228,
+"e3ccc71f0376": 0.099,
 "ec53f97e4b85": 0.676,
-"f440a1d99739": 0.048,
+"f440a1d99739": 0.184,
 "f99a9aa77d5b": 0.264,
-"fc6819a6f97f": 0.124,
+"fc6819a6f97f": 0.049,
 "fe9944a1020b": 0.596
 },
 "sent": [
-{
-"e": [
-"big",
-"crash",
-"mstr",
-"slump",
-"stock",
-"tech",
-"warning",
-"xrp"
-],
-"k": [
-"crash"
-],
-"t": 1796298677.072306,
-"u": [
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxNT0VNNThSa01Zc1JKM1ZsRU96SlRVLXBVVWczcEY5bkhfTU1XSVEyMGVDckVvTnUwSUlRY3c5VHVQN080NUJCam1laEFlRUJ6OXNZMkVqTlBIME9WSlpCWmtVTDFWT3UtMTVsX1l1MUp3ZHk0ZjJRU3lzeHBMQTczd0tTdUE3SFRFYkxXbnhwNEM5OHNxRWFoRA?oc=5",
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
-"https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3Z5cl82XzduVm1ZeW5FZGRCYWM5T3Y4RVJIZ2h3LXNBUzc0cXhrckdLbWhOcVpIcUE4bzZfQWUzZXEySUtNQkZJNnZfTFA4dDdxV1p0eVlzMjI1OWJZbkZ5ZXliT0g4MEdfNWplOXU2N1J3YkxRd3IwdjdYY2NYOUFQWVp2RHlrMXJqaGJ6N2JaWnNaTF9oYmR4cVUtcndqcnNnMmlNYkMyTmpKTFQzWUJSOWdxaGpqeERfNzNaWmMtVkFzTkJFMVVRaDI?oc=5",
-"https://news.google.com/rss/articles/CBMiZkFVX3lxTE81eGt2ZDJWTmV4cXpUZm1UMHBlZVl1czZkZU9OdHdTcUZ3ZzgwUjdRZ0ZLLUc4dzdVTDhQQlEtTWZVWGlHRGlTeXZUNmNEVDQ5a2RmR2JjWkxQakt6cmExNnQxMzhQUQ?oc=5"
-],
-"w": [
-"big",
-"bitcoin",
-"crash",
-"ethereum",
-"mstr",
-"slump",
-"stock",
-"tech",
-"warning",
-"xrp"
-]
-},
-{
-"e": [
-"korea",
-"south"
-],
-"k": [],
-"t": 1796300223.421664,
-"u": [
-"https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-"https://t.me/WatcherGuru/16488"
-],
-"w": [
-"delays",
-"fourth",
-"income",
-"korea",
-"south",
-"tax",
-"time"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796300839.3872933,
-"u": [
-"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDJEU3hlLWhHNEMxUUlFcEhEaHpGS0NFS194cDk3bzVIQ2pLbG5pUHdlR0RRWlhxRGFZS1d5NG1ZV1VMV08xY1JIMHJWclZoTU9Jd3N5OHo5Z1pHT0tZLXNmUzNRbUI4QTFZNVY5NUlxSGhmQU85NElBTjlxa3VQUG1hZXBfVXFwOTRhZWFkUzZ0d0pkSkdnLUFTV0RrNzBOZ0xnOXBoYkRDek1qOUNVcGUxNDhqaWdhbFlGWEFIbGRsS2REeVVVS1poWERxd0g2S2RKYQ?oc=5",
-"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTDJEU3hlLWhHNEMxUUlFcEhEaHpGS0NFS194cDk3bzVIQ2pLbG5pUHdlR0RRWlhxRGFZS1d5NG1ZV1VMV08xY1JIMHJWclZoTU9Jd3N5OHo5Z1pHT0tZLXNmUzNRbUI4QTFZNVY5NUlxSGhmQU85NElBTjlxa3VQUG1hZXBfVXFwOTRhZWFkUzZ0d0pkSkdnLUFTV0RrNzBOZ0xnOXBoYkRDek1qOUNVcGUxNDhqaWdhbFlGWEFIbGRsS2REeVVVS1poWERxd0g2S2RKYQ?oc=5",
-"https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
-],
-"w": [
-"amid",
-"billion",
-"bitcoin",
-"cryptography",
-"liquidations",
-"plunges",
-"renewed",
-"top",
-"warnings"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796300839.3872933,
-"u": [
-"https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVRBclRNVUEwcnVNUTZrYjdhb2FMakVEbWd5YTEyNkVHYXFuSWdOVkd3RjhwTmxtZjZOLU12ajZ4MVEzSWZhcG1RVmJ1UWpYdVpnOHcxOFUxT0t6ZU9uM2dyYTd6NDlBcUk0ZEJpcllVaDFhVm41MjRuMk9EcldNbVJVN1ktbm05eXFnV3FuZ2VLd3RqWkEyTVFYcWhnMGtabmZ1ZjN4amVRZ3llZDRINk83MEhWQlFhdllzdTJKdEQ?oc=5",
-"https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVgwTGQ2MXJucWNPSEZlYWtHQk9YQ3hNVnNJYVl0SVRPc1dXMjhtWnl1Y3pVSzZMaTFDTndlc1lJWjNlblN6VXRNbUhfU2ZiS3pONTRodE1aWk1wVUl1MXdLQ19JcWRxQ1R2QkpxMVR2a0p0Zl9TbmJpcXBHSXNBeEE5ZWZrNmVHUHJVNVR1TjF5c2RhVVZueXhXeGc4MlY0eFVQVTdsdW9SQUs0czJoRUZQWUZEZDB3S1JIMzlyUlY5VzRVMEZhMw?oc=5"
-],
-"w": [
-"bets",
-"billion",
-"bitcoin",
-"crashes",
-"fears",
-"low",
-"mount",
-"nearly",
-"quantum",
-"two",
-"unravel",
-"year"
-]
-},
-{
-"e": [
-"ether"
-],
-"k": [
-"crash"
-],
-"t": 1796302073.9434934,
-"u": [
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPalFJTExsTUhXZ3ZTbFBpcF81ZDRUcXBOM2pNVGxSU2Q0ZVpkaTlhMzFLUldNUnZROUZQalJ4UksweWNSMWdQTUxsTEVqTnlPZGZBX3Z4bzl4d2w0bHN3ODRVTkxpUW1hbjl0bUZXUUpjTjd1bklIUDJfNGxTYUxsdDhpRUNaLVlK?oc=5",
-"https://news.google.com/rss/articles/CBMibkFVX3lxTE1zWFN4by1sa2NMUUNLUHZlQ1dNbUpvMkQ2NzBJR1dURWxCYXV3cVQ4VUNkMTdNZWsxYmlFNFVpanBSM0QyWjR2b20yelozdFp6VTF3UjFKXzZBN2dHeGpkZ2dhZ3NGSDBHZDI0NFFB?oc=5",
-"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lTjVnYUtjanBnbk85R3BMX2xWdVN0WGJMcEl4cUx4NTU0N2IzN2RjNk5EZlB5NmtkU3RRem4xWjJfNy0xTTVRRHlRTTlNakVubjNSNWFhOVpCTmN4NVRuOE9xWG1vN2Ez?oc=5",
-"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ0FhNXJpa0xGMjhlUkVoYkR0OThYMFZlbGlBUWNYbmdUU2J0WF94akNDZXdyRVkyYllPY0JTcFZhWE9DamZrMVZOSVZXY09KdjZEWko4LWdQM19wRXh4UlJxSDNydS1iSF9EemZGRE1RYW5MVVJpc0RXVm1fTUpJbWp5OXVlTWhRNHdYWXZHLW9ZMjd4RklzX2pNdk5SMUhWazZOUWhjSXI5aEI3R1NwTWw0RlBVUUdPUGJwRVlzaWo?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uU1VTSW1MbG80ZVhtVDRfZ0NHUWtndFhpTTdIQWRJRnBUcVVMQmxpd09FYkFXcXBLTzF0MzZVRFNVbXZYYmVaUTQ4WEF3aEszelhOUlhESGxxQQ?oc=5"
-],
-"w": [
-"$65",
-"591",
-"ether",
-"exchanges",
-"fell",
-"hour",
-"liquidations",
-"long",
-"million",
-"one",
-"reached",
-"three"
-]
-},
-{
-"e": [
-"august",
-"day",
-"liquidated",
-"lowest",
-"nearly",
-"plunges",
-"since",
-"single"
-],
-"k": [
-"crash"
-],
-"t": 1796302988.2927713,
-"u": [
-"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTBab0FPd3pYNFVyNms4SWhWMkJhcWJOSzNxM18zejlvQzF3dE51aV9BbGJDS2FBQmt4aVhKeWtMSkhxcm1abmtZRGRKdVROV3I3QWZEdUlkTzBhWkgwaWNyTTFGUWFkTUlpaHdLSWN2NEY2TFc3MnlRV0JkQnVnVGFlemtGZHBFbzhv?oc=5",
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlVIekdFeENaY0E1bkR1b2VaWUUtYzM0T1dGV2ljXy1CaFdfZzlUTHlncmRvdzdoUm1zcEpjc01JSlJJV19rYWo5T28ydlNiX3RZbl9IdUFNaktrbnZCZXBRNDBUWVJZZTFTelRjUmhBcU5PaW9PSnpIekUxcmdkZ3A4di1Xa3EyUVE0MkMtZF9OdHVhVlVIdU02RW1QMHFTVkppVVJXS1podFE3?oc=5"
-],
-"w": [
-"000",
-"2024",
-"220",
-"august",
-"bitcoin",
-"day",
-"liquidated",
-"lowest",
-"nearly",
-"plunges",
-"since",
-"single",
-"traders"
-]
-},
 {
 "e": [
 "drained",
@@ -6263,71 +6121,90 @@
 "woke",
 "years"
 ]
+},
+{
+"e": [],
+"k": [],
+"t": 1796475954.108278,
+"u": [
+"https://t.me/lookonchainchannel/11459"
+],
+"w": [
+"$638m",
+"452",
+"456",
+"ago",
+"dormant",
+"eth",
+"hour",
+"transferred",
+"wallets"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"beee5fb1dcb8",
-25,
-93,
+"4a2b5127f255",
+16,
+7,
 1
-],
-[
-"02ef6476e1b9",
-48,
-350,
-3
-],
-[
-"ec53f97e4b85",
-27,
-315,
-2
 ],
 [
 "0170d855bade",
-35,
-32,
+45,
+42,
 1
+],
+[
+"ec53f97e4b85",
+25,
+325,
+2
 ],
 [
 "fe9944a1020b",
 10,
-112,
+123,
 1
 ],
 [
-"a7684dc94144",
-25,
-128,
+"beee5fb1dcb8",
+35,
+103,
 1
 ],
 [
 "d6631b8bbebd",
 72,
-158,
+168,
 5
 ],
 [
 "18822c345f97",
-79,
-306,
-4
+87,
+316,
+5
 ],
 [
-"1622b7b781ee",
-29,
-323,
-1
+"02ef6476e1b9",
+47,
+360,
+2
 ],
 [
 "84e1af76f7c0",
-30,
-259,
+39,
+269,
+1
+],
+[
+"a0905b13dc4f",
+45,
+129,
 1
 ]
 ],
-"top_at": 1796475644.4450195
+"top_at": 1796476259.6331275
 }
