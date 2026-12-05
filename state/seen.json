@@ -48,6 +48,19 @@
 "url": "https://t.me/lookonchainchannel/11419",
 "urls": []
 },
+"0170d855bade": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796474108.894762,
+"t0": 1796473751.0,
+"tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n@WatcherGuru",
+"title": "Bitcoin crashes under $42,000.",
+"url": "https://t.me/WatcherGuru/16582",
+"urls": []
+},
 "02ef6476e1b9": {
 "coin": "bitcoin",
 "src": "BeInCrypto",
@@ -56,7 +69,7 @@
 "Crypto Briefing",
 "Pluang"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796454668.0,
 "tgtext": "",
 "title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
@@ -473,7 +486,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796453079.0,
 "tgtext": "F2Pool co-founder Wang Chun: Long-Dormant Bitcoin Could Be Recycled Into Mining Rewards and Gradually Distributed to Miners\n\nF2Pool co-founder Wang Chun suggested exploring a mechanism to reclaim long-dormant bitcoin and gradually redistribute it to miners as mining rewards. Rather than specifically targeting Satoshi Nakamoto's coins, the mechanism would apply uniformly to all long-dormant UTXOs, requiring holders to periodically demonstrate continued ownership. He argued that this could strengthen mining incentives as block subsidies decline, help address UTXO set growth, and keep Bitcoin's effective supply at 21 million over the long term. \u2014 link",
 "title": "F2Pool co-founder Wang Chun: Long-Dormant Bitcoin Could Be Recycled Into Mining Rewards and Gradually Distributed to Miners",
@@ -1640,6 +1653,25 @@
 "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut"
 ]
 },
+"644f2e07687b": {
+"coin": "bitcoin",
+"src": "\u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
+"srcs": [
+"BigGo Finance",
+"CryptoSlate",
+"ForkLog",
+"PrimeXBT",
+"Watcher.Guru"
+],
+"t": 1796474414.4036584,
+"t0": 1796454114.0,
+"tgtext": "JUST IN: Bitcoin crashes under $42,000.\n\n@WatcherGuru",
+"title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnptY2Etd25lOEJNRXhnVGwteTZKV1haWmdJc3N2Vk9rbmF0ejNvYmlXdUJtcmIxZDU4dWF2OEQxT2xmZS1rQVdfWDFDRXFSOV9jaVNhN21xaEx3SXhHODJHYVZoNG1IeDhSU3RvNndwcVhBRzliQ3FzNUFnc08tUDhETjJ6aF8wM1pzZDIwclp5VXRQcVE?oc=5",
+"urls": [
+"https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+]
+},
 "65b2eb52415d": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -2164,7 +2196,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796460097.0,
 "tgtext": "\ud83d\udd25 REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 $BTC.\n\nBitMine is down $11.8B on its 6.09M $ETH.\n\nNews | Markets | YouTube",
 "title": "REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 BTC.",
@@ -2321,7 +2353,7 @@
 "srcs": [
 "Bit2Me News"
 ],
-"t": 1796473493.553805,
+"t": 1796474414.4036584,
 "t0": 1796454000.0,
 "tgtext": "",
 "title": "The US Senate is moving forward with nominations for the SEC and CFTC",
@@ -2745,7 +2777,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796467935.0,
 "tgtext": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter\n\nSeveral crypto industry figures recently engaged in a public debate on X over the pace of Bitcoin\u2019s post-quantum readiness. The exchange began during a discussion on Bitcoin quantum security, where Solana co-founder toly remarked that the inability to finalize this routine protocol upgrade within a reasonable timeframe is the single factor undermining Bitcoin. Cryptographer and Blockstream CEO Adam Back pushed back strongly, dismissing rival blockchains as \"centralized marketing coins\" and stating that outsiders should show decorum while builders are at work. On December 5, Castle Island Ventures partner Nic Carter quote-posted Back\u2019s response to directly criticize him, asserting that teams behind networks such as ETH, SOL, and ZEC acted responsibly by planning post-quantum roadmaps early, and attributing Bitcoin\u2019s current sluggishness and predicament on quantum readiness to Back\u2019s prolonged denial, delay, and obfuscation. \u2014 link",
 "title": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter",
@@ -3075,19 +3107,6 @@
 "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc24zN1NDZ3J0eHhySkhZUk9ENlZGUjFLV3JVMlNNNTAwOTJUaTJjMHdKSFh2WEwyejMtT1Nna2o2cWNibW9fNDlOM2JfSlhFMlhyN3Zud3YxWFdaYjlGOFlZMXpLdjZMcDhGcUZZcXE5T01fSWU4WGtIeXNvcERSTmY4SGF2OUR1a1hGa09FZzcweEpES2hPbjVzSXd2NDVaczZ5anRwUUl1eUc2LWlVZ0pmRDJWUm5Scmp2d212YTBiY0xkQ2d0X09fMjVMck5aLXI1WmZkbmV1bWctMkFWdTF4Z01MM28?oc=5",
 "urls": []
 },
-"bb843b86d684": {
-"coin": "usd-coin",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796301146.5160794,
-"t0": 1796299229.0,
-"tgtext": "\ud83c\uddf0\ud83c\uddea JUST IN: Circle partners with Kenya\u2019s Nairobi Securities Exchange to explore USDC and Arc for cross-border investments and settlements.\n\nNews | Markets | YouTube",
-"title": "Circle partners with Kenya\u2019s Nairobi Securities Exchange to explore USDC and Arc for cross-border investments and settlements.",
-"url": "https://t.me/cointelegraph/73701",
-"urls": []
-},
 "bcecd65aa463": {
 "coin": "ethereum",
 "src": "Watcher.Guru",
@@ -3133,7 +3152,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796470093.0,
 "tgtext": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto\n\nArkham stated that an early Bitcoin address exhibiting Patoshi mining pattern characteristics broadcast a transaction moving 50 BTC today. Since December 3, an additional 130 block rewards of 50 BTC each\u2014dating back to 2009 and 2010\u2014have been transferred, with 124 of them displaying identical transaction behavior. Consequently, Arkham believes the movement likely belongs to the same entity rather than Satoshi Nakamoto. Additionally, Arkham denied rumors that its address labels were compromised, stating that given recent cybersecurity developments and advancements in AI technology, it will continue monitoring addresses linked to major entities in the crypto ecosystem and provide timely updates.\n\nBitcoin explorer developer mononaut posted that the 50 BTC transfer mistakenly attributed to Satoshi Nakamoto originated from the block reward of block 30178, which had been included in Jameson Lopp\u2019s widely circulated list of potential Patoshi blocks. Both the block and its spending transaction match the ongoing asset migration pattern of another early miner over the past few days, meaning Satoshi has not reappeared and there is no cause for market panic. \u2014 link",
 "title": "Arkham: Latest 50 BTC Movement Likely Linked to an Early Miner, Not Satoshi Nakamoto",
@@ -3517,11 +3536,10 @@
 "srcs": [
 "Cointelegraph",
 "Crypto News",
-"Mena FN",
 "NewsCord",
 "TradingView"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796466180.0,
 "tgtext": "",
 "title": "Federal Prosecutors Charge Christian Nieves With $6 Million Coinbase Impersonation Fraud: 8 outlets compared",
@@ -3708,7 +3726,7 @@
 "ForkLog",
 "logos-pres.md"
 ],
-"t": 1796473799.2083035,
+"t": 1796474108.894762,
 "t0": 1796452800.0,
 "tgtext": "",
 "title": "Bitcoin falls below $42,000, Fidelity files for NEAR fund | Weekly recap",
@@ -3784,7 +3802,7 @@
 "Cointelegraph",
 "CryptoPotato"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796456760.0,
 "tgtext": "",
 "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -4142,7 +4160,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796473799.2083035,
+"t": 1796474414.4036584,
 "t0": 1796468905.0,
 "tgtext": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.\n\nOnchain data shows that the wallet mined 50 $BTC in block #30178, but there is no evidence linking it to Satoshi.\n\nAccording to market reports, hackers breached Arkham's system and added fake wallet labels.\n\nArkham has since removed the Satoshi Nakamoto label from the wallet.\n\nhttps://arkm.com/explorer/tx/dc8439aaa56d0b1046ead384c8fb4aed3c601d45c152c13695a5795ceba76051\nhttps://arkm.com/explorer/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140",
 "title": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.",
@@ -4160,10 +4178,9 @@
 },
 "probs": {
 "02ef6476e1b9": 0.674,
-"119d39dbce7f": 0.107,
-"13a6142bba42": 0.089,
-"1622b7b781ee": 0.185,
-"18822c345f97": 0.217,
+"0bde7c2ba639": 0.132,
+"119d39dbce7f": 0.241,
+"13a6142bba42": 0.043,
 "1e02c852b1ea": 0.57,
 "25b60edae964": 0.025,
 "362ce3f9ca34": 0.118,
@@ -4172,28 +4189,27 @@
 "53feeb080afa": 0.132,
 "5d2cf0b2f59b": 0.099,
 "63be0a2821dd": 0.049,
+"644f2e07687b": 0.999,
 "7339bdea532e": 0.047,
 "84c9a2807013": 0.126,
 "84e1af76f7c0": 0.359,
+"8e8de19e36e3": 0.059,
 "8f7be37a8be5": 0.312,
 "9905fd1aa26a": 0.045,
 "a0905b13dc4f": 0.092,
 "a7684dc94144": 0.55,
 "b1c223a1e3db": 0.106,
-"b435e074d1f8": 0.098,
 "bcd8880af4a9": 0.08,
+"bd88ab3d3b19": 0.187,
 "beee5fb1dcb8": 0.834,
 "bf3426dca24a": 0.147,
 "cb41daa227a6": 0.209,
 "ce6fa51cc042": 0.186,
-"d6631b8bbebd": 0.502,
-"de4f50b8b618": 0.342,
+"d6631b8bbebd": 0.345,
 "e24995810020": 0.228,
-"ea8383b38107": 0.519,
-"ec53f97e4b85": 0.439,
+"ec53f97e4b85": 0.676,
 "f440a1d99739": 0.048,
 "f99a9aa77d5b": 0.264,
-"fb6d2047fc65": 0.1,
 "fc6819a6f97f": 0.124,
 "fd972c5eafbe": 0.015,
 "fe9944a1020b": 0.596
@@ -6287,65 +6303,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"644f2e07687b",
+79,
+338,
+7
+],
+[
 "beee5fb1dcb8",
 25,
-62,
+72,
 1
 ],
 [
+"ec53f97e4b85",
+29,
+294,
+2
+],
+[
 "02ef6476e1b9",
-52,
-319,
+51,
+329,
 3
 ],
 [
 "fe9944a1020b",
 10,
-82,
+92,
 1
 ],
 [
 "1e02c852b1ea",
-3,
-345,
+2,
+356,
 1
 ],
 [
 "a7684dc94144",
 25,
-98,
+108,
 1
 ],
 [
-"ea8383b38107",
-73,
-350,
-4
+"84e1af76f7c0",
+33,
+239,
+1
 ],
 [
 "d6631b8bbebd",
 72,
-127,
-5
+137,
+4
 ],
 [
-"ec53f97e4b85",
-31,
-284,
-2
-],
-[
-"84e1af76f7c0",
-34,
-228,
+"8f7be37a8be5",
+3,
+340,
 1
-],
-[
-"de4f50b8b618",
-24,
-270,
-2
 ]
 ],
-"top_at": 1796473799.2083035
+"top_at": 1796474414.4036584
 }
