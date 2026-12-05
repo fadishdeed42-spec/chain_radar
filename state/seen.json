@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796380507.5707486,
-1796381728.911365,
 1796385632.8476717,
 1796392972.6380064,
 1796395434.020684,
@@ -17,7 +15,8 @@
 1796419626.3859,
 1796431077.381109,
 1796438431.8109338,
-1796453324.6444287
+1796453324.6444287,
+1796468260.2909312
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -234,7 +233,7 @@
 "TradingView",
 "\u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796451780.0,
 "tgtext": "",
 "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -476,7 +475,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796453079.0,
 "tgtext": "F2Pool co-founder Wang Chun: Long-Dormant Bitcoin Could Be Recycled Into Mining Rewards and Gradually Distributed to Miners\n\nF2Pool co-founder Wang Chun suggested exploring a mechanism to reclaim long-dormant bitcoin and gradually redistribute it to miners as mining rewards. Rather than specifically targeting Satoshi Nakamoto's coins, the mechanism would apply uniformly to all long-dormant UTXOs, requiring holders to periodically demonstrate continued ownership. He argued that this could strengthen mining incentives as block subsidies decline, help address UTXO set growth, and keep Bitcoin's effective supply at 21 million over the long term. \u2014 link",
 "title": "F2Pool co-founder Wang Chun: Long-Dormant Bitcoin Could Be Recycled Into Mining Rewards and Gradually Distributed to Miners",
@@ -1375,7 +1374,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796453193.0,
 "tgtext": "",
 "title": "An unverified exploit of a PEAKDEFI-affiliated Ethereum fund\u2019s referral process led to the theft of 33,819.89 USDC.",
@@ -1925,7 +1924,7 @@
 "CoinGabbar",
 "Pluang"
 ],
-"t": 1796467644.4417589,
+"t": 1796467953.993476,
 "t0": 1796448300.0,
 "tgtext": "",
 "title": "Fidelity filed for an ETF that would hold NEAR and distribute staking rewards to shareholders in dollars.",
@@ -2076,7 +2075,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796467338.73573,
+"t": 1796468260.2909312,
 "t0": 1796448026.0,
 "tgtext": "Bitcoin Spot ETFs See $536 Million in Net Outflows, Ethereum ETFs Extend Outflow Streak to 15 Days\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded total net outflows of $536 million on December 4 (ET). BlackRock's IBIT led daily outflows with $528 million. Spot Ethereum ETFs recorded total net outflows of $69.95 million, marking their 15th consecutive trading day of net outflows. BlackRock's ETHA led daily outflows with $63.65 million. \u2014 link",
 "title": "Bitcoin Spot ETFs See $536 Million in Net Outflows, Ethereum ETFs Extend Outflow Streak to 15 Days",
@@ -2265,7 +2264,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796460097.0,
 "tgtext": "\ud83d\udd25 REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 $BTC.\n\nBitMine is down $11.8B on its 6.09M $ETH.\n\nNews | Markets | YouTube",
 "title": "REKT: Strategy is sitting on $26.8B in unrealized losses on its 852,500 BTC.",
@@ -2409,7 +2408,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796467338.73573,
+"t": 1796468260.2909312,
 "t0": 1796456983.0,
 "tgtext": "",
 "title": "Ethereum (ETH) Price Today | Quotes & News",
@@ -2841,7 +2840,7 @@
 "srcs": [
 "Crypto News"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796449920.0,
 "tgtext": "",
 "title": "Bitcoin falls below $42,000, Fidelity files for NEAR fund | Weekly recap",
@@ -2859,6 +2858,19 @@
 "tgtext": "This is the unluckiest trader I've ever seen!\n\nJust 2 trades, both fully liquidated, with a total loss of $10.26M.\n\nIn February, he went long on 10,000 $ETH ($18.8M) and got fully liquidated in just 3 days as the market crashed, losing $4.05M.\n\n4 days ago, he went long on 965.57 $BTC ($52.2M), only to get fully liquidated in another market crash, losing $6.2M in just 3 days.\n\n10 hours ago, he opened another long on 567.21 $BTC ($29.41M) and is already down $1.35M.\n\nhttps://hyperbot.network/trader/0xfaf5e1114e69095766e022b238f4f6584a98161a",
 "title": "This is the unluckiest trader I've ever seen!",
 "url": "https://t.me/lookonchainchannel/11421",
+"urls": []
+},
+"a7684dc94144": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796468260.2909312,
+"t0": 1796467935.0,
+"tgtext": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter\n\nSeveral crypto industry figures recently engaged in a public debate on X over the pace of Bitcoin\u2019s post-quantum readiness. The exchange began during a discussion on Bitcoin quantum security, where Solana co-founder toly remarked that the inability to finalize this routine protocol upgrade within a reasonable timeframe is the single factor undermining Bitcoin. Cryptographer and Blockstream CEO Adam Back pushed back strongly, dismissing rival blockchains as \"centralized marketing coins\" and stating that outsiders should show decorum while builders are at work. On December 5, Castle Island Ventures partner Nic Carter quote-posted Back\u2019s response to directly criticize him, asserting that teams behind networks such as ETH, SOL, and ZEC acted responsibly by planning post-quantum roadmaps early, and attributing Bitcoin\u2019s current sluggishness and predicament on quantum readiness to Back\u2019s prolonged denial, delay, and obfuscation. \u2014 link",
+"title": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter",
+"url": "https://t.me/wublockchainenglish/27068",
 "urls": []
 },
 "a7b5f57e4907": {
@@ -2937,23 +2949,6 @@
 "urls": [
 "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
 ]
-},
-"aaa51d3f1bde": {
-"coin": "bitcoin",
-"src": "Around Prague",
-"srcs": [
-"Around Prague",
-"CoinMarketCap",
-"Coinpedia",
-"Limapagi",
-"cwibc.co.id"
-],
-"t": 1796294959.6641304,
-"t0": 1796275575.0,
-"tgtext": "",
-"title": "Why Is Bitcoin Down Today? Price Falls 5.8% to $56,344 as Whale Selling and Liquidations Weigh",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSWJ2V3h3QzQwaXZmTVk4V0lhT2pXcnNndXIwam5VNkhjY3UyUkpBaVFIQ2hUbmhJcTRHUjYwWDRBSFRTRnVrM1pkX1hFVWV1V2U0M0RUNzJQaEpVRnNyM3N5LXY0LU41VmUtRE5HMktXUXRWUXVkUnpTZzN2R3NaMWNMcHdYWGZDLXVHZ192OFdSbXNMa1pxODdIVmNiazUyM0J2OURrTmVDM2M?oc=5",
-"urls": []
 },
 "ab924cd93476": {
 "coin": "bitcoin",
@@ -3247,7 +3242,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796467644.4417589,
+"t": 1796467953.993476,
 "t0": 1796457634.0,
 "tgtext": "",
 "title": "Ethereum (ETH) Price Today | Quotes & News",
@@ -3874,7 +3869,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796456760.0,
 "tgtext": "",
 "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
@@ -4159,7 +4154,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1796467644.4417589,
+"t": 1796468260.2909312,
 "t0": 1796460041.0,
 "tgtext": "",
 "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
@@ -4236,13 +4231,14 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"02ef6476e1b9": 0.154,
+"02ef6476e1b9": 0.088,
 "1302d4498135": 0.71,
 "13a6142bba42": 0.021,
 "1e02c852b1ea": 0.384,
 "25b60edae964": 0.065,
 "292fa34d5623": 0.074,
 "2deb164b4ee1": 0.035,
+"30c747ab9d29": 0.042,
 "362ce3f9ca34": 0.059,
 "48a519e7bd09": 0.234,
 "4b7c4f210665": 0.046,
@@ -4252,169 +4248,28 @@
 "5d2cf0b2f59b": 0.061,
 "63be0a2821dd": 0.021,
 "7339bdea532e": 0.052,
-"73dce218c9a5": 0.402,
-"779cd4a36e0c": 0.199,
+"73dce218c9a5": 0.128,
 "7c882e9a2757": 0.187,
 "84c9a2807013": 0.079,
 "84e1af76f7c0": 0.604,
-"8aa8f485cb8f": 0.142,
+"8e614c4e4485": 0.204,
+"8e8de19e36e3": 0.036,
 "908cbaa60d91": 0.024,
-"a6750ee3cfe5": 0.35,
-"a85eccf68e24": 0.06,
+"9905fd1aa26a": 0.027,
+"a6750ee3cfe5": 0.405,
+"a7684dc94144": 0.761,
 "ace9e7b10deb": 0.058,
-"bd88ab3d3b19": 0.204,
 "cb41daa227a6": 0.136,
 "ce6fa51cc042": 0.048,
 "d28a2798b04b": 0.049,
 "d6631b8bbebd": 0.157,
 "ec53f97e4b85": 0.311,
+"f440a1d99739": 0.029,
 "f99a9aa77d5b": 0.286,
 "fb6d2047fc65": 0.05,
 "fd972c5eafbe": 0.009
 },
 "sent": [
-{
-"e": [
-"ago",
-"concerns",
-"due",
-"first",
-"likely",
-"mined",
-"move",
-"nearly",
-"quantum",
-"risk",
-"time",
-"years"
-],
-"k": [],
-"t": 1796290954.8996403,
-"u": [
-"https://t.me/wublockchainenglish/27036"
-],
-"w": [
-"300",
-"ago",
-"bitcoin",
-"concerns",
-"due",
-"first",
-"likely",
-"mined",
-"move",
-"nearly",
-"quantum",
-"risk",
-"time",
-"years"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1796291570.7438488,
-"u": [
-"https://t.me/crypto_hd/33122",
-"https://t.me/cointelegraph/73699"
-],
-"w": [
-"$55",
-"000",
-"below",
-"bitcoin",
-"drops"
-]
-},
-{
-"e": [
-"back",
-"buying",
-"crashes",
-"nobody",
-"pull",
-"spot",
-"whales"
-],
-"k": [
-"etf",
-"crash"
-],
-"t": 1796293109.7566924,
-"u": [
-"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTNBdXowa3BfSjR3eUN1cG1xRlNTa3ZwdDVDNTFPUzBlQVh3akltWXRBTVdjbXdWZ0t5RDh1R2Y3WWkzanhTVjhpM3FJNUNoMmxJUDdGbW50eWVfOUo5WEZMN3U3azk3QkVSREZXbGtzajFWVHlibUQ4WXliTF9faWFJQ3dMNXBPMkNJYkRvTzJqaHF5MnJBLU00U284cjJxN2dfbWVvMk5QRGRXSHZSSnlJWHlPMl9iUUZVSDNxaE1wakRtR2U5OFp2RUc1QlZobjZF?oc=5",
-"https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXF3N3BZcEs2QVZmdmR3ZFd5MllCSDRlSTFjaW1KTEhhcTM1elNGcktsRTd4T1o3cnJ4NzcwUlAwZWRrTmd2Vk5qME5xNVM5R0pabkRQMHAzMm5xM0s2UWU4Y2RzcTRLbUlXS2JGa2JEaTFCQXh5ZTViUzVUWkh5N016X2lMRTg2VVhydlpSb01BakdjTXRibGkwR0MyVWZoTlpoTVZBN2o0UFA0TVlwSkJqRWYydw?oc=5"
-],
-"w": [
-"$56",
-"000",
-"back",
-"bitcoin",
-"buying",
-"crashes",
-"etfs",
-"nobody",
-"pull",
-"spot",
-"whales"
-]
-},
-{
-"e": [
-"abraxas",
-"capital",
-"while"
-],
-"k": [],
-"t": 1796293420.2139575,
-"u": [
-"https://t.me/lookonchainchannel/11399"
-],
-"w": [
-"$52",
-"000",
-"98m",
-"abraxas",
-"adding",
-"again",
-"another",
-"btc",
-"buying",
-"capital",
-"dip",
-"many",
-"panic",
-"selling",
-"while"
-]
-},
-{
-"e": [
-"binance",
-"dec"
-],
-"k": [
-"crash"
-],
-"t": 1796294341.6485987,
-"u": [
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxNXzdqZmNMUTNFeXV3WEVCY3RnQnJLTFdLN29vTzRST1FfblNLeTdYdVFtajFybEhEM1c5V3h6dVZUQUpvLVlIQk1hVUsxRTgwaGZTbkFQTVRQWDNPMzBsTEVOXzV5c2FUUUlOdE5sYVA0Sk1POUFRYnpVeF9aVk9ZSllrTGFvWUc3MkpsTHlsSGZaRnNYNThJODdLY2NlMFBXd3gwUGg5OVcxSGpSZndLOWtR?oc=5",
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmpmTEZUX2tFQndnVFVxNUZFMDNEZnVqbkttR1JnNE5zQVhUeDRuTElHd3htQnkyV2h4ODEwOWwwZmkxcW1VOGVpLWRFOEp4dWh5X002RkdTMHpTOVU3WkdsRThGUEVsWTh4akdGOFg4bHNRSUNTRDhIbFBBR2lNWldZVUFwMkFq?oc=5",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVGJTM0MxdDg1d05jeWVsNTh3UFVGUXJZZEJUSjVMTkxHTlJzX3pYci1NdHRNNTJSZllQd1FhamhHa0E4bjMxcVI5d1IzcDE2bGNETnhXSnRrR0U0bXlXb1RNU1NvSWlOeldFYzdncExSVEpDWmd1dWR0TQ?oc=5"
-],
-"w": [
-"$55",
-"865",
-"binance",
-"bitcoin",
-"dec",
-"liquidated",
-"long",
-"million",
-"position",
-"was"
-]
-},
 {
 "e": [],
 "k": [
@@ -6401,71 +6256,114 @@
 "strategy",
 "unrealized"
 ]
+},
+{
+"e": [
+"adam",
+"back",
+"between",
+"carter",
+"clash",
+"debate",
+"founder",
+"nic",
+"pace",
+"post",
+"public",
+"quantum",
+"solana",
+"sparks",
+"upgrade"
+],
+"k": [],
+"t": 1796468260.2909312,
+"u": [
+"https://t.me/wublockchainenglish/27068"
+],
+"w": [
+"adam",
+"back",
+"between",
+"bitcoin",
+"carter",
+"clash",
+"debate",
+"founder",
+"nic",
+"pace",
+"post",
+"public",
+"quantum",
+"solana",
+"sparks",
+"toly",
+"upgrade"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"a7684dc94144",
+25,
+5,
+1
+],
+[
 "1302d4498135",
-89,
-264,
+88,
+275,
 4
 ],
 [
 "84e1af76f7c0",
 40,
-126,
-1
-],
-[
-"73dce218c9a5",
-41,
-322,
-3
-],
-[
-"1e02c852b1ea",
-17,
-243,
+136,
 1
 ],
 [
 "a6750ee3cfe5",
-10,
-295,
+9,
+306,
+1
+],
+[
+"1e02c852b1ea",
+16,
+253,
 1
 ],
 [
 "ec53f97e4b85",
-24,
-181,
+23,
+192,
 1
 ],
 [
 "f99a9aa77d5b",
 22,
-127,
+137,
 1
 ],
 [
 "48a519e7bd09",
-42,
-241,
+41,
+251,
 1
 ],
 [
-"bd88ab3d3b19",
-25,
-167,
+"8e614c4e4485",
+24,
+188,
 1
 ],
 [
-"779cd4a36e0c",
-25,
-19,
+"7c882e9a2757",
+11,
+337,
 1
 ]
 ],
-"top_at": 1796467644.4417589
+"top_at": 1796468260.2909312
 }
