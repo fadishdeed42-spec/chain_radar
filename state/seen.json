@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796413129.8075683,
 1796419626.3859,
 1796431077.381109,
 1796438431.8109338,
@@ -16,7 +15,8 @@
 1796484256.6162946,
 1796488989.1564565,
 1796496673.3974895,
-1796499152.082366
+1796499152.082366,
+1796504659.745247
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -227,7 +227,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796504049.1648304,
+"t": 1796504356.3513927,
 "t0": 1796487529.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $28,600,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $12,400,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Michael Saylor's 'Strategy' currently has a $28,600,000,000 unrealized loss on its Bitcoin investment.",
@@ -268,9 +268,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796492381.8704581,
+"t": 1796504356.3513927,
 "t0": 1796491884.0,
-"tgtext": "JUST IN: OpenAI & Anthropic $ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.\n\n@WatcherGuru",
+"tgtext": "JUST IN: OpenAI & Anthropic $ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.\n\n\u2757 Source: WG News Terminal \n\n@WatcherGuru",
 "title": "OpenAI & Anthropic ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.",
 "url": "https://t.me/WatcherGuru/16594",
 "urls": []
@@ -944,7 +944,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796484632.0,
 "tgtext": "A newly created wallet, 0x8435, withdrew 21,960 $ETH ($28.69M) from #Binance in the past hour.\n\nhttps://arkm.com/explorer/address/0x8435F22055305407a6B059B4Bc1042110126FF84",
 "title": "A newly created wallet, 0x8435, withdrew 21,960 ETH ($28.69M) from Binance in the past hour.",
@@ -1291,6 +1291,19 @@
 "url": "https://t.me/WatcherGuru/16555",
 "urls": []
 },
+"43183ec0ca5a": {
+"coin": "solana",
+"src": "Crypto Briefing",
+"srcs": [
+"Crypto Briefing"
+],
+"t": 1796504659.745247,
+"t0": 1796500210.0,
+"tgtext": "",
+"title": "Solana DeFi sees $33M liquidations amid market selloff",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekI3bWVQLVVxQmRPekQ5VWJNLWVEZnNZaF9vOGZLZkxqS0xvSU5oUEhSd2ppbUFFUWs0TVdiMHl1bDFuWmRaTmRxdDdxNVlZclhuY3lwN0RXdzBnanpOZ2tnSHd6YXQ2VThwclJrc2tXYVhtRTZjd3JILU5LWmtVTG9MX0Rob3dx?oc=5",
+"urls": []
+},
 "467ea059b489": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1355,7 +1368,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796498856.0,
 "tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n@WatcherGuru",
 "title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
@@ -1426,7 +1439,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796496385.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
@@ -1439,7 +1452,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796489626.0,
 "tgtext": "JUST IN: Crypto continues to dump following NSA warning on quantum computing risks to cryptography.\n\n$ETH falls under $1,285\n$XRP falls under $0.72\n$BNB falls under $415\n$SOL falls under $55\n\nYesterday, the cryptocurrency market recorded its fifth-largest single-day liquidation event in history, with $3,650,000,000 in leveraged positions liquidated within 24 hours.\n\nThe total crypto market cap has also fallen below $1.7 trillion.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Crypto continues to dump following NSA warning on quantum computing risks to cryptography.",
@@ -1680,6 +1693,19 @@
 "url": "https://t.me/cointelegraph/73746",
 "urls": []
 },
+"681022a3c67a": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796504659.745247,
+"t0": 1796504457.0,
+"tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
+"title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
+"url": "https://t.me/cointelegraph/73753",
+"urls": []
+},
 "6945f9976005": {
 "coin": "tether",
 "src": "TradingView",
@@ -1803,7 +1829,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796485164.0,
 "tgtext": "Someone created a new wallet (0x5d28), deposited 14.5M $USDC into #Hyperliquid, and opened a 20x long on 1,246 $BTC($52.87M).\n\nLiquidation price: $31,633.27\n\nhttps://hypurrscan.io/address/0x5d2822d7cf7f3aeefa3b92826645b5838b75caca#perps",
 "title": "Someone created a new wallet (0x5d28), deposited 14.5M USDC into Hyperliquid, and opened a 20x long on 1,246 BTC($52.87M).",
@@ -1823,20 +1849,6 @@
 "tgtext": "",
 "title": "Fidelity filed for an ETF that would hold NEAR and distribute staking rewards to shareholders in dollars.",
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkFMWEZ0azNPcmdMWUNxcExGLXI3VWZMTEdWNC01VHliTEJVZnBBRkdJVW9iM2lIU1hVM3FvRXVKTVA4V283ajBrdGRMTHF3NTJoTWw0bFNLM3dXX2x0YzlnWDNESGgyQkUyV3p4X1VhZUlaYmFFWUY1MnRBNkZkLU80S3REbExnMVNyc1VWbw?oc=5",
-"urls": []
-},
-"741040d88ca1": {
-"coin": "",
-"src": "CNBC",
-"srcs": [
-"CNBC",
-"Watcher.Guru"
-],
-"t": 1796331549.1299677,
-"t0": 1796310026.0,
-"tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $19,700,000,000 unrealized loss on its Bitcoin investment.\n\nTom Lee's 'Bitmine' currently has a $10,700,000,000 unrealized loss on its ETH investment.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
-"title": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kR1ltWUZZcW5tOTFMRGxmcE5sbmNNUExOeVZwTmlmVE9JUkJuelpZWlBoRUUwSlRTX2FZa194d2xqcTgtcTlTcHk0Umc4amtEMmNVREFSN1hJMHJNdV9vSWhRVVpkbWp6Q1lmQ2ViRVVYbzRkVzk4dVVR0gF_QVVfeXFMTXNkRUk4TUtGRkVQNFNMTEtrVTlKVkp6R3lMRVJiQVR6ODBOeWtlbkNzc0hEY0VhNmtJcXFqZHBJYzFrM3VyYnhwVHI3c050V3VyN29qUGUtcUJZa1REaUltZkU1czkzNUwweE5VbHlKc2t0Y1RrZHpfdkd1NkIwVQ?oc=5",
 "urls": []
 },
 "746cc46bf793": {
@@ -2089,7 +2101,7 @@
 "The Defiant",
 "Watcher.Guru"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796488535.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf7 Iran restricts bank withdrawals at eight crypto exchanges as the Iranian rial continues to lose value against the US dollar.",
@@ -2361,7 +2373,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796484031.0,
 "tgtext": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on $BTC price declines, with a 100% win rate.\n\nhttps://polymarket.com/0x216b0f7fb8cc78d5035ba8d4ee67a1e71d91d8a5",
 "title": "Trader greater-fools has made $592.9K on Polymarket by correctly betting on BTC price declines, with a 100% win rate.",
@@ -3550,7 +3562,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796504049.1648304,
+"t": 1796504659.745247,
 "t0": 1796490042.0,
 "tgtext": "\ud83d\udea8 JUST IN: Willy Woo dumped 80% of his $BTC.\n\nHe decides on the rest next week.\n\nNews | Markets | YouTube",
 "title": "Willy Woo dumped 80% of his BTC.",
@@ -3821,104 +3833,51 @@
 "bitway": 1796497286.3219972,
 "ethereum": 1796493911.443683,
 "memecore": 1796316272.7752416,
-"near": 1796245436.9240928,
 "zcash": 1796307049.4692771
 },
 "probs": {
-"030ffb62bbd9": 0.011,
-"04304dd4b31b": 0.015,
-"0fb92b536df0": 0.123,
-"10cb5568ecee": 0.295,
-"177c07b13833": 0.065,
-"184ccdb55c7b": 0.021,
-"1ebb346a225b": 0.007,
-"23d20f57b17d": 0.008,
-"282148f8d3a8": 0.088,
-"2aafe307f59f": 0.011,
-"2d233dcfecd0": 0.009,
-"2e078ae3fafd": 0.02,
-"3515696b7d69": 0.666,
-"39ac4eed8089": 0.044,
-"43183ec0ca5a": 0.076,
-"49500937b368": 0.271,
-"4e433732634d": 0.371,
-"52cf424692e8": 0.041,
-"539fc4293b0b": 0.214,
-"62927aaf75a5": 0.015,
-"6805d04de9ab": 0.084,
-"6ffb31d1234e": 0.028,
-"7a41db7bba8b": 0.025,
-"7ddd7fb5cf18": 0.171,
-"8282c235811b": 0.012,
-"83107ed4f452": 0.035,
-"83a2fbc75683": 0.838,
-"8cc361158bc2": 0.033,
-"9270feb676f8": 0.028,
-"a9528fb207e2": 0.032,
-"ab4d3382eeb0": 0.03,
-"ac3f7c0a0b19": 0.008,
-"be08c01fd4a2": 0.126,
-"c5cf947f19ab": 0.119,
-"c5e176e35b01": 0.005,
-"e1536883624e": 0.014,
-"e56957d51925": 0.024,
-"ed4285e7be98": 0.051,
-"f0e4f5a694ed": 0.555,
-"f34c7bc78c49": 0.102
+"030ffb62bbd9": 0.013,
+"04304dd4b31b": 0.024,
+"0fb92b536df0": 0.174,
+"10cb5568ecee": 0.21,
+"177c07b13833": 0.076,
+"184ccdb55c7b": 0.025,
+"1ebb346a225b": 0.009,
+"23d20f57b17d": 0.01,
+"282148f8d3a8": 0.103,
+"2aafe307f59f": 0.013,
+"2d233dcfecd0": 0.011,
+"3515696b7d69": 0.558,
+"39ac4eed8089": 0.028,
+"43183ec0ca5a": 0.251,
+"49500937b368": 0.307,
+"4e433732634d": 0.413,
+"52cf424692e8": 0.048,
+"539fc4293b0b": 0.244,
+"5e975e816634": 0.017,
+"681022a3c67a": 0.811,
+"6ffb31d1234e": 0.017,
+"7099a121d58d": 0.202,
+"7a41db7bba8b": 0.029,
+"7ddd7fb5cf18": 0.197,
+"83107ed4f452": 0.041,
+"83a2fbc75683": 0.86,
+"8cc361158bc2": 0.04,
+"9270feb676f8": 0.033,
+"9f6b34dc6a76": 0.012,
+"ac3f7c0a0b19": 0.009,
+"ae964688dfa6": 0.206,
+"b5140c95ff3b": 0.193,
+"be08c01fd4a2": 0.234,
+"c5cf947f19ab": 0.138,
+"c5e176e35b01": 0.016,
+"cdff7df527ca": 0.026,
+"e1536883624e": 0.016,
+"e56957d51925": 0.028,
+"ed4285e7be98": 0.06,
+"f0e4f5a694ed": 0.598
 },
 "sent": [
-{
-"e": [
-"anthropic",
-"big",
-"nsa",
-"openai"
-],
-"k": [
-"outage"
-],
-"t": 1796329088.1065376,
-"u": [
-"https://t.me/WatcherGuru/16515",
-"https://t.me/cointelegraph/73711"
-],
-"w": [
-"anthropic",
-"asks",
-"big",
-"cryptography",
-"firms",
-"halt",
-"including",
-"nsa",
-"openai",
-"research",
-"restrict"
-]
-},
-{
-"e": [
-"jpmorgan"
-],
-"k": [],
-"t": 1796331859.2588358,
-"u": [
-"https://t.me/WatcherGuru/16517"
-],
-"w": [
-"begin",
-"bitcoin",
-"closing",
-"could",
-"gold",
-"jpmorgan",
-"positions",
-"recover",
-"short",
-"soon",
-"traders"
-]
-},
 {
 "e": [
 "chair",
@@ -5839,6 +5798,29 @@
 "ready",
 "resist"
 ]
+},
+{
+"e": [
+"wild"
+],
+"k": [],
+"t": 1796504659.745247,
+"u": [
+"https://t.me/cointelegraph/73753"
+],
+"w": [
+"about",
+"assets",
+"btc",
+"cap",
+"drop",
+"list",
+"market",
+"out",
+"ranked",
+"top",
+"wild"
+]
 }
 ],
 "stories": {},
@@ -5846,64 +5828,64 @@
 "top": [
 [
 "83a2fbc75683",
-52,
-259,
+51,
+269,
 4
 ],
 [
-"3515696b7d69",
-20,
-324,
+"681022a3c67a",
+25,
+3,
 1
 ],
 [
 "f0e4f5a694ed",
-28,
-233,
+27,
+244,
 1
 ],
 [
-"958d37de5935",
-5,
+"3515696b7d69",
+19,
 334,
 1
 ],
 [
-"db6770aa5847",
-2,
-356,
+"958d37de5935",
+4,
+344,
 1
 ],
 [
 "4e433732634d",
 37,
-128,
-1
-],
-[
-"10cb5568ecee",
-21,
-275,
+138,
 1
 ],
 [
 "49500937b368",
 18,
-87,
+97,
 1
 ],
 [
 "73d6f76ed32c",
 0,
-315,
+325,
+1
+],
+[
+"43183ec0ca5a",
+46,
+74,
 1
 ],
 [
 "539fc4293b0b",
-12,
-240,
+11,
+251,
 1
 ]
 ],
-"top_at": 1796504049.1648304
+"top_at": 1796504659.745247
 }
