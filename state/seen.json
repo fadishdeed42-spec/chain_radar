@@ -43,7 +43,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796561082.0,
 "tgtext": "This whale sold 17,183 $ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 $ETH ($28.71M) at $1,691 2 hours ago.  He lost 199 $ETH ($339K) in the process!  https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3CB93c20F70c3389EA254 https://x\u2026",
 "title": "This whale sold 17,183 ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 ETH ($28.71M) at $1,691 2 hours ago. He lost 199 ETH ($339K) in the process! https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3",
@@ -68,9 +68,10 @@
 "coin": "ethereum",
 "src": "CryptoPotato",
 "srcs": [
+"Coinpaper",
 "CryptoPotato"
 ],
-"t": 1796560908.333836,
+"t": 1796562147.346434,
 "t0": 1796544600.0,
 "tgtext": "",
 "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
@@ -640,7 +641,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796561518.406977,
+"t": 1796561825.4604003,
 "t0": 1796553600.0,
 "tgtext": "",
 "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
@@ -1005,7 +1006,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796561518.406977,
+"t": 1796561825.4604003,
 "t0": 1796560464.0,
 "tgtext": "JUST IN: Bitcoin reclaims $46,000.\n\n@WatcherGuru",
 "title": "Bitcoin reclaims $46,000.",
@@ -1172,7 +1173,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796557083.0,
 "tgtext": "2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 $BTC ($175.85M) after over 9 years of dormancy.\n\nThey received the 3,955 $BTC ($16.47M) over 9 years ago at $4,165. \n\nThat's a $159.4M profit and a 10x return.\n\nhttps://arkm.com/explorer/address/12Eqq2YuTU5q5F7L1khsqMYzFfeU4xmjD2\nhttps://arkm.com/explorer/address/1GbkwjPrrxdXB8ddewK3KhhCXgj8uZ2Y5K",
 "title": "2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 BTC ($175.85M) after over 9 years of dormancy.",
@@ -1262,7 +1263,7 @@
 "Stocktwits",
 "cwibc.co.id"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796543700.0,
 "tgtext": "",
 "title": "Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations",
@@ -1342,7 +1343,7 @@
 "Lookonchain",
 "bloomingbit"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796544053.0,
 "tgtext": "Someone created a new wallet (0x5d28), deposited 14.5M $USDC into #Hyperliquid, and opened a 20x long on 1,246 $BTC($52.87M).  Liquidation price: $31,633.27  https://hypurrscan.io/address/0x5d2822d7cf7f3aeefa3b92826645b5838b75caca#perps",
 "title": "Someone created a new wallet (0x5d28), deposited 14.5M USDC into Hyperliquid, and opened a 20x long on 1,246 BTC($52.87M). Liquidation price: $31,633.27 https://hypurrscan.io/address/0x5d2822d7cf7f3aeefa3b92826645b5838b7",
@@ -1375,6 +1376,19 @@
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3UFdWdldNNVd6LTVPd3JndFFzM0xzaHZDOW1BWUZMY1RKNDNZbWdTRC1tRGprdzI3TUxLM0c2NUR1Z1pWY3JKcGtrRmc3NVVZUXdsS1hxbng?oc=5",
 "urls": []
 },
+"4abe15e517e8": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796562147.346434,
+"t0": 1796561607.0,
+"tgtext": "\ud83d\udcca MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost. \n\nBrutal, but every bear market since 2011 bottomed deeper, from 92.3% down to 75.3%.\n\nSo where do we go from here?\n\nNews | Markets | YouTube",
+"title": "MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost.",
+"url": "https://t.me/cointelegraph/73756",
+"urls": []
+},
 "4c1080b1f775": {
 "coin": "bitcoin",
 "src": "BigGo Finance",
@@ -1400,7 +1414,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796561153.0,
 "tgtext": "JUST IN: Bitcoin surges to $47,000 as $115,000,000 in shorts are liquidated from the crypto market in 15 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin surges to $47,000 as $115,000,000 in shorts are liquidated from the crypto market in 15 minutes.",
@@ -1934,9 +1948,10 @@
 "src": "Wu Blockchain",
 "srcs": [
 "Watcher.Guru",
-"Wu Blockchain"
+"Wu Blockchain",
+"Yahoo Finance"
 ],
-"t": 1796561518.406977,
+"t": 1796562147.346434,
 "t0": 1796544139.0,
 "tgtext": "JUST IN: Elon Musk agrees Bitcoin is \"extremely safe.\"\n\n@WatcherGuru\nElon Musk Says \u201cTrue\u201d to Claim Bitcoin Is Extremely Secure Amid Quantum Concerns\n\nElon Musk replied \u201cTrue\u201d to AI developer tetsuo\u2019s post arguing that Bitcoin remains extremely secure and that practical quantum attacks are still far from feasible. The post said most Bitcoin thefts stem from leaked private keys, weak randomness or exchange security failures rather than broken cryptography; Blockstream co-founder Adam Back later reposted Musk\u2019s response. \ufffc \u2014 link",
 "title": "Elon Musk Says \u201cTrue\u201d to Claim Bitcoin Is Extremely Secure Amid Quantum Concerns",
@@ -2121,6 +2136,19 @@
 "tgtext": "\u26a1 UPDATE: There is now more $ETH exiting staking than there is entering.\n\nThis hasn't happened since December 2025.\n\nNews | Markets | YouTube",
 "title": "There is now more ETH exiting staking than there is entering.",
 "url": "https://t.me/cointelegraph/73754",
+"urls": []
+},
+"82ec5de2a0d8": {
+"coin": "bitcoin",
+"src": "bloomingbit",
+"srcs": [
+"bloomingbit"
+],
+"t": 1796562147.346434,
+"t0": 1796560358.0,
+"tgtext": "",
+"title": "Bitcoin (BTC/USDT) Price Jumps 1.11% in One Minute on Binance",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jMmNYa093TU5hOENxQlplM1hZUUFadkJLT3BjMkYzRUs3WURMZ0pHSUI3R25zcnZ1d01xdXRWejRlNmxKV3RsdVlBSTVWUXBQdExCbA?oc=5",
 "urls": []
 },
 "83a2fbc75683": {
@@ -2621,7 +2649,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796560908.333836,
+"t": 1796562147.346434,
 "t0": 1796547469.0,
 "tgtext": "\ud83d\udea8 HUGE: Yale and NYU researchers just made a quantum-resistant $BTC transaction, signed in 20 seconds on a normal laptop, with no changes to Bitcoin needed.\n\nNews | Markets | YouTube",
 "title": "HUGE: Yale and NYU researchers just made a quantum-resistant BTC transaction, signed in 20 seconds on a normal laptop, with no changes to Bitcoin needed.",
@@ -3214,7 +3242,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796561518.406977,
+"t": 1796561825.4604003,
 "t0": 1796557536.0,
 "tgtext": "",
 "title": "ATOSHI Plans New Token With 1:1 Recovery Allocation After Hack",
@@ -3782,46 +3810,46 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0292b5630958": 0.955,
-"044a5042414c": 0.278,
+"0292b5630958": 0.997,
+"044a5042414c": 0.671,
 "0be77078d9f4": 0.201,
-"1404e9eb5250": 0.015,
-"2025562d290b": 0.205,
+"1349e2ec5f5c": 0.077,
+"1404e9eb5250": 0.075,
 "2581c04de099": 0.443,
-"264d80c7e8f5": 0.075,
-"2f04442aeb52": 0.078,
-"33b5f240d60c": 0.39,
-"38094e80dd7a": 0.071,
-"39b9e11e37ee": 0.945,
-"4115da018166": 0.907,
-"43a0e64a9216": 0.633,
-"43e1eb747519": 0.059,
-"46f955fb27b6": 0.111,
-"4a16dde0bac7": 0.953,
-"4c839444bde8": 0.958,
-"53145a388f6c": 0.093,
-"537f41f02782": 0.062,
-"5fd237d16420": 0.138,
+"33b5f240d60c": 0.399,
+"39b9e11e37ee": 0.419,
+"4115da018166": 0.981,
+"412612a1b54b": 0.137,
+"41cc11780dce": 0.059,
+"43a0e64a9216": 0.667,
+"43e1eb747519": 0.249,
+"46f955fb27b6": 0.052,
+"4a16dde0bac7": 0.981,
+"4abe15e517e8": 0.819,
+"4c839444bde8": 0.885,
+"53145a388f6c": 0.352,
+"537f41f02782": 0.126,
+"5fd237d16420": 0.065,
 "64a2cd07a0ec": 0.065,
 "66216e1ef8d7": 0.335,
-"74a0e58e62a4": 0.218,
-"7694c3f6253f": 0.083,
-"79328da9ecc2": 0.867,
+"74a0e58e62a4": 0.108,
+"79328da9ecc2": 0.964,
 "7db2eb57b7cc": 0.408,
-"82ec5de2a0d8": 0.236,
-"a33a6d9dcb16": 0.211,
-"a5dc7f0fa8ac": 0.376,
-"abb0238112fe": 0.07,
+"82ec5de2a0d8": 0.621,
+"a2ba00aba8cf": 0.199,
+"a5dc7f0fa8ac": 0.567,
+"a965ca61a913": 0.14,
 "b6fe0f40702e": 0.215,
-"b81252932549": 0.043,
-"b89f5991c68f": 0.213,
-"bc23593715ba": 0.071,
-"beb0fa85ef25": 0.03,
-"c12b12402fc3": 0.075,
-"c58f110db02b": 0.214,
-"d9b5e4e11322": 0.457,
-"e01060bf3690": 0.124,
-"efbca650ea2f": 0.059
+"b81252932549": 0.04,
+"bc23593715ba": 0.055,
+"beb0fa85ef25": 0.142,
+"c12b12402fc3": 0.034,
+"c58f110db02b": 0.106,
+"d9b5e4e11322": 0.129,
+"dfb36e65ddfb": 0.092,
+"e01060bf3690": 0.058,
+"fdff16b53483": 0.141,
+"fec0dcacf7de": 0.045
 },
 "sent": [
 {
@@ -5497,71 +5525,94 @@
 "whale",
 "yesterday"
 ]
+},
+{
+"e": [
+"darkfost"
+],
+"k": [
+"record"
+],
+"t": 1796562147.346434,
+"u": [
+"https://t.me/cointelegraph/73756"
+],
+"w": [
+"all",
+"bitcoin",
+"darkfost",
+"drawdown",
+"high",
+"hit",
+"market",
+"per",
+"time"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"4c839444bde8",
-50,
-6,
-1
-],
-[
 "0292b5630958",
-39,
-7,
-1
-],
-[
-"4a16dde0bac7",
-55,
-291,
-3
-],
-[
-"39b9e11e37ee",
-25,
+49,
 18,
 1
 ],
 [
+"4a16dde0bac7",
+53,
+302,
+3
+],
+[
 "4115da018166",
-39,
-74,
+49,
+84,
 1
 ],
 [
 "79328da9ecc2",
-29,
-290,
+47,
+300,
+3
+],
+[
+"4c839444bde8",
+60,
+17,
+1
+],
+[
+"4abe15e517e8",
+47,
+9,
+1
+],
+[
+"044a5042414c",
+41,
+292,
 2
 ],
 [
 "43a0e64a9216",
-80,
-297,
+89,
+307,
 5
 ],
 [
-"d9b5e4e11322",
-45,
-66,
-2
-],
-[
-"2581c04de099",
-24,
-132,
+"82ec5de2a0d8",
+43,
+30,
 1
 ],
 [
-"7db2eb57b7cc",
-14,
-304,
-3
+"a5dc7f0fa8ac",
+27,
+245,
+1
 ]
 ],
-"top_at": 1796561518.406977
+"top_at": 1796562147.346434
 }
