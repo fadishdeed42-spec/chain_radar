@@ -130,7 +130,7 @@
 "Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
@@ -181,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -282,7 +282,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796517620.4296343,
+"t": 1796519461.0384374,
 "t0": 1796508467.0,
 "tgtext": "",
 "title": "Bitcoin fell below $53,000 amid quantum-securit...",
@@ -784,7 +784,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796514127.0,
 "tgtext": "",
 "title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%.",
@@ -1335,15 +1335,16 @@
 },
 "43183ec0ca5a": {
 "coin": "solana",
-"src": "Crypto Briefing",
+"src": "Pluang",
 "srcs": [
-"Crypto Briefing"
+"Crypto Briefing",
+"Pluang"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796500210.0,
 "tgtext": "",
-"title": "Solana DeFi sees $33M liquidations amid market selloff",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekI3bWVQLVVxQmRPekQ5VWJNLWVEZnNZaF9vOGZLZkxqS0xvSU5oUEhSd2ppbUFFUWs0TVdiMHl1bDFuWmRaTmRxdDdxNVlZclhuY3lwN0RXdzBnanpOZ2tnSHd6YXQ2VThwclJrc2tXYVhtRTZjd3JILU5LWmtVTG9MX0Rob3dx?oc=5",
+"title": "Solana DeFi liquidations reached $32.76 million during a selloff, the third-largest daily total on record.",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZW9EaHBfSFM3M2VsX2VvWlNHSjRPQll4UDdUVVBhMklPTWk5MzFIelVqSEZDb0VRWGFoY2tIM3ZsRUJqVUdlSEFKTUJjSXl2S2VMOUlNb2FYODVfeS1tTkxFU1psYlA1aWZ3UHhiZ3dWcWRmR3hLMzJ6Q29wcVkwcmFuTkZYZw?oc=5",
 "urls": []
 },
 "467ea059b489": {
@@ -1410,7 +1411,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796498856.0,
 "tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
@@ -1508,7 +1509,7 @@
 "Briefs Finance",
 "PrimeXBT"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796500800.0,
 "tgtext": "",
 "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off",
@@ -1751,7 +1752,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2022,7 +2023,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796518842.427132,
+"t": 1796519461.0384374,
 "t0": 1796498781.0,
 "tgtext": "",
 "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -2145,6 +2146,19 @@
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
 ]
+},
+"8253d5b339c9": {
+"coin": "ethereum",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796519461.0384374,
+"t0": 1796519014.0,
+"tgtext": "\u26a1 UPDATE: There is now more $ETH exiting staking than there is entering.\n\nThis hasn't happened since December 2025.\n\nNews | Markets | YouTube",
+"title": "There is now more ETH exiting staking than there is entering.",
+"url": "https://t.me/cointelegraph/73754",
+"urls": []
 },
 "83a2fbc75683": {
 "coin": "",
@@ -3699,20 +3713,21 @@
 "0acdeb3d93d2": 0.953,
 "0e0425c72c47": 0.299,
 "137e346daba5": 0.161,
-"2361adc1f312": 0.029,
-"23d20f57b17d": 0.028,
+"2361adc1f312": 0.037,
+"23d20f57b17d": 0.035,
 "2aafe307f59f": 0.018,
 "2e26b3cdb0f0": 0.177,
 "38ea89b3b2bd": 0.044,
-"43183ec0ca5a": 0.173,
+"43183ec0ca5a": 0.29,
 "49500937b368": 0.529,
-"518beb18480e": 0.183,
+"518beb18480e": 0.107,
 "52cf424692e8": 0.322,
 "5e975e816634": 0.042,
 "681022a3c67a": 0.643,
 "6d991d331e94": 0.023,
 "7021f9f71f73": 0.06,
 "7ddd7fb5cf18": 0.383,
+"8253d5b339c9": 0.446,
 "83c14b1f8001": 0.056,
 "855850e8c1e0": 0.042,
 "ae2503fe847c": 0.119,
@@ -3721,10 +3736,7 @@
 "bef58eb1633a": 0.14,
 "c7b5014afcb0": 0.025,
 "cdff7df527ca": 0.034,
-"d7bab4539ce9": 0.023,
 "ea1fc0f0116c": 0.075,
-"eb92eb5de29a": 0.173,
-"f3f9c4c6933e": 0.071,
 "f866d8bd4391": 0.121
 },
 "sent": [
@@ -5694,64 +5706,64 @@
 "top": [
 [
 "0acdeb3d93d2",
-47,
-205,
+46,
+216,
 2
 ],
 [
 "681022a3c67a",
-3,
-240,
+1,
+250,
 1
 ],
 [
 "49500937b368",
 0,
-333,
+343,
+1
+],
+[
+"8253d5b339c9",
+10,
+7,
 1
 ],
 [
 "7ddd7fb5cf18",
 0,
-334,
+345,
 1
 ],
 [
 "52cf424692e8",
-46,
-301,
+45,
+311,
 2
 ],
 [
 "0e0425c72c47",
 40,
-115,
-1
-],
-[
-"518beb18480e",
-20,
-215,
-1
-],
-[
-"2e26b3cdb0f0",
-25,
-79,
+125,
 1
 ],
 [
 "43183ec0ca5a",
-14,
-311,
+35,
+321,
+2
+],
+[
+"2e26b3cdb0f0",
+25,
+89,
 1
 ],
 [
-"eb92eb5de29a",
-0,
-357,
+"137e346daba5",
+10,
+183,
 1
 ]
 ],
-"top_at": 1796518842.427132
+"top_at": 1796519461.0384374
 }
