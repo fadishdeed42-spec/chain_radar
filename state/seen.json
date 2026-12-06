@@ -130,7 +130,7 @@
 "Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
@@ -181,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -282,7 +282,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796508467.0,
 "tgtext": "",
 "title": "Bitcoin fell below $53,000 amid quantum-securit...",
@@ -771,7 +771,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796514127.0,
 "tgtext": "",
 "title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%.",
@@ -1327,7 +1327,7 @@
 "Crypto Briefing",
 "Pluang"
 ],
-"t": 1796521310.2413335,
+"t": 1796521617.9183095,
 "t0": 1796500210.0,
 "tgtext": "",
 "title": "Solana DeFi liquidations reached $32.76 million during a selloff, the third-largest daily total on record.",
@@ -1368,7 +1368,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796520615.0,
 "tgtext": "It looks like whales are buying the dip \u2014 3,500 $BTC ($152.5M)!\n\n3 wallets withdrew a total of 3,500 $BTC ($152.5M) from #BitGo 2 hours ago.\n\nhttps://arkm.com/explorer/address/bc1qwpqqz4j8c8z24xrfcmytsl5zxadxtgkylg907t2zgukzjaclxjgq223r4k\nhttps://arkm.com/explorer/address/bc1q57kug34g5wcudg22s9f0g04qetfz532ydd0qmx7t6tpnt0r6rw4s2leeza\nhttps://arkm.com/explorer/address/bc1qcwgudfyjrm5u6txrkaw8u3acceu9a9hysktv0djnfckqrsvxm4vsy7frev",
 "title": "It looks like whales are buying the dip \u2014 3,500 BTC ($152.5M)!",
@@ -1505,7 +1505,7 @@
 "Briefs Finance",
 "PrimeXBT"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796500800.0,
 "tgtext": "",
 "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off",
@@ -1734,7 +1734,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796521310.2413335,
+"t": 1796521921.461507,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2254,6 +2254,20 @@
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Z21YOEVRZm03UVFvMUVBRkpUR0tFaGRqcDhqY09jZmhZbDdZNGJkajV1Ymc2RkEzUkdNNTZGdzdabVFvMzVkMk5zOFoxUnJqNnF0aVNFWTRpWVV6Z2pqT3VuZjJubHVNSW9hZEl4M1hrRmZ3NFE?oc=5",
 "urls": []
 },
+"8bbab1aa35d9": {
+"coin": "solana",
+"src": "Pluang",
+"srcs": [
+"Crypto Briefing",
+"Pluang"
+],
+"t": 1796521921.461507,
+"t0": 1796501358.0,
+"tgtext": "",
+"title": "Solana DeFi liquidations reached $32.76 million during a selloff, the third-largest daily total on record.",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZW9EaHBfSFM3M2VsX2VvWlNHSjRPQll4UDdUVVBhMklPTWk5MzFIelVqSEZDb0VRWGFoY2tIM3ZsRUJqVUdlSEFKTUJjSXl2S2VMOUlNb2FYODVfeS1tTkxFU1psYlA1aWZ3UHhiZ3dWcWRmR3hLMzJ6Q29wcVkwcmFuTkZYZw?oc=5",
+"urls": []
+},
 "8c738b595a87": {
 "coin": "bitcoin",
 "src": "CryptoSlate",
@@ -2452,6 +2466,19 @@
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczNBU2RSbEltYTU2VTNONzVZc3AxdFJjVU5zbUU4LXNHQmJhNk92aDRwTm1xc1lhdUtmZTBjcDkxNFZ1Wk9DZ3AyZVJod2J4eGhzcjhuVS1YS083MEhYVXowZlhXWXVlRktfQlNYc195VkdqbzNNdkl1UFJBbGdHSjFXLUNVQlo4UXgtZXJGalVWTkNmVUQ4?oc=5",
 "urls": []
 },
+"9c76c50f3e25": {
+"coin": "bitcoin",
+"src": "shattered.io",
+"srcs": [
+"shattered.io"
+],
+"t": 1796521921.461507,
+"t0": 1796521340.0,
+"tgtext": "",
+"title": "Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0h3MVN0Vk1nYVJFakJteUNIRmstaTNlZDJjd3BWNXpnX1RmaXdrdDE5YWNLRGkxOVZsZS1wdHJLYk5pdzVDbDMxOHl1LTljR3VLTmZBTG9jbF9ta21SeDNIMlJUZEJMNXZEUVd1QmJObnVWbGpGQ2dmcERMYlU1QWM4VFRPSmlhaWtha0stbw?oc=5",
+"urls": []
+},
 "a0905b13dc4f": {
 "coin": "bitcoin",
 "src": "Inshorts",
@@ -2619,19 +2646,6 @@
 "tgtext": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter\n\nSeveral crypto industry figures recently engaged in a public debate on X over the pace of Bitcoin\u2019s post-quantum readiness. The exchange began during a discussion on Bitcoin quantum security, where Solana co-founder toly remarked that the inability to finalize this routine protocol upgrade within a reasonable timeframe is the single factor undermining Bitcoin. Cryptographer and Blockstream CEO Adam Back pushed back strongly, dismissing rival blockchains as \"centralized marketing coins\" and stating that outsiders should show decorum while builders are at work. On December 5, Castle Island Ventures partner Nic Carter quote-posted Back\u2019s response to directly criticize him, asserting that teams behind networks such as ETH, SOL, and ZEC acted responsibly by planning post-quantum roadmaps early, and attributing Bitcoin\u2019s current sluggishness and predicament on quantum readiness to Back\u2019s prolonged denial, delay, and obfuscation. \u2014 link",
 "title": "Debate Over Bitcoin Post-Quantum Upgrade Pace Sparks Public Clash Between Adam Back, Solana Co-Founder toly, and Nic Carter",
 "url": "https://t.me/wublockchainenglish/27068",
-"urls": []
-},
-"a7b5f57e4907": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796349083.5726225,
-"t0": 1796348854.0,
-"tgtext": "Tether CEO: No Need to Panic Over Bitcoin\u2019s Security; CZ Says Cryptography Warnings Are Not Crypto-Specific\n\nTether CEO Paolo Ardoino said there is no need to panic over Bitcoin\u2019s security, expressing confidence that the crypto industry is taking AI and quantum computing threats seriously and working toward strict timelines for implementing post-quantum cryptography. Meanwhile, Binance founder CZ emphasized that the recent NSA and CISA announcements concern cryptography, not cryptocurrencies specifically. Cryptography is widely used across the internet, banking systems, AI agents and computer authentication. CZ argued that cryptocurrencies generally use stronger cryptographic methods and would be affected later than these other sectors as mathematical capabilities advance, though this does not reduce the urgency of implementing security upgrades. \u2014 link",
-"title": "Tether CEO: No Need to Panic Over Bitcoin\u2019s Security; CZ Says Cryptography Warnings Are Not Crypto-Specific",
-"url": "https://t.me/wublockchainenglish/27045",
 "urls": []
 },
 "a8a253c5cf47": {
@@ -2945,7 +2959,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796521006.3852968,
+"t": 1796521921.461507,
 "t0": 1796505819.0,
 "tgtext": "",
 "title": "Bitcoin fell 11.16% to $43,196 as crypto liquidations reached $1.88 billion over 24 hours.",
@@ -3723,15 +3737,13 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"000d36a852d9": 0.017,
+"079c0f0e1b9d": 0.042,
 "0acdeb3d93d2": 0.953,
 "0e0425c72c47": 0.299,
 "137e346daba5": 0.195,
-"2361adc1f312": 0.037,
 "2e26b3cdb0f0": 0.177,
 "38ea89b3b2bd": 0.044,
-"43183ec0ca5a": 0.29,
-"482efd96f2b1": 0.856,
+"482efd96f2b1": 0.818,
 "4a6c7fdabc18": 0.067,
 "52cf424692e8": 0.322,
 "5e975e816634": 0.042,
@@ -3739,17 +3751,20 @@
 "6d991d331e94": 0.029,
 "7021f9f71f73": 0.06,
 "8253d5b339c9": 0.173,
+"8367cb04bca0": 0.052,
 "83c14b1f8001": 0.056,
 "855850e8c1e0": 0.042,
-"98df0ccf0647": 0.029,
+"8bbab1aa35d9": 0.292,
+"98df0ccf0647": 0.036,
+"9c76c50f3e25": 0.219,
 "acd8b29ae103": 0.007,
 "ae2503fe847c": 0.119,
 "afea36a17a4d": 0.016,
-"b4f08a6b10f0": 0.051,
-"bef58eb1633a": 0.14,
+"b4f08a6b10f0": 0.028,
+"bef58eb1633a": 0.303,
 "c7b5014afcb0": 0.025,
 "cdff7df527ca": 0.034,
-"e040de6cea22": 0.158,
+"d7bab4539ce9": 0.029,
 "ea1fc0f0116c": 0.075,
 "f866d8bd4391": 0.121
 },
@@ -5630,64 +5645,64 @@
 "top": [
 [
 "0acdeb3d93d2",
-42,
-247,
+40,
+257,
 2
 ],
 [
 "482efd96f2b1",
 24,
-12,
+22,
 1
 ],
 [
 "681022a3c67a",
 0,
-281,
+291,
 1
 ],
 [
 "52cf424692e8",
-41,
-342,
-2
-],
-[
-"0e0425c72c47",
 40,
-156,
-1
-],
-[
-"43183ec0ca5a",
-31,
 352,
 2
 ],
 [
+"bef58eb1633a",
+29,
+268,
+1
+],
+[
+"0e0425c72c47",
+40,
+166,
+1
+],
+[
+"8bbab1aa35d9",
+32,
+343,
+2
+],
+[
+"9c76c50f3e25",
+40,
+10,
+1
+],
+[
 "137e346daba5",
-6,
-214,
+5,
+224,
 1
 ],
 [
 "2e26b3cdb0f0",
 25,
-120,
-1
-],
-[
-"8253d5b339c9",
-10,
-38,
-1
-],
-[
-"e040de6cea22",
-24,
-6,
+130,
 1
 ]
 ],
-"top_at": 1796521310.2413335
+"top_at": 1796521921.461507
 }
