@@ -84,7 +84,7 @@
 "srcs": [
 "CryptoRank"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796581720.0,
 "tgtext": "",
 "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
@@ -150,7 +150,7 @@
 "srcs": [
 "Dosya Haber"
 ],
-"t": 1796596322.6599112,
+"t": 1796596631.541656,
 "t0": 1796581643.0,
 "tgtext": "",
 "title": "Thousands March Across Brooklyn Bridge After Fatal NYC Subway Attack",
@@ -1105,7 +1105,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796590964.0,
 "tgtext": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users\u2019 ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA\u2019s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries. \u2014 link",
 "title": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work",
@@ -1721,9 +1721,10 @@
 "srcs": [
 "Cointelegraph",
 "The Block",
-"Watcher.Guru"
+"Watcher.Guru",
+"Yahoo Finance"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796577240.0,
 "tgtext": "JUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -2130,7 +2131,7 @@
 "Cryptonews.net",
 "www.tokenpost.com"
 ],
-"t": 1796596016.851977,
+"t": 1796596937.6746652,
 "t0": 1796590438.0,
 "tgtext": "",
 "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
@@ -2170,14 +2171,17 @@
 "coin": "bitcoin",
 "src": "TradingView",
 "srcs": [
+"The Block",
 "TradingView"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796586219.0,
 "tgtext": "",
 "title": "Michael Saylor outlines Bitcoin's quantum security strategy as price slides below $42,000",
 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0VJd2tRb2RJMmRBa09rRnBIN1oxRGpIUElNbXowSXVJdkhaOGNoczRteEZZTUhHR0pZUGxrZWpOVnBLazdKdDA3U2hGOVBLdGFNZ2hDb001RS1ZczdBTzJyakZhZVNqa1hJYThSem5KNHNzOWZOUW5HSHlWalFPSVRjYVlaaGw0RnVrQ1REb3RpeEhLSS1aYkh4aDc0TG1jWVBjM1ZwOTVpM3R3YWZTR1M5UTRCYktWM1hFRDVxWnBCOEJid0FtejFzY3hFQlNEclBRdzR2NDBsOHBYZFdjbUxseHI2VnE3?oc=5",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+]
 },
 "8751c278bdc6": {
 "coin": "bitcoin",
@@ -2236,7 +2240,7 @@
 "srcs": [
 "Kursiv Media"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796595003.0,
 "tgtext": "",
 "title": "Over $13M raised by Kazakhstani under guise of Amazon deals",
@@ -2351,7 +2355,7 @@
 "srcs": [
 "MLQ.ai"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796595727.0,
 "tgtext": "",
 "title": "Binance launches a $10 million program for AI-driven encryption threats",
@@ -2364,7 +2368,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796581151.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
@@ -2483,7 +2487,7 @@
 "srcs": [
 "TIKR.com"
 ],
-"t": 1796596322.6599112,
+"t": 1796596937.6746652,
 "t0": 1796588775.0,
 "tgtext": "",
 "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin\u2019s Quantum Scare. Monday\u2019s Filing Shows the Burn Rate",
@@ -2926,6 +2930,19 @@
 "tgtext": "",
 "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkxROE1XV1dZckE4T3BPV1g0TklaTElVYUduQmFqZHJ4SXlpeTJJWUVuT3MzZU1Ja0xRUllUX2FKQzBkeTVzSTJzb2V5aVhyaEUtNTJJOHh5WC1WUVV0cEwwRzAyOE04R0VCcWthUU0wT0prV0Nta1ZCZXdpU0lXZHk5RHRET0N3aHlYMEFsYzJmVzg3ampkMjVoaXlfTzd0MGxGaVc2RXphX2s?oc=5",
+"urls": []
+},
+"ba510a6091b6": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796596937.6746652,
+"t0": 1796596371.0,
+"tgtext": "\ud83d\udd25 WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once $BTC trades below $10,000. Bitcoin pumped 11% today anyway.\n\nNews | Markets | YouTube",
+"title": "WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once BTC trades below $10,000. Bitcoin pumped 11% today anyway.",
+"url": "https://t.me/cointelegraph/73765",
 "urls": []
 },
 "baee2fe9e33d": {
@@ -3857,23 +3874,24 @@
 "probs": {
 "03bd1f8ac4a2": 0.03,
 "05ea568c5f41": 0.088,
-"073b705e89e2": 0.008,
 "0aeddac0e58f": 0.032,
 "0d60301951d4": 0.016,
 "10302dcc407d": 0.011,
-"2aacacb5f96d": 0.058,
+"3bf01751f60e": 0.013,
 "42b38525917c": 0.271,
 "46f27ff77568": 0.012,
 "47d11788e0da": 0.006,
 "4a1a6c32f229": 0.083,
 "4c7af67083fa": 0.028,
+"594ffda0196e": 0.078,
 "646cebdd0f3a": 0.015,
-"653da6ad3329": 0.017,
-"68e939159593": 0.383,
+"653da6ad3329": 0.021,
+"68e939159593": 0.371,
 "71c8ffef9307": 0.015,
 "7c7a0c0aa49b": 0.011,
 "7dfdcc3c0b44": 0.01,
-"850b640c4b01": 0.061,
+"8393d0269a5a": 0.159,
+"850b640c4b01": 0.441,
 "85aadad138ba": 0.013,
 "893c5b340086": 0.027,
 "89fffbcd1d48": 0.134,
@@ -3882,19 +3900,18 @@
 "94e43706eceb": 0.006,
 "982a22e27972": 0.095,
 "9a1d4daa2f02": 0.021,
-"9ddade2a5ad9": 0.024,
-"9fedd419008b": 0.033,
+"a4a9c562c918": 0.038,
 "a5ce11d30cf8": 0.036,
+"ba510a6091b6": 0.652,
 "bf088c1d29cb": 0.011,
 "c252f06b81e8": 0.018,
-"c33db67babd4": 0.038,
 "c517666376f9": 0.053,
 "cb4963a1b08a": 0.021,
 "cf5b4768527d": 0.037,
 "d3f45db80366": 0.015,
 "e31c6641edb4": 0.017,
 "eaa94c06499d": 0.016,
-"eafd902b2d31": 0.017
+"f3f69acc9abf": 0.022
 },
 "sent": [
 {
@@ -5456,65 +5473,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"ba510a6091b6",
+10,
+9,
+1
+],
+[
+"850b640c4b01",
+28,
+179,
+2
+],
+[
 "68e939159593",
-12,
-318,
-3
+21,
+328,
+4
 ],
 [
 "42b38525917c",
 20,
-89,
+100,
+2
+],
+[
+"8393d0269a5a",
+65,
+108,
 2
 ],
 [
 "89fffbcd1d48",
 16,
-22,
+32,
 1
 ],
 [
 "906fe9502066",
 24,
-10,
+20,
 1
 ],
 [
 "982a22e27972",
 25,
-126,
-1
-],
-[
-"0c157987e3bf",
-2,
-245,
+136,
 1
 ],
 [
 "907afeb3e94c",
-1,
-253,
+0,
+263,
 1
 ],
 [
 "05ea568c5f41",
-23,
-243,
-1
-],
-[
-"4a1a6c32f229",
-10,
-130,
-1
-],
-[
-"850b640c4b01",
-18,
-168,
+22,
+254,
 1
 ]
 ],
-"top_at": 1796596322.6599112
+"top_at": 1796596937.6746652
 }
