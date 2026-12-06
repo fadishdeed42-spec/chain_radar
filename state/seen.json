@@ -1,10 +1,9 @@
 {
-"hacks": {},
+"hacks": {
+"Dory1796515200": 1796590785.0080867
+},
 "init": true,
 "log": [
-1796488989.1564565,
-1796496673.3974895,
-1796499152.082366,
 1796504659.745247,
 1796506807.6190126,
 1796521006.3852968,
@@ -15,7 +14,8 @@
 1796557241.3357284,
 1796562768.961814,
 1796567987.8866367,
-1796573179.2784104
+1796573179.2784104,
+1796590785.0080867
 ],
 "menu": {
 "0170d855bade": {
@@ -101,7 +101,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796570226.0,
 "tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube\nJUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -1129,7 +1129,7 @@
 "Watcher.Guru",
 "Yahoo Finance"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796570230.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls for the Fed to make a \"giant\" interest rate cut.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.\n\nNews | Markets | YouTube",
 "title": "Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
@@ -1165,6 +1165,20 @@
 "title": "Bitcoin Crashes Below $44,000; Fears of Cascade Liquidations, Margin Calls for Corporate Holders",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WbGMxMzUybjVBbHlLZGR4eU41cUNKOF9qSXNOOEJzTklCYTRNSEJSMzk2eWoxVW8yVWdNWVRUdnRlbzV6eTdtNk1SUlFUbTlMYWpvVWZhbmd3bmZlSGNoUWdZRE9paVVOQVRuQl8zNlBZcmJjd2c?oc=5",
 "urls": []
+},
+"4544f272e9d3": {
+"facts": "Hack date: Dec 06. Chain: ['Arbitrum']. Method: Unknown. Amount: $2,314,164. (DefiLlama hacks database.)",
+"hack": {
+"amount": "$2.31M",
+"chain": "['Arbitrum']",
+"date": "Dec 06",
+"method": "Unknown"
+},
+"src": "DefiLlama",
+"t": 1796590785.0080867,
+"tag": "HACK",
+"title": "Dory hacked for $2.3 million",
+"url": ""
 },
 "46f2cb4932e9": {
 "coin": "",
@@ -1252,7 +1266,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796588499.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.\n\nThey also want to be informed of any significant cryptography findings before they are released publicly.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.",
@@ -1459,7 +1473,7 @@
 "Cointribune",
 "International Business Times, Singapore Edition"
 ],
-"t": 1796590170.1015468,
+"t": 1796590479.2210238,
 "t0": 1796569060.0,
 "tgtext": "",
 "title": "Robert Kiyosaki Exits Crypto Over AI Hacking Fears, Warns of 'Massive Crash' and Possible Depression",
@@ -1919,7 +1933,7 @@
 "srcs": [
 "CryptoQuant"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796572900.0,
 "tgtext": "",
 "title": "Bitcoin Reserves on Binance Rise by Over 30,000 BTC Since Early December",
@@ -2067,6 +2081,19 @@
 "tgtext": "",
 "title": "Bitcoin (BTC/USDT) Price Jumps 1.11% in One Minute on Binance",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jMmNYa093TU5hOENxQlplM1hZUUFadkJLT3BjMkYzRUs3WURMZ0pHSUI3R25zcnZ1d01xdXRWejRlNmxKV3RsdVlBSTVWUXBQdExCbA?oc=5",
+"urls": []
+},
+"8393d0269a5a": {
+"coin": "",
+"src": "Cryptonews.net",
+"srcs": [
+"Cryptonews.net"
+],
+"t": 1796590785.0080867,
+"t0": 1796590438.0,
+"tgtext": "",
+"title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IazFvX2xnSUxmNklvVVRxZG9EWEdkQnNDeUhrYWhsUWZJa1R2Z3BHZHVWRDlNdGU4V0dtNEJIdUpHVmlKMlBBNkFvWmFjSzRWb1ktQ21SbXhzdw?oc=5",
 "urls": []
 },
 "83a2fbc75683": {
@@ -2274,7 +2301,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796581151.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
@@ -2330,7 +2357,7 @@
 "srcs": [
 "TIKR.com"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796585336.0,
 "tgtext": "",
 "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin\u2019s Quantum Scare. Monday\u2019s Filing Shows the Burn Rate",
@@ -2357,26 +2384,6 @@
 "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
 "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
 "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
-]
-},
-"94d5c3e1ed9c": {
-"coin": "bitcoin",
-"src": "The Block",
-"srcs": [
-"CryptoPotato",
-"CryptoSlate",
-"MLQ.ai",
-"The Block",
-"Traders Union"
-],
-"t": 1796417405.116423,
-"t0": 1796395980.0,
-"tgtext": "",
-"title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-"url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-"urls": [
-"https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-"https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/"
 ]
 },
 "958d37de5935": {
@@ -2796,7 +2803,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796570655.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"",
@@ -3100,7 +3107,7 @@
 "srcs": [
 "Citation Needed by Molly White"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796574653.0,
 "tgtext": "",
 "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
@@ -3173,7 +3180,7 @@
 "CryptoRank",
 "TradingView"
 ],
-"t": 1796590170.1015468,
+"t": 1796590785.0080867,
 "t0": 1796581038.0,
 "tgtext": "",
 "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
@@ -3746,18 +3753,20 @@
 "0499e433c1aa": 0.01,
 "073b705e89e2": 0.004,
 "08a7f398f3dc": 0.026,
-"0a3b90caebd8": 0.89,
+"0a3b90caebd8": 0.854,
 "27d0591e55b3": 0.04,
-"34598fb6eca6": 0.041,
-"4204a175deee": 0.013,
+"4204a175deee": 0.024,
 "42ee92c1267a": 0.593,
 "46f27ff77568": 0.018,
-"47d11788e0da": 0.017,
-"4c9a4bbd5e1c": 0.014,
-"56b827b71dc0": 0.119,
+"47d11788e0da": 0.011,
+"4c9a4bbd5e1c": 0.007,
+"572ac59ef16b": 0.03,
 "57397e574e14": 0.02,
+"594ffda0196e": 0.04,
 "653da6ad3329": 0.014,
 "7ab9e8efbe3e": 0.119,
+"8393d0269a5a": 0.102,
+"85aadad138ba": 0.011,
 "88505e4a6eff": 0.015,
 "907afeb3e94c": 0.108,
 "92ab5119ecef": 0.132,
@@ -3766,12 +3775,10 @@
 "9a1d4daa2f02": 0.056,
 "9ddade2a5ad9": 0.03,
 "9fedd419008b": 0.022,
-"a4a9c562c918": 0.023,
+"a4a9c562c918": 0.096,
 "a5ce11d30cf8": 0.031,
-"a6fd18ac0b7c": 0.025,
 "aa7b93ff9f45": 0.029,
 "b86eb9fef23f": 0.042,
-"bf088c1d29cb": 0.017,
 "c33db67babd4": 0.026,
 "c517666376f9": 0.032,
 "cb4963a1b08a": 0.055,
@@ -3780,161 +3787,11 @@
 "d603094d997f": 0.041,
 "d6ecd368cc46": 0.133,
 "dd9371280dfd": 0.041,
-"e95fa280896b": 0.019,
+"e95fa280896b": 0.079,
 "eafd902b2d31": 0.021,
 "f3f69acc9abf": 0.018
 },
 "sent": [
-{
-"e": [
-"democrats",
-"financial",
-"house",
-"liberty",
-"trump",
-"usd1",
-"wlfi",
-"world"
-],
-"k": [
-"ban"
-],
-"t": 1796401889.5819485,
-"u": [
-"https://t.me/cointelegraph/73735"
-],
-"w": [
-"approval",
-"backed",
-"bank",
-"calling",
-"charter",
-"delay",
-"democrats",
-"depeg",
-"financial",
-"following",
-"house",
-"investigation",
-"liberty",
-"selloff",
-"trump",
-"usd1",
-"wlfi",
-"world"
-]
-},
-{
-"e": [
-"advises",
-"android",
-"binance",
-"chrome",
-"could",
-"credentials",
-"expose",
-"google",
-"login",
-"older",
-"passwords",
-"update",
-"users",
-"versions",
-"vulnerability"
-],
-"k": [],
-"t": 1796406058.2717159,
-"u": [
-"https://t.me/wublockchainenglish/27059"
-],
-"w": [
-"advises",
-"android",
-"binance",
-"chrome",
-"could",
-"credentials",
-"expose",
-"google",
-"login",
-"older",
-"passwords",
-"update",
-"users",
-"versions",
-"vulnerability"
-]
-},
-{
-"e": [
-"media",
-"november",
-"trump"
-],
-"k": [],
-"t": 1796410037.253091,
-"u": [
-"https://t.me/WatcherGuru/16553"
-],
-"w": [
-"$450",
-"$883",
-"ahead",
-"backed",
-"bitcoin",
-"deadline",
-"debt",
-"help",
-"loans",
-"media",
-"million",
-"november",
-"off",
-"out",
-"pay",
-"recently",
-"took",
-"trump"
-]
-},
-{
-"e": [
-"binance"
-],
-"k": [
-"crash"
-],
-"t": 1796412519.007413,
-"u": [
-"https://t.me/WatcherGuru/16560"
-],
-"w": [
-"binance",
-"crash",
-"crisis",
-"following",
-"founder",
-"market",
-"opportunity"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796413129.8075683,
-"u": [
-"https://t.me/WatcherGuru/16557"
-],
-"w": [
-"$49",
-"000",
-"bitcoin",
-"crashes",
-"under"
-]
-},
 {
 "e": [
 "fidelity",
@@ -5473,6 +5330,21 @@
 "too",
 "trump"
 ]
+},
+{
+"e": [
+"dory"
+],
+"k": [
+"hack"
+],
+"t": 1796590785.0080867,
+"u": [],
+"w": [
+"dory",
+"hacked",
+"million"
+]
 }
 ],
 "stories": {},
@@ -5480,64 +5352,64 @@
 "top": [
 [
 "0a3b90caebd8",
-35,
-332,
+34,
+343,
 6
 ],
 [
 "42ee92c1267a",
-32,
-332,
+31,
+343,
 3
 ],
 [
 "b65405960d49",
 0,
-325,
+336,
 1
 ],
 [
 "4a1a6c32f229",
 10,
-28,
+38,
 1
 ],
 [
 "d2476560c437",
-8,
-259,
+7,
+269,
 1
 ],
 [
 "d6ecd368cc46",
 41,
-152,
+162,
 2
 ],
 [
 "92ab5119ecef",
 40,
-81,
+91,
 1
 ],
 [
 "7ab9e8efbe3e",
-19,
-288,
+18,
+298,
 1
-],
-[
-"56b827b71dc0",
-28,
-352,
-4
 ],
 [
 "907afeb3e94c",
 25,
-150,
+161,
+1
+],
+[
+"8393d0269a5a",
+41,
+6,
 1
 ]
 ],
-"top_at": 1796590170.1015468
+"top_at": 1796590785.0080867
 }
