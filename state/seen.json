@@ -130,7 +130,7 @@
 "Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
@@ -181,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -274,6 +274,19 @@
 "tgtext": "Over the past 2 days, a total of 8,143.5 $BTC($427M) has been activated after more than 10 years of dormancy, including:\n\n4,400 $BTC ($231M) from 88 miner wallets.\n\n3,744 $BTC ($196M) from 4 Bitcoin OG wallets.",
 "title": "Over the past 2 days, a total of 8,143.5 BTC($427M) has been activated after more than 10 years of dormancy, including:",
 "url": "https://t.me/lookonchainchannel/11436",
+"urls": []
+},
+"137e346daba5": {
+"coin": "bitcoin",
+"src": "Pluang",
+"srcs": [
+"Pluang"
+],
+"t": 1796517620.4296343,
+"t0": 1796508467.0,
+"tgtext": "",
+"title": "Bitcoin fell below $53,000 amid quantum-securit...",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTmw4OFZneW9yaTRmSVN0QVZIakFQTm5RR1J3eVF5bnItSlhWd0VrSDVEZDc4TXVKOGNrOC1PaURhdmlsa0czV2NlWXBrNUdkclptQk1uYlZYeUNtTFNNb1ZQdEhBdDZWdkxyTm1XVGFWNXRhaVc1VnpTQ05BeTFjNEpja0t6NWZoaWc?oc=5",
 "urls": []
 },
 "14755ef0e695": {
@@ -412,19 +425,6 @@
 "urls": [
 "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures"
 ]
-},
-"19737f81df4c": {
-"coin": "bitcoin",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796344495.1965623,
-"t0": 1796331118.0,
-"tgtext": "JUST IN: JPMorgan says Bitcoin and gold could soon recover as traders begin closing short positions.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
-"title": "JPMorgan says Bitcoin and gold could soon recover as traders begin closing short positions.",
-"url": "https://t.me/WatcherGuru/16517",
-"urls": []
 },
 "1a0da1dacb7d": {
 "coin": "",
@@ -1335,15 +1335,16 @@
 },
 "43183ec0ca5a": {
 "coin": "solana",
-"src": "Crypto Briefing",
+"src": "Pluang",
 "srcs": [
-"Crypto Briefing"
+"Crypto Briefing",
+"Pluang"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796500210.0,
 "tgtext": "",
-"title": "Solana DeFi sees $33M liquidations amid market selloff",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekI3bWVQLVVxQmRPekQ5VWJNLWVEZnNZaF9vOGZLZkxqS0xvSU5oUEhSd2ppbUFFUWs0TVdiMHl1bDFuWmRaTmRxdDdxNVlZclhuY3lwN0RXdzBnanpOZ2tnSHd6YXQ2VThwclJrc2tXYVhtRTZjd3JILU5LWmtVTG9MX0Rob3dx?oc=5",
+"title": "Solana DeFi liquidations reached $32.76 million during a selloff, the third-largest daily total on record.",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZW9EaHBfSFM3M2VsX2VvWlNHSjRPQll4UDdUVVBhMklPTWk5MzFIelVqSEZDb0VRWGFoY2tIM3ZsRUJqVUdlSEFKTUJjSXl2S2VMOUlNb2FYODVfeS1tTkxFU1psYlA1aWZ3UHhiZ3dWcWRmR3hLMzJ6Q29wcVkwcmFuTkZYZw?oc=5",
 "urls": []
 },
 "467ea059b489": {
@@ -1410,7 +1411,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796498856.0,
 "tgtext": "JUST IN: Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk's X Money says it's \"post-quantum ready\" with cryptographic encryption designed to resist quantum computer attacks.",
@@ -1481,7 +1482,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796496385.0,
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
@@ -1494,7 +1495,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796505955.0,
 "tgtext": "",
 "title": "Every $1,000 Bitcoin Price Drop Costs Michael Saylor's Strategy $852M in Value",
@@ -1508,7 +1509,7 @@
 "Briefs Finance",
 "PrimeXBT"
 ],
-"t": 1796517009.3541305,
+"t": 1796517316.7150254,
 "t0": 1796500800.0,
 "tgtext": "",
 "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off",
@@ -1526,19 +1527,6 @@
 "tgtext": "JUST IN: Crypto continues to dump following NSA warning on quantum computing risks to cryptography.\n\n$ETH falls under $1,285\n$XRP falls under $0.72\n$BNB falls under $415\n$SOL falls under $55\n\nYesterday, the cryptocurrency market recorded its fifth-largest single-day liquidation event in history, with $3,650,000,000 in leveraged positions liquidated within 24 hours.\n\nThe total crypto market cap has also fallen below $1.7 trillion.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Crypto continues to dump following NSA warning on quantum computing risks to cryptography.",
 "url": "https://t.me/WatcherGuru/16590",
-"urls": []
-},
-"53e94dafc390": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796344802.8418608,
-"t0": 1796344599.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US government recently revoked Nvidia $NVDA CEO Jensen Huang's security clearance.\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 US government recently revoked Nvidia NVDA CEO Jensen Huang's security clearance.",
-"url": "https://t.me/WatcherGuru/16528",
 "urls": []
 },
 "54e993dd50ad": {
@@ -1764,7 +1752,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2035,7 +2023,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796517009.3541305,
+"t": 1796517620.4296343,
 "t0": 1796498781.0,
 "tgtext": "",
 "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -2485,27 +2473,6 @@
 "title": "Bitcoin saw $7.77 million in short liquidations as its price rose 0.11% in one hour.",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczNBU2RSbEltYTU2VTNONzVZc3AxdFJjVU5zbUU4LXNHQmJhNk92aDRwTm1xc1lhdUtmZTBjcDkxNFZ1Wk9DZ3AyZVJod2J4eGhzcjhuVS1YS083MEhYVXowZlhXWXVlRktfQlNYc195VkdqbzNNdkl1UFJBbGdHSjFXLUNVQlo4UXgtZXJGalVWTkNmVUQ4?oc=5",
 "urls": []
-},
-"a014608c1cca": {
-"coin": "bitcoin",
-"src": "Fortune",
-"srcs": [
-"Bitcoin Magazine",
-"Cointelegraph",
-"Decrypt",
-"Fortune",
-"Wu Blockchain"
-],
-"t": 1796344495.1965623,
-"t0": 1796323065.0,
-"tgtext": "Coinbase Declares Internal Code Red, Makes Post-Quantum Security a Top Priority\n\nCoinbase CEO Brian Armstrong announced an internal \u201cCode Red\u201d to accelerate the deployment of post-quantum security protections, making it the company\u2019s highest priority. Armstrong said Coinbase has been preparing for the transition to post-quantum cryptography for years, with system upgrades already underway and no immediate threat. The majority of BTC held in Coinbase custody is stored at addresses with undisclosed public keys, providing a degree of resistance to quantum attacks. Coinbase will further strengthen customer asset protections by year-end against potential cryptographic degradation and continue adopting new security measures as supported blockchain networks make them available. \u2014 link",
-"title": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uMDVrSUFJRFhDUzh1QVV5aFJEamtMOU5EOWNGQmN2a0RyaGY1dU5IXzJONzZtdDlKeXljWXRHS0JyT3lIaW5TXzBNRkxOWnBwcEVrU0xtN01YVW11MU5tdVJFVjJXTnE4NkJrQjQwT3lDVHMwbGF3UTJaNWo?oc=5",
-"urls": [
-"https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
-"https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-"https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "a0905b13dc4f": {
 "coin": "bitcoin",
@@ -3437,7 +3404,7 @@
 "srcs": [
 "Raw Story"
 ],
-"t": 1796514261.8707368,
+"t": 1796517620.4296343,
 "t0": 1796497440.0,
 "tgtext": "",
 "title": "'I mean, just, wow': Strategist highlights key losses in Trump's 'bad week' from hell",
@@ -3718,19 +3685,6 @@
 "url": "https://t.me/cointelegraph/73734",
 "urls": []
 },
-"fce95bb8307c": {
-"coin": "ripple",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796344495.1965623,
-"t0": 1796323130.0,
-"tgtext": "JUST IN: $XRP falls below $0.85 for the first time since November 2024.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
-"title": "XRP falls below $0.85 for the first time since November 2024.",
-"url": "https://t.me/WatcherGuru/16512",
-"urls": []
-},
 "fde563e21f91": {
 "coin": "bitcoin",
 "src": "The Block",
@@ -3769,36 +3723,35 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"079c0f0e1b9d": 0.033,
-"0acdeb3d93d2": 0.776,
+"0acdeb3d93d2": 0.93,
 "0e0425c72c47": 0.299,
 "137e346daba5": 0.161,
 "2361adc1f312": 0.029,
 "23d20f57b17d": 0.028,
 "2aafe307f59f": 0.018,
-"2e26b3cdb0f0": 0.162,
+"2e26b3cdb0f0": 0.075,
 "38ea89b3b2bd": 0.017,
-"43183ec0ca5a": 0.173,
+"43183ec0ca5a": 0.29,
 "49500937b368": 0.529,
 "4e433732634d": 0.717,
 "518beb18480e": 0.183,
-"52cf424692e8": 0.238,
+"52cf424692e8": 0.083,
 "5e975e816634": 0.042,
 "681022a3c67a": 0.643,
 "6d991d331e94": 0.023,
 "6dc90a23e1b0": 0.056,
 "7021f9f71f73": 0.048,
 "7ddd7fb5cf18": 0.383,
+"8282c235811b": 0.05,
 "83c14b1f8001": 0.056,
 "855850e8c1e0": 0.042,
 "ac3f7c0a0b19": 0.031,
 "ae2503fe847c": 0.097,
 "afea36a17a4d": 0.016,
 "b4f08a6b10f0": 0.051,
-"bef58eb1633a": 0.427,
+"bef58eb1633a": 0.14,
 "c7b5014afcb0": 0.025,
 "cdff7df527ca": 0.034,
-"d7bab4539ce9": 0.023,
 "ea1fc0f0116c": 0.06,
 "eb92eb5de29a": 0.173,
 "f3f9c4c6933e": 0.125,
@@ -5772,63 +5725,63 @@
 [
 "0acdeb3d93d2",
 50,
-175,
+185,
 2
 ],
 [
 "4e433732634d",
-1,
-344,
+0,
+354,
 1
 ],
 [
 "681022a3c67a",
-7,
-209,
+5,
+219,
 1
 ],
 [
 "49500937b368",
-2,
-303,
-1
-],
-[
-"bef58eb1633a",
-40,
-187,
+1,
+313,
 1
 ],
 [
 "7ddd7fb5cf18",
 0,
-304,
+314,
 1
 ],
 [
 "0e0425c72c47",
 40,
-84,
-1
-],
-[
-"52cf424692e8",
-50,
-270,
-2
-],
-[
-"518beb18480e",
-24,
-184,
+94,
 1
 ],
 [
 "43183ec0ca5a",
-18,
-280,
+39,
+290,
+2
+],
+[
+"518beb18480e",
+23,
+194,
+1
+],
+[
+"eb92eb5de29a",
+0,
+336,
+1
+],
+[
+"137e346daba5",
+10,
+153,
 1
 ]
 ],
-"top_at": 1796517009.3541305
+"top_at": 1796517620.4296343
 }
