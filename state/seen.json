@@ -818,7 +818,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796566883.0,
 "tgtext": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw\n\nThe Ethereum Foundation warned on December 6 that the BN254 elliptic curve, used by Tornado Cash and other SNARK-based systems, should now be treated as insecure even against classical, non-quantum attackers. It advised Tornado Cash users to withdraw funds over the coming weeks and urged applications including RAILGUN, Privacy Pools, rollups and bridges using BN254 proofs to reassess their security. The Foundation stressed that Ethereum L1 and ETH or tokens held in ordinary wallets are unaffected.\n\nVitalik Buterin said the BN254 elliptic curve already offers only around 78 bits of security, even without new attacks. Unconfirmed reports suggest that elliptic curve cryptography may have been significantly weakened. If such attacks compound BN254\u2019s existing structural weaknesses, its security could fall to around 60 bits, potentially leaving it vulnerable to high-cost attacks, though the exact security threshold remains uncertain. BLS12-381 may also become vulnerable to nation-state attackers. Ethereum has been further accelerating its plans to transition to a basic post-quantum consensus mechanism in recent days. Vitalik also supports deploying leanPCS on mainnet as soon as possible to enable quantum-resistant privacy protocols. \u2014 link\nJUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw",
@@ -1134,7 +1134,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796570230.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls for the Fed to make a \"giant\" interest rate cut.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.\n\nNews | Markets | YouTube",
 "title": "Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
@@ -1943,7 +1943,7 @@
 "srcs": [
 "CryptoQuant"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796572900.0,
 "tgtext": "",
 "title": "Bitcoin Reserves on Binance Rise by Over 30,000 BTC Since Early December",
@@ -2292,6 +2292,19 @@
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Z0VCdTBKQ202cVpSSDlldFo1S0ZyTk5DamFVOUlKb3F3eDdKUUJHWGFZa2ZJbmc5a2NTeVNfQUJjbjFYTTI1UFJrVG01RFJqU0JtWnBHb1JOU2t2VW0wR2xMRU1FUG92NHcyU3FrSQ?oc=5",
 "urls": []
 },
+"907afeb3e94c": {
+"coin": "bitcoin",
+"src": "Cryptonews.net",
+"srcs": [
+"Cryptonews.net"
+],
+"t": 1796587058.9296536,
+"t0": 1796581151.0,
+"tgtext": "",
+"title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mUEpTdkZRT3NsTkFsRXNubTlNQWNYRXhQaEJvSXdjOTNwaWd5bHl2YmNEdTlFQ1JIODBrWUIxSWFteFlqYmwxTzl2eHhDV29OV01ZVDhmcHU?oc=5",
+"urls": []
+},
 "912234b972eb": {
 "coin": "ethereum",
 "src": "Lookonchain",
@@ -2341,7 +2354,7 @@
 "srcs": [
 "TIKR.com"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796585336.0,
 "tgtext": "",
 "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin\u2019s Quantum Scare. Monday\u2019s Filing Shows the Burn Rate",
@@ -2467,7 +2480,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796582048.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET. Crypto's been doing 24/7 for 17 years, but sure, welcome.\n\nNews | Markets | YouTube",
 "title": "Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET. Crypto's been doing 24/7 for 17 years, but sure, welcome.",
@@ -2534,7 +2547,7 @@
 "srcs": [
 "Wisevoter"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796579640.0,
 "tgtext": "",
 "title": "ICPSwap Suspends Swaps After 6,000 ICP Drain",
@@ -2705,19 +2718,6 @@
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nd1NmblR1X04zQzNMRlI1bl8xbnQyUUxnTTA1ekRiaE1UaFRMaVBWbU1kS1Zla01qYUpzMmhKRnFxLUdvNDB3WEI5SERPMnZzZ3psdExFbmFsVldGOVBLMVY4bkpMcWZZWXhyRl95T2RCb0V1ZVE?oc=5",
 "urls": []
 },
-"ab924cd93476": {
-"coin": "bitcoin",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796413745.1831148,
-"t0": 1796411462.0,
-"tgtext": "JUST IN: Michael Saylor's 'Strategy' currently has a $22,800,000,000 unrealized loss on its Bitcoin investment.\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Michael Saylor's 'Strategy' currently has a $22,800,000,000 unrealized loss on its Bitcoin investment.",
-"url": "https://t.me/WatcherGuru/16558",
-"urls": []
-},
 "ac9d135bc724": {
 "coin": "",
 "src": "CryptoSlate",
@@ -2807,7 +2807,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796570655.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"",
@@ -3111,7 +3111,7 @@
 "srcs": [
 "Citation Needed by Molly White"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796574653.0,
 "tgtext": "",
 "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
@@ -3171,7 +3171,7 @@
 "CryptoRank",
 "TradingView"
 ],
-"t": 1796586444.9524076,
+"t": 1796587058.9296536,
 "t0": 1796581038.0,
 "tgtext": "",
 "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
@@ -3756,46 +3756,46 @@
 "starknet": 1796566450.693164
 },
 "probs": {
-"0499e433c1aa": 0.01,
-"073b705e89e2": 0.01,
-"08a7f398f3dc": 0.026,
-"27d0591e55b3": 0.022,
+"0499e433c1aa": 0.046,
+"073b705e89e2": 0.004,
+"27d0591e55b3": 0.04,
 "32f7dd50133f": 0.737,
 "41dcfdf57aff": 0.038,
-"4204a175deee": 0.013,
-"42ee92c1267a": 0.665,
-"47d11788e0da": 0.01,
-"4c9a4bbd5e1c": 0.007,
+"4204a175deee": 0.024,
+"42ee92c1267a": 0.841,
+"47d11788e0da": 0.017,
+"4c9a4bbd5e1c": 0.014,
 "5325348116b0": 0.035,
 "53d0f90dade3": 0.024,
 "56b827b71dc0": 0.048,
-"57397e574e14": 0.085,
-"653da6ad3329": 0.014,
-"7694c3f6253f": 0.01,
-"7ab9e8efbe3e": 0.119,
-"82b822430816": 0.053,
-"907afeb3e94c": 0.06,
-"92ab5119ecef": 0.081,
+"57397e574e14": 0.02,
+"6c8739d20a41": 0.011,
+"7ab9e8efbe3e": 0.202,
+"82b822430816": 0.021,
+"907afeb3e94c": 0.108,
+"92ab5119ecef": 0.132,
+"92f4435f301a": 0.017,
 "94e43706eceb": 0.005,
-"962dc3faddbb": 0.042,
-"9a1d4daa2f02": 0.013,
-"9ddade2a5ad9": 0.016,
-"9fedd419008b": 0.081,
+"9a1d4daa2f02": 0.056,
+"9ddade2a5ad9": 0.03,
 "a4a9c562c918": 0.096,
 "a5ce11d30cf8": 0.012,
-"aa7b93ff9f45": 0.029,
-"b86eb9fef23f": 0.059,
-"c33db67babd4": 0.026,
-"c517666376f9": 0.081,
+"a6fd18ac0b7c": 0.025,
+"aa7b93ff9f45": 0.053,
+"ab1bf4ed05a5": 0.016,
+"b86eb9fef23f": 0.042,
+"bf088c1d29cb": 0.017,
+"c33db67babd4": 0.047,
+"c517666376f9": 0.032,
 "d2476560c437": 0.111,
-"d2aeac7f2f3b": 0.022,
+"d2aeac7f2f3b": 0.041,
 "d3f45db80366": 0.023,
 "d603094d997f": 0.074,
 "d6ecd368cc46": 0.133,
-"dd9371280dfd": 0.023,
-"e4c9726db85b": 0.058,
-"e95fa280896b": 0.019,
-"eb29f073f6bc": 0.009
+"dd9371280dfd": 0.041,
+"e95fa280896b": 0.036,
+"eb29f073f6bc": 0.006,
+"f3f69acc9abf": 0.018
 },
 "sent": [
 {
@@ -5492,65 +5492,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"32f7dd50133f",
-36,
-326,
-6
-],
-[
 "42ee92c1267a",
-30,
-270,
+29,
+280,
 2
 ],
 [
+"32f7dd50133f",
+35,
+336,
+6
+],
+[
 "b65405960d49",
-7,
-263,
+6,
+273,
+1
+],
+[
+"7ab9e8efbe3e",
+26,
+236,
 1
 ],
 [
 "d6ecd368cc46",
 41,
-90,
+100,
 2
 ],
 [
-"7ab9e8efbe3e",
-12,
-226,
+"92ab5119ecef",
+40,
+29,
 1
 ],
 [
 "d2476560c437",
-16,
-197,
+15,
+207,
+1
+],
+[
+"907afeb3e94c",
+25,
+98,
 1
 ],
 [
 "a4a9c562c918",
 47,
-113,
-1
-],
-[
-"57397e574e14",
-40,
-197,
-1
-],
-[
-"92ab5119ecef",
-25,
-18,
+124,
 1
 ],
 [
 "9fedd419008b",
 10,
-73,
+84,
 1
 ]
 ],
-"top_at": 1796586444.9524076
+"top_at": 1796587058.9296536
 }
