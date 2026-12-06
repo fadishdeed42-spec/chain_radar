@@ -137,7 +137,7 @@
 "srcs": [
 "Dosya Haber"
 ],
-"t": 1796593248.24549,
+"t": 1796593557.6492088,
 "t0": 1796581643.0,
 "tgtext": "",
 "title": "Thousands March Across Brooklyn Bridge After Fatal NYC Subway Attack",
@@ -1127,7 +1127,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796590964.0,
 "tgtext": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users\u2019 ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA\u2019s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries. \u2014 link",
 "title": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work",
@@ -1279,7 +1279,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796588499.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.\n\nThey also want to be informed of any significant cryptography findings before they are released publicly.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.",
@@ -1727,7 +1727,7 @@
 "Watcher.Guru",
 "Yahoo Finance"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796577240.0,
 "tgtext": "JUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -1964,7 +1964,7 @@
 "srcs": [
 "CryptoQuant"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796572900.0,
 "tgtext": "",
 "title": "Bitcoin Reserves on Binance Rise by Over 30,000 BTC Since Early December",
@@ -2107,7 +2107,7 @@
 "srcs": [
 "CoinDesk"
 ],
-"t": 1796592629.6573772,
+"t": 1796593863.4670563,
 "t0": 1796574683.0,
 "tgtext": "",
 "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
@@ -2133,7 +2133,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796590438.0,
 "tgtext": "",
 "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
@@ -2328,7 +2328,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796590785.0080867,
+"t": 1796593863.4670563,
 "t0": 1796581151.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
@@ -2384,7 +2384,7 @@
 "srcs": [
 "TIKR.com"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796585336.0,
 "tgtext": "",
 "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin\u2019s Quantum Scare. Monday\u2019s Filing Shows the Burn Rate",
@@ -3025,7 +3025,7 @@
 "srcs": [
 "Yahoo Finance"
 ],
-"t": 1796593248.24549,
+"t": 1796593557.6492088,
 "t0": 1796582344.0,
 "tgtext": "",
 "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
@@ -3135,7 +3135,7 @@
 "Cointelegraph",
 "Yahoo Finance"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796573087.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.\n\nNews | Markets | YouTube",
 "title": "Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
@@ -3148,7 +3148,7 @@
 "srcs": [
 "Citation Needed by Molly White"
 ],
-"t": 1796593248.24549,
+"t": 1796593863.4670563,
 "t0": 1796574653.0,
 "tgtext": "",
 "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
@@ -3793,18 +3793,20 @@
 "probs": {
 "0258b218477b": 0.014,
 "0499e433c1aa": 0.017,
-"05ea568c5f41": 0.035,
+"05ea568c5f41": 0.088,
 "073b705e89e2": 0.007,
-"08a7f398f3dc": 0.03,
-"0c157987e3bf": 0.094,
+"0d60301951d4": 0.016,
 "10302dcc407d": 0.011,
 "42b38525917c": 0.286,
 "46f27ff77568": 0.012,
 "47d11788e0da": 0.004,
 "4a1a6c32f229": 0.257,
-"57397e574e14": 0.014,
+"4c7af67083fa": 0.028,
+"572ac59ef16b": 0.044,
+"594ffda0196e": 0.04,
 "653da6ad3329": 0.017,
 "68e939159593": 0.371,
+"82b822430816": 0.089,
 "8393d0269a5a": 0.119,
 "850b640c4b01": 0.061,
 "85aadad138ba": 0.013,
@@ -3812,22 +3814,20 @@
 "907afeb3e94c": 0.088,
 "92ab5119ecef": 0.095,
 "92f4435f301a": 0.028,
-"94e43706eceb": 0.006,
 "9a1d4daa2f02": 0.04,
 "9ddade2a5ad9": 0.019,
-"9fedd419008b": 0.027,
+"9fedd419008b": 0.033,
 "a4a9c562c918": 0.069,
 "a5ce11d30cf8": 0.036,
+"a6fd18ac0b7c": 0.037,
+"bf088c1d29cb": 0.011,
 "c252f06b81e8": 0.046,
-"c33db67babd4": 0.03,
-"c517666376f9": 0.095,
+"c33db67babd4": 0.038,
+"c517666376f9": 0.053,
 "cb4963a1b08a": 0.021,
-"cd445976499f": 0.08,
-"cf5b4768527d": 0.037,
 "d1cd2264be7d": 0.464,
-"d3f45db80366": 0.015,
 "dd9371280dfd": 0.034,
-"e31c6641edb4": 0.017,
+"deae20c9dc7d": 0.046,
 "eaa94c06499d": 0.016,
 "eafd902b2d31": 0.017,
 "f3f69acc9abf": 0.022
@@ -5393,64 +5393,64 @@
 "top": [
 [
 "d1cd2264be7d",
-22,
-336,
+20,
+346,
 2
 ],
 [
 "68e939159593",
-29,
-267,
+28,
+277,
 4
 ],
 [
 "42b38525917c",
 10,
-38,
+48,
 1
 ],
 [
 "4a1a6c32f229",
 10,
-79,
+89,
 1
 ],
 [
 "7ab9e8efbe3e",
 0,
-339,
+349,
 1
 ],
 [
 "d2476560c437",
-1,
-310,
+0,
+320,
 1
 ],
 [
 "8393d0269a5a",
 41,
-47,
+57,
 1
 ],
 [
 "92ab5119ecef",
 25,
-132,
+142,
 1
 ],
 [
-"c517666376f9",
-20,
-182,
+"82b822430816",
+2,
+320,
 1
 ],
 [
-"0c157987e3bf",
-9,
-193,
+"907afeb3e94c",
+6,
+212,
 1
 ]
 ],
-"top_at": 1796593248.24549
+"top_at": 1796593863.4670563
 }
