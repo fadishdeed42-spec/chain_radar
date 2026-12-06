@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796479949.704583,
 1796484256.6162946,
 1796488989.1564565,
 1796496673.3974895,
@@ -43,7 +42,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796561082.0,
 "tgtext": "This whale sold 17,183 $ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 $ETH ($28.71M) at $1,691 2 hours ago.  He lost 199 $ETH ($339K) in the process!  https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3CB93c20F70c3389EA254 https://x\u2026",
 "title": "This whale sold 17,183 ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 ETH ($28.71M) at $1,691 2 hours ago. He lost 199 ETH ($339K) in the process! https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3",
@@ -71,7 +70,7 @@
 "Coinpaper",
 "CryptoPotato"
 ],
-"t": 1796565840.7936456,
+"t": 1796566147.62965,
 "t0": 1796544600.0,
 "tgtext": "",
 "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
@@ -628,7 +627,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796565840.7936456,
+"t": 1796566147.62965,
 "t0": 1796553600.0,
 "tgtext": "",
 "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
@@ -873,10 +872,12 @@
 "coin": "",
 "src": "TOKENPOST",
 "srcs": [
+"Demokratis.co.id",
 "TOKENPOST",
+"cwibc.co.id",
 "www.tokenpost.com"
 ],
-"t": 1796561215.2007687,
+"t": 1796566450.693164,
 "t0": 1796553604.0,
 "tgtext": "",
 "title": "Crypto Liquidations Reach $40.25 Million in One Hour, Shorts Dominate",
@@ -1160,7 +1161,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796557083.0,
 "tgtext": "2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 $BTC ($175.85M) after over 9 years of dormancy.\n\nThey received the 3,955 $BTC ($16.47M) over 9 years ago at $4,165. \n\nThat's a $159.4M profit and a 10x return.\n\nhttps://arkm.com/explorer/address/12Eqq2YuTU5q5F7L1khsqMYzFfeU4xmjD2\nhttps://arkm.com/explorer/address/1GbkwjPrrxdXB8ddewK3KhhCXgj8uZ2Y5K",
 "title": "2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 BTC ($175.85M) after over 9 years of dormancy.",
@@ -1368,7 +1369,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796565534.354444,
+"t": 1796566450.693164,
 "t0": 1796561607.0,
 "tgtext": "\ud83d\udcca MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost. \n\nBrutal, but every bear market since 2011 bottomed deeper, from 92.3% down to 75.3%.\n\nSo where do we go from here?\n\nNews | Markets | YouTube",
 "title": "MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost.",
@@ -1401,7 +1402,7 @@
 "TradingView",
 "Watcher.Guru"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796561153.0,
 "tgtext": "JUST IN: Bitcoin surges to $47,000 as $115,000,000 in shorts are liquidated from the crypto market in 15 minutes.\n\n@WatcherGuru",
 "title": "Bitcoin climbs to $47,000 as $115 million in shorts get wiped out",
@@ -1427,7 +1428,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796561372.0,
 "tgtext": "Someone created a new wallet (0x5d28), deposited 14.5M $USDC into #Hyperliquid, and opened a 20x long on 1,246 $BTC($52.87M).  Liquidation price: $31,633.27  https://hypurrscan.io/address/0x5d2822d7cf7f3aeefa3b92826645b5838b75caca#perps",
 "title": "Someone created a new wallet (0x5d28), deposited 14.5M USDC into Hyperliquid, and opened a 20x long on 1,246 BTC($52.87M). Liquidation price: $31,633.27 https://hypurrscan.io/address/0x5d2822d7cf7f3aeefa3b92826645b5838b7",
@@ -1594,7 +1595,7 @@
 "Wu Blockchain",
 "Yahoo Finance"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796556518.0,
 "tgtext": "Elon Musk Says \u201cTrue\u201d to Claim Bitcoin Is Extremely Secure Amid Quantum Concerns\n\nElon Musk replied \u201cTrue\u201d to AI developer tetsuo\u2019s post arguing that Bitcoin remains extremely secure and that practical quantum attacks are still far from feasible. The post said most Bitcoin thefts stem from leaked private keys, weak randomness or exchange security failures rather than broken cryptography; Blockstream co-founder Adam Back later reposted Musk\u2019s response. \ufffc \u2014 link",
 "title": "Elon Musk Says \u201cTrue\u201d to Claim Bitcoin Is Extremely Secure Amid Quantum Concerns",
@@ -1808,6 +1809,19 @@
 "tgtext": "",
 "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
 "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbzl2bTRyYmxlVkY0NW1LZGxzRTB5SEJkZFBGQzFiTk5QSU5DanZ6d0djN1czSjBDa2hJV2dxY1F6NU8wVmN4eWpST1NVUllscW9USkpoZ0JsaUpnb21GSXdWSGpLVEx5MWpNVDhIY3NoMjFwYjNMd1Y1VnEtdnJGTHNNVzUxb2JVNXEzYjNTRmZydlRIemw0c0VGaXZoa1J3SjY3U2s3RlRDVXlaQWs2WkRqTGFZTDhnODhCUHpST1gtc2lYV2o1QWNRdFBRa1pjYW1VdUZXUTJiRlYyajZacnprdUlrdTN3Qnl1eXc2ZlNqOTDSAfgBQVVfeXFMUHY3Y0RoSE1HNUdOMzM3cXlyNlViYmd0anR1WGUzT0s4eTRXcnBPS3YxbFl1LWtjemNnZzYyQmRuak8yd05Ub0ExNnF1NENzUXo0dkI1cmNhTzJyZlcydE95VmJjMnY1T1RqX1A5c0JEd2VRdmt2d1Bld1ZsT3RzVTVXQi0zQVhOeVdNWk93aFFGZ3ltRGttbzNKVzUyVlVEQW5xRXYzY2pBeXU5dUpqOHA3ejBIdW1UMHRJckdwX21mdXZWXzFxMDd5VnBKc3d1UkU4WDhmeU1YWU1HRjV1WGFEd0sxaUU5SEozeEhraWZHcWQ0ZXlQdlI?oc=5",
+"urls": []
+},
+"6ab4d7e2d3b6": {
+"coin": "ethereum",
+"src": "Coinpaper",
+"srcs": [
+"Coinpaper"
+],
+"t": 1796566450.693164,
+"t0": 1796560914.0,
+"tgtext": "",
+"title": "Ethereum Price Prediction: Could ETH Repeat Its 94% Crash From 2018?",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2tHa1ZUdnVISlY0MERmWnJpNmM2NUE4REU3bElyREhpZ1BIVlYtMGdoVVBLMHN1bUZ6b3dfRXkxemd0Z2NUd3dkLTZLMG13T091TXJ0Z2huZFJGTXVHOXN0WHBBT0RlX0J3WUJNRWFEOFJ6QXc1dkVCRXVrdkhJZ25QeUR3eVBScVd5VXhUa0hTMEFULWplUA?oc=5",
 "urls": []
 },
 "6c07597b281c": {
@@ -3010,6 +3024,19 @@
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWFYxZEhpdnRpeVFNY3o0RFFNZTBxQlBlcjlxNEtNTzhrM3hRdUptVXZFRFBYakxmanZ1M3kxdnk2MDd6QUVqTkJnTHcwX0FBZFZEbVZSRlBORW5oSmowOENWdlpkZzZjcGNjcmlNOEstTkluWGVGQS1ZbnIteEhUSDJoTDJLeG9vSDEzUXppSE9GdXBGTUJJenoyQ1d6RUNjZ1E?oc=5",
 "urls": []
 },
+"bf26b905a5b2": {
+"coin": "",
+"src": "Kriptofoni",
+"srcs": [
+"Kriptofoni"
+],
+"t": 1796566450.693164,
+"t0": 1796561700.0,
+"tgtext": "",
+"title": "Crypto Lending Protocols Hit Historic Record With Over $630 Million in Daily Liquidations",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWhvbVJleXlraWJkSzRYcEc5TGdsWWdvbWs1dm5uWms2c21fYXJyODFIdmNzMzNuNHhIbjRCaWpNQjRZbTh2c3AzaDRqd050LTNJM1d0aUlzSkR5VXBOejMtZU5uRzd1NHlQWTYxYnhWd2F2Q01DY1Q5MHJWUnZlcA?oc=5",
+"urls": []
+},
 "c4b0737a1d70": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
@@ -3205,7 +3232,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796565840.7936456,
+"t": 1796566450.693164,
 "t0": 1796557536.0,
 "tgtext": "",
 "title": "ATOSHI Plans New Token With 1:1 Recovery Allocation After Hack",
@@ -3752,52 +3779,53 @@
 "movers": {
 "algorand": 1796483024.5551965,
 "bitcoin": 1796562465.5370755,
-"bitway": 1796497286.3219972,
+"bitway": 1796566450.693164,
 "ethereum": 1796493911.443683,
 "memecore": 1796316272.7752416,
-"zcash": 1796307049.4692771
+"rain": 1796566450.693164,
+"starknet": 1796566450.693164
 },
 "probs": {
-"023d13a7cbfd": 0.143,
-"0292b5630958": 0.901,
-"044a5042414c": 0.506,
-"0499e433c1aa": 0.18,
-"137b4bf362d9": 0.076,
-"1404e9eb5250": 0.039,
-"21112d185b26": 0.177,
+"0292b5630958": 0.96,
+"0499e433c1aa": 0.046,
+"0dc6d9ca3965": 0.077,
+"1404e9eb5250": 0.021,
 "2581c04de099": 0.443,
+"25bda6a70124": 0.246,
 "264d80c7e8f5": 0.177,
-"33b5f240d60c": 0.399,
-"33df3c78071e": 0.151,
+"2f04442aeb52": 0.043,
+"33b5f240d60c": 0.49,
+"33df3c78071e": 0.322,
 "38094e80dd7a": 0.071,
-"39b9e11e37ee": 0.476,
-"3d631286933d": 0.076,
+"39b9e11e37ee": 0.326,
+"3d631286933d": 0.325,
 "3e4c20bc680f": 0.079,
-"4115da018166": 0.875,
-"43e1eb747519": 0.143,
-"46f955fb27b6": 0.111,
-"4abe15e517e8": 0.318,
-"4c839444bde8": 0.826,
+"4115da018166": 0.949,
+"43e1eb747519": 0.082,
+"46f955fb27b6": 0.063,
+"4abe15e517e8": 0.554,
+"4c839444bde8": 0.771,
 "5023780a113b": 0.79,
-"53145a388f6c": 0.093,
-"5b387bdb367a": 0.831,
-"5fd237d16420": 0.138,
+"53145a388f6c": 0.128,
+"5b387bdb367a": 0.741,
+"6070336a9b4a": 0.037,
 "64a2cd07a0ec": 0.156,
-"65c24ff32b5f": 0.381,
+"65c24ff32b5f": 0.247,
 "66216e1ef8d7": 0.335,
+"6ab4d7e2d3b6": 0.466,
 "7694c3f6253f": 0.083,
-"9efc9bfb978c": 0.218,
 "a2ba00aba8cf": 0.199,
 "a33a6d9dcb16": 0.125,
-"bc23593715ba": 0.071,
-"beb0fa85ef25": 0.38,
-"c12b12402fc3": 0.075,
-"c33db67babd4": 0.184,
+"b6fe0f40702e": 0.127,
+"b72e2f401a86": 0.105,
+"bc23593715ba": 0.043,
+"beb0fa85ef25": 0.263,
+"bf26b905a5b2": 0.69,
+"c12b12402fc3": 0.041,
 "d9b5e4e11322": 0.457,
-"db74289862f3": 0.717,
-"e01060bf3690": 0.347,
-"fd1886ac5dc4": 0.19,
-"fde5c7e2211a": 0.082
+"e01060bf3690": 0.104,
+"fde5c7e2211a": 0.192,
+"fec0dcacf7de": 0.045
 },
 "sent": [
 {
@@ -5453,6 +5481,38 @@
 "secure",
 "true"
 ]
+},
+{
+"e": [
+"dominate",
+"hour",
+"liquidations",
+"million",
+"one",
+"reach",
+"shorts"
+],
+"k": [
+"crash"
+],
+"t": 1796566147.62965,
+"u": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcGJ4QllYd2ZDNEZXMS1yY3NXa2FpR2RLWGVVeDRoR1VhRjZXSDhVaHRteHRQVkV3UTNzSDVYT2x6ZXl2am5EcVBEVHJ3YVZZa1dNWF9Ub1V6UQ?oc=5",
+"https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNEpkZENScjdCUldRbG1ONnVhQVRpTjlPajJmMHBOOFd5ZU9KRnEyOGQ4cDZWa1NyaE5jRVBfOXJWaC1UcllfTTB0WGw2a2g0ZEI3aWNFcHFoUU9fc0xyUFhYY05yT19BS09CM1MzenlDQ1U?oc=5",
+"https://news.google.com/rss/articles/CBMiekFVX3lxTFAxanhiZktvV2ZKU1ZFNk4tZFgzc25STjFyTFlJWUdxd2dSUVpBRW01ellOSWVPbFNmM19YVXprTmhrazdMODFYZ0t4NElfQ09zRDc3VVg0ejY4UVpoSnFZWUZWeUI5R2t5UmYtZ0llMHdoejBwanNZN3FB?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHVHB0dnNVNVpLcHpuWVpDV2ItRVhqd2ZhdFB0ZDhOdVk3bDVrWWhtU2g2M3ZfTklOWGZHQVlLS2N6MFY0dUJSTXJLQTdYOHcyWl9NT0Q0VU44Zw?oc=5",
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zc0EtekxIU2YzM1ZNS2FJTGhqNURudnNqVlNqQ284bTFWRTFVcVNfdDNJalRKdWc0Tm91VG1JajVqOC1FS3NvcEN1LUNRVUpQcEUwd1ZzSVlFZw?oc=5"
+],
+"w": [
+"$40",
+"dominate",
+"hour",
+"liquidations",
+"million",
+"one",
+"reach",
+"shorts"
+]
 }
 ],
 "stories": {},
@@ -5460,64 +5520,64 @@
 "top": [
 [
 "0292b5630958",
-39,
-79,
+24,
+89,
 1
 ],
 [
 "4115da018166",
-39,
-146,
+24,
+156,
 1
-],
-[
-"5b387bdb367a",
-43,
-155,
-2
-],
-[
-"4c839444bde8",
-66,
-78,
-2
 ],
 [
 "5023780a113b",
 31,
-74,
+85,
 1
 ],
 [
-"db74289862f3",
-76,
-249,
-3
-],
-[
-"044a5042414c",
-22,
-354,
+"4c839444bde8",
+51,
+88,
 2
 ],
 [
-"39b9e11e37ee",
-25,
-90,
+"5b387bdb367a",
+28,
+166,
+2
+],
+[
+"bf26b905a5b2",
+43,
+79,
+1
+],
+[
+"4abe15e517e8",
+22,
+81,
+1
+],
+[
+"33b5f240d60c",
+81,
+214,
+4
+],
+[
+"6ab4d7e2d3b6",
+20,
+92,
 1
 ],
 [
 "d9b5e4e11322",
 45,
-138,
+149,
 2
-],
-[
-"2581c04de099",
-21,
-204,
-1
 ]
 ],
-"top_at": 1796565840.7936456
+"top_at": 1796566450.693164
 }
