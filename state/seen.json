@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796431077.381109,
 1796438431.8109338,
 1796453324.6444287,
 1796468260.2909312,
@@ -16,7 +15,8 @@
 1796496673.3974895,
 1796499152.082366,
 1796504659.745247,
-1796506807.6190126
+1796506807.6190126,
+1796521006.3852968
 ],
 "menu": {
 "002e2e23d7ea": {
@@ -125,15 +125,16 @@
 },
 "0acdeb3d93d2": {
 "coin": "",
-"src": "Watcher.Guru",
+"src": "Crypto Briefing",
 "srcs": [
+"Crypto Briefing",
 "Watcher.Guru"
 ],
-"t": 1796520697.8688657,
+"t": 1796521310.2413335,
 "t0": 1796506516.0,
 "tgtext": "JUST IN: Over $9,000,000,000 liquidated from the crypto market this week.\n\nLongs: $6.9 billion\nShorts: $2.2 billion\n\n\u2757Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Over $9,000,000,000 liquidated from the crypto market this week.",
-"url": "https://t.me/WatcherGuru/16598",
+"title": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nd1NmblR1X04zQzNMRlI1bl8xbnQyUUxnTTA1ekRiaE1UaFRMaVBWbU1kS1Zla01qYUpzMmhKRnFxLUdvNDB3WEI5SERPMnZzZ3psdExFbmFsVldGOVBLMVY4bkpMcWZZWXhyRl95T2RCb0V1ZVE?oc=5",
 "urls": []
 },
 "0b31ccc3e0e9": {
@@ -180,7 +181,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1796520394.061848,
+"t": 1796521310.2413335,
 "t0": 1796511956.0,
 "tgtext": "",
 "title": "Where Does the Money Go When $9 Billion in Crypto Positions Are Liquidated?",
@@ -281,7 +282,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796520394.061848,
+"t": 1796521310.2413335,
 "t0": 1796508467.0,
 "tgtext": "",
 "title": "Bitcoin fell below $53,000 amid quantum-securit...",
@@ -328,19 +329,6 @@
 "tgtext": "Highlight Clip: Justin Sun: Still Willing to Buy FTX Today\n\nJustin Sun: Still Willing to Buy FTX Today\n\nOn November 29, Justin Sun spoke about FTX at the closing fireside chat of Binance Blockchain Week. He said that about 10 minutes after FTX decided to file for bankruptcy, he made an offer to buy it. He said that had the deal gone through, users would have gotten their money back without a long wait. He added that even today, he would still be willing to buy it. \u2014 link",
 "title": "Highlight Clip: Justin Sun: Still Willing to Buy FTX Today",
 "url": "https://t.me/wublockchainenglish/27047",
-"urls": []
-},
-"16bfe30620f9": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796348471.9757864,
-"t0": 1796344990.0,
-"tgtext": "Sui Advances NIST Post-Quantum Signature Schemes, With ML-DSA-65 Live on Testnet and Mainnet Launch Planned for Q1 2027\n\nSui announced the introduction of two post-quantum signature schemes approved by the National Institute of Standards and Technology (NIST) for everyday accounts and high-value vaults, respectively. ML-DSA-65 went live on testnet in November. Native account authentication is scheduled to launch on mainnet in Q1 2027, followed by quantum-resistant vaults in H1 2027, subject to independent reviews. Users can migrate to quantum-resistant keys using their existing recovery phrases without changing account addresses or moving assets. \u2014 link",
-"title": "Sui Advances NIST Post-Quantum Signature Schemes, With ML-DSA-65 Live on Testnet and Mainnet Launch Planned for Q1 2027",
-"url": "https://t.me/wublockchainenglish/27044",
 "urls": []
 },
 "16f56bf5635d": {
@@ -783,7 +771,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796520394.061848,
+"t": 1796521310.2413335,
 "t0": 1796514127.0,
 "tgtext": "",
 "title": "Dogecoin fell 15.8% to $0.0464 as crypto liquidations spread; OKX DOGE open interest dropped 21.4%.",
@@ -1334,15 +1322,16 @@
 },
 "43183ec0ca5a": {
 "coin": "solana",
-"src": "Crypto Briefing",
+"src": "Pluang",
 "srcs": [
-"Crypto Briefing"
+"Crypto Briefing",
+"Pluang"
 ],
-"t": 1796520394.061848,
+"t": 1796521310.2413335,
 "t0": 1796500210.0,
 "tgtext": "",
-"title": "Solana DeFi sees $33M liquidations amid market selloff",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekI3bWVQLVVxQmRPekQ5VWJNLWVEZnNZaF9vOGZLZkxqS0xvSU5oUEhSd2ppbUFFUWs0TVdiMHl1bDFuWmRaTmRxdDdxNVlZclhuY3lwN0RXdzBnanpOZ2tnSHd6YXQ2VThwclJrc2tXYVhtRTZjd3JILU5LWmtVTG9MX0Rob3dx?oc=5",
+"title": "Solana DeFi liquidations reached $32.76 million during a selloff, the third-largest daily total on record.",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZW9EaHBfSFM3M2VsX2VvWlNHSjRPQll4UDdUVVBhMklPTWk5MzFIelVqSEZDb0VRWGFoY2tIM3ZsRUJqVUdlSEFKTUJjSXl2S2VMOUlNb2FYODVfeS1tTkxFU1psYlA1aWZ3UHhiZ3dWcWRmR3hLMzJ6Q29wcVkwcmFuTkZYZw?oc=5",
 "urls": []
 },
 "46f2cb4932e9": {
@@ -1379,7 +1368,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796520697.8688657,
+"t": 1796521310.2413335,
 "t0": 1796520615.0,
 "tgtext": "It looks like whales are buying the dip \u2014 3,500 $BTC ($152.5M)!\n\n3 wallets withdrew a total of 3,500 $BTC ($152.5M) from #BitGo 2 hours ago.\n\nhttps://arkm.com/explorer/address/bc1qwpqqz4j8c8z24xrfcmytsl5zxadxtgkylg907t2zgukzjaclxjgq223r4k\nhttps://arkm.com/explorer/address/bc1q57kug34g5wcudg22s9f0g04qetfz532ydd0qmx7t6tpnt0r6rw4s2leeza\nhttps://arkm.com/explorer/address/bc1qcwgudfyjrm5u6txrkaw8u3acceu9a9hysktv0djnfckqrsvxm4vsy7frev",
 "title": "It looks like whales are buying the dip \u2014 3,500 BTC ($152.5M)!",
@@ -1516,7 +1505,7 @@
 "Briefs Finance",
 "PrimeXBT"
 ],
-"t": 1796520394.061848,
+"t": 1796521310.2413335,
 "t0": 1796500800.0,
 "tgtext": "",
 "title": "Over $9 billion in crypto liquidations hit longs hardest as Bitcoin leads the sell-off",
@@ -1745,7 +1734,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796520697.8688657,
+"t": 1796521310.2413335,
 "t0": 1796504457.0,
 "tgtext": "\ud83d\udea8 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.\n\nNews | Markets | YouTube",
 "title": "WILD: BTC is about to drop out of the top 20 list of assets ranked by market cap.",
@@ -2159,7 +2148,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796520697.8688657,
+"t": 1796521310.2413335,
 "t0": 1796519014.0,
 "tgtext": "\u26a1 UPDATE: There is now more $ETH exiting staking than there is entering.\n\nThis hasn't happened since December 2025.\n\nNews | Markets | YouTube",
 "title": "There is now more ETH exiting staking than there is entering.",
@@ -2381,23 +2370,6 @@
 "title": "Bitcoin Slides Under $45,000 as Quantum Fears Trigger $3.6 Billion in Liquidations",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BLVZsbTM3bnlDN2RTSUlqaElhZF9qVlN2RE1oQ3RBenhWWWljVkFNT2ZYMm9tXzFmRVIycnNQY3ZHMHRDNjZidUxyTXBYZnVYRkpobTBmcXNLd0ZQTUZoZmhLZXEyVkFHcjg1cFpPaFVDVkVpcWc?oc=5",
 "urls": []
-},
-"940213f13483": {
-"coin": "",
-"src": "PrimeXBT",
-"srcs": [
-"Bitcoin News",
-"CryptoSlate",
-"PrimeXBT"
-],
-"t": 1796348164.7257187,
-"t0": 1796328126.0,
-"tgtext": "",
-"title": "Apecoin Hits Record Low After $9.9M Apechain Exploit Creates 268 Million Tokens",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajZ5RFdPcGt2d0hMSmh4dmxwUmdLMVNrZVA2N0tDTEJsNFZjZDNLWnlzZmZqaEItUTlyUldvaWlnRHgtZjFZemhibHd0UXhrRUxNb1U4N0g1QTNGczlwN2ZSamhhOEVYLWttbjJPVkEzTDFRLUVtSkExb2hXOGRkaERQdlVGZTRUdVB1NWNTWHNoX0ktS09HcEpjd0piMGx4dm5PcnhOVjE?oc=5",
-"urls": [
-"https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers/"
-]
 },
 "9423eb9c06c6": {
 "coin": "",
@@ -2973,7 +2945,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796520394.061848,
+"t": 1796521006.3852968,
 "t0": 1796505819.0,
 "tgtext": "",
 "title": "Bitcoin fell 11.16% to $43,196 as crypto liquidations reached $1.88 billion over 24 hours.",
@@ -3304,6 +3276,19 @@
 "urls": [
 "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation"
 ]
+},
+"e040de6cea22": {
+"coin": "bitcoin",
+"src": "24/7 Wall St.",
+"srcs": [
+"24/7 Wall St."
+],
+"t": 1796521310.2413335,
+"t0": 1796520960.0,
+"tgtext": "",
+"title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered. Could These Bitcoin Treasury Companies Be Next?",
+"url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWUp3ai1GU3B1Z3JVTXlZd0RaZTJVd1RIR1ZjYkt0MlZXTGU1S1dYZEVlRmJ0dW4zRVdIc3lZbEJBLW9yd2tLTFo1d0lKRnNTcEd1bEcySTI1Y0ZWTjlrWDF5cWF6X0dMQm9ncnVxLWVUdHc0cXpqQ2F3Y19NNU9zZ2lkdnRrekFtUFVoNXo0aE94blluTV8wUmJKMlNTRGRsdXJFbHRONC1zY3Q0Tldhc2R5V2Y0bzBPU0p5Vlh2WGtFSDRDbTJQNnRpcFo3WGlQRWU1VGY2SmNZUGU2d3p5dFNUelBrU2RoSUdTOWRqdk5vOXp0?oc=5",
+"urls": []
 },
 "e277824229d3": {
 "coin": "bitcoin",
@@ -3738,137 +3723,37 @@
 "zcash": 1796307049.4692771
 },
 "probs": {
-"0acdeb3d93d2": 0.837,
+"000d36a852d9": 0.017,
+"0acdeb3d93d2": 0.953,
+"0e0425c72c47": 0.299,
+"137e346daba5": 0.195,
 "2361adc1f312": 0.037,
+"2e26b3cdb0f0": 0.177,
 "38ea89b3b2bd": 0.044,
-"482efd96f2b1": 0.458,
+"43183ec0ca5a": 0.29,
+"482efd96f2b1": 0.856,
 "4a6c7fdabc18": 0.067,
-"518beb18480e": 0.107,
+"52cf424692e8": 0.322,
 "5e975e816634": 0.042,
 "681022a3c67a": 0.643,
-"6d991d331e94": 0.023,
+"6d991d331e94": 0.029,
 "7021f9f71f73": 0.06,
-"8253d5b339c9": 0.446,
+"8253d5b339c9": 0.173,
 "83c14b1f8001": 0.056,
 "855850e8c1e0": 0.042,
+"98df0ccf0647": 0.029,
+"acd8b29ae103": 0.007,
 "ae2503fe847c": 0.119,
 "afea36a17a4d": 0.016,
 "b4f08a6b10f0": 0.051,
+"bef58eb1633a": 0.14,
 "c7b5014afcb0": 0.025,
 "cdff7df527ca": 0.034,
-"d7bab4539ce9": 0.023,
+"e040de6cea22": 0.158,
 "ea1fc0f0116c": 0.075,
 "f866d8bd4391": 0.121
 },
 "sent": [
-{
-"e": [
-"chair",
-"fed",
-"kevin",
-"trump",
-"warsh"
-],
-"k": [],
-"t": 1796334622.9168792,
-"u": [
-"https://t.me/cointelegraph/73712"
-],
-"w": [
-"ahead",
-"called",
-"chair",
-"decision",
-"discuss",
-"economy",
-"fed",
-"him",
-"interest",
-"kevin",
-"next",
-"rate",
-"trump",
-"warsh",
-"week"
-]
-},
-{
-"e": [
-"developers",
-"draft",
-"january",
-"plan",
-"post",
-"prioritize",
-"proposals",
-"quantum",
-"signatures"
-],
-"k": [],
-"t": 1796335546.6672032,
-"u": [
-"https://t.me/WatcherGuru/16518",
-"https://t.me/wublockchainenglish/27043",
-"https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
-],
-"w": [
-"2027",
-"bitcoin",
-"developers",
-"draft",
-"january",
-"plan",
-"post",
-"prioritize",
-"proposals",
-"quantum",
-"signatures"
-]
-},
-{
-"e": [
-"fear",
-"greed",
-"index"
-],
-"k": [],
-"t": 1796342947.288579,
-"u": [
-"https://t.me/WatcherGuru/16526"
-],
-"w": [
-"bitcoin",
-"extreme",
-"falls",
-"fear",
-"greed",
-"index"
-]
-},
-{
-"e": [
-"ripple",
-"xrp"
-],
-"k": [],
-"t": 1796343523.1913888,
-"u": [
-"https://t.me/WatcherGuru/16527"
-],
-"w": [
-"2027",
-"accelerates",
-"ceo",
-"make",
-"plans",
-"quantum",
-"real",
-"resistant",
-"ripple",
-"threat",
-"xrp"
-]
-},
 {
 "e": [],
 "k": [
@@ -5720,6 +5605,24 @@
 "market",
 "week"
 ]
+},
+{
+"e": [],
+"k": [],
+"t": 1796521006.3852968,
+"u": [
+"https://t.me/lookonchainchannel/11469"
+],
+"w": [
+"$152",
+"500",
+"btc",
+"buying",
+"dip",
+"like",
+"looks",
+"whales"
+]
 }
 ],
 "stories": {},
@@ -5727,64 +5630,64 @@
 "top": [
 [
 "0acdeb3d93d2",
-18,
-236,
+42,
+247,
+2
+],
+[
+"482efd96f2b1",
+24,
+12,
 1
 ],
 [
 "681022a3c67a",
 0,
-271,
+281,
 1
 ],
 [
-"482efd96f2b1",
-24,
-1,
+"52cf424692e8",
+41,
+342,
+2
+],
+[
+"0e0425c72c47",
+40,
+156,
+1
+],
+[
+"43183ec0ca5a",
+31,
+352,
+2
+],
+[
+"137e346daba5",
+6,
+214,
+1
+],
+[
+"2e26b3cdb0f0",
+25,
+120,
 1
 ],
 [
 "8253d5b339c9",
 10,
-28,
+38,
 1
 ],
 [
-"f866d8bd4391",
-35,
-85,
-1
-],
-[
-"ae2503fe847c",
-3,
-236,
-1
-],
-[
-"518beb18480e",
-16,
-246,
-1
-],
-[
-"ea1fc0f0116c",
-3,
-237,
-1
-],
-[
-"4a6c7fdabc18",
-10,
-163,
-1
-],
-[
-"7021f9f71f73",
-5,
-225,
+"e040de6cea22",
+24,
+6,
 1
 ]
 ],
-"top_at": 1796520697.8688657
+"top_at": 1796521310.2413335
 }
