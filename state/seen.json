@@ -93,19 +93,19 @@
 },
 "0a3b90caebd8": {
 "coin": "ethereum",
-"src": "Decrypt",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "Decrypt",
 "MLQ.ai",
 "The Block",
-"Watcher.Guru",
-"Yahoo Finance"
+"Watcher.Guru"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796570226.0,
-"tgtext": "JUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-"url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+"tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube\nJUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
+"title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
+"url": "https://t.me/cointelegraph/73764",
 "urls": [
 "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
 "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
@@ -493,19 +493,6 @@
 "tgtext": "",
 "title": "Fidelity Files for a NEAR Altcoin ETF With 100% Staking Allowed",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOWQ1VlRrZ1kyNmwyWUF6aml5Z2hRM2pxcW9LRFktT1dmWWRVTUlqeW1iWlJWcmhPbkw5OFZ2Z29EQWtnbXhoM1FwMXo4OHN0d3pabU1GNERVbWU0bjJ0SnlnUkhsM3JSTk1V?oc=5",
-"urls": []
-},
-"21636af84ded": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796416492.266305,
-"t0": 1796397634.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1 trillion erased from the US stock market in the first 45 minutes of trading today.\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 $1 trillion erased from the US stock market in the first 45 minutes of trading today.",
-"url": "https://t.me/WatcherGuru/16541",
 "urls": []
 },
 "23f017e6e21f": {
@@ -1141,7 +1128,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796570230.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls for the Fed to make a \"giant\" interest rate cut.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.\n\nNews | Markets | YouTube",
 "title": "Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
@@ -1264,7 +1251,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796588499.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.\n\nThey also want to be informed of any significant cryptography findings before they are released publicly.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.",
@@ -1309,25 +1296,6 @@
 "title": "MARKET: Bitcoin hit a 67.2% drawdown from its all-time high, per Darkfost.",
 "url": "https://t.me/cointelegraph/73756",
 "urls": []
-},
-"4c1080b1f775": {
-"coin": "bitcoin",
-"src": "BigGo Finance",
-"srcs": [
-"BigGo Finance",
-"Bitcoin Magazine",
-"Bloomberg.com",
-"Clarin.com",
-"Yahoo Finance"
-],
-"t": 1796416492.266305,
-"t0": 1796397214.0,
-"tgtext": "",
-"title": "Bitcoin Slips Below $50,000 as Quantum Fears Rattle Crypto Markets; Schiff Sees Record Plunge",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Z21YOEVRZm03UVFvMUVBRkpUR0tFaGRqcDhqY09jZmhZbDdZNGJkajV1Ymc2RkEzUkdNNTZGdzdabVFvMzVkMk5zOFoxUnJqNnF0aVNFWTRpWVV6Z2pqT3VuZjJubHVNSW9hZEl4M1hrRmZ3NFE?oc=5",
-"urls": [
-"https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide"
-]
 },
 "4c839444bde8": {
 "coin": "bitcoin",
@@ -1490,7 +1458,7 @@
 "Cointribune",
 "International Business Times, Singapore Edition"
 ],
-"t": 1796584601.4894407,
+"t": 1796589555.185838,
 "t0": 1796569060.0,
 "tgtext": "",
 "title": "Robert Kiyosaki Exits Crypto Over AI Hacking Fears, Warns of 'Massive Crash' and Possible Depression",
@@ -1950,7 +1918,7 @@
 "srcs": [
 "CryptoQuant"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796572900.0,
 "tgtext": "",
 "title": "Bitcoin Reserves on Binance Rise by Over 30,000 BTC Since Early December",
@@ -2305,7 +2273,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796581151.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
@@ -2361,7 +2329,7 @@
 "srcs": [
 "TIKR.com"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796585336.0,
 "tgtext": "",
 "title": "Strategy Has $4.5 Billion to Ride Out Bitcoin\u2019s Quantum Scare. Monday\u2019s Filing Shows the Burn Rate",
@@ -2474,7 +2442,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1796588293.4075148,
+"t": 1796589249.2673743,
 "t0": 1796577874.0,
 "tgtext": "",
 "title": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion",
@@ -2827,7 +2795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796570655.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"",
@@ -3131,7 +3099,7 @@
 "srcs": [
 "Citation Needed by Molly White"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796574653.0,
 "tgtext": "",
 "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
@@ -3204,7 +3172,7 @@
 "CryptoRank",
 "TradingView"
 ],
-"t": 1796588889.59521,
+"t": 1796589555.185838,
 "t0": 1796581038.0,
 "tgtext": "",
 "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
@@ -3774,45 +3742,45 @@
 "starknet": 1796566450.693164
 },
 "probs": {
-"0499e433c1aa": 0.027,
-"073b705e89e2": 0.01,
+"0499e433c1aa": 0.01,
+"073b705e89e2": 0.004,
 "08a7f398f3dc": 0.026,
-"0a3b90caebd8": 0.089,
-"27d0591e55b3": 0.022,
+"0a3b90caebd8": 0.914,
+"27d0591e55b3": 0.04,
 "34598fb6eca6": 0.041,
-"41dcfdf57aff": 0.038,
+"4204a175deee": 0.024,
 "42ee92c1267a": 0.841,
-"47d11788e0da": 0.01,
-"4a1a6c32f229": 0.347,
-"5325348116b0": 0.044,
-"53d0f90dade3": 0.024,
-"56b827b71dc0": 0.048,
+"47d11788e0da": 0.017,
+"4c9a4bbd5e1c": 0.014,
+"56b827b71dc0": 0.119,
 "57397e574e14": 0.02,
 "653da6ad3329": 0.014,
-"82b822430816": 0.029,
-"85aadad138ba": 0.011,
-"88505e4a6eff": 0.008,
-"907afeb3e94c": 0.06,
-"92ab5119ecef": 0.081,
-"92f4435f301a": 0.023,
+"7ab9e8efbe3e": 0.202,
+"82b822430816": 0.053,
+"88505e4a6eff": 0.015,
+"907afeb3e94c": 0.108,
+"92ab5119ecef": 0.132,
+"92f4435f301a": 0.017,
 "94e43706eceb": 0.005,
-"9a1d4daa2f02": 0.013,
-"9ddade2a5ad9": 0.016,
+"9a1d4daa2f02": 0.056,
+"9ddade2a5ad9": 0.03,
 "9fedd419008b": 0.022,
 "a4a9c562c918": 0.023,
 "a5ce11d30cf8": 0.031,
-"b86eb9fef23f": 0.059,
-"bf088c1d29cb": 0.009,
-"c517666376f9": 0.081,
+"a6fd18ac0b7c": 0.025,
+"aa7b93ff9f45": 0.053,
+"b86eb9fef23f": 0.042,
+"bf088c1d29cb": 0.017,
+"c33db67babd4": 0.026,
+"c517666376f9": 0.032,
 "cb4963a1b08a": 0.055,
-"d2476560c437": 0.111,
-"d2aeac7f2f3b": 0.022,
+"d2aeac7f2f3b": 0.041,
 "d3f45db80366": 0.023,
 "d603094d997f": 0.041,
 "d6ecd368cc46": 0.133,
-"dd9371280dfd": 0.023,
-"eaa94c06499d": 0.014,
-"eafd902b2d31": 0.011,
+"dd9371280dfd": 0.041,
+"e95fa280896b": 0.036,
+"eafd902b2d31": 0.021,
 "f3f69acc9abf": 0.018
 },
 "sent": [
@@ -5510,65 +5478,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"0a3b90caebd8",
+37,
+322,
+6
+],
+[
 "42ee92c1267a",
-25,
-311,
+24,
+322,
 2
 ],
 [
 "b65405960d49",
-2,
-304,
+0,
+315,
 1
 ],
 [
 "4a1a6c32f229",
 10,
-7,
+18,
 1
 ],
 [
 "7ab9e8efbe3e",
-7,
-266,
+20,
+278,
+1
+],
+[
+"d2476560c437",
+9,
+248,
 1
 ],
 [
 "d6ecd368cc46",
 41,
-131,
+142,
 2
 ],
 [
-"d2476560c437",
-11,
-237,
-1
-],
-[
-"0a3b90caebd8",
-38,
-311,
-5
-],
-[
 "92ab5119ecef",
-25,
-59,
+40,
+70,
 1
 ],
 [
-"c517666376f9",
-20,
-109,
-1
+"56b827b71dc0",
+29,
+342,
+4
 ],
 [
 "907afeb3e94c",
-10,
-129,
+25,
+140,
 1
 ]
 ],
-"top_at": 1796588889.59521
+"top_at": 1796589555.185838
 }
