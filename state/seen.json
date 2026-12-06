@@ -733,7 +733,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796562981.0,
 "tgtext": "Asia weekly TOP10 crypto news\n\nSouth Korea FX Act Takes Effect, SBI Plans Crypto-Backed Loans in 2027, Russia's T-Bank Launches Crypto Wallet, MAS Rejects Deposit Insurance for Crypto Investors, India Probes $433M Crypto-Linked Transfers\n\nFor the complete article and weekly curated reports, subscribe to our Substack: \u2014 link",
 "title": "Asia weekly TOP10 crypto news",
@@ -790,7 +790,7 @@
 "CoinGape",
 "Cryptonews.net"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796575257.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction Ahead of the December 8\u20139 FOMC Meeting",
@@ -850,7 +850,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796566883.0,
 "tgtext": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw\n\nThe Ethereum Foundation warned on December 6 that the BN254 elliptic curve, used by Tornado Cash and other SNARK-based systems, should now be treated as insecure even against classical, non-quantum attackers. It advised Tornado Cash users to withdraw funds over the coming weeks and urged applications including RAILGUN, Privacy Pools, rollups and bridges using BN254 proofs to reassess their security. The Foundation stressed that Ethereum L1 and ETH or tokens held in ordinary wallets are unaffected.\n\nVitalik Buterin said the BN254 elliptic curve already offers only around 78 bits of security, even without new attacks. Unconfirmed reports suggest that elliptic curve cryptography may have been significantly weakened. If such attacks compound BN254\u2019s existing structural weaknesses, its security could fall to around 60 bits, potentially leaving it vulnerable to high-cost attacks, though the exact security threshold remains uncertain. BLS12-381 may also become vulnerable to nation-state attackers. Ethereum has been further accelerating its plans to transition to a basic post-quantum consensus mechanism in recent days. Vitalik also supports deploying leanPCS on mainnet as soon as possible to enable quantum-resistant privacy protocols. \u2014 link\nJUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw",
@@ -1183,7 +1183,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796570230.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump calls for the Fed to make a \"giant\" interest rate cut.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.\n\nNews | Markets | YouTube",
 "title": "Donald Trump says US rates are \"far too high\" and calls for a \"giant\" Fed rate cut, days before the Fed's Dec 8-9 meeting.",
@@ -1532,7 +1532,7 @@
 "Cointribune",
 "International Business Times, Singapore Edition"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796569060.0,
 "tgtext": "",
 "title": "Robert Kiyosaki Exits Crypto Over AI Hacking Fears, Warns of 'Massive Crash' and Possible Depression",
@@ -1992,7 +1992,7 @@
 "srcs": [
 "CryptoQuant"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796572900.0,
 "tgtext": "",
 "title": "Bitcoin Reserves on Binance Rise by Over 30,000 BTC Since Early December",
@@ -2571,7 +2571,7 @@
 "Bitcoin Magazine",
 "Yahoo Finance"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796573665.0,
 "tgtext": "",
 "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
@@ -2830,7 +2830,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796570655.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Donald Trump says \"there is no real inflation, there is deflation.\"",
@@ -3134,7 +3134,7 @@
 "srcs": [
 "Citation Needed by Molly White"
 ],
-"t": 1796583369.9152672,
+"t": 1796583983.7997365,
 "t0": 1796574653.0,
 "tgtext": "",
 "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain",
@@ -3186,6 +3186,20 @@
 "urls": [
 "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"d6ecd368cc46": {
+"coin": "ripple",
+"src": "TradingView",
+"srcs": [
+"CryptoRank",
+"TradingView"
+],
+"t": 1796583983.7997365,
+"t0": 1796581038.0,
+"tgtext": "",
+"title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUjRQWVNWQUVUMnBnQzlLeDRuR2xNNnlvRmJqY1ZOd2RvMk1rLVMyRDdONXNmM2NHMEJuRFR4ZnJhYVlYMUdEU01NNlI2cDU2VVA0YTExUExhdXYtWlIwNW5YOFJ2aUJNdkdmT1J2VU1WQWJVaTVFZU9pMnBTTmpKNnNjUTZzZUdoYkM1THBrVG1XVVY5U2JUZ0EtbjhEc0FlN0Z3SWd2MllRYWJ5aE10UHkzaXhCT19hcVJj?oc=5",
+"urls": []
 },
 "d9b5e4e11322": {
 "coin": "",
@@ -3733,7 +3747,7 @@
 "Crypto News",
 "CryptoRank"
 ],
-"t": 1796580905.3539567,
+"t": 1796583678.2988703,
 "t0": 1796562560.0,
 "tgtext": "",
 "title": "Bitcoin price rebounds above $46K as Starknet surges 64%, Algorand jumps 15%: Market watch",
@@ -3766,7 +3780,6 @@
 },
 "probs": {
 "0499e433c1aa": 0.01,
-"05ea568c5f41": 0.029,
 "073b705e89e2": 0.01,
 "30aa4475c11c": 0.099,
 "32f7dd50133f": 0.928,
@@ -3779,16 +3792,15 @@
 "53d0f90dade3": 0.044,
 "56b827b71dc0": 0.187,
 "5a7604446689": 0.065,
-"5aca6aa11998": 0.009,
 "647ac8699ec3": 0.03,
-"690fdf2612eb": 0.065,
-"6fcfc3561673": 0.071,
 "7694c3f6253f": 0.01,
 "7ab9e8efbe3e": 0.119,
 "82b822430816": 0.053,
 "94e43706eceb": 0.005,
 "962dc3faddbb": 0.042,
 "9a1d4daa2f02": 0.013,
+"9ddade2a5ad9": 0.016,
+"9fedd419008b": 0.081,
 "a4a9c562c918": 0.023,
 "a4ffd81f0e53": 0.09,
 "a6fd18ac0b7c": 0.025,
@@ -3800,11 +3812,13 @@
 "d2aeac7f2f3b": 0.022,
 "d3f45db80366": 0.023,
 "d603094d997f": 0.074,
+"d6ecd368cc46": 0.133,
 "dd9371280dfd": 0.023,
-"e1b02ad8402d": 0.014,
+"e4c9726db85b": 0.025,
 "e95fa280896b": 0.019,
 "eb29f073f6bc": 0.009,
-"f03cab1210b8": 0.013
+"f03cab1210b8": 0.013,
+"fde5c7e2211a": 0.088
 },
 "sent": [
 {
@@ -5502,64 +5516,64 @@
 "top": [
 [
 "32f7dd50133f",
-43,
-275,
+41,
+285,
 5
 ],
 [
 "42ee92c1267a",
-37,
-219,
+36,
+229,
 2
 ],
 [
 "b65405960d49",
-14,
-212,
+13,
+222,
 1
 ],
 [
 "56b827b71dc0",
-43,
-238,
+41,
+249,
 4
 ],
 [
 "2e2eb68ac00f",
 0,
-340,
+350,
 1
+],
+[
+"d6ecd368cc46",
+49,
+49,
+2
 ],
 [
 "7ab9e8efbe3e",
 18,
-174,
+185,
 1
 ],
 [
 "d2476560c437",
 18,
-145,
+156,
 1
 ],
 [
 "30aa4475c11c",
 20,
-135,
+145,
 2
 ],
 [
 "a4ffd81f0e53",
 30,
-162,
+172,
 2
-],
-[
-"9fedd419008b",
-10,
-22,
-1
 ]
 ],
-"top_at": 1796583369.9152672
+"top_at": 1796583983.7997365
 }
