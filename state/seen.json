@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796562768.961814,
 1796567987.8866367,
 1796573179.2784104,
 1796590785.0080867,
@@ -15,9 +14,28 @@
 1796609972.783403,
 1796632608.622625,
 1796639055.9414644,
-1796648954.6086638
+1796648954.6086638,
+1796649264.4769537
 ],
 "menu": {
+"0046aba55a79": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"BigGo Finance",
+"Crypto Briefing",
+"The Block",
+"Watcher.Guru"
+],
+"t": 1796649569.6333747,
+"t0": 1796639700.0,
+"tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru",
+"title": "Michael Saylor\u2019s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+"url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+"urls": [
+"https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+]
+},
 "0107a5f1bd53": {
 "coin": "bitcoin",
 "src": "Yahoo Finance",
@@ -62,20 +80,6 @@
 "tgtext": "This whale sold 17,183 $ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 $ETH ($28.71M) at $1,691 2 hours ago.  He lost 199 $ETH ($339K) in the process!  https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3CB93c20F70c3389EA254 https://x\u2026",
 "title": "This whale sold 17,183 ETH ($28.68M) at $1,669 just yesterday, only to buy back 16,984 ETH ($28.71M) at $1,691 2 hours ago. He lost 199 ETH ($339K) in the process! https://arkm.com/explorer/address/0x4b6bc2F5B31341AfbFc3",
 "url": "https://t.me/lookonchainchannel/11481",
-"urls": []
-},
-"02ef6476e1b9": {
-"coin": "bitcoin",
-"src": "BeInCrypto",
-"srcs": [
-"BeInCrypto",
-"Crypto Briefing"
-],
-"t": 1796476259.6331275,
-"t0": 1796454668.0,
-"tgtext": "",
-"title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SalB6bnFpc2hHRE9JSlUzR3Y5c1B6cy1NeE96aG4zWE9xVTNMSHM4X2NyWXQteHFuSGV0VFhiWHNqcnhDNnNPeDJDQ2FiR21mSE5Sbk4yaGRwQlJpWk9nZ1RpcU5Zakh1UHJOWGtXcktZaGhweTVJQnpR?oc=5",
 "urls": []
 },
 "03bd1f8ac4a2": {
@@ -345,7 +349,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796635522.0,
 "tgtext": "",
 "title": "PEPE Coin Price Jumps 15% as Meme Token Defies Crypto Market Crash: Can the Rally Last?",
@@ -541,7 +545,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796647293.0,
 "tgtext": "A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk bought 29.8M $STRK ($1.76M).\n\nhttps://arkm.com/explorer/address/0xd2930c5e03543B4A7DC06c48AcB12245eb2eDeAc",
 "title": "A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk bought 29.8M STRK ($1.76M).",
@@ -1002,7 +1006,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796641040.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 UK announces plans to expand use of digital assets across its financial markets.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 UK announces plans to expand use of digital assets across its financial markets.",
@@ -1053,13 +1057,11 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph",
-"Crypto Briefing",
-"Watcher.Guru"
+"Cointelegraph"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796648648.0,
-"tgtext": "\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 BTC over the past week, bringing its total holdings to 853,000 BTC.\n\nNews | Markets | YouTube\nJUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru",
+"tgtext": "\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 BTC over the past week, bringing its total holdings to 853,000 BTC.\n\nNews | Markets | YouTube",
 "title": "Michael Saylor\u2019s Strategy buys another 500 BTC over the past week, bringing its total holdings to 853,000 BTC.",
 "url": "https://t.me/cointelegraph/73780",
 "urls": []
@@ -1387,7 +1389,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796628070.0,
 "tgtext": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT\n\nAccording to an official announcement, South Korea\u2019s largest crypto exchange, Upbit, plans to list Starknet (STRK) against KRW at 16:40 KST on December 7. Starknet is a zero-knowledge proof-based Layer 2 blockchain network designed to improve Ethereum\u2019s scalability.\n\nUpbit announced that it will list Sapien (SAPIEN) against BTC and USDT at 18:30 KST on December 7. Sapien is a blockchain-based data infrastructure project. \u2014 link",
 "title": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT",
@@ -1624,7 +1626,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796638110.0,
 "tgtext": "\ud83c\uddec\ud83c\udde7 JUST IN: The UK\u2019s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.\n\nhttps://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028\n\nNews | Markets | YouTube",
 "title": "The UK\u2019s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.",
@@ -2954,6 +2956,20 @@
 "url": "https://t.me/lookonchainchannel/11491",
 "urls": []
 },
+"e4c998484bf6": {
+"coin": "usd1-wlfi",
+"src": "StealthEX.io",
+"srcs": [
+"Altcoin Buzz",
+"StealthEX.io"
+],
+"t": 1796649264.4769537,
+"t0": 1796643450.0,
+"tgtext": "",
+"title": "Weekly News: Crypto Crash, Quantum Fears, USD1 Probe & Binance Hack Recovery",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGFrbW9DdXF2bXRtRnVKVi1sSXRYZUd4TjJuaFBObXdUNGRRQXVGSlBveUhTVzBIVUdfQy1mSkdsT3lDX3JEUlNGamItUE1vdTlLOTN3TjJXckpJREpIZ3Q4MjdhOUVOLS1FS24xZm1udWd4eDB6Z3Q1Mk5wbl9UY2N2SzFYZkkxN0pTY21Ya2dZTnpYWnc?oc=5",
+"urls": []
+},
 "e59c06946b66": {
 "coin": "ethereum",
 "src": "Cointelegraph",
@@ -2965,6 +2981,20 @@
 "tgtext": "\ud83d\udea8 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.\n\nNews | Markets | YouTube",
 "title": "TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
 "url": "https://t.me/cointelegraph/73772",
+"urls": []
+},
+"e60464d31f3a": {
+"coin": "bitcoin",
+"src": "Crowdfund Insider",
+"srcs": [
+"Crowdfund Insider",
+"Wu Blockchain"
+],
+"t": 1796649569.6333747,
+"t0": 1796648097.0,
+"tgtext": "Strategy Buys 500 BTC for $24.1M, Uses $292.7M in MSTR Proceeds to Repurchase STRC\n\nStrategy purchased 500 BTC for $24.1 million at an average price of $48,270, bringing its total holdings to 853,000 BTC, acquired for approximately $64.32 billion at an average cost of $75,409. During the same period, it raised $319.7 million through MSTR stock sales, using $292.7 million to repurchase 3.03 million STRC shares and $24.1 million to buy Bitcoin. Its USD Reserve and USD Cash stood at $3.70 billion and $813.5 million, respectively, as of December 6. \u2014 link",
+"title": "Strategy\u2019s (MSTR) 852,500 Bitcoin (BTC) Position Now $26.8 Billion Underwater as MSTR Drops to $64.40",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGlpOENWNGdaYlJPaGVBRDJQcG5vVnI1WEpMTkRVOF9JR2JpQnV0QlkzZ245dkhEYzV1RUIxelFia1BYQUREbWJKOWFKODlEd1VJYXJUczlNc3NiN0lvVmE5eTg3MWpwc0tGZDFGZ052M25XRDR3VjdDSVlvcFE1N2Y3R3NLOFh0V3d1LTFXVGtYUXRvSW9wN2tkUFJhaXZGS3JVVmtuXy11SUE1SjFqVWU1cWphOFhWVjdrdF82RGg3VjBOcXdkY3BIQlZEakV4R0R4Nlp5WTVfUQ?oc=5",
 "urls": []
 },
 "e6c674dcbcd6": {
@@ -3110,7 +3140,7 @@
 "srcs": [
 "Coingecko"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796637294.0,
 "tgtext": "",
 "title": "Crypto Liquidation Heatmap: BTC, ETH, SOL Liquidation Levels",
@@ -3177,7 +3207,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796648954.6086638,
+"t": 1796649569.6333747,
 "t0": 1796644675.0,
 "tgtext": "JUST IN: Tesla $TSLA ends merger talks with SpaceX $SPCX after failing to agree on valuation.\n\n@WatcherGuru\nJUST IN: Tesla $TSLA crashes 10% to $371 pre-market after ending merger talks with SpaceX $SPCX.\n\n@WatcherGuru",
 "title": "Tesla TSLA crashes 10% to $371 pre-market after ending merger talks with SpaceX SPCX.",
@@ -3254,13 +3284,13 @@
 "starknet": 1796566450.693164
 },
 "probs": {
-"0046aba55a79": 0.067,
+"0046aba55a79": 0.994,
 "06f95c716e3f": 0.11,
 "0c7c04b144c5": 0.045,
 "164f06503c6f": 0.253,
 "192a45a48c98": 0.127,
-"1ae5f84dbaae": 0.135,
 "1b22495e6516": 0.241,
+"1f48f767eeaf": 0.072,
 "24ce5103b521": 0.421,
 "2c9f2f24902a": 0.148,
 "38a5c22e6d9f": 0.127,
@@ -3269,31 +3299,31 @@
 "482a3e284f6e": 0.139,
 "48d1970b41e7": 0.286,
 "4a77d9219775": 0.116,
-"4fad3ab1ac50": 1.0,
+"4fad3ab1ac50": 0.996,
 "5374cbdb42ab": 0.065,
 "664bf7552374": 0.2,
-"7a51185a7379": 0.237,
 "80e95d28aec9": 0.3,
-"822277d1d31d": 0.78,
-"829d3d8c5f67": 0.033,
+"822277d1d31d": 0.655,
 "829dc5fcb754": 0.269,
+"865c681ff999": 0.285,
+"93cdc991df84": 0.193,
 "9f8bbfdd9475": 0.375,
 "ad3b8778088d": 0.287,
 "b3395d0f5dcf": 0.189,
 "b71ddf128d08": 0.123,
 "bd53f72c4d9a": 0.25,
+"c65531e3212b": 0.128,
 "c82d0dae5164": 0.041,
-"d06c2e9f4ace": 0.233,
 "d60b7924ec66": 0.074,
 "dcf46d0d9d5d": 0.231,
 "de06f2c8f144": 0.055,
 "e04db0cc168b": 0.339,
 "e11d512e9ed7": 0.213,
 "e4c998484bf6": 0.209,
-"e60464d31f3a": 0.161,
+"e60464d31f3a": 0.982,
 "f416d8f38575": 0.435,
 "f5aa627ba591": 0.174,
-"f8e89f0e6b92": 0.829
+"f8e89f0e6b92": 0.779
 },
 "sent": [
 {
@@ -4602,6 +4632,38 @@
 "total",
 "week"
 ]
+},
+{
+"e": [
+"billion",
+"drops",
+"mstr",
+"now",
+"position",
+"strategy",
+"underwater"
+],
+"k": [],
+"t": 1796649264.4769537,
+"u": [
+"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGlpOENWNGdaYlJPaGVBRDJQcG5vVnI1WEpMTkRVOF9JR2JpQnV0QlkzZ245dkhEYzV1RUIxelFia1BYQUREbWJKOWFKODlEd1VJYXJUczlNc3NiN0lvVmE5eTg3MWpwc0tGZDFGZ052M25XRDR3VjdDSVlvcFE1N2Y3R3NLOFh0V3d1LTFXVGtYUXRvSW9wN2tkUFJhaXZGS3JVVmtuXy11SUE1SjFqVWU1cWphOFhWVjdrdF82RGg3VjBOcXdkY3BIQlZEakV4R0R4Nlp5WTVfUQ?oc=5",
+"https://t.me/wublockchainenglish/27086"
+],
+"w": [
+"$26",
+"$64",
+"500",
+"852",
+"billion",
+"bitcoin",
+"btc",
+"drops",
+"mstr",
+"now",
+"position",
+"strategy",
+"underwater"
+]
 }
 ],
 "stories": {},
@@ -4609,64 +4671,64 @@
 "top": [
 [
 "4fad3ab1ac50",
-52,
-5,
-3
+18,
+15,
+1
+],
+[
+"0046aba55a79",
+69,
+164,
+4
+],
+[
+"e60464d31f3a",
+49,
+25,
+2
 ],
 [
 "f8e89f0e6b92",
 28,
-71,
-1
-],
-[
-"822277d1d31d",
-20,
-181,
-2
-],
-[
-"30010be886d9",
-16,
-28,
+82,
 1
 ],
 [
 "4be51b81b67f",
 10,
-132,
+142,
 1
 ],
 [
 "683c0e14ab95",
 0,
-348,
+358,
+1
+],
+[
+"822277d1d31d",
+19,
+191,
+2
+],
+[
+"30010be886d9",
+16,
+38,
 1
 ],
 [
 "1c9016a91f9d",
-15,
-224,
+13,
+234,
 1
 ],
 [
 "f416d8f38575",
-24,
-194,
-1
-],
-[
-"24ce5103b521",
-20,
-152,
-2
-],
-[
-"437ff576f66f",
 22,
-277,
-2
+205,
+1
 ]
 ],
-"top_at": 1796648954.6086638
+"top_at": 1796649569.6333747
 }
