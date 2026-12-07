@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796544306.248606,
 1796547689.6368601,
 1796555410.4505532,
 1796557241.3357284,
@@ -16,7 +15,8 @@
 1796603703.7830198,
 1796606176.5572505,
 1796609669.1053603,
-1796609972.783403
+1796609972.783403,
+1796632608.622625
 ],
 "menu": {
 "0107a5f1bd53": {
@@ -112,7 +112,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796612224.0,
 "tgtext": "Trader \"notprofitabl\" bet $1.17M that Bitcoin would not drop to $45,000 by Dec 31, 2026, when the odds were 76.5%.\n\nHe lost the bet and his entire $1.17M.\n\nhttps://polymarket.com/0x42d150e0171590b28332a61b3f4cfca0a34cdab6",
 "title": "Trader \"notprofitabl\" bet $1.17M that Bitcoin would not drop to $45,000 by Dec 31, 2026, when the odds were 76.5%.",
@@ -138,7 +138,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796625396.0,
 "tgtext": "\ud83d\udea8 UPDATE: Bitcoin holders had more than 12 million BTC underwater on Saturday, the most pain since 2019 and worse than the FTX bottom, per Glassnode.\n\nNews | Markets | YouTube",
 "title": "Bitcoin holders had more than 12 million BTC underwater on Saturday, the most pain since 2019 and worse than the FTX bottom, per Glassnode.",
@@ -709,19 +709,6 @@
 "url": "https://t.me/lookonchainchannel/11466",
 "urls": []
 },
-"354ff228a62a": {
-"coin": "bitcoin",
-"src": "JournalArta",
-"srcs": [
-"JournalArta"
-],
-"t": 1796459452.8498921,
-"t0": 1796456467.0,
-"tgtext": "",
-"title": "Crypto Market Sees $3.65 Billion Liquidated in 24 Hours as BTC Falls",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2lldlBvZzJtcW5la1lwdDZIWmJnTEtWejZ3RUs1cGtHZ2RKVHdfN04wTjh1LXRDdEtsTzhlTHFncFZNU0NNOVRuNFRMX2xmQmlQRS1GWE91RDZ2UDhlQ0ZBSXpFcEd4VXlwUUpHOHQzTmtzVHlwOW1LUXh4Wjg2a3JQTTE3cWFNSl8zTmppTGZZVVk0a3ZFVFM0ZE5kRDU3RExvTWtMTQ?oc=5",
-"urls": []
-},
 "38570ec7ad32": {
 "coin": "",
 "src": "BigGo Finance",
@@ -796,7 +783,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796626182.0,
 "tgtext": "DEX volume on #TRON surged 79.24% to $786.63M last week.\n\nhttps://defillama.com/chain/tron?dexsVolume=true&tvl=false&groupBy=weekly",
 "title": "DEX volume on TRON surged 79.24% to $786.63M last week.",
@@ -1305,19 +1292,6 @@
 "url": "https://t.me/wublockchainenglish/27076",
 "urls": []
 },
-"5d8f7cb26688": {
-"coin": "",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796459452.8498921,
-"t0": 1796437883.0,
-"tgtext": "Dip-buying whale 7 Siblings is back again!\n\nOver the past 3 hours, they spent $20M to buy 14,056 $ETH at $1,423.\n\nhttps://arkm.com/explorer/address/0x5fFcDB28B8cC958aFe052947D43CB6aF04833c37\nhttps://x.com/lookonchain/status/2128460304581562674\nHackers are buying the $ETH dip again!\n\nHacker 0xa42C sold 1,195 $ETH ($3.94M) at $3,294 over a year ago and bought back 2,567 $ETH ($3.94M) at $1,534 5 hours ago.\n\nHe gained 1,372 $ETH ($1.9M) just by trading, without hacking!\n\nThis hacker trades better than many of us.\n\nhttps://arkm.com/explorer/address/0xa42CE11D44590214156D5145BD1689f3605cA8F4\nhttps://arkm.com/explorer/address/0x231aEa371105c783ad75E2c81C19a05Dc3c0D00c",
-"title": "Dip-buying whale 7 Siblings is back again!",
-"url": "https://t.me/lookonchainchannel/11451",
-"urls": []
-},
 "5fcb6f689f9b": {
 "coin": "bitcoin",
 "src": "UrduPoint",
@@ -1350,7 +1324,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796623200.0,
 "tgtext": "",
 "title": "Bebop Says $5.24 Million Frozen After Dec. 5 Exploit",
@@ -1449,7 +1423,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796628070.0,
 "tgtext": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT\n\nAccording to an official announcement, South Korea\u2019s largest crypto exchange, Upbit, plans to list Starknet (STRK) against KRW at 16:40 KST on December 7. Starknet is a zero-knowledge proof-based Layer 2 blockchain network designed to improve Ethereum\u2019s scalability.\n\nUpbit announced that it will list Sapien (SAPIEN) against BTC and USDT at 18:30 KST on December 7. Sapien is a blockchain-based data infrastructure project. \u2014 link",
 "title": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT",
@@ -1499,19 +1473,6 @@
 "tgtext": "",
 "title": "Ethereum (ETH) Price Prediction: $1,300 Cycle Support Faces Crucial Test as Weekly RSI Hits 27 and ETH/BTC Strengthens",
 "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNalZ2ZXF1bE5qd29qMExYMnRvS2hmblBYM3ZDQXR3N3Y1ZFliV0RuX3JhNmVGeTdKdnZsSUt3anZTNE05WXVHRDdjaXN0RkpHWko3Zkd1ZUpvUHl3THBoamlRSFpuTVg5d0xqdGdlOUg0Q1A0UVM3Z0ZrbUFaVzc5WGNxZ2g2TGN2ZXBPZk56aThxN0lkdW8yd25yUng0bjlpZkp6eE9EcmNMaVpWamVBV0ZXWnE4WThINTdxLXd0cU1LRm9LZ19EWDZoWV83UXRqU2hBTGtvZ1VhaUFpZm1mdg?oc=5",
-"urls": []
-},
-"6c07597b281c": {
-"coin": "bitcoin",
-"src": "Apa.az",
-"srcs": [
-"Apa.az"
-],
-"t": 1796459452.8498921,
-"t0": 1796448300.0,
-"tgtext": "",
-"title": "Bitcoin price decline triggers one of the largest liquidations of traders' positions in history",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVljWVkxMmdUaDRVNDNxbW9kZTRseW8wb3VxRUIybmZCX21adEhFOEF2aUprVzNVTDEyaDljVG5rQTVQYmFucmEzWENwMUZZUXkwRnZ6OVdnUlgzWXdJZHBmYnlzSWRVOURfZmNzcjBFbWVhcWhPWllpd1ktWTlMb1dmV0hCTEJpUUZjTUJPbXlzd2h5Vm0xVTdWaGhYNEhxd0hTZ0t1NFNjNllTWXI3UjBoQ09Gdi1paUpDZEl1OEdkVTdq?oc=5",
 "urls": []
 },
 "6da08ed3dc96": {
@@ -1630,19 +1591,6 @@
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkFMWEZ0azNPcmdMWUNxcExGLXI3VWZMTEdWNC01VHliTEJVZnBBRkdJVW9iM2lIU1hVM3FvRXVKTVA4V283ajBrdGRMTHF3NTJoTWw0bFNLM3dXX2x0YzlnWDNESGgyQkUyV3p4X1VhZUlaYmFFWUY1MnRBNkZkLU80S3REbExnMVNyc1VWbw?oc=5",
 "urls": []
 },
-"746cc46bf793": {
-"coin": "ethereum",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796459760.3387876,
-"t0": 1796438445.0,
-"tgtext": "Hackers are buying the $ETH dip again!\n\nHacker 0xa42C sold 1,195 $ETH ($3.94M) at $3,294 over a year ago and bought back 2,567 $ETH ($3.94M) at $1,534 5 hours ago.\n\nHe gained 1,372 $ETH ($1.9M) just by trading, without hacking!\n\nThis hacker trades better than many of us.\n\nhttps://arkm.com/explorer/address/0xa42CE11D44590214156D5145BD1689f3605cA8F4\nhttps://arkm.com/explorer/address/0x231aEa371105c783ad75E2c81C19a05Dc3c0D00c",
-"title": "Hackers are buying the ETH dip again!",
-"url": "https://t.me/lookonchainchannel/11452",
-"urls": []
-},
 "779cd4a36e0c": {
 "coin": "bitcoin",
 "src": "Finbold",
@@ -1729,16 +1677,17 @@
 },
 "7eeb9bc9547c": {
 "coin": "bitcoin",
-"src": "Wu Blockchain",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796619486.0,
-"tgtext": "Spot Bitcoin ETFs Record $1.799 Billion in Weekly Net Outflows, the Second-Highest on Record\n\nFrom November 30 to December 4 (ET), spot Bitcoin ETFs recorded net outflows of $1.799 billion, the second-highest weekly total on record. Spot Ethereum ETFs recorded net outflows of $365 million, marking the tenth consecutive week of net outflows. \u2014 link",
-"title": "Spot Bitcoin ETFs Record $1.799 Billion in Weekly Net Outflows, the Second-Highest on Record",
-"url": "https://t.me/wublockchainenglish/27084",
+"tgtext": "Spot Bitcoin ETFs Record $1.799 Billion in Weekly Net Outflows, the Second-Highest on Record\n\nFrom November 30 to December 4 (ET), spot Bitcoin ETFs recorded net outflows of $1.799 billion, the second-highest weekly total on record. Spot Ethereum ETFs recorded net outflows of $365 million, marking the tenth consecutive week of net outflows. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.\n\nBTC: -$1.80B\nETH: -$364.61M\nSOL: -$5.42M\nXRP: +$2.83M\n\nNews | Markets | YouTube",
+"title": "ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.",
+"url": "https://t.me/cointelegraph/73777",
 "urls": [
 "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
 ]
@@ -2128,7 +2077,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796626729.0,
 "tgtext": "\ud83d\udea8 LATEST: Elon Musk thinks Bitcoin has \"plenty of time\" to deal with the AI threat to its cryptography.\n\nNews | Markets | YouTube",
 "title": "Elon Musk thinks Bitcoin has \"plenty of time\" to deal with the AI threat to its cryptography.",
@@ -2141,7 +2090,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796615401.0,
 "tgtext": "Forward Industries Chairman Kyle Samani Appears to Continue Selling SOL, With Linked Wallets Transferring $53.1 Million in SOL Over 10 Days\n\nAccording to Lookonchain, Forward Industries Chairman and early Solana investor Kyle Samani appears to be continuing to sell SOL. Over the past 10 days, two wallets linked to him, dogeftw.sol and kylesamani.sol, have transferred a total of 811,719 SOL worth approximately $53.1 million to FalconX and Wintermute. \u2014 link",
 "title": "Forward Industries Chairman Kyle Samani Appears to Continue Selling SOL, With Linked Wallets Transferring $53.1 Million in SOL Over 10 Days",
@@ -3053,7 +3002,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796615209.0,
 "tgtext": "Trader 0x9236 opened a 4x long on 13.04M $jellyjelly ($563K) on @Aster_DEX yesterday.\n\nHe's up $103.6K in just 1 day, a 73.67% return.\n\nhttps://www.asterdex.com/en/explorer/address/0x92366809EaCE1FD76C19f9CdBc9C4F0926A824C4",
 "title": "Trader 0x9236 opened a 4x long on 13.04M jellyjelly ($563K) on @Aster_DEX yesterday.",
@@ -3066,7 +3015,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796632247.7644706,
+"t": 1796632862.913784,
 "t0": 1796622443.0,
 "tgtext": "\ud83d\udea8 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.\n\nNews | Markets | YouTube",
 "title": "TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
@@ -3357,22 +3306,22 @@
 "057a41ccd7db": 0.08,
 "06a75bfd0e91": 0.35,
 "0b31ccc3e0e9": 0.214,
-"161a647dea14": 0.018,
+"161a647dea14": 0.033,
 "171bca7a2541": 0.021,
 "229f2a23534e": 0.049,
 "2f55199afb26": 0.107,
 "31995fdc5f36": 0.029,
-"3846e45c3006": 0.221,
+"3846e45c3006": 0.058,
 "3a651fe2afb8": 0.818,
 "3c91ecf867e8": 0.033,
 "45649bac896f": 0.017,
-"4a7b47d188f9": 0.188,
-"4afb6f025aca": 0.047,
+"4a7b47d188f9": 0.11,
 "4c36473554d5": 0.068,
+"59ce24d9dcf9": 0.03,
 "63f123e7173d": 0.257,
 "683c0e14ab95": 0.578,
 "685dfdb299e3": 0.046,
-"7eeb9bc9547c": 0.482,
+"7eeb9bc9547c": 0.951,
 "86a264ab6b0e": 0.04,
 "95196d3a47f7": 0.083,
 "954132ae39c4": 0.273,
@@ -3395,43 +3344,6 @@
 "fbb7ec01951d": 0.028
 },
 "sent": [
-{
-"e": [
-"breaches",
-"could",
-"estimated",
-"get",
-"levels",
-"liquidation",
-"loan",
-"media",
-"rekt",
-"trump"
-],
-"k": [
-"hack",
-"crash"
-],
-"t": 1796457612.717227,
-"u": [
-"https://news.google.com/rss/articles/CBMixwFBVV95cUxNQkVJLVVHWm9zbVVqZHQ1Q19CcGtXaTJFYmwxSkZPOFIxZFhlSEpJWExEUUJUZDdmcDhLb2FJN3otYnUxekFuQlc0R1NHVXVJNjFkdmx6c2RYYjk0WnFmSjNkYlJVVjktNEo4RUFPbG5nTTR6ejhxbkE5Sk8xdno4bUJtYlBJSjJ6MW1wdXIzM3ZSVTM5VGlRUFY3cFI3c3dST2t6aWpjY3d2V2xESzY1a09NT2w4TWQ1aV81Qk5uS2lGakx0V3JV?oc=5",
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnptY2Etd25lOEJNRXhnVGwteTZKV1haWmdJc3N2Vk9rbmF0ejNvYmlXdUJtcmIxZDU4dWF2OEQxT2xmZS1rQVdfWDFDRXFSOV9jaVNhN21xaEx3SXhHODJHYVZoNG1IeDhSU3RvNndwcVhBRzliQ3FzNUFnc08tUDhETjJ6aF8wM1pzZDIwclp5VXRQcVE?oc=5",
-"https://news.google.com/rss/articles/CBMidkFVX3lxTE9BLVZsbTM3bnlDN2RTSUlqaElhZF9qVlN2RE1oQ3RBenhWWWljVkFNT2ZYMm9tXzFmRVIycnNQY3ZHMHRDNjZidUxyTXBYZnVYRkpobTBmcXNLd0ZQTUZoZmhLZXEyVkFHcjg1cFpPaFVDVkVpcWc?oc=5"
-],
-"w": [
-"bitcoin",
-"breaches",
-"could",
-"estimated",
-"get",
-"levels",
-"liquidation",
-"loan",
-"media",
-"rekt",
-"trump"
-]
-},
 {
 "e": [
 "rekt",
@@ -4799,71 +4711,109 @@
 "strk",
 "upbit"
 ]
+},
+{
+"e": [
+"flows",
+"only",
+"sol",
+"xrp"
+],
+"k": [
+"etf",
+"record"
+],
+"t": 1796632557.7681303,
+"u": [
+"https://t.me/wublockchainenglish/27084",
+"https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDhrZlppSUpweUFKREZoUTdRVGNpeTR4MUJ3dVdLOHdGWFh1aFg0ZWpQVWphVU9DZFRUQWM3V3hWcUJlODVESjdSRHQxc1VuOC1ZMEJpWEN6RkttZ3owc1E2cXRNWWNPVkk1YkhaVmY5MS04dzZTdU5abC1Sdk9kbmc2NE1Wc3ZOMHcwWHREeVFaTEhqMHdmMmpZVDRpdS1aSWlJbg?oc=5",
+"https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+"https://t.me/cointelegraph/73777"
+],
+"w": [
+"btc",
+"etf",
+"etfs",
+"eth",
+"flows",
+"inflows",
+"last",
+"net",
+"only",
+"outflows",
+"recorded",
+"saw",
+"sol",
+"spot",
+"week",
+"while",
+"xrp"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"7eeb9bc9547c",
+81,
+223,
+3
+],
+[
 "95536717972a",
-3,
-281,
+2,
+291,
 1
 ],
 [
 "3a651fe2afb8",
 26,
-101,
+111,
 1
 ],
 [
 "683c0e14ab95",
 25,
-70,
+80,
 1
-],
-[
-"7eeb9bc9547c",
-58,
-213,
-2
 ],
 [
 "e4b8ffcfd1da",
 0,
-284,
+294,
 1
 ],
 [
 "06a75bfd0e91",
 31,
-114,
+124,
 1
 ],
 [
 "e59c06946b66",
 18,
-163,
+174,
 1
 ],
 [
 "048c0e244b8e",
-11,
-334,
+10,
+344,
 1
 ],
 [
 "954132ae39c4",
 33,
-92,
+102,
 1
 ],
 [
 "63f123e7173d",
 55,
-151,
+161,
 1
 ]
 ],
-"top_at": 1796632247.7644706
+"top_at": 1796632862.913784
 }
