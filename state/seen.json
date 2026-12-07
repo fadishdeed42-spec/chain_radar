@@ -66,12 +66,12 @@
 "urls": []
 },
 "02af08b032d5": {
-"coin": "",
+"coin": "bitcoin",
 "src": "CoinDesk",
 "srcs": [
 "CoinDesk"
 ],
-"t": 1796685288.4976006,
+"t": 1796686205.463663,
 "t0": 1796667791.0,
 "tgtext": "",
 "title": "BTC news: Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
@@ -266,40 +266,6 @@
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTmw4OFZneW9yaTRmSVN0QVZIakFQTm5RR1J3eVF5bnItSlhWd0VrSDVEZDc4TXVKOGNrOC1PaURhdmlsa0czV2NlWXBrNUdkclptQk1uYlZYeUNtTFNNb1ZQdEhBdDZWdkxyTm1XVGFWNXRhaVc1VnpTQ05BeTFjNEpja0t6NWZoaWc?oc=5",
 "urls": []
 },
-"14755ef0e695": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"The Block",
-"Watcher.Guru"
-],
-"t": 1796513343.3992686,
-"t0": 1796491884.0,
-"tgtext": "JUST IN: OpenAI & Anthropic $ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.\n\n\u2757 Source: WG News Terminal \n\n@WatcherGuru",
-"title": "OpenAI & Anthropic ANT jointly disclosed that their unreleased AI models discovered weaknesses in the cryptography that protects the internet.",
-"url": "https://t.me/WatcherGuru/16594",
-"urls": [
-"https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
-]
-},
-"177c07b13833": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Bitcoin Magazine",
-"The Block",
-"Wu Blockchain"
-],
-"t": 1796513650.8873208,
-"t0": 1796492228.0,
-"tgtext": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public\n\nAnthropic and OpenAI said in a joint statement that, in recent months, their researchers had independently discovered weaknesses in the underlying mathematics of some of the cryptography used to protect the internet while testing unreleased AI models. These weaknesses have always existed, do not affect the National Institute of Standards and Technology\u2019s (NIST) post-quantum cryptography standards, pose no immediate threat to the public, and are unrelated to Anthropic\u2019s recent papers on lattice cryptography.\n\nBoth companies have reported their findings to the US government and support its call to accelerate the transition to post-quantum cryptography. They are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems completing the migration earlier. Both companies have restricted access to the findings, tightened security around their most capable models, and are not publishing their methods or exact discovery timelines. They are also strengthening safeguards on their commercial and internal models to prevent them from helping develop new attacks on widely used cryptography. \u2014 link",
-"title": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public",
-"url": "https://t.me/wublockchainenglish/27073",
-"urls": [
-"https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-"https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
-]
-},
 "1c4d4041f6c1": {
 "coin": "bitcoin",
 "src": "BeInCrypto",
@@ -473,7 +439,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796665530.0,
 "tgtext": "JUST IN: Binance founder CZ says he has been buying Bitcoin almost every day for the past month.\n\n\"No selling. No leverage, spot only.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\nCZ: I\u2019ve Been Buying Bitcoin Almost Daily for a Month and Have Now Run Out of Stablecoins\n\nCZ said on X that he had accumulated more Bitcoin over the past month or so through near-daily dollar-cost averaging (DCA). He said he had not sold any Bitcoin or used leverage, making only spot purchases, and had now run out of stablecoins. \u2014 link",
 "title": "Binance founder CZ says he has been buying Bitcoin almost every day for the past month.",
@@ -516,7 +482,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796667301.0,
 "tgtext": "\ud83d\udea8 JUST IN: Rich Dad Poor Dad author Robert Kiyosaki says he bought his first Bitcoin at $23,000 and sold at a profit after prices started falling.\n\n\u201cI did not exit at the top, yet I sold \u2018in the money\u2019 still \u2018making money.\u2019\u201d\n\nNews | Markets | YouTube",
 "title": "Rich Dad Poor Dad author Robert Kiyosaki says he bought his first Bitcoin at $23,000 and sold at a profit after prices started falling.",
@@ -652,19 +618,6 @@
 "tgtext": "",
 "title": "Trump Media faces $25 million margin call after Bitcoin drop, report says",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbThkRUhUeEJldnJYc2JSTHQtbmh0VWZMQzlfN05RVlBDLUJ1cjk2OVB2N0pRNU1kUzAxbXBvQWNyY3hfSHdPWE5KN0diVkdmSDJleUc5U0xKOERqTjZZbDlZNEdDODJyUmxIajhJYmZkbENUYW9qeWUzZXp6Zw?oc=5",
-"urls": []
-},
-"345e10a86a4c": {
-"coin": "",
-"src": "The Cool Down",
-"srcs": [
-"The Cool Down"
-],
-"t": 1796513343.3992686,
-"t0": 1796492040.0,
-"tgtext": "",
-"title": "Trump family's crypto token falls below 2 cents as venture tries to avoid loan liquidation",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFUwVHZHLWpVQzQ2ZTZlYkZZQ0J6SEozbWlCQ2tORHFWbmxJaV93T2lHTlZHN2F5c3FHY0U4UndIRU91Ty1FNjBTRzEwSE5iRU01LXMtZGFUdWQxV3M4Z0RScnpBWWpDbFZHeE1leFBwTHhtMUJhT0ZxWEpjc2RESFRXWEU4QlJSeGUw?oc=5",
 "urls": []
 },
 "353cdf41a7a2": {
@@ -1255,7 +1208,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796681097.0,
 "tgtext": "JUST IN: Coinbase CEO Brian Armstrong says Bitcoin \"will be quantum/AI ready before it\u2019s needed.\"\n\n@WatcherGuru",
 "title": "Coinbase CEO Brian Armstrong says Bitcoin \"will be quantum/AI ready before it\u2019s needed.\"",
@@ -1464,7 +1417,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796667570.0,
 "tgtext": "JUST IN: Nvidia $NVDA board sued for reinstating Jensen Huang as CEO.\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Vice President JD Vance says Nvidia $NVDA CEO Jensen Huang is not being investigated.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Vice President JD Vance says Nvidia NVDA CEO Jensen Huang is not being investigated.",
@@ -1493,7 +1446,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796674885.0,
 "tgtext": "",
 "title": "Kalshi urges Supreme Court to pump the brakes on New Jersey's prediction market challenge",
@@ -2363,7 +2316,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796665839.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 Nvidia $NVDA made a \"secret agreement\" with the Chinese government in 2020 to bypass US chip export restrictions, CBS reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 JUST IN: Nvidia made a \u201csecret agreement\u201d with Beijing in 2020 to keep supplying GPU accelerators to the Chinese market, according to CBS News.\n\nNews | Markets | YouTube",
 "title": "Nvidia made a \u201csecret agreement\u201d with Beijing in 2020 to keep supplying GPU accelerators to the Chinese market, according to CBS News.",
@@ -2553,7 +2506,7 @@
 "Bitcoin Magazine",
 "Cointelegraph"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796677816.0,
 "tgtext": "\u26a1\ufe0f NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin\u2019s post-quantum security development.\n\nNews | Markets | YouTube",
 "title": "Coinbase commits $1M to Localhost Research to accelerate Bitcoin\u2019s post-quantum security development.",
@@ -2850,16 +2803,17 @@
 },
 "cc1f3ff126d9": {
 "coin": "",
-"src": "Invezz",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "Invezz",
 "Watcher.Guru"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796682843.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US State Department shuts down global payment tool after being hacked.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
-"title": "Explained: why a hack shut the State Department\u2019s SHIFTS payment tool",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXBfZVNBYjZmemMtMmM4N0JMbDBfVjU4NUNOZnRCMGVGb25aNmFvUENUVXVUQ3R4WHZmeVlpYnM3SkFkQkpkX2VZcWZOTlY5b2JHOHlPc3VjQjhNU25HUEVmNWU2aHk5bUVja1c4T2dHdm9kamgtS1Ftc0JGdENiMEhCNkdUTE5LM1JueUhBY1k5cmRsS0hULWJQYThiUDBUUlhqQndDSDNSQQ?oc=5",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US State Department shuts down global payment tool after being hacked.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: The US State Department shut down SHIFTS, its worldwide payment system, after hackers breached it two weeks ago, NBC News reports.\n\nNews | Markets | YouTube",
+"title": "The US State Department shut down SHIFTS, its worldwide payment system, after hackers breached it two weeks ago, NBC News reports.",
+"url": "https://t.me/cointelegraph/73800",
 "urls": []
 },
 "cc4169ddfcb4": {
@@ -3017,6 +2971,19 @@
 "tgtext": "",
 "title": "ApeChain Exploit Turns 1 APE Into 268M in One Transaction",
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GckhKQk1icENvR3ZMRElrcmhBTk5kb1M1a3VkNWdfOUh2TGV4dDVFREVsTExXdkFPVTRjSFlOV2dWdkg4aFdPNlVyd0EwTlI0Y2k3X2VFeFpzcHJzNGZCLXRNX0xVVURXWE1rTjJZYXJic3dFMW5F?oc=5",
+"urls": []
+},
+"d646e43f4c4b": {
+"coin": "bitcoin",
+"src": "Bitcoin News",
+"srcs": [
+"Bitcoin News"
+],
+"t": 1796686508.4757104,
+"t0": 1796679119.0,
+"tgtext": "",
+"title": "Bitcoin Price Taps $48K After 9 Red Weeks Tie the 2022 Record",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjNlamd5NElQRHBMdTRZeFZiWE5FZW1vOGVlSmMwSzZHMnJHekJ0ZVVVcFpYWEdIa2JxOFkwX05PZ0tFdUNGYk9rQ0U2NHVJX21iWGtwWGs3MDFOdkQ0Sl9VMFY5Sm5vdEtlLWtJNFNEY2d0Rkdkd3J1T0dqNGhjWjVkRi0zSWdmNVNWczdndGF1Q2NsNDRGdVlWaDhOekExSE53?oc=5",
 "urls": []
 },
 "d6ecd368cc46": {
@@ -3294,7 +3261,7 @@
 "srcs": [
 "Cryptopolitan"
 ],
-"t": 1796685898.0386763,
+"t": 1796686508.4757104,
 "t0": 1796674228.0,
 "tgtext": "",
 "title": "Binance\u2019s Abu Dhabi regulator \u201cquite glad\u201d with exchange\u2019s response after $6.3B hack",
@@ -3563,87 +3530,48 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"0109048fe7fc": 0.015,
-"0373da203ff3": 0.009,
 "08d16c66d67c": 0.021,
-"0d0aa289d0a0": 0.017,
 "0d84115fbb2f": 0.013,
 "0eac90361cbf": 0.014,
 "12b82f3331a6": 0.051,
+"172e7d6bcf33": 0.031,
 "19c201ef8162": 0.043,
 "354624fde4da": 0.017,
 "36beea7dde7e": 0.046,
+"3c72f568c12c": 0.012,
 "408214f053c0": 0.046,
 "4e2eb955a346": 0.032,
 "4e62288309d7": 0.037,
 "5114ad9d7c36": 0.08,
-"5203bb31b27a": 0.029,
-"56615157a52b": 0.025,
-"594ffda0196e": 0.123,
+"56615157a52b": 0.014,
 "5ab491a0fe49": 0.156,
 "5e7ed5049a03": 0.012,
 "5ed9c91f9ebe": 0.073,
 "612a4096cba7": 0.013,
+"62bd48ab7393": 0.022,
 "6cb51a940c6c": 0.275,
 "6d7e587195d2": 0.049,
-"6dda6c7d74c9": 0.177,
+"6dda6c7d74c9": 0.103,
 "6f3082dfe880": 0.079,
 "786501e731fe": 0.011,
 "7b698011aa74": 0.031,
+"86afe23ae008": 0.031,
 "8b23c5996012": 0.014,
 "aa6c65221df2": 0.011,
-"ae00b3bd2192": 0.013,
 "b3e362928f4a": 0.066,
 "b626a25c6b97": 0.091,
-"cc1f3ff126d9": 0.371,
+"bb69177fff86": 0.011,
+"bb9adbaf6d3b": 0.04,
+"cc1f3ff126d9": 0.847,
+"d646e43f4c4b": 0.096,
 "d82fa031b4ff": 0.025,
-"d869447080d5": 0.05,
+"d869447080d5": 0.066,
 "d97ca88d5e33": 0.026,
 "db7ef966dcf8": 0.083,
-"df814c3f70f3": 0.014,
 "e8e148acefb1": 0.118,
 "fb5b4c44da2d": 0.023
 },
 "sent": [
-{
-"e": [
-"wild"
-],
-"k": [],
-"t": 1796504659.745247,
-"u": [
-"https://t.me/cointelegraph/73753"
-],
-"w": [
-"about",
-"assets",
-"btc",
-"cap",
-"drop",
-"list",
-"market",
-"out",
-"ranked",
-"top",
-"wild"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796506807.6190126,
-"u": [
-"https://t.me/WatcherGuru/16598"
-],
-"w": [
-"000",
-"liquidated",
-"market",
-"week"
-]
-},
 {
 "e": [],
 "k": [],
@@ -4751,6 +4679,41 @@
 "secret",
 "supplying"
 ]
+},
+{
+"e": [
+"department",
+"nbc",
+"news",
+"shifts",
+"state"
+],
+"k": [
+"hack"
+],
+"t": 1796686205.463663,
+"u": [
+"https://t.me/WatcherGuru/16632",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmxCTnphMFFBSXBZUW1YdVFsZGE3cnV2RlRxaW5Sak02YS0wYkU1SEM3d0QzYUF1RlZJOXY1OFNqblZHUHJHRVNsUDBBa2M5TWNfOUZXNDJ4WTN6Z1VKeGp5cXdsTlNFcVQ4UnA5U2s5cHg5RTlVaFAtTDR4LWdtN19yeERlc3o1dmFBaFNmQ2hxS3p3ODZvclBRSHUwYnhpQW1BdXl6b2JrQQ?oc=5",
+"https://t.me/cointelegraph/73800"
+],
+"w": [
+"ago",
+"breached",
+"department",
+"hackers",
+"nbc",
+"news",
+"payment",
+"reports",
+"shifts",
+"shut",
+"state",
+"system",
+"two",
+"weeks",
+"worldwide"
+]
 }
 ],
 "stories": {},
@@ -4758,64 +4721,64 @@
 "top": [
 [
 "2a81493c70b1",
-7,
-339,
-2
-],
-[
-"a92619fd8d2a",
-0,
-334,
+6,
+350,
 2
 ],
 [
 "cc1f3ff126d9",
-53,
-51,
+55,
+61,
+3
+],
+[
+"a92619fd8d2a",
+0,
+344,
 2
 ],
 [
 "2cce84477e5b",
 0,
-310,
+320,
 1
 ],
 [
 "6cb51a940c6c",
-12,
-305,
+10,
+316,
 1
-],
-[
-"6dda6c7d74c9",
-20,
-184,
-2
 ],
 [
 "5ab491a0fe49",
 18,
-80,
+90,
 1
 ],
 [
-"594ffda0196e",
-23,
-298,
+"e8e148acefb1",
+52,
+205,
+1
+],
+[
+"6dda6c7d74c9",
+19,
+194,
 2
 ],
 [
-"e8e148acefb1",
-54,
-195,
+"d646e43f4c4b",
+22,
+123,
 1
 ],
 [
 "b626a25c6b97",
 34,
-135,
+145,
 2
 ]
 ],
-"top_at": 1796685898.0386763
+"top_at": 1796686508.4757104
 }
