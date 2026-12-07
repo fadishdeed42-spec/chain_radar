@@ -14,7 +14,8 @@
 1796609669.1053603,
 1796609972.783403,
 1796632608.622625,
-1796639055.9414644
+1796639055.9414644,
+1796648954.6086638
 ],
 "menu": {
 "0107a5f1bd53": {
@@ -274,19 +275,6 @@
 "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
 ]
 },
-"1622b7b781ee": {
-"coin": "bitcoin",
-"src": "\u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644",
-"srcs": [
-"\u0635\u062d\u064a\u0641\u0629 \u0645\u0627\u0644"
-],
-"t": 1796475644.4450195,
-"t0": 1796456244.0,
-"tgtext": "",
-"title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnptY2Etd25lOEJNRXhnVGwteTZKV1haWmdJc3N2Vk9rbmF0ejNvYmlXdUJtcmIxZDU4dWF2OEQxT2xmZS1rQVdfWDFDRXFSOV9jaVNhN21xaEx3SXhHODJHYVZoNG1IeDhSU3RvNndwcVhBRzliQ3FzNUFnc08tUDhETjJ6aF8wM1pzZDIwclp5VXRQcVE?oc=5",
-"urls": []
-},
 "177c07b13833": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -357,7 +345,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796635522.0,
 "tgtext": "",
 "title": "PEPE Coin Price Jumps 15% as Meme Token Defies Crypto Market Crash: Can the Rally Last?",
@@ -397,7 +385,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796639817.0,
 "tgtext": "",
 "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
@@ -553,7 +541,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796647293.0,
 "tgtext": "A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk bought 29.8M $STRK ($1.76M).\n\nhttps://arkm.com/explorer/address/0xd2930c5e03543B4A7DC06c48AcB12245eb2eDeAc",
 "title": "A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk bought 29.8M STRK ($1.76M).",
@@ -836,9 +824,10 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"TradingView"
 ],
-"t": 1796645864.6255448,
+"t": 1796648954.6086638,
 "t0": 1796632312.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.\n\nBTC: -$1.80B\nETH: -$364.61M\nSOL: -$5.42M\nXRP: +$2.83M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.",
@@ -1013,7 +1002,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796641040.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 UK announces plans to expand use of digital assets across its financial markets.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 UK announces plans to expand use of digital assets across its financial markets.",
@@ -1058,6 +1047,21 @@
 "tgtext": "JUST IN: Spot Bitcoin ETFs record over $1,250,000,000 worth of net $BTC outflows in the past 48 hours.\n\n@WatcherGuru",
 "title": "Spot Bitcoin ETFs record over $1,250,000,000 worth of net BTC outflows in the past 48 hours.",
 "url": "https://t.me/WatcherGuru/16596",
+"urls": []
+},
+"4fad3ab1ac50": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"Crypto Briefing",
+"Watcher.Guru"
+],
+"t": 1796648954.6086638,
+"t0": 1796648648.0,
+"tgtext": "\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 BTC over the past week, bringing its total holdings to 853,000 BTC.\n\nNews | Markets | YouTube\nJUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru",
+"title": "Michael Saylor\u2019s Strategy buys another 500 BTC over the past week, bringing its total holdings to 853,000 BTC.",
+"url": "https://t.me/cointelegraph/73780",
 "urls": []
 },
 "5023780a113b": {
@@ -1330,7 +1334,7 @@
 "srcs": [
 "CryptoDnes.bg"
 ],
-"t": 1796648339.528681,
+"t": 1796648649.4538326,
 "t0": 1796633162.0,
 "tgtext": "",
 "title": "Bitcoin plunges below $42,000 as crypto liquidations top $7 billion in two days",
@@ -1383,7 +1387,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796628070.0,
 "tgtext": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT\n\nAccording to an official announcement, South Korea\u2019s largest crypto exchange, Upbit, plans to list Starknet (STRK) against KRW at 16:40 KST on December 7. Starknet is a zero-knowledge proof-based Layer 2 blockchain network designed to improve Ethereum\u2019s scalability.\n\nUpbit announced that it will list Sapien (SAPIEN) against BTC and USDT at 18:30 KST on December 7. Sapien is a blockchain-based data infrastructure project. \u2014 link",
 "title": "Upbit to List STRK Against KRW and SAPIEN Against BTC and USDT",
@@ -1620,7 +1624,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796638110.0,
 "tgtext": "\ud83c\uddec\ud83c\udde7 JUST IN: The UK\u2019s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.\n\nhttps://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028\n\nNews | Markets | YouTube",
 "title": "The UK\u2019s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.",
@@ -3106,7 +3110,7 @@
 "srcs": [
 "Coingecko"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796637294.0,
 "tgtext": "",
 "title": "Crypto Liquidation Heatmap: BTC, ETH, SOL Liquidation Levels",
@@ -3173,7 +3177,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796648339.528681,
+"t": 1796648954.6086638,
 "t0": 1796644675.0,
 "tgtext": "JUST IN: Tesla $TSLA ends merger talks with SpaceX $SPCX after failing to agree on valuation.\n\n@WatcherGuru\nJUST IN: Tesla $TSLA crashes 10% to $371 pre-market after ending merger talks with SpaceX $SPCX.\n\n@WatcherGuru",
 "title": "Tesla TSLA crashes 10% to $371 pre-market after ending merger talks with SpaceX SPCX.",
@@ -3252,12 +3256,12 @@
 "probs": {
 "0046aba55a79": 0.067,
 "06f95c716e3f": 0.11,
-"164f06503c6f": 0.226,
+"0c7c04b144c5": 0.045,
+"164f06503c6f": 0.253,
 "192a45a48c98": 0.127,
 "1ae5f84dbaae": 0.135,
-"1c9016a91f9d": 0.472,
+"1b22495e6516": 0.241,
 "24ce5103b521": 0.421,
-"26871e882f0e": 0.17,
 "2c9f2f24902a": 0.148,
 "38a5c22e6d9f": 0.127,
 "3dafe3770cea": 0.067,
@@ -3265,175 +3269,33 @@
 "482a3e284f6e": 0.139,
 "48d1970b41e7": 0.286,
 "4a77d9219775": 0.116,
+"4fad3ab1ac50": 1.0,
 "5374cbdb42ab": 0.065,
-"664bf7552374": 0.532,
+"664bf7552374": 0.2,
 "7a51185a7379": 0.237,
 "80e95d28aec9": 0.3,
 "822277d1d31d": 0.78,
 "829d3d8c5f67": 0.033,
 "829dc5fcb754": 0.269,
 "9f8bbfdd9475": 0.375,
-"ab67f2a48853": 0.405,
 "ad3b8778088d": 0.287,
 "b3395d0f5dcf": 0.189,
 "b71ddf128d08": 0.123,
+"bd53f72c4d9a": 0.25,
 "c82d0dae5164": 0.041,
 "d06c2e9f4ace": 0.233,
 "d60b7924ec66": 0.074,
+"dcf46d0d9d5d": 0.231,
 "de06f2c8f144": 0.055,
-"df45fb1c58a7": 0.165,
 "e04db0cc168b": 0.339,
 "e11d512e9ed7": 0.213,
 "e4c998484bf6": 0.209,
 "e60464d31f3a": 0.161,
-"e6aaa35f56a7": 0.168,
 "f416d8f38575": 0.435,
 "f5aa627ba591": 0.174,
 "f8e89f0e6b92": 0.829
 },
 "sent": [
-{
-"e": [
-"adam",
-"back",
-"between",
-"carter",
-"clash",
-"debate",
-"founder",
-"nic",
-"pace",
-"post",
-"public",
-"quantum",
-"solana",
-"sparks",
-"upgrade"
-],
-"k": [],
-"t": 1796468260.2909312,
-"u": [
-"https://t.me/wublockchainenglish/27068"
-],
-"w": [
-"adam",
-"back",
-"between",
-"bitcoin",
-"carter",
-"clash",
-"debate",
-"founder",
-"nic",
-"pace",
-"post",
-"public",
-"quantum",
-"solana",
-"sparks",
-"toly",
-"upgrade"
-]
-},
-{
-"e": [
-"bronx",
-"coinbase"
-],
-"k": [
-"legal"
-],
-"t": 1796468569.8611205,
-"u": [
-"https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlQ3cjhyNzRuLVZBZ0E1S0t0T3cwcVRPQXZFMElCZm9YQXhrQ09LU0NXLWYtWS1aTUFIMncwcXVyOEQ0LUU3Y3QzREJlbGpXM1B5RG1vYkNjODl4MGtObnYtWmdzbW0zX3prdGoxLU1jcVBpWndweWZ3QTJiMlJaZFFIUnRhRkFHT1pHUTFyVHZzdDU4enJuekVmdExGLU9TRmd4X0Eza1dOM1RNRHpxemxKR2JwNTRxbFNuU0o0V3QxMF9sUmQ0VUtSNFNManc?oc=5",
-"https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlQ3cjhyNzRuLVZBZ0E1S0t0T3cwcVRPQXZFMElCZm9YQXhrQ09LU0NXLWYtWS1aTUFIMncwcXVyOEQ0LUU3Y3QzREJlbGpXM1B5RG1vYkNjODl4MGtObnYtWmdzbW0zX3prdGoxLU1jcVBpWndweWZ3QTJiMlJaZFFIUnRhRkFHT1pHUTFyVHZzdDU4enJuekVmdExGLU9TRmd4X0Eza1dOM1RNRHpxemxKR2JwNTRxbFNuU0o0V3QxMF9sUmQ0VUtSNFNManc?oc=5",
-"https://news.google.com/rss/articles/CBMicEFVX3lxTE9TN1hlSnBWOG9aY1JaVzlka1c4bDFSOWlpTzZ6WWtFbTduckxyYldfOVFBRDRkYm94c0RXQVgyT3dhenZUT09iQVVGTWdiVnRRamF3SmdQdjJhOGcxM053Y3h2TmZfTFdPZWVHTEk4cmU?oc=5"
-],
-"w": [
-"$6m",
-"bronx",
-"charged",
-"coinbase",
-"fraud",
-"impersonation",
-"man",
-"theft"
-]
-},
-{
-"e": [
-"arkham",
-"early",
-"latest",
-"likely",
-"linked",
-"miner",
-"movement",
-"nakamoto",
-"not",
-"satoshi"
-],
-"k": [],
-"t": 1796470415.1574059,
-"u": [
-"https://t.me/wublockchainenglish/27069"
-],
-"w": [
-"arkham",
-"btc",
-"early",
-"latest",
-"likely",
-"linked",
-"miner",
-"movement",
-"nakamoto",
-"not",
-"satoshi"
-]
-},
-{
-"e": [
-"nakamoto",
-"satoshi"
-],
-"k": [],
-"t": 1796470415.1574059,
-"u": [
-"https://t.me/lookonchainchannel/11457"
-],
-"w": [
-"arkham",
-"dormancy",
-"labeled",
-"nakamoto",
-"nearly",
-"satoshi",
-"wallet",
-"woke",
-"years"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1796475954.108278,
-"u": [
-"https://t.me/lookonchainchannel/11459"
-],
-"w": [
-"$638m",
-"452",
-"456",
-"ago",
-"dormant",
-"eth",
-"hour",
-"transferred",
-"wallets"
-]
-},
 {
 "e": [
 "avoid",
@@ -4710,71 +4572,101 @@
 "target",
 "tokenized"
 ]
+},
+{
+"e": [
+"michael",
+"saylor",
+"strategy"
+],
+"k": [],
+"t": 1796648954.6086638,
+"u": [
+"https://t.me/cointelegraph/73780",
+"https://t.me/WatcherGuru/16615",
+"https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmQxTnRtcFdBTHFwYTZDZ1R5UVh1Q2R4anpZTzE5S3FDVlJ0amxSYnRicDhCd3hTWlFNbnIydzdnRHlxUUxlTnFtdVJ2c0VTdk9YY3MzS2J3X0FtNFR0U0V0N0FTbmRueG5uckprdDR1NVJvMUhLOTdHaVYwc0htWnBuTmRGTHlHQTZlS0lB?oc=5"
+],
+"w": [
+"000",
+"500",
+"853",
+"another",
+"bringing",
+"btc",
+"buys",
+"holdings",
+"michael",
+"past",
+"saylor",
+"strategy",
+"total",
+"week"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"30010be886d9",
-16,
-17,
-1
+"4fad3ab1ac50",
+52,
+5,
+3
 ],
 [
 "f8e89f0e6b92",
 28,
-61,
+71,
 1
 ],
 [
 "822277d1d31d",
 20,
-170,
+181,
 2
+],
+[
+"30010be886d9",
+16,
+28,
+1
 ],
 [
 "4be51b81b67f",
 10,
-122,
+132,
 1
 ],
 [
 "683c0e14ab95",
 0,
-338,
-1
-],
-[
-"664bf7552374",
-41,
-253,
+348,
 1
 ],
 [
 "1c9016a91f9d",
-16,
-214,
+15,
+224,
 1
 ],
 [
 "f416d8f38575",
-25,
-184,
+24,
+194,
 1
 ],
 [
 "24ce5103b521",
 20,
-142,
+152,
 2
 ],
 [
-"ab67f2a48853",
-30,
-259,
-3
+"437ff576f66f",
+22,
+277,
+2
 ]
 ],
-"top_at": 1796648339.528681
+"top_at": 1796648954.6086638
 }
