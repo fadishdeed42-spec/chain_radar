@@ -908,6 +908,19 @@
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWg3Ykc1SDkzOHlvQTVua3VrUEFibHhEaVpFbEVkM1h1aXJGT2t3S0J3NzhMV3p3bzk1dmJ5NHlTeVhWc28xRFB1YzZIakRqTkdzbWxjWGtKV0RRV0J1REFMeDlLNmsyUzBpc0N0MWwtODhGUDhydGFrUUtRY09SanE3SjZoNXBsb3ZYbnFUaUU4dGstUjhWRU9n?oc=5",
 "urls": []
 },
+"397d6562d92f": {
+"coin": "ethereum",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796605552.4237454,
+"t0": 1796589068.0,
+"tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
+"title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
+"url": "https://t.me/cointelegraph/73764",
+"urls": []
+},
 "39b9e11e37ee": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
@@ -1033,13 +1046,14 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796590964.0,
 "tgtext": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users\u2019 ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA\u2019s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries. \u2014 link\n\ud83d\udea8 LATEST: The NSA may impose sweeping curbs on AI-powered cryptography research, Reuters reports. \n\nGoogle, OpenAI and Anthropic have already paused that work at the agency\u2019s request.\n\nNews | Markets | YouTube",
 "title": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work",
 "url": "https://t.me/wublockchainenglish/27079",
 "urls": [
-"https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+"https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+"https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "42ee92c1267a": {
@@ -1077,7 +1091,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796604206.0,
 "tgtext": "Over 43,000 BTC Dormant for at Least 7 Years Have Awoken Since December 3, With Only 9.7% Sent to Exchanges\n\nAccording to Kairos Research, 43,079 BTC worth approximately $2 billion that had been dormant for at least seven years have awoken since December 3, with the number of reactivated wallets setting new records for three consecutive days. After tracing transaction outputs for up to ten hops, Kairos Research found that only about 4,181 BTC (9.7%) reached exchanges, including approximately 1,650 BTC to Coinbase and 989 BTC to Kraken. Another 681 BTC went to custodians, while the remaining 88% still sits in unlabeled wallets. Kairos Research noted that this wave of old bitcoin movements looks more like reshuffling than selling. \u2014 link",
 "title": "Over 43,000 BTC Dormant for at Least 7 Years Have Awoken Since December 3, With Only 9.7% Sent to Exchanges",
@@ -2058,7 +2072,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796601684.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Rep. Thomas Massie says the NSA is trying to restrict AI cryptography research due to government backdoors in encryption and operating systems.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Rep. Thomas Massie says the NSA is trying to restrict AI cryptography research due to government backdoors in encryption and operating systems.",
@@ -2085,7 +2099,7 @@
 "Cryptonews.net",
 "www.tokenpost.com"
 ],
-"t": 1796604937.4338484,
+"t": 1796605246.587361,
 "t0": 1796590438.0,
 "tgtext": "",
 "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
@@ -2143,7 +2157,7 @@
 "srcs": [
 "BBN Times"
 ],
-"t": 1796599706.0695014,
+"t": 1796605552.4237454,
 "t0": 1796592529.0,
 "tgtext": "",
 "title": "Bitcoin Price Today: Bitcoin Bounces Back Above $46,000 After Crashing to $40,800. Has the Sell-Off Bottomed Out?",
@@ -2186,7 +2200,7 @@
 "srcs": [
 "Kursiv Media"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796595003.0,
 "tgtext": "",
 "title": "Over $13M raised by Kazakhstani under guise of Amazon deals",
@@ -2301,7 +2315,7 @@
 "srcs": [
 "MLQ.ai"
 ],
-"t": 1796604937.4338484,
+"t": 1796605246.587361,
 "t0": 1796595727.0,
 "tgtext": "",
 "title": "Binance launches a $10 million program for AI-driven encryption threats",
@@ -2401,11 +2415,11 @@
 },
 "9476070c961c": {
 "coin": "algorand",
-"src": "www.tokenpost.com",
+"src": "TOKENPOST",
 "srcs": [
-"www.tokenpost.com"
+"TOKENPOST"
 ],
-"t": 1796604318.9732792,
+"t": 1796605552.4237454,
 "t0": 1796599981.0,
 "tgtext": "",
 "title": "Algorand Falls 4.45% in One Hour to $0.1245 as Long Liquidations Hit $20,000",
@@ -2912,7 +2926,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796596371.0,
 "tgtext": "\ud83d\udd25 WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once $BTC trades below $10,000. Bitcoin pumped 11% today anyway.\n\nNews | Markets | YouTube",
 "title": "WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once BTC trades below $10,000. Bitcoin pumped 11% today anyway.",
@@ -3390,7 +3404,7 @@
 "Cointelegraph",
 "Yahoo Finance"
 ],
-"t": 1796604937.4338484,
+"t": 1796605246.587361,
 "t0": 1796583897.0,
 "tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -3403,7 +3417,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796604627.8180425,
+"t": 1796605552.4237454,
 "t0": 1796596741.0,
 "tgtext": "",
 "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
@@ -3463,19 +3477,6 @@
 "tgtext": "JUST IN: Binance founder CZ says \"Bitcoin will stay.\"\n\n\"At the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early.\"\n\n\u2757Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Binance founder CZ says \"Bitcoin will stay.\"",
 "url": "https://t.me/WatcherGuru/16580",
-"urls": []
-},
-"ea4d1cd600d7": {
-"coin": "bitcoin",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796432301.6292312,
-"t0": 1796410702.0,
-"tgtext": "JUST IN: Bitcoin crashes under $49,000\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: Bitcoin crashes under $48,000, now down 18% in 48 hours.\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nBREAKING: Bitcoin crashes under $45,000 and ETH falls under $1,400\n\n\ud83d\udd34Live Crypto Liquidations \n\n@WatcherGuru\nJUST IN: $1,000,000,000 liquidated from the crypto market in the past 5 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\nJUST IN: Bitcoin crashes under $42,000 as $1.9 billion is liquidated from the crypto market in the past 30 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru\nJUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $42,000\n\n@WatcherGuru",
-"title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $42,000",
-"url": "https://t.me/WatcherGuru/16569",
 "urls": []
 },
 "ea8383b38107": {
@@ -3561,7 +3562,7 @@
 "srcs": [
 "\uc544\uc2dc\uc544\uacbd\uc81c"
 ],
-"t": 1796604937.4338484,
+"t": 1796605552.4237454,
 "t0": 1796601298.0,
 "tgtext": "",
 "title": "After Saying \"Buy Now, It's About to Soar,\" \"Rich Dad\" Suddenly Sells 100%... Crypto Fear Grows",
@@ -3762,46 +3763,46 @@
 "starknet": 1796566450.693164
 },
 "probs": {
-"001773d940a4": 0.03,
 "03bd1f8ac4a2": 0.081,
 "0d60301951d4": 0.032,
 "10302dcc407d": 0.019,
 "2ca62ec5ffef": 0.082,
 "3bf01751f60e": 0.026,
-"42b38525917c": 0.947,
+"42b38525917c": 0.745,
 "4398a95d477f": 0.839,
 "4c7af67083fa": 0.03,
+"646cebdd0f3a": 0.03,
 "71c8ffef9307": 0.03,
 "748ad9e639a7": 0.026,
 "7c7a0c0aa49b": 0.022,
 "7dfdcc3c0b44": 0.02,
 "82e1b46ebea6": 0.569,
 "8393d0269a5a": 0.211,
-"850b640c4b01": 0.458,
+"85febcf93f4e": 0.305,
 "860d53793a0c": 0.022,
 "893c5b340086": 0.065,
 "89fffbcd1d48": 0.236,
 "906fe9502066": 0.21,
-"9476070c961c": 0.21,
+"9476070c961c": 0.216,
 "94e43706eceb": 0.033,
 "982a22e27972": 0.101,
 "98b5f6632f80": 0.072,
 "a5ce11d30cf8": 0.049,
 "a6fd18ac0b7c": 0.057,
-"b5895e2a5cf0": 0.15,
+"af2ca512c086": 0.025,
+"b5895e2a5cf0": 0.058,
 "ba510a6091b6": 0.415,
 "c758d57e30b2": 0.067,
 "cb4963a1b08a": 0.052,
-"cf5b4768527d": 0.039,
+"cf5b4768527d": 0.049,
 "df1364c473f8": 0.011,
-"df89eded4c00": 0.063,
-"e29c2e09e41d": 0.121,
-"e37e49dfe28c": 0.341,
-"eafd902b2d31": 0.033,
+"df89eded4c00": 0.122,
+"e3ccafcc320f": 0.276,
 "eda65a7d69f9": 0.028,
 "ee1901b50ae0": 0.429,
-"f3f69acc9abf": 0.106,
-"f8f5a8d4ad1a": 0.054
+"f3f69acc9abf": 0.059,
+"f8f5a8d4ad1a": 0.054,
+"fd83f7d6128c": 0.028
 },
 "sent": [
 {
@@ -5270,65 +5271,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"42b38525917c",
-23,
-233,
-3
-],
-[
 "4398a95d477f",
 10,
-12,
+22,
 1
+],
+[
+"42b38525917c",
+22,
+243,
+3
 ],
 [
 "82e1b46ebea6",
 10,
-54,
+64,
 1
-],
-[
-"850b640c4b01",
-11,
-312,
-2
 ],
 [
 "ee1901b50ae0",
 20,
-61,
+71,
 1
 ],
 [
 "ba510a6091b6",
 10,
-143,
+153,
 1
 ],
 [
-"e37e49dfe28c",
+"397d6562d92f",
 0,
-351,
-2
+275,
+1
+],
+[
+"85febcf93f4e",
+16,
+217,
+1
+],
+[
+"e3ccafcc320f",
+18,
+147,
+1
 ],
 [
 "89fffbcd1d48",
 16,
-166,
+176,
 1
 ],
 [
-"8393d0269a5a",
-57,
-242,
-2
-],
-[
-"906fe9502066",
-24,
-154,
+"9476070c961c",
+25,
+93,
 1
 ]
 ],
-"top_at": 1796604937.4338484
+"top_at": 1796605552.4237454
 }
