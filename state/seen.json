@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796504659.745247,
-1796506807.6190126,
 1796521006.3852968,
 1796542462.4194846,
 1796544306.248606,
@@ -15,7 +13,8 @@
 1796562768.961814,
 1796567987.8866367,
 1796573179.2784104,
-1796590785.0080867
+1796590785.0080867,
+1796601857.1107683
 ],
 "menu": {
 "0170d855bade": {
@@ -214,26 +213,6 @@
 "title": "EP-58 Quantus: Why Bitcoin May Be Less Secure Than Banks?",
 "url": "https://t.me/wublockchainenglish/27072",
 "urls": []
-},
-"10a953d9968f": {
-"coin": "bitcoin",
-"src": "The Globe and Mail",
-"srcs": [
-"Bitcoin Magazine",
-"Cointelegraph",
-"CryptoSlate",
-"New York Post",
-"The Globe and Mail"
-],
-"t": 1796428939.1174676,
-"t0": 1796407381.0,
-"tgtext": "\ud83d\udea8 BIG: Bitcoin falls below $50K for the first time in over two years.\n\nNews | Markets | YouTube\nBTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell below $1,550 and is currently trading at $1,546, down 0.70% on the day. According to CoinGlass, total crypto liquidations over the past 24 hours reached $965.15 million, including $655.36 million in longs and $309.79 million in shorts. The largest single liquidation occurred on Binance\u2019s BTCUSDT pair, valued at $6.04 million.\n\nAccording to Binance market data, BTC fell 4.28% over the past hour, hitting a low of $44,800 before recovering to $45,995.83. CoinGlass data shows that total crypto liquidations over the past hour reached $1.47 billion, including $1.33 billion in long positions and $140.35 million in short positions. \u2014 link",
-"title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
-"url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcGdPSmhwSHAzTWZjTW1YY2lXYW5qQ1VndFpnS1ZBS0JMb2traFdncTdSdDBHUGdicXpEUWsydFFqenZCUEYtc1NZUGtZZ0dmbHRnbGVYZjl2QmtHODhmYXQ4d3hyS2JBeHdRRFFzTHAtUkJuNUlkRUdsbTQ0dDVROV81eDl3V1ViT3dKWWx5dGJJUUduVEkyYnhYWGNHN1dXZzVOOXZRUjZoTWhJME8wWFp3MXczMU9mOUtjMGM2MlBBakJYOFA3R3FpeWNWT01KNEpJV2h0akhFZVl5RlEyaW1wM3hpcnNxS2VsTkFxZTFzMXZQeTF6NXdBNG5DcG5qb0VYcDBsQXZtVFBQQVVBcFkxdXlDUzhQdUdadDV4Wlhxa3lSRXFOVE9BVVVCVktZbkE?oc=5",
-"urls": [
-"https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-"https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/"
-]
 },
 "10cb5568ecee": {
 "coin": "bitcoin",
@@ -1073,7 +1052,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796590964.0,
 "tgtext": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users\u2019 ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA\u2019s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries. \u2014 link",
 "title": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work",
@@ -1227,7 +1206,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796601241.6585562,
+"t": 1796601551.3001812,
 "t0": 1796588499.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.\n\nThey also want to be informed of any significant cryptography findings before they are released publicly.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.",
@@ -2079,6 +2058,19 @@
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
 "urls": []
 },
+"82e1b46ebea6": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796601857.1107683,
+"t0": 1796601684.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Rep. Thomas Massie says the NSA is trying to restrict AI cryptography research due to government backdoors in encryption and operating systems.\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 Rep. Thomas Massie says the NSA is trying to restrict AI cryptography research due to government backdoors in encryption and operating systems.",
+"url": "https://t.me/WatcherGuru/16606",
+"urls": []
+},
 "82ec5de2a0d8": {
 "coin": "bitcoin",
 "src": "bloomingbit",
@@ -2099,7 +2091,7 @@
 "Cryptonews.net",
 "www.tokenpost.com"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796590438.0,
 "tgtext": "",
 "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
@@ -2200,7 +2192,7 @@
 "srcs": [
 "Kursiv Media"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796595003.0,
 "tgtext": "",
 "title": "Over $13M raised by Kazakhstani under guise of Amazon deals",
@@ -2315,7 +2307,7 @@
 "srcs": [
 "MLQ.ai"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796595727.0,
 "tgtext": "",
 "title": "Binance launches a $10 million program for AI-driven encryption threats",
@@ -2412,6 +2404,19 @@
 "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
 "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
 ]
+},
+"9476070c961c": {
+"coin": "algorand",
+"src": "www.tokenpost.com",
+"srcs": [
+"www.tokenpost.com"
+],
+"t": 1796601857.1107683,
+"t0": 1796599981.0,
+"tgtext": "",
+"title": "Algorand Falls 4.45% in One Hour to $0.1245 as Long Liquidations Hit $20,000",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MnU3aUhlY3ZIYU1FVUlGOVA0YWJxc0lfUVJudFp0d1VlWjdvcmhWdm95Ti1qd0w3d0JSMjFWWDdnam1QRnJOaHJ4Rmx1N1d4U2lCdEUxUGo5QQ?oc=5",
+"urls": []
 },
 "958d37de5935": {
 "coin": "bitcoin",
@@ -2516,7 +2521,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796582048.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET. Crypto's been doing 24/7 for 17 years, but sure, welcome.\n\nNews | Markets | YouTube",
 "title": "Nasdaq and NYSE Arca go 23/5 tonight, with overnight trading kicking off at 9pm ET. Crypto's been doing 24/7 for 17 years, but sure, welcome.",
@@ -2898,7 +2903,7 @@
 "Crypto Briefing",
 "The Block"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796586219.0,
 "tgtext": "",
 "title": "Michael Saylor outlines Bitcoin\u2019s quantum security strategy as price slides below $42,000",
@@ -2913,7 +2918,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796596371.0,
 "tgtext": "\ud83d\udd25 WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once $BTC trades below $10,000. Bitcoin pumped 11% today anyway.\n\nNews | Markets | YouTube",
 "title": "WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once BTC trades below $10,000. Bitcoin pumped 11% today anyway.",
@@ -3427,7 +3432,7 @@
 "Cointelegraph",
 "Yahoo Finance"
 ],
-"t": 1796601241.6585562,
+"t": 1796601857.1107683,
 "t0": 1796583897.0,
 "tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -3821,220 +3826,48 @@
 "starknet": 1796566450.693164
 },
 "probs": {
-"0258b218477b": 0.014,
-"03bd1f8ac4a2": 0.124,
-"05ea568c5f41": 0.049,
-"0d60301951d4": 0.016,
-"10302dcc407d": 0.011,
-"2aacacb5f96d": 0.046,
-"2ca62ec5ffef": 0.078,
-"3bf01751f60e": 0.024,
-"42b38525917c": 0.271,
-"46f27ff77568": 0.022,
-"47d11788e0da": 0.006,
-"4c7af67083fa": 0.011,
-"646cebdd0f3a": 0.028,
-"71c8ffef9307": 0.015,
-"7c7a0c0aa49b": 0.021,
-"7dfdcc3c0b44": 0.01,
-"8393d0269a5a": 0.159,
-"860d53793a0c": 0.008,
-"88505e4a6eff": 0.01,
-"893c5b340086": 0.049,
-"89fffbcd1d48": 0.134,
-"906fe9502066": 0.117,
-"92f4435f301a": 0.051,
-"94e43706eceb": 0.006,
-"982a22e27972": 0.038,
-"a5ce11d30cf8": 0.02,
-"a6fd18ac0b7c": 0.053,
-"acfbd12bb321": 0.022,
-"b86eb9fef23f": 0.252,
-"ba510a6091b6": 0.399,
-"bf088c1d29cb": 0.011,
-"c252f06b81e8": 0.077,
-"c33db67babd4": 0.03,
-"c517666376f9": 0.053,
-"cb4963a1b08a": 0.021,
-"cf5b4768527d": 0.02,
-"d4be72fc072a": 0.026,
-"e29c2e09e41d": 0.064,
-"eda65a7d69f9": 0.026,
-"f3f69acc9abf": 0.056
+"03bd1f8ac4a2": 0.141,
+"05ea568c5f41": 0.093,
+"0d60301951d4": 0.032,
+"10302dcc407d": 0.021,
+"2ca62ec5ffef": 0.082,
+"3bf01751f60e": 0.026,
+"42b38525917c": 0.426,
+"46f27ff77568": 0.029,
+"4a1a6c32f229": 0.186,
+"4c7af67083fa": 0.054,
+"646cebdd0f3a": 0.03,
+"71c8ffef9307": 0.03,
+"748ad9e639a7": 0.026,
+"7c7a0c0aa49b": 0.022,
+"7dfdcc3c0b44": 0.02,
+"82e1b46ebea6": 0.962,
+"8393d0269a5a": 0.275,
+"860d53793a0c": 0.022,
+"893c5b340086": 0.052,
+"89fffbcd1d48": 0.236,
+"906fe9502066": 0.21,
+"92f4435f301a": 0.067,
+"9476070c961c": 0.19,
+"94e43706eceb": 0.033,
+"982a22e27972": 0.174,
+"98b5f6632f80": 0.072,
+"a5ce11d30cf8": 0.039,
+"a6fd18ac0b7c": 0.057,
+"acfbd12bb321": 0.105,
+"b86eb9fef23f": 0.49,
+"ba510a6091b6": 0.415,
+"c252f06b81e8": 0.035,
+"cb4963a1b08a": 0.041,
+"cf5b4768527d": 0.039,
+"d4be72fc072a": 0.05,
+"df1364c473f8": 0.011,
+"df89eded4c00": 0.063,
+"e37e49dfe28c": 0.341,
+"eda65a7d69f9": 0.028,
+"f3f69acc9abf": 0.106
 },
 "sent": [
-{
-"e": [
-"fidelity",
-"near"
-],
-"k": [],
-"t": 1796419550.5957131,
-"u": [
-"https://t.me/wublockchainenglish/27061",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vOTNoUmx5YWVpSFR1dGRjalk1bUlvUnRlN3JuVmJ2UF9vMlRiUElTWlBvejBNY3B6aGtTWGJvdUxJZXNfRTZYSUhjRy1FTmh3ajBKdDZsOTd5dw?oc=5",
-"https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2VWQ0EwLVJNRW5IbkU1aDNNU0lfZkhQVm5Rai1ucWNmY3ZWeTAtMDZCTTJjTndIb216QzFKckRBVHlMcVRiN2lxSzVPNnFBSGRYc2RtMWRGTU5TT3VWdHA5eXZPeGJ4dlZBSzUwVTZhbUV2VnhydWpNMUFiUTgzVVI4Y29hbUdvVjYtQ1NleFZIWmo4?oc=5"
-],
-"w": [
-"fidelity",
-"files",
-"fund",
-"near",
-"registration",
-"reportedly"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1796420160.2623506,
-"u": [
-"https://t.me/cointelegraph/73741",
-"https://t.me/WatcherGuru/16564"
-],
-"w": [
-"002",
-"19th",
-"among",
-"assets",
-"bitcoin",
-"cap",
-"falls",
-"largest",
-"market",
-"spot",
-"trillion",
-"world"
-]
-},
-{
-"e": [
-"huge"
-],
-"k": [
-"crash"
-],
-"t": 1796425512.9704823,
-"u": [
-"https://t.me/cointelegraph/73742"
-],
-"w": [
-"$44",
-"700",
-"bitcoin",
-"hitting",
-"hours",
-"huge",
-"low",
-"plunges"
-]
-},
-{
-"e": [
-"binance",
-"fund",
-"including",
-"media",
-"operations",
-"plans",
-"sell",
-"signaling",
-"transfers",
-"trump"
-],
-"k": [],
-"t": 1796427102.5504482,
-"u": [
-"https://t.me/wublockchainenglish/27062"
-],
-"w": [
-"150",
-"575",
-"binance",
-"bitcoin",
-"btc",
-"fund",
-"including",
-"media",
-"operations",
-"plans",
-"sell",
-"signaling",
-"transfers",
-"trump"
-]
-},
-{
-"e": [
-"concerns",
-"encryption",
-"falls",
-"mounting",
-"security",
-"under"
-],
-"k": [],
-"t": 1796427408.047644,
-"u": [
-"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVQ0REhUR3l0enpsLXBac3RGVld1NEZGZGNIUUtqY0VPXzBhMVF4UXR3aWJ0UmVMc0N4b2FHd0FMODNEMHRHT0J3d2U4UVhBczN2X2o0YThjaTBTT2RCamFQVjZ3LTdYMlFHWVFSdzJXbkFLbzNNNm1PdzR5YVhqYXNyOXdpcVJVLTVKbHpwSQ?oc=5",
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
-"https://t.me/WatcherGuru/16565"
-],
-"w": [
-"$50",
-"000",
-"bitcoin",
-"concerns",
-"encryption",
-"falls",
-"mounting",
-"security",
-"under"
-]
-},
-{
-"e": [
-"liquidation",
-"nvda",
-"smart"
-],
-"k": [
-"crash"
-],
-"t": 1796428939.1174676,
-"u": [
-"https://t.me/lookonchainchannel/11444"
-],
-"w": [
-"$187",
-"$32",
-"$37",
-"$584k",
-"000",
-"0x15a4",
-"10x",
-"200",
-"84m",
-"addr",
-"already",
-"created",
-"https",
-"hypurrscan",
-"liquidation",
-"made",
-"nvda",
-"opened",
-"price",
-"profit",
-"short",
-"smart",
-"trader",
-"unrealized",
-"wallet",
-"who"
-]
-},
 {
 "e": [
 "metaplanet"
@@ -5416,71 +5249,100 @@
 "hacked",
 "million"
 ]
+},
+{
+"e": [
+"massie",
+"nsa",
+"rep",
+"thomas"
+],
+"k": [],
+"t": 1796601857.1107683,
+"u": [
+"https://t.me/WatcherGuru/16606"
+],
+"w": [
+"backdoors",
+"cryptography",
+"due",
+"encryption",
+"government",
+"massie",
+"nsa",
+"operating",
+"rep",
+"research",
+"restrict",
+"systems",
+"thomas",
+"trying"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"ba510a6091b6",
-25,
-81,
+"82e1b46ebea6",
+10,
+3,
 1
+],
+[
+"b86eb9fef23f",
+18,
+261,
+2
 ],
 [
 "42b38525917c",
 20,
-171,
+182,
 2
 ],
 [
-"b86eb9fef23f",
-34,
-250,
-2
+"ba510a6091b6",
+10,
+91,
+1
 ],
 [
 "e37e49dfe28c",
-6,
-289,
+5,
+299,
 2
 ],
 [
 "8393d0269a5a",
-65,
-180,
+64,
+190,
 2
 ],
 [
 "89fffbcd1d48",
 16,
-104,
-1
-],
-[
-"03bd1f8ac4a2",
-40,
-234,
+114,
 1
 ],
 [
 "906fe9502066",
 24,
-92,
+102,
 1
 ],
 [
 "9fedd419008b",
 0,
-320,
+330,
 1
 ],
 [
-"4a1a6c32f229",
-6,
-212,
+"9476070c961c",
+25,
+31,
 1
 ]
 ],
-"top_at": 1796601241.6585562
+"top_at": 1796601857.1107683
 }
