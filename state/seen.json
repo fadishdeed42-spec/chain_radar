@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796521006.3852968,
 1796542462.4194846,
 1796544306.248606,
 1796547689.6368601,
@@ -16,7 +15,9 @@
 1796590785.0080867,
 1796601857.1107683,
 1796603703.7830198,
-1796606176.5572505
+1796606176.5572505,
+1796609669.1053603,
+1796609972.783403
 ],
 "menu": {
 "0107a5f1bd53": {
@@ -915,7 +916,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796589068.0,
 "tgtext": "\ud83d\udea8 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?\n\nNews | Markets | YouTube",
 "title": "WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers.",
@@ -1029,7 +1030,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796590964.0,
 "tgtext": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter. Proposed measures include requiring government-issued security clearances for sensitive cryptography research, limiting commercial AI users\u2019 ability to identify weaknesses in cryptographic algorithms, and giving the NSA prior access to significant findings in AI-assisted codebreaking. Google, OpenAI and Anthropic have already paused such research at the NSA\u2019s request, with Anthropic effectively on hold since October and Google since November. The legal status, enforcement mechanism and scope of the proposed restrictions remain unclear. If implemented, they could represent the most stringent US restrictions on cryptographic technology since the 1990s. OpenAI and Anthropic previously warned that slowing legitimate research would not prevent adversaries from making similar discoveries. \u2014 link\n\ud83d\udea8 LATEST: The NSA may impose sweeping curbs on AI-powered cryptography research, Reuters reports. \n\nGoogle, OpenAI and Anthropic have already paused that work at the agency\u2019s request.\n\nNews | Markets | YouTube",
 "title": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work",
@@ -1074,7 +1075,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796604206.0,
 "tgtext": "Over 43,000 BTC Dormant for at Least 7 Years Have Awoken Since December 3, With Only 9.7% Sent to Exchanges\n\nAccording to Kairos Research, 43,079 BTC worth approximately $2 billion that had been dormant for at least seven years have awoken since December 3, with the number of reactivated wallets setting new records for three consecutive days. After tracing transaction outputs for up to ten hops, Kairos Research found that only about 4,181 BTC (9.7%) reached exchanges, including approximately 1,650 BTC to Coinbase and 989 BTC to Kraken. Another 681 BTC went to custodians, while the remaining 88% still sits in unlabeled wallets. Kairos Research noted that this wave of old bitcoin movements looks more like reshuffling than selling. \u2014 link",
 "title": "Over 43,000 BTC Dormant for at Least 7 Years Have Awoken Since December 3, With Only 9.7% Sent to Exchanges",
@@ -1197,7 +1198,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796588499.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.\n\nThey also want to be informed of any significant cryptography findings before they are released publicly.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA considers requiring US government security clearance for AI researchers working to break encryption.",
@@ -1322,6 +1323,19 @@
 "tgtext": "",
 "title": "Robert Kiyosaki Sold All His Cryptocurrencies due to AI Threat",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTEgzSmt1elNpcng0Z1RDTkFZaVB0MDFiVlZ0V1o1ci0tUHV1UHFQN3ZEUVAyUmZIUGEtS1huWW52ZFBsaXpqSUpiTkJuZHZKZWlxUXZ6S1RvNVlMUGVCQnlraVdKNW9jdEo5UFpvUGFBUzc1RTFtZGxRS2JkVlRNU0lXTThVeUEzOXo1WHRRQzd6QQ?oc=5",
+"urls": []
+},
+"51f4daa6ea1e": {
+"coin": "solana",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796609972.783403,
+"t0": 1796609724.0,
+"tgtext": "Forward Industries Chairman and early Solana investor Kyle Samani(@KyleSamani) appears to be keep dumping $SOL!\n\nOver the past 10 days, 2 wallets linked to him, dogeftw.sol and kylesamani.sol, transferred a total of 811,719 $SOL($53.1M) to #FalconX and #Wintermute.\n\nhttps://arkm.com/explorer/entity/kylesamani\nhttps://arkm.com/explorer/address/E3NiM5n6s5CKKWrrhaeVjVSTKscRrysCtZeXnxn6yMgp",
+"title": "Forward Industries Chairman and early Solana investor Kyle Samani(@KyleSamani) appears to be keep dumping SOL!",
+"url": "https://t.me/lookonchainchannel/11487",
 "urls": []
 },
 "52cf424692e8": {
@@ -2141,6 +2155,19 @@
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZNjNOeDNfQ25fRDhEU3lSN0ZoM1c5YzNfV2puMHhEQ3g3Rkkzb2FvYV9vRnVxVFJ3ZXNkdWJlNDlaREphNDBiQkNJV3RZUXQzYVA1QVlZYzMteEE?oc=5",
 "urls": []
 },
+"882def71f35a": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796609972.783403,
+"t0": 1796609309.0,
+"tgtext": "Binance Moves $15 Billion in BTC to New SegWit Addresses as Quantum-Exposed Bitcoin Falls 3.7% in a Week\n\nAccording to Galaxy Research, Bitcoin holders are moving their assets to hashed addresses where public keys have not been exposed to mitigate quantum computing and AI threats. In addition to early miners, Binance has moved 340,525.76 BTC (worth approximately $15 billion) into eight new hashed SegWit addresses. The amount of quantum-exposed BTC has declined by 3.7% over the past week to less than 7 million BTC. \u2014 link",
+"title": "Binance Moves $15 Billion in BTC to New SegWit Addresses as Quantum-Exposed Bitcoin Falls 3.7% in a Week",
+"url": "https://t.me/wublockchainenglish/27081",
+"urls": []
+},
 "89fffbcd1d48": {
 "coin": "",
 "src": "Kursiv Media",
@@ -2249,7 +2276,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796605802.0,
 "tgtext": "Chun (@satofishi) and 58bro.eth (@0x58bro) are both buying the $ETH dip!\n\nChun withdrew 2,492 $ETH ($3.59M) from #Binance 6 hours ago.\n\n58bro.eth withdrew 2,000 $ETH ($2.89M) from #OKX 3 hours ago.\n\nhttps://arkm.com/explorer/address/0xF42BcFD3dd5fcdd984d24FD2787383195C7f2b51\nhttps://arkm.com/explorer/entity/0x58bro",
 "title": "Chun (@satofishi) and 58bro.eth (@0x58bro) are both buying the ETH dip!",
@@ -2788,7 +2815,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796608805.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US stock exchanges Nasdaq and NYSE Arca officially begin trading 23 hours a day, 5 days a week.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US stock exchanges Nasdaq and NYSE Arca officially begin trading 23 hours a day, 5 days a week.",
@@ -2831,7 +2858,7 @@
 "PrimeXBT",
 "Yahoo Finance"
 ],
-"t": 1796609312.4781094,
+"t": 1796609669.1053603,
 "t0": 1796592480.0,
 "tgtext": "",
 "title": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
@@ -2899,7 +2926,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796609312.4781094,
+"t": 1796609972.783403,
 "t0": 1796596371.0,
 "tgtext": "\ud83d\udd25 WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once $BTC trades below $10,000. Bitcoin pumped 11% today anyway.\n\nNews | Markets | YouTube",
 "title": "WILD: Peter Schiff says Bitcoin isn't even in a crisis yet. In his view it only counts once BTC trades below $10,000. Bitcoin pumped 11% today anyway.",
@@ -3535,7 +3562,7 @@
 "srcs": [
 "\uc544\uc2dc\uc544\uacbd\uc81c"
 ],
-"t": 1796608946.906119,
+"t": 1796609669.1053603,
 "t0": 1796601298.0,
 "tgtext": "",
 "title": "After Saying \"Buy Now, It's About to Soar,\" \"Rich Dad\" Suddenly Sells 100%... Crypto Fear Grows",
@@ -3725,6 +3752,20 @@
 "title": "A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.",
 "url": "https://t.me/lookonchainchannel/11457",
 "urls": []
+},
+"ffa4b9bac412": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"Crypto Briefing"
+],
+"t": 1796609972.783403,
+"t0": 1796607291.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: The DOJ has opened a criminal probe into Alice Huang, the ex-Megaspeed executive tied to Nvidia CEO Jensen Huang, over possible violations of US foreign agent law, per CBS.\n\nNews | Markets | YouTube",
+"title": "The DOJ has opened a criminal probe into Alice Huang, the ex-Megaspeed executive tied to Nvidia CEO Jensen Huang, over possible violations of US foreign agent law, per CBS.",
+"url": "https://t.me/cointelegraph/73770",
+"urls": []
 }
 },
 "movers": {
@@ -3736,191 +3777,48 @@
 "starknet": 1796566450.693164
 },
 "probs": {
+"001773d940a4": 0.024,
 "0107a5f1bd53": 0.242,
 "015edf1a4fa7": 0.221,
 "0d60301951d4": 0.017,
-"10302dcc407d": 0.023,
 "2ca62ec5ffef": 0.102,
+"397d6562d92f": 0.728,
 "42b38525917c": 0.906,
 "4398a95d477f": 0.791,
+"4a1a6c32f229": 0.467,
 "4c7af67083fa": 0.033,
+"51f4daa6ea1e": 0.916,
 "71c8ffef9307": 0.038,
-"748ad9e639a7": 0.033,
 "7c7a0c0aa49b": 0.028,
 "7dfdcc3c0b44": 0.011,
 "82e1b46ebea6": 0.256,
 "8393d0269a5a": 0.29,
-"85aadad138ba": 0.033,
 "860d53793a0c": 0.022,
+"882def71f35a": 0.756,
 "89fffbcd1d48": 0.281,
 "8a4cfd95a3b1": 0.032,
 "8e9da6be798d": 0.476,
 "906fe9502066": 0.124,
 "9476070c961c": 0.216,
-"94e43706eceb": 0.018,
 "982a22e27972": 0.125,
 "98b5f6632f80": 0.072,
 "a6fd18ac0b7c": 0.071,
-"b1995b10fbf0": 0.581,
-"b5895e2a5cf0": 0.321,
+"b1995b10fbf0": 0.501,
+"b5895e2a5cf0": 0.032,
 "b78dd43342f3": 0.06,
 "ba510a6091b6": 0.473,
 "c758d57e30b2": 0.067,
-"cb4963a1b08a": 0.052,
 "df1364c473f8": 0.011,
-"df89eded4c00": 0.063,
+"df89eded4c00": 0.122,
 "e3ccafcc320f": 0.276,
-"eaa94c06499d": 0.04,
 "ed6fa0a70b56": 0.171,
 "eda65a7d69f9": 0.035,
-"f46018932802": 0.012,
+"ee1901b50ae0": 0.429,
+"f46018932802": 0.015,
 "f8f5a8d4ad1a": 0.054,
-"ffa4b9bac412": 0.059
+"ffa4b9bac412": 0.886
 },
 "sent": [
-{
-"e": [
-"aave",
-"addresses",
-"against",
-"borrow",
-"liquidation",
-"prices",
-"two"
-],
-"k": [
-"crash"
-],
-"t": 1796433527.7762933,
-"u": [
-"https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbXFrU3N5MnlLRG9DOFB6M3NUbzhMOHVqY29nMHBGM0dMOXNsVnU1Yi1paE9KSl9sVllDb2RqQ0F1d0RnSy0tNWExVGI4WUxreTdjNkI0eklndDBiMzNoZ2k5RzVsSFl0OFBMOG1pUk01T3V6U2Vaa2QzREJUZjdoNTd3OHZPcWVKVjJiMlRIWWMwUXdmUGJtT3ljcmp5OThMWjlIa3hWeU02WWJ2ejkxVkNJNGFBdm5uUFc2QXJFVzItTkE2OEMyTzlSenVVdDJNNlU1Qld2azBHSUZya0NvQ0ttOEI4RFNoR0hrVDBR?oc=5",
-"https://t.me/lookonchainchannel/11446"
-],
-"w": [
-"395",
-"402",
-"aave",
-"addresses",
-"against",
-"borrow",
-"eth",
-"liquidation",
-"prices",
-"two",
-"usdt"
-]
-},
-{
-"e": [
-"again",
-"cumulative",
-"liquidated",
-"long",
-"losses",
-"million",
-"position",
-"trader"
-],
-"k": [
-"crash"
-],
-"t": 1796433527.7762933,
-"u": [
-"https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzd5d0ZCWmY5UnRNdGREQm1HX2JBZEh5aWd6STBBTFQza2xRM05WOGk0REFyaG9ka19DYURxdWlqcWlNZVQ2a1I0SHNGT0lpLV9EdHM4Vnp6VlJnam13X2ZFTno1WjhWbF8zQnZuVmV0d0M3SUs0NXZvT0p2YUVQUFBOb1JsS1pqR0NYTzRJV3N4VXFwdlNGb09URkY2SWJISVF4SVdtTVdNVjZ4Z0ROZTE2RUQweVU?oc=5",
-"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc24zN1NDZ3J0eHhySkhZUk9ENlZGUjFLV3JVMlNNNTAwOTJUaTJjMHdKSFh2WEwyejMtT1Nna2o2cWNibW9fNDlOM2JfSlhFMlhyN3Zud3YxWFdaYjlGOFlZMXpLdjZMcDhGcUZZcXE5T01fSWU4WGtIeXNvcERSTmY4SGF2OUR1a1hGa09FZzcweEpES2hPbjVzSXd2NDVaczZ5anRwUUl1eUc2LWlVZ0pmRDJWUm5Scmp2d212YTBiY0xkQ2d0X09fMjVMck5aLXI1WmZkbmV1bWctMkFWdTF4Z01MM28?oc=5",
-"https://news.google.com/rss/articles/CBMidkFVX3lxTE9sWE1KSXZfMWg3akJDN0NQT2hNNEhFdTRialpqVy0teFp4SVM5MGFDTVluaWJxTGd6RkFkSlpmTmxfUnlwazItZTFNekpGLXpPZ0ZkdGY2dDgwS1JVNXhFWTVfRnZxeG9qMFRCbV8yLVdzdlRodXc?oc=5"
-],
-"w": [
-"$14",
-"567",
-"again",
-"btc",
-"cumulative",
-"liquidated",
-"long",
-"losses",
-"million",
-"position",
-"trader"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796433527.7762933,
-"u": [
-"https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi1yRFNlaUNkdlZScFAxM3JmVm5GUTNpQmVIaGpQRzhBYS1pbmFkNWYtZUI0VXNpVzBVMERpYWxObjFmTVRmOEJpampMWWhxY0c5TWoxLWJyOGc1dkZ0OE5udmx2OGxDTk83MkRDSUlaVlFYeHpwWC1RRWljSW9hUlZIVVpIaWQ2eG05S3QwblBreEU3TUl1bmpYWlJWYjEtU093c1RIeFZBZm9I?oc=5",
-"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpYlhKZXBGY1hESUNuU20tamRVcjdBUjRYSTFEa2Y4TmFROEVMMEotcmY1TFRBU2JMZUNkRVdoR2xSTGNVZ3Y0dlMxMXlib3ZURWFJaW5zc2w?oc=5",
-"https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFdpUmdEZVE4X1UtdVVEOWlDeEZ0UTRJWENnSmU3SUtoazQtRnFsbzh5SGVJbHZLOVZGcWlkUHV5bkVzclhDaThhUTV5TE1vbVBUaW5TYVlKbnV0VVlYVlRZV1dOOVpBUDZIRUFJTG1RQk9vSGVCU1VMamdzY3FrQk9VUHFuemRGbVhRblhLcS1YMXc3dWJvZGphcWZnN2V3bDJJ?oc=5"
-],
-"w": [
-"$41",
-"666",
-"billion",
-"bitcoin",
-"btc",
-"four",
-"hit",
-"hours",
-"liquidations",
-"long",
-"touched"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1796434138.1269386,
-"u": [
-"https://news.google.com/rss/articles/CBMikwFBVV95cUxPY1g5MUp5VjVsekd6VklpM1pBRlhObnJLaE13TWFxZDd6eDBUeXIxdEE3OVRPU18wOWFlVXNWbVdDUEZGT09aTkt1cE12T0FJdkFXZGdJYUN3UDBoQk12dEFOUnAyX1FIbTBUMlBQUVI5SVBjdGZvd0xkd1lMOU5HVHppMkdEODJ6YjY0ZVdoOXN5TzA?oc=5",
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXNiSVRhZEo0QkRNZUtTSl9uRWZESUtuNWVwUHJsWm5vNk16TGZxakVLbWJPVlZaZDlpZXhreVkxUnU0aGFlb01WaklrTHpPZXQ0V2tyd29McWtrTW1HRHdHNFBsTllvYmxrX2E4Um1jdGlVM1FXOF8yOUVDTk4wOGliY2FtUlpPdElreC13?oc=5",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxPa1dqeWpCVlNzLVhtdE14OVpPWWtFNENMR0ZfbHlFYW9qb1pKR201aUItUjZMQm8zMWdHZ3NFNkRJTFBPTnhrU2diOFVRc2N6MkFKRFUxeTJrZkVFUkJBYk03LXQtbnh4V0tpR28xZnJXRmh3WGJaTkxCb3k0anRNejBVVlFuRkx1RGhvSnRQTjdsbFBNanM2N3RDdWw5Qi1E?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtVERKSTlzckZqbW5relVSRkdUMGdSb1lrSEFpejBRVXF5Zk9NR3ZrUnZqcndUX0xHcVJOMUFXTS02VEdNMFFyQS1URG94b25yT3oxQw?oc=5",
-"https://t.me/wublockchainenglish/27063"
-],
-"w": [
-"$49",
-"000",
-"according",
-"below",
-"billion",
-"bitcoin",
-"fell",
-"five",
-"liquidations",
-"media",
-"minutes",
-"reached",
-"reports",
-"social"
-]
-},
-{
-"e": [
-"rekt"
-],
-"k": [],
-"t": 1796436594.4499762,
-"u": [
-"https://t.me/cointelegraph/73747"
-],
-"w": [
-"65b",
-"hours",
-"just",
-"leveraged",
-"market",
-"out",
-"position",
-"rekt",
-"were",
-"wiped"
-]
-},
 {
 "e": [
 "dip",
@@ -5236,71 +5134,174 @@
 "eth",
 "satofishi"
 ]
+},
+{
+"e": [
+"addresses",
+"billion",
+"binance",
+"exposed",
+"falls",
+"moves",
+"quantum",
+"segwit",
+"week"
+],
+"k": [],
+"t": 1796609669.1053603,
+"u": [
+"https://t.me/wublockchainenglish/27081"
+],
+"w": [
+"$15",
+"addresses",
+"billion",
+"binance",
+"bitcoin",
+"btc",
+"exposed",
+"falls",
+"moves",
+"quantum",
+"segwit",
+"week"
+]
+},
+{
+"e": [
+"chairman",
+"forward",
+"industries",
+"kyle",
+"kylesamani",
+"samani",
+"sol",
+"solana"
+],
+"k": [
+"crash"
+],
+"t": 1796609972.783403,
+"u": [
+"https://t.me/lookonchainchannel/11487"
+],
+"w": [
+"appears",
+"chairman",
+"dumping",
+"early",
+"forward",
+"industries",
+"investor",
+"keep",
+"kyle",
+"kylesamani",
+"samani",
+"sol",
+"solana"
+]
+},
+{
+"e": [
+"alice",
+"cbs",
+"huang",
+"jensen",
+"megaspeed",
+"nvidia"
+],
+"k": [],
+"t": 1796609972.783403,
+"u": [
+"https://news.google.com/rss/articles/CBMifEFVX3lxTFA1bk16SVdXcGVlNjZkWVV1RnFNLU5aTXVFN2lyWTNod1UzMDdvdDU3Q3RyVUhPUmJQOEk2ZFlmV3NfTFM4aTczT1dON0FaY0Ixem1zU2JLRHltYkhnazlzbmxEYnZhVVgtOHQyeWZ6UGtjbUUyMUJ3WGRRbTg?oc=5",
+"https://t.me/cointelegraph/73770"
+],
+"w": [
+"agent",
+"alice",
+"cbs",
+"ceo",
+"criminal",
+"doj",
+"executive",
+"foreign",
+"huang",
+"jensen",
+"law",
+"megaspeed",
+"nvidia",
+"opened",
+"per",
+"possible",
+"probe",
+"tied",
+"violations"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"51f4daa6ea1e",
+20,
+4,
+1
+],
+[
 "42b38525917c",
-24,
-306,
+22,
+317,
 4
+],
+[
+"ffa4b9bac412",
+28,
+45,
+2
 ],
 [
 "4398a95d477f",
 10,
-85,
+96,
 1
 ],
 [
-"b1995b10fbf0",
-10,
-8,
-1
-],
-[
-"8e9da6be798d",
-10,
-59,
-1
-],
-[
-"ba510a6091b6",
-6,
-216,
-1
-],
-[
-"4a1a6c32f229",
-0,
-347,
+"882def71f35a",
+33,
+11,
 1
 ],
 [
 "397d6562d92f",
 0,
-337,
+348,
 1
 ],
 [
-"b5895e2a5cf0",
-29,
-281,
-3
+"b1995b10fbf0",
+10,
+19,
+1
 ],
 [
-"8393d0269a5a",
-48,
-315,
-2
+"8e9da6be798d",
+10,
+70,
+1
 ],
 [
-"89fffbcd1d48",
-9,
-238,
+"ba510a6091b6",
+4,
+227,
+1
+],
+[
+"4a1a6c32f229",
+0,
+358,
 1
 ]
 ],
-"top_at": 1796609312.4781094
+"top_at": 1796609972.783403
 }
