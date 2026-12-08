@@ -491,7 +491,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796754524.3817074,
+"t": 1796761600.4601371,
 "t0": 1796750249.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 United States officially finalizes rule allowing crypto investments in 401(k) retirement plans.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 United States officially finalizes rule allowing crypto investments in 401(k) retirement plans.",
@@ -511,26 +511,6 @@
 "title": "Bitcoin's 19% Crash Puts Trump Media (NASDAQ: DJT) Loan Collateral Under The Microscope",
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3VlLXM2OTNXTmhWVENKWWc3T1BiUUZrLTRDYnpiV3k0ZTBvR04wZjR1TXh5R0Q2d0hfd0d2dHpiN1NDeTVTV2MtRUJoMTZZY1l4TVBLb19udVJHYWYybms2NW91X0xvZWtiMFRrdnhMQkdZcGYtM3pVUlNzOVlqNlQwTWVNdjhuYzVTX0xvOVRzSUktaWhZYzBIczhxMUhraERXWFhHSENRNENueTR3NjFLNm05WjNVT3Z6VnM4cGx2Y25Kb3NkLV83cw?oc=5",
 "urls": []
-},
-"32f7dd50133f": {
-"coin": "ethereum",
-"src": "Wu Blockchain",
-"srcs": [
-"Decrypt",
-"MLQ.ai",
-"The Block",
-"Watcher.Guru",
-"Wu Blockchain"
-],
-"t": 1796588293.4075148,
-"t0": 1796566883.0,
-"tgtext": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw\n\nThe Ethereum Foundation warned on December 6 that the BN254 elliptic curve, used by Tornado Cash and other SNARK-based systems, should now be treated as insecure even against classical, non-quantum attackers. It advised Tornado Cash users to withdraw funds over the coming weeks and urged applications including RAILGUN, Privacy Pools, rollups and bridges using BN254 proofs to reassess their security. The Foundation stressed that Ethereum L1 and ETH or tokens held in ordinary wallets are unaffected.\n\nVitalik Buterin said the BN254 elliptic curve already offers only around 78 bits of security, even without new attacks. Unconfirmed reports suggest that elliptic curve cryptography may have been significantly weakened. If such attacks compound BN254\u2019s existing structural weaknesses, its security could fall to around 60 bits, potentially leaving it vulnerable to high-cost attacks, though the exact security threshold remains uncertain. BLS12-381 may also become vulnerable to nation-state attackers. Ethereum has been further accelerating its plans to transition to a basic post-quantum consensus mechanism in recent days. Vitalik also supports deploying leanPCS on mainnet as soon as possible to enable quantum-resistant privacy protocols. \u2014 link\nJUST IN: Ethereum Foundation warns Tornado Cash users to withdraw funds due to cryptographic weaknesses.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Ethereum Foundation Warns BN254 Is Insecure Even Against Classical Attackers; Tornado Cash Users Urged to Withdraw",
-"url": "https://t.me/wublockchainenglish/27078",
-"urls": [
-"https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-"https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
-]
 },
 "335033540452": {
 "coin": "bitcoin",
@@ -681,7 +661,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796760679.0086462,
+"t": 1796761600.4601371,
 "t0": 1796741284.0,
 "tgtext": "Malaysia Launches National Blockchain Policy, Aims to Become Southeast Asia\u2019s Preferred Blockchain Innovation Hub by 2030\n\nMalaysia officially launched its National Blockchain Policy and National Blockchain Action Plan 2026\u20132030 on December 7, aiming to promote blockchain and digital asset adoption across financial and non-financial sectors. The five-year plan outlines six pillars, 14 strategies and 23 initiatives covering governance and standards, infrastructure, talent development, investment, technology adoption, and research and commercialization. Initial efforts will focus on public-sector pilot projects involving supply chain transparency and records management. \u2014 link",
 "title": "Malaysia Launches National Blockchain Policy, Aims to Become Southeast Asia\u2019s Preferred Blockchain Innovation Hub by 2030",
@@ -769,7 +749,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796742901.0,
 "tgtext": "\ud83d\udea8 LATEST: US Treasury Secretary says Trump and Xi agree that Iran must not acquire nuclear weapons and the Strait of Hormuz must remain open.\n\nNews | Markets | YouTube",
 "title": "US Treasury Secretary says Trump and Xi agree that Iran must not acquire nuclear weapons and the Strait of Hormuz must remain open.",
@@ -1786,7 +1766,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796753360.0,
 "tgtext": "JUST IN: Anthropic bans users from using Claude to develop new ways to crack cryptography.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 NEW: Anthropic has banned the use of Claude to develop new or improved methods for breaking widely used cryptographic algorithms, including post-quantum cryptography.\n\nNews | Markets | YouTube",
 "title": "Anthropic has banned the use of Claude to develop new or improved methods for breaking widely used cryptographic algorithms, including post-quantum cryptography.",
@@ -2036,7 +2016,7 @@
 "Watcher.Guru",
 "Wisevoter"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796746710.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 US indicts Chinese executive working on behalf of Megaspeed for diverting Nvidia $NVDA AI chips to China.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 US indicts Chinese executive working on behalf of Megaspeed for diverting Nvidia NVDA AI chips to China.",
@@ -2326,7 +2306,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796742346.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg. \n\nNews | Markets | YouTube",
 "title": "Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg.",
@@ -2394,17 +2374,14 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
-"Decrypt",
 "Watcher.Guru"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796745750.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 97% chance the Fed hikes interest rates by 25 basis points at tomorrow's FOMC meeting.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 97% chance the Fed hikes interest rates by 25 basis points at tomorrow's FOMC meeting.",
 "url": "https://t.me/WatcherGuru/16638",
-"urls": [
-"https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
-]
+"urls": []
 },
 "c1edcebeb99b": {
 "coin": "bitcoin",
@@ -2793,7 +2770,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796760097.0,
 "tgtext": "JUST IN: Elon Musk says AI will enable universal income, allowing anyone to \"live a better life than any billionaire can today.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Elon Musk says AI will enable universal income, allowing anyone to \"live a better life than any billionaire can today.\"",
@@ -2833,7 +2810,7 @@
 "srcs": [
 "Tech Times"
 ],
-"t": 1796760984.912064,
+"t": 1796761294.541931,
 "t0": 1796743343.0,
 "tgtext": "",
 "title": "Abu Dhabi Regulator Questions Binance Cold Wallet Ratio After Record Hack Drained Hot Wallets",
@@ -2976,7 +2953,7 @@
 "Reuters",
 "The Block"
 ],
-"t": 1796760984.912064,
+"t": 1796761294.541931,
 "t0": 1796743801.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 SEC proposes new rules to allow broker-dealers to hold crypto assets on behalf of customers.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "SEC proposes broker-dealer custody, net capital, and stablecoin haircut rules for crypto assets",
@@ -3034,7 +3011,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796748138.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NYC Mayor Zohran Mamdani proposes raising taxes on residents and corporations earning over $1,000,000 annually.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NYC Mayor Zohran Mamdani proposes raising taxes on residents and corporations earning over $1,000,000 annually.",
@@ -3341,7 +3318,7 @@
 "The Block",
 "bloomingbit"
 ],
-"t": 1796760984.912064,
+"t": 1796761600.4601371,
 "t0": 1796750460.0,
 "tgtext": "",
 "title": "SEC Ended Preliminary Probe of Trump Family\u2019s World Liberty Financial in February 2025, Report Shows",
@@ -3395,7 +3372,7 @@
 "1f98227d0833": 0.087,
 "28e80dadccd8": 0.047,
 "2b0c31f05896": 0.012,
-"36ae3cfa58a4": 0.214,
+"36ae3cfa58a4": 0.056,
 "36e4852b475f": 0.017,
 "42cb2435a9d1": 0.012,
 "4a884b6a7869": 0.039,
@@ -3404,6 +3381,8 @@
 "642659239fce": 0.024,
 "6e9509f8b7ff": 0.046,
 "6eb1284083c9": 0.098,
+"7acf82d2468e": 0.095,
+"7c391a3bd3cd": 0.015,
 "9420626b22b5": 0.069,
 "949cfad55fb3": 0.141,
 "94e5ef34a0e0": 0.858,
@@ -3415,10 +3394,8 @@
 "b1eda2722954": 0.212,
 "b95f5ade4fea": 0.04,
 "b9fcdde27bc9": 0.01,
-"bf0733506155": 0.354,
-"d8c6faaab497": 0.097,
-"dc4a9d1b554b": 0.245,
-"e490dfd1e2ef": 0.566,
+"dc4a9d1b554b": 0.066,
+"e490dfd1e2ef": 0.222,
 "e6adbd50ea9a": 0.043,
 "f0c7fbe4069e": 0.027,
 "f5b19add014a": 0.031,
@@ -4703,63 +4680,63 @@
 [
 "94e5ef34a0e0",
 54,
-127,
+137,
 4
 ],
 [
 "a7b11dad01d9",
-66,
-238,
+64,
+248,
 5
 ],
 [
 "469bc17a6907",
-2,
-301,
+1,
+312,
 1
 ],
 [
 "b89ccfb2c3c6",
-1,
-311,
+0,
+321,
 1
 ],
 [
-"e490dfd1e2ef",
-40,
-286,
-6
-],
-[
 "bf0733506155",
-25,
-254,
-2
+13,
+264,
+1
 ],
 [
 "e53b4ca86acc",
-6,
-214,
+5,
+224,
 1
 ],
 [
 "fb184625d1c6",
 42,
-175,
+186,
 2
 ],
 [
 "d969bf81bd6a",
 18,
-15,
+25,
 1
 ],
 [
-"dc4a9d1b554b",
-40,
-294,
+"32699f84c6ef",
+9,
+189,
+1
+],
+[
+"414237a40d78",
+0,
+339,
 1
 ]
 ],
-"top_at": 1796760984.912064
+"top_at": 1796761600.4601371
 }
