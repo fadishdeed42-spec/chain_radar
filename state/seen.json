@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1796662963.7021294,
 1796695459.9564903,
 1796698537.3802316,
 1796716418.3147333,
@@ -18,7 +17,8 @@
 1796739116.366023,
 1796742522.269155,
 1796743137.5709662,
-1796744066.993427
+1796744066.993427,
+1796753599.695881
 ],
 "menu": {
 "0046aba55a79": {
@@ -351,7 +351,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796734990.0,
 "tgtext": "JUST IN: $10 trillion Morgan Stanley's CIO Mike Wilson says November marked the start of a new bull market.\n\n@WatcherGuru",
 "title": "$10 trillion Morgan Stanley's CIO Mike Wilson says November marked the start of a new bull market.",
@@ -544,7 +544,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796750249.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 United States officially finalizes rule allowing crypto investments in 401(k) retirement plans.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 United States officially finalizes rule allowing crypto investments in 401(k) retirement plans.",
@@ -822,7 +822,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796742901.0,
 "tgtext": "\ud83d\udea8 LATEST: US Treasury Secretary says Trump and Xi agree that Iran must not acquire nuclear weapons and the Strait of Hormuz must remain open.\n\nNews | Markets | YouTube",
 "title": "US Treasury Secretary says Trump and Xi agree that Iran must not acquire nuclear weapons and the Strait of Hormuz must remain open.",
@@ -1880,6 +1880,19 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MnU3aUhlY3ZIYU1FVUlGOVA0YWJxc0lfUVJudFp0d1VlWjdvcmhWdm95Ti1qd0w3d0JSMjFWWDdnam1QRnJOaHJ4Rmx1N1d4U2lCdEUxUGo5QQ?oc=5",
 "urls": []
 },
+"94e5ef34a0e0": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796753599.695881,
+"t0": 1796753360.0,
+"tgtext": "JUST IN: Anthropic bans users from using Claude to develop new ways to crack cryptography.\n\n@WatcherGuru",
+"title": "Anthropic bans users from using Claude to develop new ways to crack cryptography.",
+"url": "https://t.me/WatcherGuru/16644",
+"urls": []
+},
 "954132ae39c4": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -2130,10 +2143,11 @@
 "srcs": [
 "Crypto Briefing",
 "Global Banking & Finance Review",
+"Invezz",
 "TradingView",
 "Watcher.Guru"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796746710.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 US indicts Chinese executive working on behalf of Megaspeed for diverting Nvidia $NVDA AI chips to China.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 US indicts Chinese executive working on behalf of Megaspeed for diverting Nvidia NVDA AI chips to China.",
@@ -2410,7 +2424,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796742346.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg. \n\nNews | Markets | YouTube",
 "title": "Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg.",
@@ -2495,7 +2509,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796745750.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 97% chance the Fed hikes interest rates by 25 basis points at tomorrow's FOMC meeting.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 97% chance the Fed hikes interest rates by 25 basis points at tomorrow's FOMC meeting.",
@@ -2915,7 +2929,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796738873.0,
 "tgtext": "Whale 0x70c5 has accumulated 9,355 $ETH ($13.63M) over the past 2 days.\n\nhttps://arkm.com/explorer/address/0x70c5A07f6c9407e79f5F35601E760F421D068acd",
 "title": "Whale 0x70c5 has accumulated 9,355 ETH ($13.63M) over the past 2 days.",
@@ -3072,7 +3086,7 @@
 "Reuters",
 "The Block"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796743801.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 SEC proposes new rules to allow broker-dealers to hold crypto assets on behalf of customers.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "SEC proposes broker-dealer custody, net capital, and stablecoin haircut rules for crypto assets",
@@ -3130,7 +3144,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796752984.706469,
+"t": 1796753599.695881,
 "t0": 1796748138.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NYC Mayor Zohran Mamdani proposes raising taxes on residents and corporations earning over $1,000,000 annually.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NYC Mayor Zohran Mamdani proposes raising taxes on residents and corporations earning over $1,000,000 annually.",
@@ -3450,7 +3464,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796752984.706469,
+"t": 1796753293.9748673,
 "t0": 1796750460.0,
 "tgtext": "",
 "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
@@ -3507,14 +3521,13 @@
 "movers": {
 "bitcoin": 1796659847.6239378,
 "bitway": 1796662963.7021294,
-"ethereum": 1796493911.443683,
 "pieverse": 1796644922.144421,
 "rain": 1796628956.871905,
 "starknet": 1796659847.6239378
 },
 "probs": {
 "006df9259574": 0.007,
-"0a5d11e71762": 0.039,
+"0a5d11e71762": 0.009,
 "0c1594fa4676": 0.048,
 "1432be0f114a": 0.029,
 "1f576319d923": 0.029,
@@ -3522,34 +3535,34 @@
 "2b0c31f05896": 0.005,
 "36ae3cfa58a4": 0.152,
 "36e4852b475f": 0.017,
-"38960bc6bb37": 0.01,
 "3ef7dbaa2bff": 0.056,
 "42cb2435a9d1": 0.038,
 "469bc17a6907": 0.513,
 "47234bf5d29f": 0.033,
 "49d9a9ee704a": 0.02,
 "4a884b6a7869": 0.039,
-"4f41c49b9b0d": 0.067,
 "4f974cc1e774": 0.042,
-"54430e7afa48": 0.11,
+"54430e7afa48": 0.108,
 "68dedb79b066": 0.022,
 "69bc3dbfb67a": 0.028,
+"87797d6a241f": 0.013,
+"94e5ef34a0e0": 0.782,
+"a36260ce05c7": 0.105,
 "a610fa535f6f": 0.146,
-"a7b11dad01d9": 0.542,
+"a7b11dad01d9": 0.736,
 "b1eda2722954": 0.036,
 "b2c9ea6b1989": 0.049,
 "b89ccfb2c3c6": 0.511,
-"b9409b522cb8": 0.212,
-"b95f5ade4fea": 0.112,
+"b95f5ade4fea": 0.161,
 "b9fcdde27bc9": 0.01,
 "bf0733506155": 0.555,
 "c47c6987e99d": 0.183,
 "cafb209529a1": 0.159,
-"da9cfff12b86": 0.764,
 "dad24165cf1d": 0.033,
 "e490dfd1e2ef": 0.461,
 "e6adbd50ea9a": 0.043,
 "f2c527468b79": 0.033,
+"f5b19add014a": 0.031,
 "fb184625d1c6": 0.248,
 "fc192b7f0f6d": 0.141,
 "fe12ad8cf10e": 0.118
@@ -4798,71 +4811,95 @@
 "nvidia",
 "working"
 ]
+},
+{
+"e": [
+"anthropic",
+"claude"
+],
+"k": [
+"ban"
+],
+"t": 1796753599.695881,
+"u": [
+"https://t.me/WatcherGuru/16644"
+],
+"w": [
+"anthropic",
+"bans",
+"claude",
+"crack",
+"cryptography",
+"develop",
+"users",
+"using",
+"ways"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"da9cfff12b86",
-17,
-235,
+"94e5ef34a0e0",
+24,
+4,
 1
 ],
 [
-"bf0733506155",
-24,
-121,
+"da9cfff12b86",
+16,
+245,
 1
 ],
 [
 "a7b11dad01d9",
-55,
-105,
-4
+73,
+115,
+5
+],
+[
+"bf0733506155",
+24,
+131,
+1
 ],
 [
 "469bc17a6907",
 18,
-168,
+178,
 1
 ],
 [
 "b89ccfb2c3c6",
-18,
-177,
+17,
+188,
 1
 ],
 [
 "e490dfd1e2ef",
 54,
-153,
+163,
 6
 ],
 [
 "1dfec1e66528",
 0,
-300,
+310,
 1
 ],
 [
 "e53b4ca86acc",
 10,
-81,
+91,
 1
 ],
 [
 "32699f84c6ef",
 10,
-46,
-1
-],
-[
-"fb184625d1c6",
-40,
-42,
+56,
 1
 ]
 ],
-"top_at": 1796752984.706469
+"top_at": 1796753599.695881
 }
