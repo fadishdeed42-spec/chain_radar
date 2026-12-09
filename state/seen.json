@@ -5,8 +5,6 @@
 },
 "init": true,
 "log": [
-1796737872.8249812,
-1796739116.366023,
 1796742522.269155,
 1796743137.5709662,
 1796744066.993427,
@@ -18,7 +16,8 @@
 1796815805.0778663,
 1796818571.124858,
 1796819185.8842337,
-1796822570.7934682
+1796822570.7934682,
+1796826618.0836425
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -26,10 +25,11 @@
 "src": "Forbes",
 "srcs": [
 "CryptoPotato",
+"CryptoRank",
 "CryptoSlate",
 "Forbes"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796811698.0,
 "tgtext": "",
 "title": "GameStop Dumps All Bitcoin Holdings\u2014Sells $329 Million Worth At Nearly 20% Loss",
@@ -789,20 +789,6 @@
 "url": "https://t.me/wublockchainenglish/27104",
 "urls": []
 },
-"437ff576f66f": {
-"coin": "bitcoin",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"Lookonchain"
-],
-"t": 1796653641.205936,
-"t0": 1796632312.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.\n\nBTC: -$1.80B\nETH: -$364.61M\nSOL: -$5.42M\nXRP: +$2.83M\n\nNews | Markets | YouTube\nBlackRock saw net outflows of 11,179 $BTC ($522M) and 42,341 $ETH ($62M).\n\nhttps://arkm.com/explorer/entity/blackrock",
-"title": "ETF FLOWS: Only XRP spot ETFs recorded net inflows last week, while BTC, ETH and SOL spot ETFs saw net outflows.",
-"url": "https://t.me/cointelegraph/73777",
-"urls": []
-},
 "4452ba44a84c": {
 "coin": "bitcoin",
 "src": "Hokanews",
@@ -1008,7 +994,7 @@
 "Decrypt",
 "bloomingbit"
 ],
-"t": 1796825336.32191,
+"t": 1796826567.2118464,
 "t0": 1796817960.0,
 "tgtext": "",
 "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
@@ -1036,16 +1022,15 @@
 },
 "55e7e97fcc25": {
 "coin": "bitcoin",
-"src": "BigGo Finance",
+"src": "Lookonchain",
 "srcs": [
-"BigGo Finance",
 "Lookonchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796814688.0,
 "tgtext": "Aguila Trades(@AguilaTrades) is back after $BTC broke above $49,000!\n\nHe deposited 2M $USDC into Hyperliquid and opened a 40x short on 500 $BTC ($24.26M).\n\nLiq. price: $52,004.03\n\nhttps://hypurrscan.io/address/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925#perps",
-"title": "After Bitcoin Breaches $49,000, Trader Aguila Trades Flips to Build $24.26 Million Short Position",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yaFE1NXZaTVJoSWhYVGxLcEtkS2gtMUxMcU52TWhhNWVlQTlwUGNraERpRFBCTnp0d0dsdFJ5SVZUMXBXTV9Qcm0tVVlXUmRDQWszREU0Qlhoc3ZUMDdjTWJUMHZEenY2X2txYldjVFk2dnk4Z0E?oc=5",
+"title": "Aguila Trades(@AguilaTrades) is back after BTC broke above $49,000!",
+"url": "https://t.me/lookonchainchannel/11530",
 "urls": []
 },
 "58aa82f80d64": {
@@ -1169,7 +1154,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796819989.0,
 "tgtext": "French Lawmakers Propose Crypto Regulation Bill With Up to Five Years in Prison for Using Privacy Coins or Mixers\n\nAccording to Cryptoast, French lawmaker Nicolas Sansu and 25 other lawmakers proposed a bill imposing up to five years in prison and a \u20ac375,000 fine for transactions using crypto assets with anonymization features or techniques that conceal transactions, potentially affecting Monero and Tornado Cash, without explicitly requiring the funds to be linked to criminal activity. The bill also proposes mandatory disclosure of self-hosted wallet holdings exceeding \u20ac50,000 at any point during the year, a national registry, and taxation of capital gains from conversions into MiCA-regulated e-money tokens such as USDC and EURC. Similar wallet disclosure and stablecoin tax amendments were rejected by the French Senate on November 24. \u2014 link",
 "title": "French Lawmakers Propose Crypto Regulation Bill With Up to Five Years in Prison for Using Privacy Coins or Mixers",
@@ -1721,7 +1706,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796822860.0,
 "tgtext": "Another 500 $BTC from Clifton Collins' wallets was deposited into #CoinbasePrime 1 hour ago!\n\nThe Irish drug dealer bought 6,000 $BTC in 2011\u20132012 but lost his private keys after his arrest in 2017.\n\nIrish authorities began recovering the lost Bitcoin in March 2026 with help from Europol.\n\nSo far, 3,000 $BTC ($209.84M) has been deposited into #CoinbasePrime at an average price of $69,945, leaving 3,000 $BTC in the wallets.\n\nhttps://arkm.com/explorer/entity/clifton-collins",
 "title": "Another 500 BTC from Clifton Collins' wallets was deposited into CoinbasePrime 1 hour ago!",
@@ -1793,7 +1778,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796815593.0,
 "tgtext": "CoinDesk: Singapore Crypto Trading Firm Amber Group Seeking Buyer at Valuation Well Below Prior $1B-Plus Level\n\nAccording to CoinDesk, reported citing people familiar with the matter that Singapore-based cryptocurrency trading and market-making firm Amber Group is seeking a buyer and weighing acquisition bids well below its prior valuation of more than $1 billion\u2014having been valued at $1 billion following a $100 million Series B round in 2021. Sale documents seen by CoinDesk highlighted roughly $1 billion in wealth management assets, over 130 active market-making mandates, and regulatory licenses across Dubai, Singapore, and Hong Kong as part of an APAC digital asset platform pitch, while Amber Group did not immediately respond to comment requests. Amber Group previously suffered massive losses in the FTX collapse, ultimately weathering the crisis after major shareholder Bo Shen stepped in with a debt-to-equity swap. \u2014 link",
 "title": "CoinDesk: Singapore Crypto Trading Firm Amber Group Seeking Buyer at Valuation Well Below Prior $1B-Plus Level",
@@ -2048,6 +2033,24 @@
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oNWhCYmpOaEdibVZyRG1wQWJ5dGdrSE1paVpxS2hKUUxNTThJWGJmTHlacGtJSTBqSURlNjJGNWYwSlU0eU8zVEpnUUExRDAyaXNSUnVqdzJ3WnVkRzVvc2NvdUd0UFBOOXpSQlZGUUpSZjcwckVfSWgxTjlHTkU?oc=5",
 "urls": []
 },
+"a4c2c494f7f1": {
+"coin": "bitcoin",
+"src": "Yahoo Finance",
+"srcs": [
+"Bitcoin Magazine",
+"PrimeXBT",
+"The Block",
+"Yahoo Finance"
+],
+"t": 1796826567.2118464,
+"t0": 1796821734.0,
+"tgtext": "",
+"title": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh \u2018May Not Be Dovish Enough\u2019 To Bring Rate Hike Expectations Down",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmc2RlNla2tpUEljT1VRRFhnSkdIX2lCTlVXTGhkQWVMMmU5dnN4MHM1cW5nTmhkXy1oSkEzTmdtVXVBUnZZVUpnMjlHRl9TTC02YlRzR043X2NRTVVuUlFwT2VJRjIzMEQ0UFRFbnBCZHhXSjYyVmlyNEJlaW1ZVDFVT3lwVVdTZ3RPdUphQzE3QnVQU1FpOU1ZMzVlUQ?oc=5",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605"
+]
+},
 "a4cc8dbf8f33": {
 "coin": "",
 "src": "IAG \u2013 Inside Asian Gaming",
@@ -2098,7 +2101,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796811067.0,
 "tgtext": "2 wallets went long on a total of 51,542 $PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!\n\nhttps://www.asterdex.com/en/explorer/address/0xA5f5Ab65588cFc2AA2677948E66d6CB65F2eF921\nhttps://www.asterdex.com/en/explorer/address/0x9E4E26aAd31e4acF9289b7C5a2A14569dd88708d",
 "title": "2 wallets went long on a total of 51,542 PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!",
@@ -2495,7 +2498,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796825390.0,
 "tgtext": "Whale 0x70c5 keeps accumulating $ETH, withdrawing 14,865 $ETH ($21.6M) from #Binance over the past 2 days.\n\nhttps://arkm.com/explorer/address/0x70c5A07f6c9407e79f5F35601E760F421D068acd",
 "title": "Whale 0x70c5 keeps accumulating ETH, withdrawing 14,865 ETH ($21.6M) from Binance over the past 2 days.",
@@ -2619,17 +2622,17 @@
 "src": "Cointelegraph",
 "srcs": [
 "Bitcoin Magazine",
-"CoinDesk",
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796821619.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds.\n\nNo existing technology is capable of executing such an attack.\n\nNews | Markets | YouTube\nJUST IN: Google Quantum AI estimates 13 advanced quantum computers working together could crack a Bitcoin private key in just 21 seconds.\n\n@WatcherGuru",
 "title": "Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds.",
 "url": "https://t.me/cointelegraph/73836",
 "urls": [
-"https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
+"https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+"https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "cecdb8f876e2": {
@@ -3317,7 +3320,7 @@
 "NewsCord",
 "Wu Blockchain"
 ],
-"t": 1796825951.108905,
+"t": 1796826567.2118464,
 "t0": 1796810489.0,
 "tgtext": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs\n\nAccording to Bloomberg, Cboe Global Markets, the third-largest stock exchange operator in the US, has partnered with Ondo Finance to assess, in collaboration with issuers, the potential for tokenizing Cboe-listed stocks and ETFs for certain investors outside the US. The companies will also explore a US-based trading venue for tokenized equities, evaluate the use of Cboe\u2019s market data and indices in tokenized and index-linked products, and assess how Cboe\u2019s derivatives products could support risk management in tokenized markets. Cboe said it would only tokenize assets with issuer approval, and product launches would depend on customer demand and regulatory requirements. \u2014 link",
 "title": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs",
@@ -3388,7 +3391,7 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"00bae8f7fd08": 0.863,
+"00bae8f7fd08": 0.858,
 "03a9205f1381": 0.051,
 "14abd46a8c54": 0.077,
 "18e78e2a9987": 0.18,
@@ -3396,37 +3399,37 @@
 "210e019fac3b": 0.405,
 "26b1574105b5": 0.041,
 "2716c46d4dad": 0.367,
-"2de5c8ea83d2": 0.069,
+"29fd99891eac": 0.062,
 "3147948c27f3": 0.089,
+"36e4852b475f": 0.04,
 "3bb828188a78": 0.065,
-"406f19adcdb4": 0.256,
 "40b808ef261f": 0.077,
 "516cf471a1a3": 0.075,
 "529e3208a569": 0.581,
-"55e7e97fcc25": 0.795,
-"56d0236d3581": 0.204,
-"58a99d278e15": 0.186,
+"56d0236d3581": 0.406,
+"5bfb1d3009ae": 0.73,
 "607618b68a22": 0.109,
+"6b0753ce4fb4": 0.258,
 "752d29aab445": 0.068,
-"7bb26d117744": 0.026,
 "7f37c2bd1df7": 0.075,
 "82d9130b9bf4": 0.121,
 "84699880c7a6": 0.009,
 "86ffaca4d0b1": 0.127,
+"871fad14f7a6": 0.058,
 "87c4421017af": 0.048,
+"8fea7f72a068": 0.107,
+"927dbd731b35": 0.095,
 "96759f361ea6": 0.651,
-"96dd479b6ccb": 0.637,
-"a3926d46b59c": 0.039,
-"a8f525516c1b": 0.57,
+"a4c2c494f7f1": 0.36,
+"a8f525516c1b": 0.353,
 "b50e6a411672": 0.181,
 "ba8aaf659d71": 0.037,
-"babf44099a81": 0.5,
-"bf7ffdd7b99e": 0.985,
+"bf7ffdd7b99e": 0.995,
 "c3dfb529be72": 0.059,
 "cbf7c7a91b4f": 0.085,
-"cd856a310d7e": 0.976,
-"d8e29b67415f": 0.178,
-"fbfdf2830d60": 0.906,
+"cd856a310d7e": 0.958,
+"d8e29b67415f": 0.075,
+"fbfdf2830d60": 0.837,
 "fd9a9dc7b991": 0.147
 },
 "sent": [
@@ -4737,71 +4740,119 @@
 "million",
 "pushes"
 ]
+},
+{
+"e": [
+"ahead",
+"analyst",
+"bring",
+"cautions",
+"decision",
+"dovish",
+"enough",
+"expectations",
+"fed",
+"hike",
+"kevin",
+"may",
+"not",
+"rate",
+"recaptures",
+"warsh"
+],
+"k": [],
+"t": 1796826567.2118464,
+"u": [
+"https://news.google.com/rss/articles/CBMingFBVV95cUxQdmc2RlNla2tpUEljT1VRRFhnSkdIX2lCTlVXTGhkQWVMMmU5dnN4MHM1cW5nTmhkXy1oSkEzTmdtVXVBUnZZVUpnMjlHRl9TTC02YlRzR043X2NRTVVuUlFwT2VJRjIzMEQ0UFRFbnBCZHhXSjYyVmlyNEJlaW1ZVDFVT3lwVVdTZ3RPdUphQzE3QnVQU1FpOU1ZMzVlUQ?oc=5",
+"https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVm9MZGllZDl6RFA1VElSRWUzWnhrdUZBSmNwY0NYd0k4S2d5cnZKSHVTUW9KZ05ZWnR0d2ZNMk8yUjYtcUFKcXhQbnMwZkFzdkE4UmN6UjY5N215X2lBRUNvVG4xOUdXcHkzNnBmXzNtZTR4V00wM3dBVFdnd2lKd0NzSGtrbzVFSXduZ05IcGFyRFowaTRpWmxvLVl6TzFEZXpkazE3a1pJZw?oc=5",
+"https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5"
+],
+"w": [
+"$48k",
+"ahead",
+"analyst",
+"bitcoin",
+"bring",
+"cautions",
+"decision",
+"dovish",
+"enough",
+"expectations",
+"fed",
+"hike",
+"kevin",
+"may",
+"not",
+"rate",
+"recaptures",
+"warsh"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"8e8c746ffad6",
-10,
-52,
-1
-],
-[
 "bf7ffdd7b99e",
 32,
-9,
+20,
 1
 ],
 [
 "cd856a310d7e",
-40,
-72,
+30,
+82,
+3
+],
+[
+"8e8c746ffad6",
+10,
+62,
+1
+],
+[
+"00bae8f7fd08",
+62,
+248,
 4
 ],
 [
 "fbfdf2830d60",
-20,
-258,
-3
-],
-[
-"00bae8f7fd08",
-54,
-238,
+19,
+268,
 3
 ],
 [
 "55e7e97fcc25",
-25,
-188,
-2
+8,
+198,
+1
 ],
 [
 "5bfb1d3009ae",
 10,
-99,
+110,
 1
 ],
 [
 "a63cd4f34c43",
-1,
-248,
+0,
+258,
 1
 ],
 [
 "96759f361ea6",
 25,
-173,
+183,
 1
 ],
 [
-"96dd479b6ccb",
-27,
-360,
+"529e3208a569",
+75,
+143,
 3
 ]
 ],
-"top_at": 1796825951.108905
+"top_at": 1796826567.2118464
 }
