@@ -5,8 +5,6 @@
 },
 "init": true,
 "log": [
-1796723503.2461252,
-1796723503.2461252,
 1796727480.0888042,
 1796729944.672389,
 1796737872.8249812,
@@ -17,7 +15,8 @@
 1796753599.695881,
 1796795949.7627099,
 1796797478.4592144,
-1796806678.0020797
+1796806678.0020797,
+1796811280.5935335
 ],
 "menu": {
 "0046aba55a79": {
@@ -136,7 +135,7 @@
 "JournalArta",
 "Mothership"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796790092.0,
 "tgtext": "",
 "title": "Resorts World Sentosa casino employee among four arrested in US$8.5 million Singapore money laundering probe",
@@ -177,7 +176,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796791352.0,
 "tgtext": "\ud83d\udea8 LATEST: Trump's family fortune fell more than $100 million on Tuesday to $6.1 billion, its lowest level this year, as the crypto selloff hits their wealth, per Bloomberg.\n\nNews | Markets | YouTube",
 "title": "Trump's family fortune fell more than $100 million on Tuesday to $6.1 billion, its lowest level this year, as the crypto selloff hits their wealth, per Bloomberg.",
@@ -237,7 +236,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796795830.0,
 "tgtext": "This unknown whale previously lost $18.8M on $ETH in 2 weeks and then turned to gold.\n\nHe spent $53.4M to buy 11,162 $XAUt at ~$4,786 and is now down another $11.66M!\n\nToday, he sold 1,654 $XAUt ($6.19M) and still holds 9,508 $XAUt ($33.56M).\nhttps://x.com/lookonchain/status/1990733506092413029",
 "title": "This unknown whale previously lost $18.8M on ETH in 2 weeks and then turned to gold.",
@@ -338,16 +337,17 @@
 "urls": []
 },
 "18f9c5d4267d": {
-"coin": "",
-"src": "Lookonchain",
+"coin": "ethereum",
+"src": "Coinfomania",
 "srcs": [
+"Coinfomania",
 "Lookonchain"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796797309.0,
 "tgtext": "The Binance hacker keeps dumping $ETH!\n\nIn the past 24 hours alone, the hacker sold 17,321 $ETH ($24.8M) at an average price of $1,432.\n\nhttps://arkm.com/explorer/entity/binance-hacker-2",
-"title": "The Binance hacker keeps dumping ETH!",
-"url": "https://t.me/lookonchainchannel/11526",
+"title": "Market Reacts as Binance Hacker Dumps $24.8M in Ethereum",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkQzeW9mWnpYY2ZndlBRQ29GeGJtaUpwS3Q2TmpHRXZsRVgta3N6RW5jX0VkU1lueVlkYmM1bjhITGZyX3pHdHVtZ3pfazZkNHRncEVBX0RlZVllT3dNVDJfZnBidGpTamFwSkg0MjQzQWFZTjI2Q1JMaUFKeWRITEEwSFM0NGc?oc=5",
 "urls": []
 },
 "1a57641601ea": {
@@ -411,7 +411,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796794935.0,
 "tgtext": "Ethereum OG 0x31aa deposited all his remaining 5,000 $ETH ($7.19M) into #Coinbase 8 hours ago.\n\nThis OG spent just $15.5K in the ICO to receive 50,000 $ETH ($71M now).\n\nhttps://arkm.com/explorer/address/0x31aa4198ABA25aFa719d9ef634C9D24d3E81D99F",
 "title": "Ethereum OG 0x31aa deposited all his remaining 5,000 ETH ($7.19M) into Coinbase 8 hours ago.",
@@ -1409,7 +1409,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796802447.0,
 "tgtext": "The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards\n\nThe On-Chain Trade & Win Campaign Season 8 is now available on Binance Wallet with o1.exchange. This season focuses on tokens on BNB Chain and Robinhood Chain. Whether you are an experienced trader or new to on-chain trading, this event offers an opportunity to compete, earn rewards and fully explore Binance Wallet.\n\n\ud83d\udc49\ud83c\udffbLearn more here\n\nDisclaimer: This is not available for users in the EEA.",
 "title": "The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards",
@@ -1475,7 +1475,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796810967.417467,
+"t": 1796811280.5935335,
 "t0": 1796810759.0,
 "tgtext": "\ud83d\udd25 LATEST: CecuroAudit uses multi-agent AI to help DeFi teams detect and address smart contract vulnerabilities before their code becomes immutable.\n\nDecentralized perpetual futures exchange Plether used Cecuro to identify security flaws ahead of its planned Arbitrum One launch.\n\nhttps://cointelegraph.com/commissioned/how-cecuro-helps-defi-teams-secure-smart-contracts-before-launch \n\n[Brought to you by Cecuro]\n\nNews | Markets | YouTube",
 "title": "CecuroAudit uses multi-agent AI to help DeFi teams detect and address smart contract vulnerabilities before their code becomes immutable.",
@@ -2039,7 +2039,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796810967.417467,
+"t": 1796811584.5549078,
 "t0": 1796799083.0,
 "tgtext": "CryptoQuant Analyst: Bitcoin Inflows to Binance Climb to Two-Year High, Averaging Over 9,000 BTC Daily Over the Past 30 Days\n\nAccording to CryptoQuant analyst Darkfost, Bitcoin inflows to Binance have surged to a two-year high, with the 30-day moving average exceeding 9,000 BTC per day\u2014a level last seen in late December 2024 when Bitcoin was trading above $97,000. Inflows spiked particularly sharply during Bitcoin's sudden drop below $50,000, with 31,000 BTC transferred on December 3, 23,200 BTC on December 4, and 27,300 BTC on December 5, totaling roughly 81,500 BTC in three days. Darkfost noted that the surge in inflows combined with steep price declines signals genuine investor capitulation\u2014including among several prominent crypto figures\u2014which, while destructive in the short term, may also present accumulation opportunities. \u2014 link",
 "title": "CryptoQuant Analyst: Bitcoin Inflows to Binance Climb to Two-Year High, Averaging Over 9,000 BTC Daily Over the Past 30 Days",
@@ -2123,6 +2123,19 @@
 "tgtext": "",
 "title": "DeFi value locked falls 17% to $56.3B in crash week",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTeXY5Z1JJWXZlTW5yLUs2ekQxd2hxelZhWUtjSE96Qml2eWpILTlRdWx2NnptRnRGaEpLUUp3MFhxNUxGTVUwS1ZybG9vTlJtYjlXaVQyTGdaTUNoV3lIQmpLVTA0alB4NTZyRHNGLVcwQQ?oc=5",
+"urls": []
+},
+"a63cd4f34c43": {
+"coin": "pieverse",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796811584.5549078,
+"t0": 1796811067.0,
+"tgtext": "2 wallets went long on a total of 51,542 $PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!\n\nhttps://www.asterdex.com/en/explorer/address/0xA5f5Ab65588cFc2AA2677948E66d6CB65F2eF921\nhttps://www.asterdex.com/en/explorer/address/0x9E4E26aAd31e4acF9289b7C5a2A14569dd88708d",
+"title": "2 wallets went long on a total of 51,542 PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!",
+"url": "https://t.me/lookonchainchannel/11528",
 "urls": []
 },
 "a7b11dad01d9": {
@@ -3206,7 +3219,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796809744.6807976,
+"t": 1796811584.5549078,
 "t0": 1796799702.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for U.S. Stock Trading Services - 2026-12-12\n\n\nU.S. Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders.\u00a0\n- System Upgrade Window: 2026-12-12 18:50 (UTC) - 2026-12-13 01:30 (UTC)\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Support Scheduled Upgrade for U.S. Stock Trading Services - 2026-12-12",
@@ -3419,6 +3432,22 @@
 "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566"
 ]
 },
+"fbfdf2830d60": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Cointelegraph",
+"Wu Blockchain"
+],
+"t": 1796811584.5549078,
+"t0": 1796810489.0,
+"tgtext": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs\n\nAccording to Bloomberg, Cboe Global Markets, the third-largest stock exchange operator in the US, has partnered with Ondo Finance to assess, in collaboration with issuers, the potential for tokenizing Cboe-listed stocks and ETFs for certain investors outside the US. The companies will also explore a US-based trading venue for tokenized equities, evaluate the use of Cboe\u2019s market data and indices in tokenized and index-linked products, and assess how Cboe\u2019s derivatives products could support risk management in tokenized markets. Cboe said it would only tokenize assets with issuer approval, and product launches would depend on customer demand and regulatory requirements. \u2014 link",
+"title": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs",
+"url": "https://t.me/wublockchainenglish/27113",
+"urls": [
+"https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "fc0f8b38d510": {
 "coin": "",
 "src": "The Block",
@@ -3481,45 +3510,45 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"011eeae3dc72": 0.646,
+"0001c22889bf": 0.099,
 "04fad677ed4e": 0.72,
 "06a525ad90a6": 0.083,
-"0988db8cbd96": 0.811,
+"0988db8cbd96": 0.697,
 "0fcd943e3411": 0.536,
-"10800ca4dc3d": 0.169,
 "1125ebf0dfcf": 0.053,
-"16adbfa3b046": 0.173,
-"18f9c5d4267d": 0.962,
+"18f9c5d4267d": 0.848,
 "1a386d06d244": 0.011,
 "213b3753ea4b": 0.597,
 "3026d9341d56": 0.19,
+"33f93e619d34": 0.012,
 "36e4852b475f": 0.044,
-"391029656594": 0.09,
-"3cfb5ce4bb5f": 0.052,
+"391029656594": 0.041,
+"3cfb5ce4bb5f": 0.029,
 "44deac08cf00": 0.33,
 "480e03bdf14e": 0.152,
 "48d72cc3685d": 0.038,
 "4b792c3214ff": 0.017,
 "66360945956c": 0.037,
 "6774bd045bf0": 0.052,
+"6cda9893726e": 0.401,
 "74f2444e2501": 0.494,
-"817786c231b1": 0.249,
+"817786c231b1": 0.336,
 "8327f2dd5faa": 0.037,
 "8e366d23a1be": 0.382,
 "914f6438f761": 0.312,
 "a00bb9a673a1": 0.237,
 "a2a0ebb26a03": 0.715,
 "b1b9c91ae055": 0.105,
-"b43b30bb2802": 0.041,
 "b6162da329df": 0.082,
 "c2d67cde603a": 0.05,
 "c4ac33e91373": 0.133,
 "cbf7c7a91b4f": 0.038,
-"d50d61f61549": 0.055,
-"eeafffeda14c": 0.227,
+"d92f8cb815c5": 0.026,
+"eeafffeda14c": 0.529,
 "f0c3468abe0c": 0.082,
 "f7515fe34c7a": 0.038,
 "f94e4b1355fd": 0.048,
+"fbfdf2830d60": 0.895,
 "fd9a9dc7b991": 0.093
 },
 "sent": [
@@ -4690,71 +4719,110 @@
 "wealth",
 "year"
 ]
+},
+{
+"e": [
+"cboe",
+"exchange",
+"explore",
+"finance",
+"largest",
+"ondo",
+"operator",
+"partners",
+"stock",
+"stocks",
+"third",
+"tokenization"
+],
+"k": [
+"etf"
+],
+"t": 1796811280.5935335,
+"u": [
+"https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://t.me/wublockchainenglish/27113"
+],
+"w": [
+"cboe",
+"etfs",
+"exchange",
+"explore",
+"finance",
+"largest",
+"ondo",
+"operator",
+"partners",
+"stock",
+"stocks",
+"third",
+"tokenization"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"fbfdf2830d60",
+28,
+18,
+2
+],
+[
 "18f9c5d4267d",
-22,
-228,
-1
-],
-[
-"014da8a35966",
-10,
-7,
-1
-],
-[
-"0988db8cbd96",
-20,
-327,
-1
-],
-[
-"774428a64890",
-10,
-3,
-1
+37,
+238,
+2
 ],
 [
 "04fad677ed4e",
-42,
-348,
+41,
+358,
 7
 ],
 [
 "a2a0ebb26a03",
+15,
+208,
+1
+],
+[
+"0988db8cbd96",
+19,
+337,
+1
+],
+[
+"a63cd4f34c43",
+10,
+9,
+1
+],
+[
+"213b3753ea4b",
+12,
+277,
+1
+],
+[
+"0fcd943e3411",
+13,
+263,
+1
+],
+[
+"eeafffeda14c",
 16,
 198,
 1
 ],
 [
-"011eeae3dc72",
-23,
-355,
-3
-],
-[
-"213b3753ea4b",
-13,
-267,
-1
-],
-[
-"0fcd943e3411",
-15,
-252,
-1
-],
-[
 "74f2444e2501",
 18,
-142,
+152,
 1
 ]
 ],
-"top_at": 1796810967.417467
+"top_at": 1796811584.5549078
 }
