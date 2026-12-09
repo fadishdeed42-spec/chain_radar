@@ -5,8 +5,6 @@
 },
 "init": true,
 "log": [
-1796743137.5709662,
-1796744066.993427,
 1796753599.695881,
 1796795949.7627099,
 1796797478.4592144,
@@ -18,7 +16,8 @@
 1796822570.7934682,
 1796826618.0836425,
 1796827568.770508,
-1796829341.897334
+1796829341.897334,
+1796832110.1409533
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -30,7 +29,7 @@
 "CryptoSlate",
 "Forbes"
 ],
-"t": 1796831495.3920352,
+"t": 1796831804.963878,
 "t0": 1796811698.0,
 "tgtext": "",
 "title": "GameStop Dumps All Bitcoin Holdings\u2014Sells $329 Million Worth At Nearly 20% Loss",
@@ -196,7 +195,7 @@
 "CryptoPotato",
 "CryptoRank"
 ],
-"t": 1796829957.8650417,
+"t": 1796832110.1409533,
 "t0": 1796823720.0,
 "tgtext": "",
 "title": "Almost $400 Million in Liquidations as Bitcoin (BTC) Pushes $50K",
@@ -783,11 +782,11 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796830906.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Federal Reserve to enable cross-border transaction support through its FedNow instant payment system starting January 4, 2027.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nWatcher Guru pinned \u00abJUST IN: \ud83c\uddfa\ud83c\uddf8 Federal Reserve to enable cross-border transaction support through its FedNow instant payment system starting January 4, 2027.  \ud83d\udd34Source: WG News Terminal   @WatcherGuru\u00bb",
-"title": "Watcher Guru pinned \u00abJUST IN: \ud83c\uddfa\ud83c\uddf8 Federal Reserve to enable cross-border transaction support through its FedNow instant payment system starting January 4, 2027. \ud83d\udd34Source: WG News Terminal @WatcherGuru\u00bb",
-"url": "https://t.me/WatcherGuru/16660",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Federal Reserve to enable cross-border transaction support through its FedNow instant payment system starting January 4, 2027.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 Federal Reserve to enable cross-border transaction support through its FedNow instant payment system starting January 4, 2027.",
+"url": "https://t.me/WatcherGuru/16659",
 "urls": []
 },
 "414237a40d78": {
@@ -1025,7 +1024,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796814688.0,
 "tgtext": "Aguila Trades(@AguilaTrades) is back after $BTC broke above $49,000!\n\nHe deposited 2M $USDC into Hyperliquid and opened a 40x short on 500 $BTC ($24.26M).\n\nLiq. price: $52,004.03\n\nhttps://hypurrscan.io/address/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925#perps",
 "title": "Aguila Trades(@AguilaTrades) is back after BTC broke above $49,000!",
@@ -1153,7 +1152,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796831495.3920352,
+"t": 1796831804.963878,
 "t0": 1796819989.0,
 "tgtext": "French Lawmakers Propose Crypto Regulation Bill With Up to Five Years in Prison for Using Privacy Coins or Mixers\n\nAccording to Cryptoast, French lawmaker Nicolas Sansu and 25 other lawmakers proposed a bill imposing up to five years in prison and a \u20ac375,000 fine for transactions using crypto assets with anonymization features or techniques that conceal transactions, potentially affecting Monero and Tornado Cash, without explicitly requiring the funds to be linked to criminal activity. The bill also proposes mandatory disclosure of self-hosted wallet holdings exceeding \u20ac50,000 at any point during the year, a national registry, and taxation of capital gains from conversions into MiCA-regulated e-money tokens such as USDC and EURC. Similar wallet disclosure and stablecoin tax amendments were rejected by the French Senate on November 24. \u2014 link",
 "title": "French Lawmakers Propose Crypto Regulation Bill With Up to Five Years in Prison for Using Privacy Coins or Mixers",
@@ -1731,7 +1730,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796822860.0,
 "tgtext": "Another 500 $BTC from Clifton Collins' wallets was deposited into #CoinbasePrime 1 hour ago!\n\nThe Irish drug dealer bought 6,000 $BTC in 2011\u20132012 but lost his private keys after his arrest in 2017.\n\nIrish authorities began recovering the lost Bitcoin in March 2026 with help from Europol.\n\nSo far, 3,000 $BTC ($209.84M) has been deposited into #CoinbasePrime at an average price of $69,945, leaving 3,000 $BTC in the wallets.\n\nhttps://arkm.com/explorer/entity/clifton-collins",
 "title": "Another 500 BTC from Clifton Collins' wallets was deposited into CoinbasePrime 1 hour ago!",
@@ -1960,6 +1959,19 @@
 "url": "https://t.me/wublockchainenglish/27090",
 "urls": []
 },
+"9f3616894d1e": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796832110.1409533,
+"t0": 1796831327.0,
+"tgtext": "JUST IN: Bitcoin reclaims $1 trillion market cap.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
+"title": "Bitcoin reclaims $1 trillion market cap.",
+"url": "https://t.me/WatcherGuru/16661",
+"urls": []
+},
 "a00fbab3aec3": {
 "coin": "bitcoin",
 "src": "The Block",
@@ -2126,7 +2138,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796830878.2809238,
+"t": 1796832110.1409533,
 "t0": 1796811067.0,
 "tgtext": "2 wallets went long on a total of 51,542 $PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!\n\nhttps://www.asterdex.com/en/explorer/address/0xA5f5Ab65588cFc2AA2677948E66d6CB65F2eF921\nhttps://www.asterdex.com/en/explorer/address/0x9E4E26aAd31e4acF9289b7C5a2A14569dd88708d",
 "title": "2 wallets went long on a total of 51,542 PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!",
@@ -2493,10 +2505,9 @@
 "src": "The Block",
 "srcs": [
 "Bitcoin Magazine",
-"The Block",
-"Yahoo Finance"
+"The Block"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796823902.0,
 "tgtext": "",
 "title": "Bitcoin likely hit cycle low in last week\u2019s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
@@ -2541,7 +2552,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796825390.0,
 "tgtext": "Whale 0x70c5 keeps accumulating $ETH, withdrawing 14,865 $ETH ($21.6M) from #Binance over the past 2 days.\n\nhttps://arkm.com/explorer/address/0x70c5A07f6c9407e79f5F35601E760F421D068acd",
 "title": "Whale 0x70c5 keeps accumulating ETH, withdrawing 14,865 ETH ($21.6M) from Binance over the past 2 days.",
@@ -2634,7 +2645,7 @@
 "CryptoSlate",
 "Watcher.Guru"
 ],
-"t": 1796831495.3920352,
+"t": 1796832110.1409533,
 "t0": 1796827204.0,
 "tgtext": "JUST IN: Bitcoin reclaims $50,000.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru\n\ud83d\udd25 NOW: Bitcoin is back above $50,000.\n\nNews | Markets | YouTube",
 "title": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
@@ -2682,10 +2693,9 @@
 "src": "Cointelegraph",
 "srcs": [
 "Bitcoin Magazine",
-"CoinDesk",
 "Cointelegraph"
 ],
-"t": 1796831190.3302894,
+"t": 1796832110.1409533,
 "t0": 1796821619.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds.\n\nNo existing technology is capable of executing such an attack.\n\nNews | Markets | YouTube",
 "title": "Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds.",
@@ -3380,7 +3390,7 @@
 "NewsCord",
 "Wu Blockchain"
 ],
-"t": 1796831495.3920352,
+"t": 1796831804.963878,
 "t0": 1796810489.0,
 "tgtext": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs\n\nAccording to Bloomberg, Cboe Global Markets, the third-largest stock exchange operator in the US, has partnered with Ondo Finance to assess, in collaboration with issuers, the potential for tokenizing Cboe-listed stocks and ETFs for certain investors outside the US. The companies will also explore a US-based trading venue for tokenized equities, evaluate the use of Cboe\u2019s market data and indices in tokenized and index-linked products, and assess how Cboe\u2019s derivatives products could support risk management in tokenized markets. Cboe said it would only tokenize assets with issuer approval, and product launches would depend on customer demand and regulatory requirements. \u2014 link",
 "title": "US\u2019s Third-Largest Stock Exchange Operator Cboe Partners With Ondo Finance to Explore Tokenization of Stocks and ETFs",
@@ -3452,78 +3462,48 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"00bae8f7fd08": 0.798,
-"08ac6528471c": 0.071,
-"0b81f8503ffa": 0.07,
-"13c2e6ae4a59": 0.013,
+"08ac6528471c": 0.15,
+"0c282c8bbbff": 0.599,
+"0c7c04b144c5": 0.085,
+"13c2e6ae4a59": 0.014,
 "1907e8019457": 0.034,
-"1aba73723644": 0.259,
+"1aba73723644": 0.231,
 "1ea9f11be4b1": 0.027,
 "2716c46d4dad": 0.275,
+"2903a5f75829": 0.068,
 "2e033b2171b3": 0.048,
+"31809d161191": 0.051,
 "3f4830145c60": 0.146,
-"3fa10bc31462": 0.644,
+"3fa10bc31462": 0.9,
 "4ba21b501bdd": 0.071,
 "529e3208a569": 0.426,
 "52b1c00e4346": 0.058,
+"56d0236d3581": 0.419,
 "607618b68a22": 0.029,
 "65e599c11b69": 0.298,
-"6af4fbe1bcec": 0.212,
-"6b0753ce4fb4": 0.13,
+"6af4fbe1bcec": 0.131,
+"6b0753ce4fb4": 0.124,
+"87c4421017af": 0.081,
 "8e8c746ffad6": 0.874,
 "9f1fe651183b": 0.123,
+"9f3616894d1e": 0.77,
 "a78b5948830c": 0.048,
-"a8f525516c1b": 0.229,
-"b11b7fa88127": 0.118,
+"a8f525516c1b": 0.401,
 "b50e6a411672": 0.126,
-"b8de2d2449c1": 0.129,
+"b8de2d2449c1": 0.046,
 "ba8aaf659d71": 0.024,
-"baad00f9e955": 0.067,
-"bc5902f1722a": 0.904,
-"bc8e1b369fa8": 0.349,
-"bf7ffdd7b99e": 0.99,
+"bc5902f1722a": 0.846,
+"bf7ffdd7b99e": 0.988,
+"bffa0e397771": 0.072,
 "c86af8b5cf12": 0.86,
-"cd856a310d7e": 0.553,
-"ceec19e92d81": 0.077,
-"d583723c7032": 0.073,
+"cd856a310d7e": 0.582,
 "d633308bed5d": 0.081,
 "dc0074d7a92d": 0.066,
-"dec73ca9af5a": 0.047,
 "e09d2a70afd4": 0.081,
-"ea78b4136796": 0.294,
+"ea78b4136796": 0.232,
 "fd9a9dc7b991": 0.101
 },
 "sent": [
-{
-"e": [
-"blackrock",
-"coinbase",
-"fidelity",
-"strategy"
-],
-"k": [],
-"t": 1796656739.8617375,
-"u": [
-"https://t.me/WatcherGuru/16618",
-"https://t.me/WatcherGuru/16621"
-],
-"w": [
-"against",
-"back",
-"bitcoin",
-"blackrock",
-"coinbase",
-"computing",
-"cryptography",
-"fidelity",
-"plan",
-"protect",
-"quantum",
-"strategy",
-"threats",
-"upgrade"
-]
-},
 {
 "e": [
 "broadridge",
@@ -4818,6 +4798,21 @@
 "share",
 "turned"
 ]
+},
+{
+"e": [],
+"k": [],
+"t": 1796832110.1409533,
+"u": [
+"https://t.me/WatcherGuru/16661"
+],
+"w": [
+"bitcoin",
+"cap",
+"market",
+"reclaims",
+"trillion"
+]
 }
 ],
 "stories": {},
@@ -4825,64 +4820,64 @@
 "top": [
 [
 "bf7ffdd7b99e",
-42,
-102,
+47,
+112,
 1
 ],
 [
-"7dfb7072f8d9",
-10,
-28,
+"3fa10bc31462",
+24,
+20,
 1
-],
-[
-"bc5902f1722a",
-67,
-127,
-3
 ],
 [
 "8e8c746ffad6",
 25,
-144,
+154,
 1
 ],
 [
 "c86af8b5cf12",
 45,
-72,
+82,
 3
 ],
 [
-"fbfdf2830d60",
-8,
-350,
-3
+"bc5902f1722a",
+49,
+137,
+2
 ],
 [
-"00bae8f7fd08",
-67,
-330,
-4
+"9f3616894d1e",
+25,
+13,
+1
 ],
 [
 "55e7e97fcc25",
-12,
-280,
+11,
+290,
 1
 ],
 [
-"5bfb1d3009ae",
-9,
-192,
-1
+"0c282c8bbbff",
+56,
+140,
+2
 ],
 [
-"3fa10bc31462",
-32,
-10,
+"cd856a310d7e",
+20,
+175,
+2
+],
+[
+"a63cd4f34c43",
+0,
+351,
 1
 ]
 ],
-"top_at": 1796831495.3920352
+"top_at": 1796832110.1409533
 }
