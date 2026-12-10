@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796829341.897334,
 1796832110.1409533,
 1796834659.3153217,
 1796843538.9864118,
@@ -13,7 +12,8 @@
 1796908168.096951,
 1796909090.4044852,
 1796913693.0883694,
-1796914001.8107793
+1796914001.8107793,
+1796916652.110418
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -282,7 +282,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796908563.0,
 "tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube\nJUST IN: Coinbase plans to protect all Bitcoin it holds from quantum computing attacks by January 2027.\n\n@WatcherGuru",
 "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
@@ -330,30 +330,12 @@
 "srcs": [
 "Wisevoter"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796913360.0,
 "tgtext": "",
 "title": "Binance Halts CYBER Transfers Over Cyber Mainnet From November 21",
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjhOZFVLNzFpRFB4NnY4em1mZmFHN0RtaGdSU3lGNHhoQncyT2pOaDE5S2ppQVY2NWdZbWxSMmhqTWFBeFA4SEN6Yk9Gc1BuY3QxR1lENExUWkFrRXFGVm5NMGppdnhQUzhBQUU5RF9Ha2R5Z1BGc3NRdDh4WGx3ZGRn?oc=5",
 "urls": []
-},
-"155f9dcdbd31": {
-"coin": "",
-"src": "Crypto Briefing",
-"srcs": [
-"Cointelegraph",
-"Crypto Briefing",
-"Traders Union",
-"TradingView"
-],
-"t": 1796744063.658036,
-"t0": 1796722489.0,
-"tgtext": "",
-"title": "Yuga Labs plans ApeChain restart after yield exploit",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FM2wtZjcyYy13bzEtaUhKZmJLeEhVb0pEUlNrNDc1c19fbUVjX0ZKRHFyY0c3dUhqRVJVMkY4cjNRMUdNcVdkUUlPUzVVTFdpS29HTVhkaTh3U25hcExhdGJsa0tQZG1MOXh0WHY5d0p2bzRWQkVj?oc=5",
-"urls": [
-"https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "18f9c5d4267d": {
 "coin": "ethereum",
@@ -643,6 +625,22 @@
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd0VaTndUc0ZKSnBiblE1LWFaNUxjM0E1Q1hwb0t5UWlSaFF2RUZENXVReHpPNF93aTJCRWkwaEdZb0FoS0ljeTVYN3k2LU01OVRHek43ZEpmOGRRZVNhMWlZU0s0TkF2ZWwtOHZaaXotMnpSV3V5cFdSZGY0dHBodG4wclBfQndOcTY5clZRN2owN1NyeXJ2Yko4ZXRQcVp6NXdEZEJ6cmtnNUpCZjJKNGxrOXNMTTFqaV9mQkFjV1FtcHVmaGduU0RKNl9DakZkYlZB?oc=5",
 "urls": []
 },
+"34244e453fc6": {
+"coin": "avalanche-2",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"The Block"
+],
+"t": 1796916932.1413465,
+"t0": 1796911200.0,
+"tgtext": "\u26a1\ufe0f JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\n\nNews | Markets | YouTube",
+"title": "Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.",
+"url": "https://t.me/cointelegraph/73862",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+]
+},
 "35944a81df07": {
 "coin": "",
 "src": "Lookonchain",
@@ -746,7 +744,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796895540.0,
 "tgtext": "Gambler 0x0488 just closed his long on 1,500 $BTC ($71.5M), losing $3.83M.\n\nIn less than a month, this gambler has made 89 trades with a win rate of 55.06% and a total loss of over $430K.\n\nhttps://hyperbot.network/trader/0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
 "title": "Gambler 0x0488 just closed his long on 1,500 BTC ($71.5M), losing $3.83M.",
@@ -1605,7 +1603,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796899860.0,
 "tgtext": "JUST IN: Bitcoin developer Matt Corallo warns $BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.\n\n\"Anthropic, OpenAI, and the NSA are not going to spend a billion dollars or even a few million dollars and a lot of effort just to prove to you an attack exists. Maybe it doesn't, but that doesn't mean waiting around for proof is going to result in anything other than a failure of the Bitcoin system.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin developer Matt Corallo warns BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.",
@@ -1743,7 +1741,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796902486.0,
 "tgtext": "",
 "title": "A proposed U.S. bill would require crypto ETPs to preserve assets from blockchain splits for at least 180 days.",
@@ -2467,7 +2465,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796913468.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
 "title": "President Trump says the US will extend its trade truce with China.",
@@ -2627,7 +2625,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796904585.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.",
@@ -2815,13 +2813,30 @@
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTEY4b2VGNUZPUzR6ZHZROGphYV9CVFNNMEtvUHVib3Rid2hZS2tfQXlXRU85bnFjdXlTbXBiam94VmxmVklrRWZNQ1dWYWpKLXVBamJra2lncWdaWFYwbEVRNEpZc3ptci1SUDN0VnFrVlplbWRwTWZHRXR4bGUtclNOb1BrdHhsSFBlcDlZbkdmeE5YV2N2ZlRmQ0ZONnYtUF9iemdWVlFNS1ZnQ3h3X2F6TmVZaHJrSFI2WHhwZk9hTWF2OHFRa3RGSUJSSFhjNkFPTWNuWm8wM291dU9RRTFB?oc=5",
 "urls": []
 },
+"dd2af011c5a0": {
+"coin": "",
+"src": "Blockonomi",
+"srcs": [
+"Blockonomi",
+"Coinfomania",
+"Cryptonews.net",
+"Gadgets 360",
+"Incrypted"
+],
+"t": 1796916932.1413465,
+"t0": 1796896992.0,
+"tgtext": "",
+"title": "Binance Hack Aftermath: Exchange Bans Staff from Traveling with Primary Work Laptops",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPblRDTzJxTHR1RHY1RkRXT2pQYklWbVg4NVZ0Q0IzakdyTTdRRzZaWEthekpHYWhfWWlUU1FOV3F4MTNGQ1hENTU0Rkt1a3NTM3FmN1hKMXRSTjY5aV9neXJpVHB3ZjFOZ1Z4OXhvdGt5RDl2R0MxNmREN2dySHl3a2p2UmNpbWxpM3l5RzM0TWtmT004NExhcjZ3dWhIbWZ3dXdSUWR1bmpEMFE?oc=5",
+"urls": []
+},
 "e16003e7aa67": {
 "coin": "bitcoin",
 "src": "The Block",
 "srcs": [
 "The Block"
 ],
-"t": 1796916320.139067,
+"t": 1796916932.1413465,
 "t0": 1796905860.0,
 "tgtext": "",
 "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -3263,108 +3278,48 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"06ee5ad4f164": 0.023,
 "1140a1ccc8dd": 0.663,
 "14bbab067cb4": 0.537,
 "1e1412906563": 0.092,
-"232a2c426dad": 0.562,
 "23aa1634e4f7": 0.107,
-"23cd83369cb3": 0.091,
 "30fa5cb5c83b": 0.043,
+"34244e453fc6": 0.984,
+"449c56b6db60": 0.129,
 "57fba2c93831": 0.234,
-"5858042485da": 0.448,
+"5858042485da": 0.302,
 "593f75228cd5": 0.05,
 "5ffff42643ae": 0.33,
-"696a0c398a61": 0.012,
 "6d00360b2080": 0.025,
 "7820ac34b9c4": 0.046,
 "88a0e0f0de28": 0.048,
-"8ba2187dfd92": 0.038,
 "919a2177c077": 0.008,
 "9e33e6732167": 0.054,
 "a1f46ae56914": 0.153,
 "a24299c4c08b": 0.043,
 "a6cbe0b48491": 0.102,
+"a9b5f9b8bf8c": 0.119,
 "aea540101169": 0.077,
+"b80e82be98a4": 0.225,
 "b9ee60aada22": 0.165,
 "bb18f8ef670a": 0.791,
-"bbdd3c615f6d": 0.356,
+"bbdd3c615f6d": 0.108,
+"c3a1a80afef0": 0.039,
 "c631ee4b451a": 0.546,
 "cba8f9bed3dc": 0.106,
-"d8eadc614cea": 0.102,
-"d9b538d88bf5": 0.115,
+"d9b538d88bf5": 0.105,
 "da4b7cbd97b3": 0.074,
+"dd2af011c5a0": 0.505,
 "ddd4fe31b184": 0.106,
 "e0e633b73268": 0.08,
 "e16003e7aa67": 0.606,
-"e4096b1382ae": 0.103,
 "e7257aac83f9": 0.044,
 "ef68742ad0b1": 0.034,
 "f47bad52e988": 0.073,
 "f793ea191c0d": 0.035,
+"f8ebf73cf93e": 0.172,
 "fa454a6e17e9": 0.233
 },
 "sent": [
-{
-"e": [
-"bloomberg",
-"trump"
-],
-"k": [],
-"t": 1796742522.269155,
-"u": [
-"https://t.me/cointelegraph/73815"
-],
-"w": [
-"$15t",
-"access",
-"administration",
-"alternative",
-"assets",
-"bloomberg",
-"easing",
-"final",
-"including",
-"market",
-"per",
-"retirement",
-"rule",
-"set",
-"trump",
-"unveil"
-]
-},
-{
-"e": [
-"hormuz",
-"iran",
-"secretary",
-"strait",
-"treasury",
-"trump"
-],
-"k": [],
-"t": 1796743137.5709662,
-"u": [
-"https://t.me/cointelegraph/73817"
-],
-"w": [
-"acquire",
-"agree",
-"hormuz",
-"iran",
-"must",
-"not",
-"nuclear",
-"open",
-"remain",
-"secretary",
-"strait",
-"treasury",
-"trump",
-"weapons"
-]
-},
 {
 "e": [],
 "k": [],
@@ -4755,71 +4710,107 @@
 "threats",
 "warns"
 ]
+},
+{
+"e": [
+"avalanche",
+"clear",
+"nyse",
+"street"
+],
+"k": [],
+"t": 1796916626.8421988,
+"u": [
+"https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+"https://t.me/cointelegraph/73862"
+],
+"w": [
+"$10",
+"affiliated",
+"annually",
+"approximately",
+"avalanche",
+"clear",
+"clearing",
+"firm",
+"instantly",
+"nyse",
+"platform",
+"processing",
+"securities",
+"settle",
+"street",
+"tokenized",
+"trades",
+"trillion",
+"upcoming",
+"use"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"34244e453fc6",
+20,
+96,
+2
+],
+[
 "bb18f8ef670a",
 18,
-48,
+58,
 1
 ],
 [
 "82f7236d9376",
-8,
-274,
+7,
+285,
 2
 ],
 [
 "1140a1ccc8dd",
 38,
-129,
+139,
 3
 ],
 [
 "e16003e7aa67",
 24,
-174,
+185,
 1
 ],
 [
 "4016e106402d",
 0,
-346,
+357,
 1
 ],
 [
-"232a2c426dad",
-62,
-358,
-6
-],
-[
 "c631ee4b451a",
-22,
-196,
+21,
+206,
 1
 ],
 [
 "14bbab067cb4",
 40,
-49,
+60,
 1
+],
+[
+"dd2af011c5a0",
+65,
+332,
+5
 ],
 [
 "95621675410c",
-4,
-231,
-1
-],
-[
-"5858042485da",
-20,
-211,
+2,
+241,
 1
 ]
 ],
-"top_at": 1796916320.139067
+"top_at": 1796916932.1413465
 }
