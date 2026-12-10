@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796832110.1409533,
 1796834659.3153217,
 1796843538.9864118,
 1796895900.0980914,
@@ -14,7 +13,8 @@
 1796913693.0883694,
 1796914001.8107793,
 1796916652.110418,
-1796917544.180859
+1796917544.180859,
+1796919992.9836392
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -284,7 +284,7 @@
 "Watcher.Guru",
 "Yahoo Finance"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796908563.0,
 "tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube\nJUST IN: Coinbase plans to protect all Bitcoin it holds from quantum computing attacks by January 2027.\n\n@WatcherGuru",
 "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
@@ -316,7 +316,7 @@
 "srcs": [
 "Wisevoter"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796913360.0,
 "tgtext": "",
 "title": "Binance Halts CYBER Transfers Over Cyber Mainnet From November 21",
@@ -618,7 +618,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796911200.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\n\nNews | Markets | YouTube",
 "title": "Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.",
@@ -1555,7 +1555,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796917267.0,
 "tgtext": "JUST IN: World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.",
@@ -1599,7 +1599,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796919381.5270658,
+"t": 1796919688.7436557,
 "t0": 1796899860.0,
 "tgtext": "JUST IN: Bitcoin developer Matt Corallo warns $BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.\n\n\"Anthropic, OpenAI, and the NSA are not going to spend a billion dollars or even a few million dollars and a lot of effort just to prove to you an attack exists. Maybe it doesn't, but that doesn't mean waiting around for proof is going to result in anything other than a failure of the Bitcoin system.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin developer Matt Corallo warns BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.",
@@ -1737,7 +1737,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796902486.0,
 "tgtext": "",
 "title": "A proposed U.S. bill would require crypto ETPs to preserve assets from blockchain splits for at least 180 days.",
@@ -1894,11 +1894,12 @@
 "coin": "ethereum",
 "src": "Wu Blockchain",
 "srcs": [
+"Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796918833.0,
-"tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link",
+"tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link\nJUST IN: Ethereum founder Vitalik Buterin says developers have agreed to fast-track a quantum-resistant network upgrade.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade",
 "url": "https://t.me/wublockchainenglish/27128",
 "urls": []
@@ -2461,7 +2462,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796913468.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
 "title": "President Trump says the US will extend its trade truce with China.",
@@ -2621,7 +2622,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796904585.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.",
@@ -2849,7 +2850,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796919381.5270658,
+"t": 1796919992.9836392,
 "t0": 1796905860.0,
 "tgtext": "",
 "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -2943,7 +2944,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796918461.865381,
+"t": 1796919992.9836392,
 "t0": 1796899899.0,
 "tgtext": "JUST IN: Bitcoin developer Matt Corallo warns $BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.\n\n\"Anthropic, OpenAI, and the NSA are not going to spend a billion dollars or even a few million dollars and a lot of effort just to prove to you an attack exists. Maybe it doesn't, but that doesn't mean waiting around for proof is going to result in anything other than a failure of the Bitcoin system.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin developer Matt Corallo warns BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.",
@@ -3289,13 +3290,14 @@
 "rain": 1796907863.5553443
 },
 "probs": {
+"003d250efbf9": 0.065,
 "1140a1ccc8dd": 0.767,
 "14bbab067cb4": 0.537,
-"1aeb6cb0e1a8": 0.039,
 "1e1412906563": 0.051,
 "30fa5cb5c83b": 0.043,
 "34244e453fc6": 0.817,
 "449c56b6db60": 0.129,
+"4ff0791e84c6": 0.093,
 "52c71d6c0cc9": 0.351,
 "57fba2c93831": 0.234,
 "5858042485da": 0.302,
@@ -3304,31 +3306,30 @@
 "6467b1ac887e": 0.063,
 "6d00360b2080": 0.045,
 "7820ac34b9c4": 0.121,
+"7c2c6c350a39": 0.141,
 "81edb12d0bbc": 0.689,
 "88a0e0f0de28": 0.048,
 "8abaf397262d": 0.089,
-"8ca81d88feb8": 0.063,
+"8ca81d88feb8": 0.079,
 "919a2177c077": 0.008,
-"9cc3b5382e05": 0.562,
+"9cc3b5382e05": 0.813,
 "9e33e6732167": 0.054,
 "a1f46ae56914": 0.153,
 "a6cbe0b48491": 0.102,
-"aea540101169": 0.043,
 "b6bbb8ab0792": 0.106,
 "b8950c94fe09": 0.028,
 "b9ee60aada22": 0.165,
 "bb18f8ef670a": 0.732,
-"bbdd3c615f6d": 0.095,
+"bbdd3c615f6d": 0.108,
 "c3a1a80afef0": 0.039,
 "c631ee4b451a": 0.391,
 "cba8f9bed3dc": 0.09,
-"d9b538d88bf5": 0.256,
+"d9b538d88bf5": 0.239,
 "da4b7cbd97b3": 0.074,
+"df85c2ee3e9f": 0.054,
 "e0e633b73268": 0.278,
 "e16003e7aa67": 0.451,
-"f660ac8e003e": 0.095,
-"f793ea191c0d": 0.035,
-"fa454a6e17e9": 0.233
+"f660ac8e003e": 0.095
 },
 "sent": [
 {
@@ -4765,6 +4766,51 @@
 "ransom",
 "world"
 ]
+},
+{
+"e": [
+"agree",
+"clear",
+"consensus",
+"core",
+"critical",
+"devs",
+"eips",
+"fast",
+"non",
+"path",
+"post",
+"quantum",
+"remove",
+"track",
+"upgrade",
+"vitalik"
+],
+"k": [],
+"t": 1796919992.9836392,
+"u": [
+"https://t.me/wublockchainenglish/27128",
+"https://t.me/WatcherGuru/16695"
+],
+"w": [
+"agree",
+"clear",
+"consensus",
+"core",
+"critical",
+"devs",
+"eips",
+"ethereum",
+"fast",
+"non",
+"path",
+"post",
+"quantum",
+"remove",
+"track",
+"upgrade",
+"vitalik"
+]
 }
 ],
 "stories": {},
@@ -4773,63 +4819,63 @@
 [
 "34244e453fc6",
 20,
-136,
+147,
+2
+],
+[
+"9cc3b5382e05",
+36,
+19,
 2
 ],
 [
 "1140a1ccc8dd",
-48,
-180,
+47,
+190,
 4
 ],
 [
 "bb18f8ef670a",
 18,
-99,
+109,
 1
 ],
 [
 "81edb12d0bbc",
 35,
-35,
+45,
 1
 ],
 [
-"82f7236d9376",
-1,
-325,
+"e6f2dcb8d61e",
+0,
+335,
 2
-],
-[
-"9cc3b5382e05",
-18,
-9,
-1
 ],
 [
 "14bbab067cb4",
 40,
-100,
+111,
 1
 ],
 [
 "95621675410c",
 0,
-282,
+292,
 1
 ],
 [
 "e16003e7aa67",
-18,
-225,
+17,
+236,
 1
 ],
 [
 "c631ee4b451a",
-16,
-247,
+14,
+257,
 1
 ]
 ],
-"top_at": 1796919381.5270658
+"top_at": 1796919992.9836392
 }
