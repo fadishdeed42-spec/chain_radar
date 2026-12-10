@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1796826618.0836425,
 1796827568.770508,
 1796829341.897334,
 1796832110.1409533,
@@ -13,7 +12,8 @@
 1796895900.0980914,
 1796898968.5982554,
 1796908168.096951,
-1796909090.4044852
+1796909090.4044852,
+1796913693.0883694
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -269,7 +269,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796908563.0,
 "tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube\nJUST IN: Coinbase plans to protect all Bitcoin it holds from quantum computing attacks by January 2027.\n\n@WatcherGuru",
 "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
@@ -310,6 +310,19 @@
 "urls": [
 "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai"
 ]
+},
+"14bbab067cb4": {
+"coin": "",
+"src": "Wisevoter",
+"srcs": [
+"Wisevoter"
+],
+"t": 1796913693.0883694,
+"t0": 1796913360.0,
+"tgtext": "",
+"title": "Binance Halts CYBER Transfers Over Cyber Mainnet From November 21",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjhOZFVLNzFpRFB4NnY4em1mZmFHN0RtaGdSU3lGNHhoQncyT2pOaDE5S2ppQVY2NWdZbWxSMmhqTWFBeFA4SEN6Yk9Gc1BuY3QxR1lENExUWkFrRXFGVm5NMGppdnhQUzhBQUU5RF9Ha2R5Z1BGc3NRdDh4WGx3ZGRn?oc=5",
+"urls": []
 },
 "155f9dcdbd31": {
 "coin": "",
@@ -626,21 +639,6 @@
 "url": "https://t.me/binance_announcements/9226",
 "urls": []
 },
-"3a6029866d03": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"The Block"
-],
-"t": 1796740354.786502,
-"t0": 1796740274.0,
-"tgtext": "",
-"title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-"url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
-"urls": [
-"https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266"
-]
-},
 "3a7e5bee53a1": {
 "coin": "hyperliquid",
 "src": "Wu Blockchain",
@@ -731,7 +729,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796895540.0,
 "tgtext": "Gambler 0x0488 just closed his long on 1,500 $BTC ($71.5M), losing $3.83M.\n\nIn less than a month, this gambler has made 89 trades with a win rate of 55.06% and a total loss of over $430K.\n\nhttps://hyperbot.network/trader/0x04889bbfa46fcf754ba06b1ca6d3e83265dcd87d",
 "title": "Gambler 0x0488 just closed his long on 1,500 BTC ($71.5M), losing $3.83M.",
@@ -912,7 +910,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796909519.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BREAKING: US inflation comes in at 3.7%, in line with expectations.\n\nNews | Markets | YouTube",
 "title": "US inflation comes in at 3.7%, in line with expectations.",
@@ -1078,7 +1076,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796903643.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: BTC and ETH spot ETFs saw net inflows on Dec. 8, while SOL spot ETFs recorded net outflows.\n\nBTC: $177.11M\nETH: $6.14M\nSOL: -$9.39M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: BTC and ETH spot ETFs saw net inflows on Dec. 8, while SOL spot ETFs recorded net outflows.",
@@ -1725,7 +1723,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1796912465.2187285,
+"t": 1796913388.5582523,
 "t0": 1796902486.0,
 "tgtext": "",
 "title": "A proposed U.S. bill would require crypto ETPs to preserve assets from blockchain splits for at least 180 days.",
@@ -1973,7 +1971,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796913079.094604,
+"t": 1796913388.5582523,
 "t0": 1796909870.0,
 "tgtext": "US November CPI Rises 3.7% YoY, Core CPI Rises 2.9%, Both in Line With Expectations\n\nUS unadjusted CPI rose 3.7% YoY in November, while core CPI rose 2.9%, both in line with expectations. Seasonally adjusted CPI fell 0.1% MoM, while core CPI rose 0.2%, both matching expectations, compared with previous readings of 0.4% and 0.3%, respectively. US initial jobless claims for the week ending December 5 came in at 193,000, versus 191,000 expected and 181,000 previously. \u2014 link",
 "title": "US November CPI Rises 3.7% YoY, Core CPI Rises 2.9%, Both in Line With Expectations",
@@ -2456,6 +2454,19 @@
 "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"
 ]
 },
+"bb18f8ef670a": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796913693.0883694,
+"t0": 1796913468.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
+"title": "President Trump says the US will extend its trade truce with China.",
+"url": "https://t.me/cointelegraph/73860",
+"urls": []
+},
 "bb9c834bd8f9": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2554,7 +2565,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796909417.0,
 "tgtext": "BREAKING: \ud83c\uddfa\ud83c\uddf8 US inflation remains at 3.7%.\n\n\ud83d\udd34Detected Instantly on WG Terminal\n\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US inflation remains at 3.7%.",
@@ -2609,7 +2620,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796904585.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs says more Fed interest rate hikes could come sooner than expected.",
@@ -2639,9 +2650,13 @@
 "coin": "",
 "src": "Wu Blockchain",
 "srcs": [
-"Wu Blockchain"
+"Blockonomi",
+"Coin Edition",
+"Coinfomania",
+"Gadgets 360",
+"Incrypted"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796894185.0,
 "tgtext": "Semafor: Following $6.3B Hack, Binance Bans Staff From Traveling With Primary Work Laptops and Restricts Software Downloads\n\nAccording to Semafor, Binance is urgently tightening internal IT security following a $6.3 billion hack in October. A Binance employee disclosed that the company has prohibited staff from bringing their primary work laptops on business trips and restricted software download permissions. Karl Mohan, Binance\u2019s Global Head of RWA and Tokenization, said the attack served as a wake-up call. Binance previously disclosed that an engineer\u2019s laptop served as the entry point for the hack. Currently, the vast majority of Binance\u2019s roughly 5,000 employees work remotely across nearly 100 countries. Additionally, Abu Dhabi\u2019s Financial Services Regulatory Authority (FSRA) is reviewing Binance\u2019s corporate governance, outsourcing, and crypto asset custody practices.\n\nBinance replied on X saying that the company continues to implement additional measures to further strengthen its security framework, noting that reports alleging it has restricted employees from traveling with their primary work laptops are inaccurate and that staff remain permitted to travel with their laptops in accordance with internal policies and security requirements. \u2014 link",
 "title": "Semafor: Following $6.3B Hack, Binance Bans Staff From Traveling With Primary Work Laptops and Restricts Software Downloads",
@@ -2814,7 +2829,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796913079.094604,
+"t": 1796913693.0883694,
 "t0": 1796905860.0,
 "tgtext": "",
 "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -3240,97 +3255,48 @@
 "starknet": 1796659847.6239378
 },
 "probs": {
-"003d250efbf9": 0.096,
-"0599d3a6e6e5": 0.191,
-"06ee5ad4f164": 0.035,
-"1140a1ccc8dd": 0.976,
+"002017b69590": 0.081,
+"1140a1ccc8dd": 0.751,
+"14bbab067cb4": 0.639,
+"1e1412906563": 0.134,
 "1f4b58fde8cb": 0.054,
 "23cd83369cb3": 0.133,
 "30fa5cb5c83b": 0.064,
-"34244e453fc6": 0.128,
-"4ad3d194ce42": 0.103,
-"4c4025aa532e": 0.558,
-"4ff0791e84c6": 0.135,
+"535376c3d04d": 0.071,
 "5858042485da": 0.553,
 "593f75228cd5": 0.074,
 "5ffff42643ae": 0.429,
-"78f7a83e386d": 0.126,
-"7c2c6c350a39": 0.201,
+"6e436e73318d": 0.063,
+"7820ac34b9c4": 0.027,
 "88a0e0f0de28": 0.071,
-"8ba2187dfd92": 0.058,
+"919a2177c077": 0.012,
+"95621675410c": 0.519,
 "9e33e6732167": 0.14,
-"a1c77ec94385": 0.563,
 "a1f46ae56914": 0.216,
-"a24299c4c08b": 0.065,
 "a6550ea690b7": 0.181,
-"ac1c4dca7216": 0.034,
+"a6cbe0b48491": 0.061,
+"aea540101169": 0.114,
+"b80e82be98a4": 0.308,
+"bb18f8ef670a": 0.951,
 "bbdd3c615f6d": 0.458,
-"c02a56262279": 0.545,
 "c3a1a80afef0": 0.058,
 "c631ee4b451a": 0.648,
-"ca72cd77ce55": 0.573,
-"ccd8d7048e9c": 0.092,
+"ca72cd77ce55": 0.902,
+"cba8f9bed3dc": 0.454,
 "d9b538d88bf5": 0.42,
 "da4b7cbd97b3": 0.044,
-"ddd4fe31b184": 0.154,
+"deafa74a569f": 0.02,
+"e0e633b73268": 0.2,
 "e16003e7aa67": 0.702,
 "e7257aac83f9": 0.065,
 "ef68742ad0b1": 0.091,
 "f279a76f9645": 0.116,
-"f47bad52e988": 0.107,
 "f793ea191c0d": 0.093,
-"fa454a6e17e9": 0.465
+"f8ebf73cf93e": 0.049,
+"fa454a6e17e9": 0.465,
+"feac3c67e659": 0.241
 },
 "sent": [
-{
-"e": [
-"ethena",
-"expand",
-"investment",
-"labs",
-"liquidity",
-"plans",
-"strategic",
-"tether"
-],
-"k": [],
-"t": 1796737872.8249812,
-"u": [
-"https://t.me/wublockchainenglish/27103"
-],
-"w": [
-"defi",
-"ethena",
-"expand",
-"investment",
-"labs",
-"liquidity",
-"plans",
-"strategic",
-"tether"
-]
-},
-{
-"e": [
-"whale"
-],
-"k": [],
-"t": 1796739116.366023,
-"u": [
-"https://t.me/lookonchainchannel/11512"
-],
-"w": [
-"$13",
-"0x70c5",
-"355",
-"63m",
-"accumulated",
-"days",
-"eth",
-"past",
-"whale"
-]
-},
 {
 "e": [
 "bloomberg",
@@ -4727,71 +4693,91 @@
 "ripple",
 "stretch"
 ]
+},
+{
+"e": [
+"china",
+"president",
+"trump"
+],
+"k": [],
+"t": 1796913693.0883694,
+"u": [
+"https://t.me/cointelegraph/73860"
+],
+"w": [
+"china",
+"extend",
+"president",
+"trade",
+"truce",
+"trump"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"bb18f8ef670a",
+18,
+4,
+1
+],
+[
+"ca72cd77ce55",
+66,
+325,
+7
+],
+[
 "1140a1ccc8dd",
 38,
-75,
+86,
 3
 ],
 [
 "e16003e7aa67",
 24,
-120,
+131,
 1
 ],
 [
 "4016e106402d",
-2,
-292,
+0,
+303,
 1
 ],
 [
 "c631ee4b451a",
 24,
-142,
+152,
 1
 ],
 [
-"ca72cd77ce55",
-38,
-315,
-1
-],
-[
-"a1c77ec94385",
-10,
-53,
+"14bbab067cb4",
+40,
+6,
 1
 ],
 [
 "4c4025aa532e",
 10,
-59,
+70,
 1
 ],
 [
 "5858042485da",
 24,
-157,
+168,
 1
 ],
 [
 "c02a56262279",
 10,
-61,
-1
-],
-[
-"fa454a6e17e9",
-27,
-246,
+71,
 1
 ]
 ],
-"top_at": 1796913079.094604
+"top_at": 1796913693.0883694
 }
