@@ -177,7 +177,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796933504.0,
 "tgtext": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027\n\nAccording to CoinDesk, 18 Ethereum layer 2 networks collected approximately $4.6 million in transaction fees in the 30 days ending November 29, with Base, Robinhood Chain and Arbitrum One accounting for over 90% of the total. The remaining 15 networks collected just $360,000 combined. Despite low settlement costs on Ethereum, operating an independent L2 still entails infrastructure, personnel and bridge maintenance costs. Sophon previously disclosed annual blockchain operating costs of approximately $3.4 million and expects to save $3 million annually by migrating its applications to Base.\n\nSophon, Blast, Lisk and Polygon zkEVM have announced or completed network shutdowns, while Abstract plans to cease operations on December 15. Network shutdowns also pose asset recovery challenges. Ahead of its shutdown, Polygon zkEVM held approximately $6.05 million in assets that could be valued, including $1.19 million held in smart contracts that cannot be recovered through standard self-service claims. CoinDesk suggests that more blockchains could shut down in 2027 as fee revenue remains highly concentrated and some networks struggle to cover operating costs. \u2014 link",
 "title": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027",
@@ -388,9 +388,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796924728.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.",
 "url": "https://t.me/WatcherGuru/16702",
 "urls": []
@@ -526,7 +526,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796930166.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.\n\nNews | Markets | YouTube",
 "title": "President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.",
@@ -1494,7 +1494,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796926063.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f JUST IN: The FDIC board has approved a final rule implementing the GENIUS Act for the stablecoin issuers it oversees.",
 "title": "The FDIC board has approved a final rule implementing the GENIUS Act for the stablecoin issuers it oversees.",
@@ -1657,7 +1657,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796917267.0,
 "tgtext": "JUST IN: World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.",
@@ -1822,7 +1822,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796921684.0,
 "tgtext": "\ud83d\udea8 BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.\n\nNews | Markets | YouTube",
 "title": "BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.",
@@ -2015,7 +2015,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796918833.0,
 "tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link\nJUST IN: Ethereum founder Vitalik Buterin says developers have agreed to fast-track a quantum-resistant network upgrade.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade",
@@ -2527,19 +2527,6 @@
 "url": "https://t.me/WatcherGuru/16671",
 "urls": []
 },
-"b89ccfb2c3c6": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796763760.490404,
-"t0": 1796742346.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg. \n\nNews | Markets | YouTube",
-"title": "Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg.",
-"url": "https://t.me/cointelegraph/73815",
-"urls": []
-},
 "b8b0369ba15f": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -2841,7 +2828,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796925982.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.",
@@ -2964,7 +2951,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796917448.0,
 "tgtext": "",
 "title": "Wallet Linked to Binance Hack Sells 12,626 Ether Worth $18.54 Million",
@@ -2977,7 +2964,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796936086.2516181,
+"t": 1796936747.3972712,
 "t0": 1796920138.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers breached US Cyber Command networks and attempted to target Pentagon software systems in recent cyberattacks, NBC reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.",
@@ -3429,46 +3416,46 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"0658b2c95509": 0.014,
-"0a53cdfc86ff": 0.016,
-"0aebcff7cd0a": 0.019,
-"1315d34144a3": 0.137,
-"164d4a0ea858": 0.082,
-"1654c4ac7476": 0.07,
-"1e8fff0a6c16": 0.026,
-"2e2368a9ba31": 0.935,
-"30aa216d18be": 0.016,
-"3543417bbf8f": 0.052,
-"35ee3e58a701": 0.007,
-"36c58ed79818": 0.084,
-"3d962cdc8211": 0.041,
-"4c04ff7eddb5": 0.032,
-"515ceac66134": 0.021,
-"547cbcea5e5a": 0.02,
-"684dd2940d30": 0.021,
-"727f1b1e5436": 0.018,
-"787dc8001bfb": 0.31,
-"7af7793505ab": 0.03,
-"7be69571e200": 0.038,
-"7d678997e711": 0.009,
-"81edb12d0bbc": 0.536,
-"8abaf397262d": 0.08,
-"90d4aec2493c": 0.142,
-"9a7e7cc2fe2e": 0.13,
-"9c1bdefe362a": 0.079,
-"9cc3b5382e05": 0.441,
-"a06a5f1b9b36": 0.014,
-"a0fee972ef4e": 0.008,
-"a153618b55f6": 0.019,
-"a9b5f9b8bf8c": 0.06,
-"b0178155e7c5": 0.062,
-"b4f10ac1c1a2": 0.009,
-"c66c18bfe52a": 0.02,
-"c6a5a514759b": 0.007,
-"d80091cea931": 0.371,
-"db4ade93b5e4": 0.073,
-"dd5319d98de6": 0.019,
-"ded0bcdf3c77": 0.656
+"0658b2c95509": 0.016,
+"0a53cdfc86ff": 0.019,
+"0aebcff7cd0a": 0.022,
+"1315d34144a3": 0.159,
+"164d4a0ea858": 0.096,
+"1654c4ac7476": 0.082,
+"1e8fff0a6c16": 0.03,
+"2e2368a9ba31": 0.945,
+"30aa216d18be": 0.019,
+"3543417bbf8f": 0.061,
+"35ee3e58a701": 0.008,
+"36c58ed79818": 0.099,
+"3d962cdc8211": 0.049,
+"4c04ff7eddb5": 0.038,
+"515ceac66134": 0.025,
+"547cbcea5e5a": 0.024,
+"5bc0279c7054": 0.017,
+"727f1b1e5436": 0.021,
+"787dc8001bfb": 0.348,
+"7af7793505ab": 0.035,
+"7be69571e200": 0.045,
+"7d678997e711": 0.011,
+"81edb12d0bbc": 0.579,
+"8abaf397262d": 0.052,
+"90d4aec2493c": 0.164,
+"9a7e7cc2fe2e": 0.151,
+"9c1bdefe362a": 0.093,
+"9cc3b5382e05": 0.564,
+"a0fee972ef4e": 0.01,
+"a153618b55f6": 0.022,
+"b0178155e7c5": 0.073,
+"b4f10ac1c1a2": 0.055,
+"c66c18bfe52a": 0.024,
+"c6a5a514759b": 0.009,
+"d80091cea931": 0.413,
+"db4ade93b5e4": 0.085,
+"dd5319d98de6": 0.023,
+"ded0bcdf3c77": 0.694,
+"f8237d8fef3e": 0.072,
+"ffdd834a0aa2": 0.019
 },
 "sent": [
 {
@@ -4993,65 +4980,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"1d6bf7ccf2fa",
+8,
+200,
+1
+],
+[
 "2e2368a9ba31",
 52,
-99,
+110,
 2
 ],
 [
 "ded0bcdf3c77",
-68,
-311,
+67,
+322,
 5
 ],
 [
-"1d6bf7ccf2fa",
-9,
-189,
-1
+"81edb12d0bbc",
+32,
+325,
+2
 ],
 [
-"81edb12d0bbc",
-34,
-314,
-2
+"9cc3b5382e05",
+23,
+299,
+3
 ],
 [
 "dff3a3f4eabc",
 0,
-266,
+277,
 1
-],
-[
-"9cc3b5382e05",
-24,
-288,
-3
 ],
 [
 "d80091cea931",
 10,
-168,
+179,
 1
 ],
 [
 "787dc8001bfb",
 10,
-167,
+178,
 1
 ],
 [
 "91530e6bc2f8",
-2,
-240,
+1,
+251,
 1
 ],
 [
 "09c52e6e8e6b",
 10,
-43,
+54,
 1
 ]
 ],
-"top_at": 1796936086.2516181
+"top_at": 1796936747.3972712
 }
