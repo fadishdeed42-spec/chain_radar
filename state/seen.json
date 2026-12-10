@@ -388,7 +388,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796924728.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.",
@@ -526,7 +526,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796930166.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.\n\nNews | Markets | YouTube",
 "title": "President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.",
@@ -769,7 +769,7 @@
 "Forbes",
 "TradingView"
 ],
-"t": 1796937973.593371,
+"t": 1796938282.187395,
 "t0": 1796930871.0,
 "tgtext": "",
 "title": "Trump Media Hits Another Record Low As Bitcoin\u2019s Price Slides",
@@ -1495,7 +1495,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796926063.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f JUST IN: The FDIC board has approved a final rule implementing the GENIUS Act for the stablecoin issuers it oversees.",
 "title": "The FDIC board has approved a final rule implementing the GENIUS Act for the stablecoin issuers it oversees.",
@@ -1658,7 +1658,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796917267.0,
 "tgtext": "JUST IN: World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.",
@@ -1823,7 +1823,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796921684.0,
 "tgtext": "\ud83d\udea8 BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.\n\nNews | Markets | YouTube",
 "title": "BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.",
@@ -1962,6 +1962,23 @@
 "url": "https://t.me/lookonchainchannel/11519",
 "urls": []
 },
+"9a7e7cc2fe2e": {
+"coin": "bitcoin",
+"src": "www.trendingtopics.eu",
+"srcs": [
+"Decrypt",
+"TradingView",
+"www.trendingtopics.eu"
+],
+"t": 1796938586.5168674,
+"t0": 1796923474.0,
+"tgtext": "",
+"title": "Bitcoin Falls Below $48,000 Again: Interest Rates Are a Bigger Risk Than A.I.",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3pZMTIyMWIyVDVqZmN6QUttcjExajM1dElGaE02Y0JNejJZOHVvRFR1Q0NkS21FRDNZeEdUaVVIYjQ2WTc0bFVPeXdFc3VGRVZQWVJTOF9Fa3pEOGlTUEZzSnV2TFF5MjVtYXNOXzRnUVdtLVNCMEFWZGlhM2ItUHhPSG9BbXlGTnRIc3gtN1lXMFpROHlocE41V3ZzR09lUlVpM1FHSQ?oc=5",
+"urls": [
+"https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+]
+},
 "9ad90702a7f0": {
 "coin": "bitcoin",
 "src": "The Motley Fool",
@@ -2016,7 +2033,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796918833.0,
 "tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link\nJUST IN: Ethereum founder Vitalik Buterin says developers have agreed to fast-track a quantum-resistant network upgrade.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade",
@@ -2829,7 +2846,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796925982.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.",
@@ -2952,7 +2969,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796917448.0,
 "tgtext": "",
 "title": "Wallet Linked to Binance Hack Sells 12,626 Ether Worth $18.54 Million",
@@ -2965,7 +2982,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796937973.593371,
+"t": 1796938586.5168674,
 "t0": 1796920138.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers breached US Cyber Command networks and attempted to target Pentagon software systems in recent cyberattacks, NBC reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.",
@@ -3013,26 +3030,6 @@
 "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
-]
-},
-"e490dfd1e2ef": {
-"coin": "",
-"src": "MLQ.ai",
-"srcs": [
-"Bitcoin Magazine",
-"Crypto News",
-"MLQ.ai",
-"Reuters",
-"The Block"
-],
-"t": 1796765297.2525108,
-"t0": 1796743801.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 SEC proposes new rules to allow broker-dealers to hold crypto assets on behalf of customers.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "SEC proposes broker-dealer custody, net capital, and stablecoin haircut rules for crypto assets",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUxPeFpuSUpaU0JQNk81LUstbzBWTEx2dWZGYUNRSkxsYU1qdlROOXVNdk5RckR6UFo4U21qcDNqVnZfOTFZWHBHVnpOaUJNOXV2V0RRYkVOaFlmaEVnZHNqcjRkLW1PeV9CcWJkSm1SYVJ2eXplZkx4ZVZaNXhsdlZVV25oSXlmMG5BbjNydmhuc21UejZvRHFhdlhYbTNYbU50RWwwTWdmcFFpNVJ5VlFyNzg?oc=5",
-"urls": [
-"https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-"https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
 ]
 },
 "e53b4ca86acc": {
@@ -3419,8 +3416,10 @@
 "probs": {
 "0658b2c95509": 0.016,
 "0a48d3aeb927": 0.009,
-"1315d34144a3": 0.159,
+"1315d34144a3": 0.2,
+"164d4a0ea858": 0.096,
 "1654c4ac7476": 0.082,
+"1ae6ed6e4fa2": 0.073,
 "1e8fff0a6c16": 0.03,
 "20769aa449b2": 0.014,
 "2464506b5379": 0.007,
@@ -3428,7 +3427,7 @@
 "30aa216d18be": 0.01,
 "3543417bbf8f": 0.061,
 "35ee3e58a701": 0.008,
-"36c58ed79818": 0.088,
+"36c58ed79818": 0.143,
 "36f38ebdbe6b": 0.126,
 "3d962cdc8211": 0.319,
 "4c04ff7eddb5": 0.038,
@@ -3437,21 +3436,19 @@
 "6baeb960ff5c": 0.007,
 "727f1b1e5436": 0.021,
 "7af7793505ab": 0.035,
-"7be69571e200": 0.045,
 "7d678997e711": 0.011,
 "81edb12d0bbc": 0.785,
-"82a73ae24a19": 0.029,
 "8abaf397262d": 0.052,
-"90d4aec2493c": 0.164,
-"92d0fae01ecb": 0.011,
-"9a7e7cc2fe2e": 0.151,
-"9cc3b5382e05": 0.564,
+"90d4aec2493c": 0.095,
+"9a7e7cc2fe2e": 0.321,
+"9cc3b5382e05": 0.409,
 "a0fee972ef4e": 0.161,
+"a1271dd4b432": 0.041,
 "a153618b55f6": 0.022,
-"b0178155e7c5": 0.073,
+"a45893e5130d": 0.016,
 "b4780fe0e284": 0.017,
 "b4f10ac1c1a2": 0.055,
-"c66c18bfe52a": 0.024,
+"c66c18bfe52a": 0.013,
 "c6a5a514759b": 0.009,
 "db4ade93b5e4": 0.085,
 "ded0bcdf3c77": 0.694,
@@ -4983,63 +4980,63 @@
 [
 "2e2368a9ba31",
 52,
-130,
+140,
 2
 ],
 [
 "1d6bf7ccf2fa",
-5,
-221,
+4,
+231,
 1
 ],
 [
 "81edb12d0bbc",
-29,
-345,
+28,
+355,
 2
 ],
 [
 "ded0bcdf3c77",
-64,
-342,
+63,
+352,
 5
-],
-[
-"9cc3b5382e05",
-20,
-319,
-3
 ],
 [
 "dff3a3f4eabc",
 0,
-297,
+307,
 1
 ],
 [
 "d80091cea931",
-8,
-200,
+6,
+210,
 1
 ],
 [
+"9cc3b5382e05",
+19,
+329,
+3
+],
+[
 "787dc8001bfb",
-8,
-199,
+7,
+209,
 1
 ],
 [
 "91530e6bc2f8",
 0,
-271,
+282,
 1
 ],
 [
-"3d962cdc8211",
-40,
-118,
-2
+"9a7e7cc2fe2e",
+29,
+252,
+3
 ]
 ],
-"top_at": 1796937973.593371
+"top_at": 1796938586.5168674
 }
