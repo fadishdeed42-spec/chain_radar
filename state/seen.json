@@ -14,7 +14,8 @@
 1796914001.8107793,
 1796916652.110418,
 1796917544.180859,
-1796919992.9836392
+1796919992.9836392,
+1796920910.1259897
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -284,7 +285,7 @@
 "Watcher.Guru",
 "Yahoo Finance"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796908563.0,
 "tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube\nJUST IN: Coinbase plans to protect all Bitcoin it holds from quantum computing attacks by January 2027.\n\n@WatcherGuru",
 "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets",
@@ -316,7 +317,7 @@
 "srcs": [
 "Wisevoter"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796913360.0,
 "tgtext": "",
 "title": "Binance Halts CYBER Transfers Over Cyber Mainnet From November 21",
@@ -618,7 +619,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796911200.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\n\nNews | Markets | YouTube",
 "title": "Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.",
@@ -676,7 +677,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796918461.865381,
+"t": 1796920910.1259897,
 "t0": 1796905917.0,
 "tgtext": "",
 "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -911,7 +912,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796914920.6441052,
+"t": 1796920910.1259897,
 "t0": 1796909519.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BREAKING: US inflation comes in at 3.7%, in line with expectations.\n\nNews | Markets | YouTube",
 "title": "US inflation comes in at 3.7%, in line with expectations.",
@@ -1020,7 +1021,7 @@
 "Incrypted",
 "bloomingbit"
 ],
-"t": 1796920299.6872911,
+"t": 1796921215.9017475,
 "t0": 1796900454.0,
 "tgtext": "",
 "title": "Binance Completes Initial Security Upgrade, Begins Transferring LUNC From Hacked Hot Wallet",
@@ -1356,23 +1357,6 @@
 "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"6fca08938028": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"Traders Union",
-"TradingView"
-],
-"t": 1796748083.292329,
-"t0": 1796727647.0,
-"tgtext": "",
-"title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-"url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"urls": [
-"https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "717b54342a85": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -1587,7 +1571,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796917267.0,
 "tgtext": "JUST IN: World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.",
@@ -1631,7 +1615,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796899860.0,
 "tgtext": "JUST IN: Bitcoin developer Matt Corallo warns $BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.\n\n\"Anthropic, OpenAI, and the NSA are not going to spend a billion dollars or even a few million dollars and a lot of effort just to prove to you an attack exists. Maybe it doesn't, but that doesn't mean waiting around for proof is going to result in anything other than a failure of the Bitcoin system.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin developer Matt Corallo warns BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.",
@@ -1929,7 +1913,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1796920603.2704613,
+"t": 1796920910.1259897,
 "t0": 1796918833.0,
 "tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link\nJUST IN: Ethereum founder Vitalik Buterin says developers have agreed to fast-track a quantum-resistant network upgrade.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade",
@@ -2018,7 +2002,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796918770.4270222,
+"t": 1796921215.9017475,
 "t0": 1796909870.0,
 "tgtext": "US November CPI Rises 3.7% YoY, Core CPI Rises 2.9%, Both in Line With Expectations\n\nUS unadjusted CPI rose 3.7% YoY in November, while core CPI rose 2.9%, both in line with expectations. Seasonally adjusted CPI fell 0.1% MoM, while core CPI rose 0.2%, both matching expectations, compared with previous readings of 0.4% and 0.3%, respectively. US initial jobless claims for the week ending December 5 came in at 193,000, versus 191,000 expected and 181,000 previously. \u2014 link",
 "title": "US November CPI Rises 3.7% YoY, Core CPI Rises 2.9%, Both in Line With Expectations",
@@ -2494,7 +2478,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796913468.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
 "title": "President Trump says the US will extend its trade truce with China.",
@@ -2882,9 +2866,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796920603.2704613,
+"t": 1796921215.9017475,
 "t0": 1796920138.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers breached US Cyber Command networks and attempted to target Pentagon software systems in recent cyberattacks, NBC reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.",
 "url": "https://t.me/WatcherGuru/16697",
 "urls": []
@@ -2895,7 +2879,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796920299.6872911,
+"t": 1796921215.9017475,
 "t0": 1796905860.0,
 "tgtext": "",
 "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
@@ -2989,7 +2973,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1796920299.6872911,
+"t": 1796920910.1259897,
 "t0": 1796899899.0,
 "tgtext": "JUST IN: Bitcoin developer Matt Corallo warns $BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.\n\n\"Anthropic, OpenAI, and the NSA are not going to spend a billion dollars or even a few million dollars and a lot of effort just to prove to you an attack exists. Maybe it doesn't, but that doesn't mean waiting around for proof is going to result in anything other than a failure of the Bitcoin system.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Bitcoin developer Matt Corallo warns BTC could face \"mass theft\" and system \"failure\" if precautionary action is not taken to protect against cryptographic threats.",
@@ -3341,72 +3325,42 @@
 "30fa5cb5c83b": 0.023,
 "34244e453fc6": 0.817,
 "36c58ed79818": 0.184,
-"4ad3d194ce42": 0.07,
-"4c4025aa532e": 0.374,
-"52c71d6c0cc9": 0.351,
+"52c71d6c0cc9": 0.449,
 "57fba2c93831": 0.234,
-"5858042485da": 0.302,
 "593f75228cd5": 0.05,
 "5ffff42643ae": 0.33,
+"62f04b26f5da": 0.025,
 "6467b1ac887e": 0.063,
 "6d00360b2080": 0.045,
-"6e436e73318d": 0.681,
-"7820ac34b9c4": 0.121,
-"78f7a83e386d": 0.086,
+"7820ac34b9c4": 0.025,
 "81edb12d0bbc": 0.689,
 "88a0e0f0de28": 0.048,
 "8abaf397262d": 0.089,
 "8ca81d88feb8": 0.079,
 "919a2177c077": 0.008,
-"9cc3b5382e05": 0.813,
-"a1c77ec94385": 0.379,
+"9cc3b5382e05": 0.296,
 "a1f46ae56914": 0.153,
 "a6cbe0b48491": 0.102,
+"a9b5f9b8bf8c": 0.119,
+"b092fb892ee8": 0.015,
+"b118fc25b99b": 0.061,
 "b6bbb8ab0792": 0.106,
 "b8950c94fe09": 0.028,
 "b9ee60aada22": 0.165,
 "bb18f8ef670a": 0.732,
-"c02a56262279": 0.362,
 "c3a1a80afef0": 0.039,
 "c631ee4b451a": 0.391,
 "cba8f9bed3dc": 0.09,
-"d9b538d88bf5": 0.239,
+"ccd8d7048e9c": 0.062,
 "da4b7cbd97b3": 0.041,
+"db4ade93b5e4": 0.092,
 "df85c2ee3e9f": 0.054,
-"e0e633b73268": 0.278,
+"dff3a3f4eabc": 0.979,
+"e0e633b73268": 0.244,
+"e16003e7aa67": 0.451,
 "f660ac8e003e": 0.095
 },
 "sent": [
-{
-"e": [
-"china",
-"chinese",
-"megaspeed",
-"nvda",
-"nvidia"
-],
-"k": [
-"legal"
-],
-"t": 1796747771.9681642,
-"u": [
-"https://t.me/WatcherGuru/16640",
-"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWJndVV2WHhFSzBRZWU5VUZuTkVHaUFGZmpkM1JlY3FIOFdMbWI4bVRkTl8yN1J2a2lnV1ZIVzJVVkIwaWlvaGJWeUV4U1Q2RXE3SW9vZWNtTUJkaDNhYTRtVnlwa3BsN3dqVFNxZmhENGdRUEFLUWFLcFVOcFBaVXNNT3RtMl84?oc=5"
-],
-"w": [
-"behalf",
-"china",
-"chinese",
-"chips",
-"diverting",
-"executive",
-"indicts",
-"megaspeed",
-"nvda",
-"nvidia",
-"working"
-]
-},
 {
 "e": [
 "anthropic",
@@ -4856,6 +4810,42 @@
 "upgrade",
 "vitalik"
 ]
+},
+{
+"e": [
+"hackers",
+"house",
+"white"
+],
+"k": [
+"hack"
+],
+"t": 1796920910.1259897,
+"u": [
+"https://t.me/WatcherGuru/16697",
+"https://t.me/WatcherGuru/16698"
+],
+"w": [
+"000",
+"100",
+"cyberattack",
+"fbi",
+"government",
+"hackers",
+"high",
+"house",
+"including",
+"information",
+"judges",
+"officials",
+"people",
+"personal",
+"ranking",
+"recent",
+"staff",
+"stole",
+"white"
+]
 }
 ],
 "stories": {},
@@ -4863,64 +4853,64 @@
 "top": [
 [
 "dff3a3f4eabc",
-10,
-8,
+18,
+18,
 1
 ],
 [
 "34244e453fc6",
 20,
-157,
-2
-],
-[
-"9cc3b5382e05",
-36,
-30,
+167,
 2
 ],
 [
 "1140a1ccc8dd",
-54,
-201,
+52,
+211,
 4
 ],
 [
 "bb18f8ef670a",
 18,
-119,
+129,
 1
 ],
 [
 "81edb12d0bbc",
 35,
-56,
+66,
 1
-],
-[
-"6e436e73318d",
-24,
-257,
-2
 ],
 [
 "82f7236d9376",
 0,
-346,
+356,
 2
 ],
 [
 "14bbab067cb4",
 40,
-121,
+131,
 1
 ],
 [
-"95621675410c",
-0,
-302,
+"e16003e7aa67",
+14,
+256,
+1
+],
+[
+"52c71d6c0cc9",
+63,
+346,
+4
+],
+[
+"a1c77ec94385",
+9,
+189,
 1
 ]
 ],
-"top_at": 1796920603.2704613
+"top_at": 1796921215.9017475
 }
