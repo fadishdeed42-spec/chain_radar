@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1796834659.3153217,
-1796843538.9864118,
 1796895900.0980914,
 1796898968.5982554,
 1796908168.096951,
@@ -15,7 +13,8 @@
 1796916652.110418,
 1796917544.180859,
 1796919992.9836392,
-1796920910.1259897
+1796920910.1259897,
+1796930866.370637
 ],
 "menu": {
 "00bae8f7fd08": {
@@ -294,6 +293,23 @@
 "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all"
 ]
 },
+"1315d34144a3": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"Pluang",
+"The Block",
+"Traders Union"
+],
+"t": 1796930740.069474,
+"t0": 1796929020.0,
+"tgtext": "",
+"title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZvLWR4VTNDWDVwbk9PN3RBeGtJbndMZ0lTUzlRRDQ4bVJodjF3QWpLR1IwZ1liNzJlTWpqWkNWQ2dONjQ3MGVuVy1mTlNVVDVVNC1iQ1Z0bkFQZVlvZzZ6dGpQWW1TYmc2YU1XZGEtTVdUdVdPdmtSa2xsUk5uTGlhNzJ3ZC1sU1Z0X01WWnFHeklmVmVackpzX2R0ZVZsTmgyWVZhNms2QUVjM2hpVkVjclNTNVkxVGswTkl0X2VGQQ?oc=5",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+]
+},
 "1432be0f114a": {
 "coin": "",
 "src": "Kriptofoni",
@@ -358,7 +374,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796924728.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1.5 trillion erased from the US stock market in the first 3 hours of trading today.",
@@ -495,7 +511,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796930166.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.",
@@ -633,7 +649,7 @@
 "Watcher.Guru",
 "Yahoo Finance"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796912466.0,
 "tgtext": "JUST IN: Coinbase plans to protect all Bitcoin it holds from quantum computing attacks by January 2027.\n\n@WatcherGuru",
 "title": "Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets",
@@ -649,7 +665,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796930433.2529936,
+"t": 1796930740.069474,
 "t0": 1796911200.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.\n\nNews | Markets | YouTube",
 "title": "Clear Street, a US clearing firm processing approximately $10 trillion annually, will use Avalanche to instantly settle trades on an upcoming NYSE-affiliated tokenized securities platform.",
@@ -669,6 +685,19 @@
 "tgtext": "Whales keep accumulating $BTC!\n\nA newly created wallet, bc1q2l, received 3,738 $BTC ($177.16M) from #FalconX 1 hour ago.\n\nWhale bc1qve withdrew another 500 $BTC ($23.19M) from #Binance 8 hours ago, bringing his total accumulation to 2,500 $BTC ($118.5M) over the past 5 days.\n\nWhale 3HQWEZ just bought another 165 $BTC ($7.84M), bringing his total purchases to 2,271 $BTC ($130.58M) over the past 24 days.\n\nhttps://arkm.com/explorer/address/bc1q2ljvx6jhsd98ppfemvjx4xr55dss860ffaap80\nhttps://arkm.com/explorer/address/bc1qvea3e99cfkylusfgdwdu0trmqx0wx9jv04hgr4\nhttps://arkm.com/explorer/address/1K1MiJoK9iz3WKZwXFshmXrwSYSDNRAAy7\nhttps://arkm.com/explorer/address/3HQWEZb7V2XhQ4wd9RJShsPhTddHDcjxfN",
 "title": "Whales keep accumulating BTC!",
 "url": "https://t.me/lookonchainchannel/11515",
+"urls": []
+},
+"36f38ebdbe6b": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796931043.292664,
+"t0": 1796930927.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.\n\nThey also allegedly attempted to bribe UFC judges as part of the plot.\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.",
+"url": "https://t.me/WatcherGuru/16707",
 "urls": []
 },
 "3857bcb07365": {
@@ -1017,7 +1046,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796929819.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.",
@@ -1069,23 +1098,6 @@
 "tgtext": "",
 "title": "Binance Completes Initial Security Upgrade, Begins Transferring LUNC From Hacked Hot Wallet",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrSTdTcUk4V2ptbThDM1J6Q0pibXRQc1d1SFVsd2JnUk5SelRzWUZpRm1GMUZ0X2gycUkxMWc1OWg1b2FzYmt6NlA3aFNGejZMVE9XaQ?oc=5",
-"urls": []
-},
-"54430e7afa48": {
-"coin": "",
-"src": "Tech Times",
-"srcs": [
-"Bloomberg.com",
-"Hokanews",
-"NewsBTC",
-"Tech Times",
-"www.tokenpost.com"
-],
-"t": 1796758216.870569,
-"t0": 1796736840.0,
-"tgtext": "",
-"title": "Abu Dhabi Regulator Questions Binance Cold Wallet Ratio After Record Hack Drained Hot Wallets",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTEY4b2VGNUZPUzR6ZHZROGphYV9CVFNNMEtvUHVib3Rid2hZS2tfQXlXRU85bnFjdXlTbXBiam94VmxmVklrRWZNQ1dWYWpKLXVBamJra2lncWdaWFYwbEVRNEpZc3ptci1SUDN0VnFrVlplbWRwTWZHRXR4bGUtclNOb1BrdHhsSFBlcDlZbkdmeE5YV2N2ZlRmQ0ZONnYtUF9iemdWVlFNS1ZnQ3h3X2F6TmVZaHJrSFI2WHhwZk9hTWF2OHFRa3RGSUJSSFhjNkFPTWNuWm8wM291dU9RRTFB?oc=5",
 "urls": []
 },
 "54b3e56c2122": {
@@ -1640,7 +1652,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796917267.0,
 "tgtext": "JUST IN: World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "World's largest food and beverage company Nestl\u00e9 confirms it has been hacked, with hackers demanding $80,000,000 ransom in crypto.",
@@ -2573,7 +2585,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796913468.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
 "title": "President Trump says the US will extend its trade truce with China.",
@@ -2835,7 +2847,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796925982.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.",
@@ -2963,7 +2975,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796917448.0,
 "tgtext": "",
 "title": "Wallet Linked to Binance Hack Sells 12,626 Ether Worth $18.54 Million",
@@ -2976,7 +2988,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796930433.2529936,
+"t": 1796931043.292664,
 "t0": 1796920138.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Hackers breached US Cyber Command networks and attempted to target Pentagon software systems in recent cyberattacks, NBC reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Hackers stole personal information of over 100,000 people in recent FBI cyberattack, including judges, White House staff and high-ranking US government officials.",
@@ -3429,26 +3441,27 @@
 },
 "probs": {
 "0d419e823f30": 0.015,
-"1315d34144a3": 0.088,
+"1315d34144a3": 0.121,
 "14bbab067cb4": 0.184,
 "1654c4ac7476": 0.07,
 "1e8fff0a6c16": 0.047,
-"2e2368a9ba31": 0.993,
+"2e2368a9ba31": 0.997,
 "30aa216d18be": 0.016,
-"3389fb04ac85": 0.378,
+"3389fb04ac85": 0.561,
 "3543417bbf8f": 0.052,
+"35ee3e58a701": 0.007,
 "36c58ed79818": 0.115,
+"449c56b6db60": 0.026,
 "4c04ff7eddb5": 0.032,
-"57fba2c93831": 0.052,
-"5aebeeb98ba2": 0.015,
+"55ba53c6b0fe": 0.011,
 "6467b1ac887e": 0.012,
 "727f1b1e5436": 0.018,
 "7839377b0853": 0.067,
-"7d4ce7d77f1f": 0.016,
-"81edb12d0bbc": 0.349,
-"8ee7ef56a399": 0.011,
+"7af7793505ab": 0.03,
+"7be69571e200": 0.038,
+"81edb12d0bbc": 0.664,
+"8abaf397262d": 0.032,
 "90d4aec2493c": 0.142,
-"91530e6bc2f8": 0.247,
 "919a2177c077": 0.004,
 "96eae918b9c5": 0.025,
 "9c1bdefe362a": 0.139,
@@ -3460,40 +3473,15 @@
 "bddf8fd2836d": 0.009,
 "c66c18bfe52a": 0.02,
 "c6a5a514759b": 0.033,
-"d79d6459c4f1": 0.194,
-"d8eadc614cea": 0.245,
+"d8eadc614cea": 0.08,
 "db4ade93b5e4": 0.033,
 "dd5319d98de6": 0.019,
-"ded0bcdf3c77": 0.353,
+"ded0bcdf3c77": 0.454,
 "dff3a3f4eabc": 0.451,
 "f36bf646db45": 0.021,
 "f8a03d89f9bf": 0.091
 },
 "sent": [
-{
-"e": [
-"anthropic",
-"claude"
-],
-"k": [
-"ban"
-],
-"t": 1796753599.695881,
-"u": [
-"https://t.me/WatcherGuru/16644"
-],
-"w": [
-"anthropic",
-"bans",
-"claude",
-"crack",
-"cryptography",
-"develop",
-"users",
-"using",
-"ways"
-]
-},
 {
 "e": [
 "big",
@@ -4955,6 +4943,32 @@
 "stole",
 "white"
 ]
+},
+{
+"e": [],
+"k": [
+"record",
+"crash"
+],
+"t": 1796930740.069474,
+"u": [
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZvLWR4VTNDWDVwbk9PN3RBeGtJbndMZ0lTUzlRRDQ4bVJodjF3QWpLR1IwZ1liNzJlTWpqWkNWQ2dONjQ3MGVuVy1mTlNVVDVVNC1iQ1Z0bkFQZVlvZzZ6dGpQWW1TYmc2YU1XZGEtTVdUdVdPdmtSa2xsUk5uTGlhNzJ3ZC1sU1Z0X01WWnFHeklmVmVackpzX2R0ZVZsTmgyWVZhNms2QUVjM2hpVkVjclNTNVkxVGswTkl0X2VGQQ?oc=5",
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZvLWR4VTNDWDVwbk9PN3RBeGtJbndMZ0lTUzlRRDQ4bVJodjF3QWpLR1IwZ1liNzJlTWpqWkNWQ2dONjQ3MGVuVy1mTlNVVDVVNC1iQ1Z0bkFQZVlvZzZ6dGpQWW1TYmc2YU1XZGEtTVdUdVdPdmtSa2xsUk5uTGlhNzJ3ZC1sU1Z0X01WWnFHeklmVmVackpzX2R0ZVZsTmgyWVZhNms2QUVjM2hpVkVjclNTNVkxVGswTkl0X2VGQQ?oc=5",
+"https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+"https://news.google.com/rss/articles/CBMilwFBVV95cUxQdDdKOE82dXNwZGwzLVV4SzN3SEpoMlo4X242Q2tOa3Y1dmt6V1I3b1VFOUhnWU04QXFiYnlQNVpjRDVINkNudnYxNUFzaUp0WjhxMERucS1NQTFFSmNqb2VwaG5pOWpZMlNOdGItMlRnVURuVDBGakkxNmZ2bW5nUWhsWFZVLVQxZUJQZTlLV2xTRjc2VGtB?oc=5",
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWlLdEZLZ3lTbDN3eXJPME5hYkZYN2xNV1BvWVRxSDVaUWlKaEJ6SGNHLXJtT1BoNzVxeHRULVRWbXBxWjAxdjd3UEQtbXBjZXZMUFlPd1Mxdzh3ZXdOY1MyOEo3d3RyekNOM2dKNE1STEdQcHJYVURHcXhMNGZpQmxxVDdSS1J0dXcta1hMcFVWRG03MDRZd0VraExNa3JW?oc=5"
+],
+"w": [
+"$10",
+"billion",
+"bitcoin",
+"highest",
+"liquidations",
+"long",
+"near",
+"record",
+"second"
+]
 }
 ],
 "stories": {},
@@ -4963,63 +4977,63 @@
 [
 "2e2368a9ba31",
 42,
-4,
+15,
 1
 ],
 [
 "50734ad0ed56",
 10,
+20,
+1
+],
+[
+"36f38ebdbe6b",
 10,
+2,
+1
+],
+[
+"81edb12d0bbc",
+29,
+230,
 1
 ],
 [
 "1d6bf7ccf2fa",
 10,
-95,
+105,
 1
 ],
 [
+"3389fb04ac85",
+29,
+310,
+3
+],
+[
 "bb18f8ef670a",
-5,
-283,
+3,
+293,
 1
+],
+[
+"ded0bcdf3c77",
+79,
+227,
+4
 ],
 [
 "dff3a3f4eabc",
 10,
-172,
+182,
 1
 ],
 [
 "d80091cea931",
 10,
-74,
-1
-],
-[
-"34244e453fc6",
-2,
-321,
-2
-],
-[
-"3389fb04ac85",
-31,
-299,
-3
-],
-[
-"ded0bcdf3c77",
-81,
-216,
-4
-],
-[
-"81edb12d0bbc",
-30,
-219,
+84,
 1
 ]
 ],
-"top_at": 1796930433.2529936
+"top_at": 1796931043.292664
 }
