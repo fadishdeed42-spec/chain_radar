@@ -177,7 +177,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796937056.4819138,
+"t": 1796949613.301293,
 "t0": 1796933504.0,
 "tgtext": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027\n\nAccording to CoinDesk, 18 Ethereum layer 2 networks collected approximately $4.6 million in transaction fees in the 30 days ending November 29, with Base, Robinhood Chain and Arbitrum One accounting for over 90% of the total. The remaining 15 networks collected just $360,000 combined. Despite low settlement costs on Ethereum, operating an independent L2 still entails infrastructure, personnel and bridge maintenance costs. Sophon previously disclosed annual blockchain operating costs of approximately $3.4 million and expects to save $3 million annually by migrating its applications to Base.\n\nSophon, Blast, Lisk and Polygon zkEVM have announced or completed network shutdowns, while Abstract plans to cease operations on December 15. Network shutdowns also pose asset recovery challenges. Ahead of its shutdown, Polygon zkEVM held approximately $6.05 million in assets that could be valued, including $1.19 million held in smart contracts that cannot be recovered through standard self-service claims. CoinDesk suggests that more blockchains could shut down in 2027 as fee revenue remains highly concentrated and some networks struggle to cover operating costs. \u2014 link",
 "title": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027",
@@ -297,7 +297,7 @@
 "Startup Fortune",
 "bloomingbit"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796936400.0,
 "tgtext": "",
 "title": "Sen. Cynthia Lummis Introduces HOLD Act Requiring Spot Crypto ETPs to Hold Forked Coins for 180 Days",
@@ -328,7 +328,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796947295.0,
 "tgtext": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research\n\nAptos Labs co-founder and CEO Avery Ching announced the appointment of Alexander Spiegelman (Sasha) as CTO, overseeing technical decisions, security priorities and network architecture. Spiegelman was Aptos Labs\u2019 first employee and previously led research into consensus and distributed systems. Ching noted that advances in AI are challenging existing cryptographic security assumptions, particularly those underlying elliptic curve cryptography, as well as blockchain code security. Aptos previously introduced post-quantum cryptography support for user accounts through AIP-137 and quantum-resistant USDC vaults, and will now prioritize post-quantum consensus research and development. \u2014 link",
 "title": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research",
@@ -551,7 +551,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796930166.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.\n\nNews | Markets | YouTube",
 "title": "President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.",
@@ -722,7 +722,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796930927.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.\n\nThey also allegedly attempted to bribe UFC judges as part of the plot.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.",
@@ -794,7 +794,7 @@
 "Forbes",
 "Forbes Middle East"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796930871.0,
 "tgtext": "",
 "title": "Trump Media Hits Another Record Low As Bitcoin\u2019s Price Slides",
@@ -1062,7 +1062,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796929819.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.",
@@ -1395,20 +1395,6 @@
 "urls": [
 "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214"
 ]
-},
-"6eb1284083c9": {
-"coin": "bitcoin",
-"src": "Cryptonews.net",
-"srcs": [
-"Cryptonews.net",
-"Forbes"
-],
-"t": 1796776455.606369,
-"t0": 1796754858.0,
-"tgtext": "",
-"title": "Bitcoin Price Prediction: BTC Eyes $53,637 as New York Liquidity Sweep Looms",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pUkE0N2Q5Nno1UW5JU1MwUkVhTGh0Wm9QdjdCMmpyck9DZXpycHVNTXl5SExhclpVZ2JsZnpfM2sxTFp4UjlBWTVXV0pQWngxMnVlY0NneU8?oc=5",
-"urls": []
 },
 "6f87312d6ed3": {
 "coin": "bitcoin",
@@ -2093,6 +2079,19 @@
 "tgtext": "CryptoQuant Analyst: Bitcoin Inflows to Binance Climb to Two-Year High, Averaging Over 9,000 BTC Daily Over the Past 30 Days\n\nAccording to CryptoQuant analyst Darkfost, Bitcoin inflows to Binance have surged to a two-year high, with the 30-day moving average exceeding 9,000 BTC per day\u2014a level last seen in late December 2024 when Bitcoin was trading above $97,000. Inflows spiked particularly sharply during Bitcoin's sudden drop below $50,000, with 31,000 BTC transferred on December 3, 23,200 BTC on December 4, and 27,300 BTC on December 5, totaling roughly 81,500 BTC in three days. Darkfost noted that the surge in inflows combined with steep price declines signals genuine investor capitulation\u2014including among several prominent crypto figures\u2014which, while destructive in the short term, may also present accumulation opportunities. \u2014 link",
 "title": "CryptoQuant Analyst: Bitcoin Inflows to Binance Climb to Two-Year High, Averaging Over 9,000 BTC Daily Over the Past 30 Days",
 "url": "https://t.me/wublockchainenglish/27111",
+"urls": []
+},
+"a2ff1795721c": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796949613.301293,
+"t0": 1796949151.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
+"url": "https://t.me/WatcherGuru/16711",
 "urls": []
 },
 "a368a3d5f599": {
@@ -2924,21 +2923,6 @@
 "url": "https://t.me/lookonchainchannel/11547",
 "urls": []
 },
-"e354d369c9c3": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"The Block"
-],
-"t": 1796776455.606369,
-"t0": 1796758692.0,
-"tgtext": "",
-"title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-"url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
-"urls": [
-"https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
-]
-},
 "e4b10a487324": {
 "coin": "",
 "src": "The Block",
@@ -2953,6 +2937,22 @@
 "urls": [
 "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
 ]
+},
+"e68435bd907c": {
+"coin": "",
+"src": "Wisevoter",
+"srcs": [
+"Bitcoin News",
+"Crypto Economy",
+"Cryptopolitan",
+"Wisevoter"
+],
+"t": 1796949613.301293,
+"t0": 1796928780.0,
+"tgtext": "",
+"title": "Wallet Linked to Binance Hack Sells 12,626 Ether Worth $18.54 Million",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hSlFRaFloYlJrTk5lbldPTllMR2FXMWxSSTZicU00andraDhiM1JCV3R5Y1lrbkQ2UlFsZmxzZWszWVE5QnVIak5sVjFYanN2RDdabDhBcldSSE9sUGtDcEhadG5weld6ZUpDcExtcE9DVkxpQ2ZFSWhn?oc=5",
+"urls": []
 },
 "e6f2dcb8d61e": {
 "coin": "bitcoin",
@@ -3197,7 +3197,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796949001.004342,
+"t": 1796949613.301293,
 "t0": 1796936409.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.",
@@ -3227,7 +3227,7 @@
 "Koin B\u00fclteni",
 "Pluang"
 ],
-"t": 1796949001.004342,
+"t": 1796949308.9561849,
 "t0": 1796928512.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
@@ -3295,6 +3295,8 @@
 "02a846420079": 0.021,
 "100af4a9f0c3": 0.31,
 "12506bf3dd88": 0.488,
+"1315d34144a3": 0.069,
+"20769aa449b2": 0.036,
 "2e2368a9ba31": 0.892,
 "35ee3e58a701": 0.011,
 "39fa191f88e9": 0.12,
@@ -3304,33 +3306,31 @@
 "3e994fbdb098": 0.009,
 "47b09450860b": 0.046,
 "4e5804b46d32": 0.052,
+"507f3358de99": 0.046,
 "5158dc72f35f": 0.047,
 "560d156ce99c": 0.035,
-"5779ce74c029": 0.127,
+"5779ce74c029": 0.163,
 "5a8a3d50ded1": 0.024,
 "5d8f7e149654": 0.035,
 "6baeb960ff5c": 0.014,
-"6dc4500fbbe9": 0.056,
 "78f7a83e386d": 0.07,
 "7c2582d069f7": 0.067,
-"821c7a7a6220": 0.092,
+"a2ff1795721c": 0.712,
 "a33e029a8087": 0.04,
 "a45893e5130d": 0.073,
 "a640f70be6e3": 0.047,
-"bbfbcdbeeb81": 0.018,
-"c1ddd9e30061": 0.186,
-"c84c2d7d2e2b": 0.38,
-"cdf4fc7e88a3": 0.054,
-"cf0f6a51fff5": 0.042,
+"c1ddd9e30061": 0.109,
+"cf0f6a51fff5": 0.053,
 "d1a0163d065a": 0.074,
 "dbd23075822f": 0.033,
 "dfa3d4e55833": 0.149,
 "e0a7191eda57": 0.018,
 "e11ea75e4c21": 0.011,
 "e4b10a487324": 0.106,
+"e68435bd907c": 0.447,
 "ed3ca0042fad": 0.163,
+"f3c4384bf559": 0.175,
 "f67a57809449": 0.056,
-"fab698128a1d": 0.383,
 "fc77899c0597": 0.029
 },
 "sent": [
@@ -4857,64 +4857,64 @@
 "top": [
 [
 "f9c5ea306aaf",
-7,
-210,
+5,
+220,
 1
 ],
 [
 "2e2368a9ba31",
-35,
-314,
+33,
+324,
 2
+],
+[
+"a2ff1795721c",
+32,
+8,
+1
 ],
 [
 "12506bf3dd88",
 10,
-28,
+39,
 1
+],
+[
+"e68435bd907c",
+63,
+347,
+4
 ],
 [
 "50734ad0ed56",
 0,
-320,
+330,
 1
 ],
 [
-"fab698128a1d",
-64,
-341,
-9
-],
-[
-"c84c2d7d2e2b",
-62,
-356,
-4
-],
-[
 "3d962cdc8211",
-24,
-302,
+23,
+312,
 2
 ],
 [
 "100af4a9f0c3",
-26,
-210,
+25,
+220,
 3
 ],
 [
 "36f38ebdbe6b",
 0,
-301,
+311,
 1
 ],
 [
-"c1ddd9e30061",
-20,
-185,
-2
+"09c52e6e8e6b",
+0,
+268,
+1
 ]
 ],
-"top_at": 1796949001.004342
+"top_at": 1796949613.301293
 }
