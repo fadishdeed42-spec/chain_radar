@@ -18,6 +18,19 @@
 1796987207.4423773
 ],
 "menu": {
+"005a63f248e9": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796989388.4642265,
+"t0": 1796968447.0,
+"tgtext": "\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
+"title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
+"url": "https://t.me/cointelegraph/73875",
+"urls": []
+},
 "00bae8f7fd08": {
 "coin": "bitcoin",
 "src": "Forbes",
@@ -366,7 +379,7 @@
 "Decrypt",
 "Wu Blockchain"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796967848.0,
 "tgtext": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger\u2019s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p) addresses. Excluding exchanges and bridges, around 52,000 addresses are potentially at risk, holding 1,211 BTC, or 0.006% of Bitcoin\u2019s supply. Between December 1 and 10, 22 Taproot addresses holding a total of 1.1 BTC were emptied in a manner consistent with the reported vulnerability. The funds have not moved since. Researchers said seeds and bc1q addresses are unaffected and advised users to update the app and move their Taproot BTC to addresses derived from a fresh seed.\n\nLedger has issued a security advisory urging users who have sent BTC from Taproot addresses using Bitcoin app versions older than 2.6.0 to treat the entire account as potentially compromised and move their funds immediately. Recovery phrases and non-Taproot accounts are unaffected. \u2014 link\n\ud83d\udea8 ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.\n\nRecovery phrases and other Bitcoin address types remain unaffected.\n\nNews | Markets | YouTube",
 "title": "Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.",
@@ -450,23 +463,6 @@
 "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"1ecc7058d933": {
-"coin": "",
-"src": "IAG \u2013 Inside Asian Gaming",
-"srcs": [
-"CNA",
-"Goody Feed",
-"IAG \u2013 Inside Asian Gaming",
-"JournalArta",
-"The Online Citizen"
-],
-"t": 1796816110.2316334,
-"t0": 1796794682.0,
-"tgtext": "",
-"title": "Resorts World Sentosa casino employee among four arrested in US$8.5 million Singapore money laundering probe",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd0VaTndUc0ZKSnBiblE1LWFaNUxjM0E1Q1hwb0t5UWlSaFF2RUZENXVReHpPNF93aTJCRWkwaEdZb0FoS0ljeTVYN3k2LU01OVRHek43ZEpmOGRRZVNhMWlZU0s0TkF2ZWwtOHZaaXotMnpSV3V5cFdSZGY0dHBodG4wclBfQndOcTY5clZRN2owN1NyeXJ2Yko4ZXRQcVp6NXdEZEJ6cmtnNUpCZjJKNGxrOXNMTTFqaV9mQkFjV1FtcHVmaGduU0RKNl9DakZkYlZB?oc=5",
-"urls": []
-},
 "1f4b58fde8cb": {
 "coin": "",
 "src": "Binance",
@@ -497,19 +493,6 @@
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWlLdEZLZ3lTbDN3eXJPME5hYkZYN2xNV1BvWVRxSDVaUWlKaEJ6SGNHLXJtT1BoNzVxeHRULVRWbXBxWjAxdjd3UEQtbXBjZXZMUFlPd1Mxdzh3ZXdOY1MyOEo3d3RyekNOM2dKNE1STEdQcHJYVURHcXhMNGZpQmxxVDdSS1J0dXcta1hMcFVWRG03MDRZd0VraExNa3JW?oc=5",
 "urls": []
 },
-"213b3753ea4b": {
-"coin": "ethereum",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796816420.1468334,
-"t0": 1796794935.0,
-"tgtext": "Ethereum OG 0x31aa deposited all his remaining 5,000 $ETH ($7.19M) into #Coinbase 8 hours ago.\n\nThis OG spent just $15.5K in the ICO to receive 50,000 $ETH ($71M now).\n\nhttps://arkm.com/explorer/address/0x31aa4198ABA25aFa719d9ef634C9D24d3E81D99F",
-"title": "Ethereum OG 0x31aa deposited all his remaining 5,000 ETH ($7.19M) into Coinbase 8 hours ago.",
-"url": "https://t.me/lookonchainchannel/11523",
-"urls": []
-},
 "232a2c426dad": {
 "coin": "",
 "src": "bloomingbit",
@@ -535,7 +518,7 @@
 "Wu Blockchain",
 "Yahoo Finance"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796983561.0,
 "tgtext": "CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone\n\nCoinShares said Bitcoin\u2019s RSI has fallen below 30 to its lowest level since 2018, while MVRV is around 0.92, near previous cycle-bottom levels. The firm also argued that fears around a Google Quantum AI\u2013KTH estimate suggesting a future quantum computer could recover a Bitcoin private key in about 21 seconds are overdone, noting that the required fault-tolerant machines do not yet exist. It added that the Fed\u2019s projected 50 basis points of further tightening in 2027 remains a headwind for recovery. \u2014 link",
 "title": "Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next.",
@@ -849,7 +832,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1796983155.633039,
+"t": 1796989388.4642265,
 "t0": 1796968820.0,
 "tgtext": "",
 "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
@@ -937,7 +920,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796969824.0,
 "tgtext": "A newly created wallet (0x26ae) withdrew 541,008 $HYPE ($32.34M) from #Kraken 5 hours ago.\n\nhttps://arkm.com/explorer/address/0x26ae89Ed8CfE6BA4C78f3df8B42e0599c9F9b3e2",
 "title": "A newly created wallet (0x26ae) withdrew 541,008 HYPE ($32.34M) from Kraken 5 hours ago.",
@@ -1133,7 +1116,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796976108.0,
 "tgtext": "Binance Earn: Enjoy Up to 5% APR with USDC Flexible Products (2026-12-12)\n\nDuring the Promotion Period, eligible users who subscribe to USDC Flexible Products may enjoy up to 5% APR.\n\n\ud83d\udc49\ud83c\udffbLearn more here\n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Binance Earn: Enjoy Up to 5% APR with USDC Flexible Products (2026-12-12)",
@@ -1327,7 +1310,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796977979.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.\n\nBTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.",
@@ -1869,7 +1852,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796988770.414919,
+"t": 1796989083.5217104,
 "t0": 1796967550.0,
 "tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
 "title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
@@ -2379,7 +2362,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796988770.414919,
+"t": 1796989083.5217104,
 "t0": 1796967538.0,
 "tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
 "title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
@@ -2815,7 +2798,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796982413.0,
 "tgtext": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin\n\n\nBinance is excited to announce that Predict (PREDICT) will be added to Binance Simple Earn, \"Buy Crypto\", Binance Convert, Binance Margin and VIP Loan at the respective dates and timings listed.\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
@@ -2823,16 +2806,17 @@
 "urls": []
 },
 "d7fe9d09e85f": {
-"coin": "",
-"src": "www.tokenpost.com",
+"coin": "bitcoin",
+"src": "Blockonomi",
 "srcs": [
+"Blockonomi",
 "www.tokenpost.com"
 ],
-"t": 1796987849.3087692,
+"t": 1796989388.4642265,
 "t0": 1796979827.0,
 "tgtext": "",
-"title": "Crypto Traders Face $414 Million in Liquidations Over 24 Hours",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOUhCMnBGR2piTGpfZDIzNFVhZU82SVFuOVpyT3pMUGlpVnNQVW9BbkMzdmFtUUN4RldYaWdocExxdm80Q3BkQnZydHJMUEU4cG94elhGQUc0UQ?oc=5",
+"title": "Bitcoin Traders Lose $3.46 Billion in 10 Days as December Liquidations Top Q3",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdG44ZGE2RFBaaTk2VjFHQl9hdDd2UmpGUzJkTlowZW9OOXFmVS1kaGhKa2c4aVdFbTdCcFRCV1VCWnZucEd6N3l1M2dUNnREUFlkeGExMFhnVER5Tm1zc0Z1YlhlWUEtd2kyRHc2cEQtb3pzTTcxSHBtd1cxWFUxNVhReFJ1cDlwR0QxaDVfZG0yQjFoM2N1TXREbWZ1OGxFNFE?oc=5",
 "urls": []
 },
 "d80091cea931": {
@@ -3155,7 +3139,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796988770.414919,
+"t": 1796989388.4642265,
 "t0": 1796981431.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.",
@@ -3365,15 +3349,17 @@
 "rain": 1796907863.5553443
 },
 "probs": {
+"005a63f248e9": 0.688,
 "013ddad412d5": 0.095,
+"01c8ff0a596a": 0.07,
 "04b336ea6c38": 0.088,
 "0bf80e07f2fc": 0.134,
 "1e2a4f2f5cb8": 0.104,
 "249de4e27ec3": 0.033,
-"24a64187c184": 0.757,
+"24a64187c184": 0.693,
 "33f9ec65fc4e": 0.043,
-"3ebdad53b7a2": 0.017,
 "425e0983544b": 0.178,
+"447ae7d6df58": 0.041,
 "451f4cc7e0dd": 0.048,
 "4b244b56aa3c": 0.055,
 "50a17d3f24f3": 0.267,
@@ -3382,21 +3368,19 @@
 "5c7c5171f1da": 0.061,
 "602e90fb53fa": 0.425,
 "60d5e40fbcd0": 0.092,
-"6ff7f4c0a36b": 0.019,
 "7841d4686b39": 0.177,
 "80c3ef53df5f": 0.218,
 "8b0b862ba238": 0.047,
-"90f699838f69": 0.93,
 "945237fdf606": 0.038,
-"9de0c79fef3a": 0.475,
 "a6135f6e73cf": 0.036,
 "c31d7bfca8e2": 0.046,
 "c4c82e1562ef": 0.072,
+"ce75f1a145fb": 0.023,
 "cf6a7cff3a7a": 0.067,
 "d03cc1cbddf0": 0.023,
 "d775dc34fa0c": 0.392,
-"d7fe9d09e85f": 0.244,
-"d82230bd9133": 0.152,
+"d7fe9d09e85f": 0.434,
+"d82230bd9133": 0.214,
 "d98734c87413": 0.173,
 "db65b0ec5ec2": 0.045,
 "dd50fd34eba7": 0.04,
@@ -5038,65 +5022,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"90f699838f69",
-22,
-354,
-2
-],
-[
 "16e8e35b998b",
-8,
-349,
+7,
+359,
 3
-],
-[
-"adcd57436d3b",
-0,
-354,
-1
 ],
 [
 "24a64187c184",
 30,
-87,
+97,
 3
 ],
 [
-"9de0c79fef3a",
-51,
-358,
-3
+"005a63f248e9",
+13,
+349,
+1
 ],
 [
 "4271f212e6dc",
 0,
-316,
+326,
 1
 ],
 [
+"d7fe9d09e85f",
+56,
+159,
+2
+],
+[
 "602e90fb53fa",
-24,
-180,
+23,
+190,
 1
 ],
 [
 "d775dc34fa0c",
 18,
-106,
+116,
 1
 ],
 [
 "eb4cc2cc90f5",
 10,
-122,
+133,
 1
 ],
 [
 "50a17d3f24f3",
-14,
-211,
+13,
+221,
 1
+],
+[
+"3e5531334c5a",
+7,
+343,
+2
 ]
 ],
-"top_at": 1796988770.414919
+"top_at": 1796989388.4642265
 }
