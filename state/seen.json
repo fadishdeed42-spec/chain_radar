@@ -73,7 +73,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796983355.0,
 "tgtext": "",
 "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
@@ -381,7 +381,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796996074.0,
 "tgtext": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc\n\nAnthropic reportedly identified a flaw in elliptic curve cryptography that OpenAI later largely reproduced. Global financial regulators are urging banks to accelerate post-quantum migration. The FDIC finalized its GENIUS Act implementation rule for stablecoin issuance, while the SEC proposed new crypto custody rules for broker-dealers. Nasdaq plans to launch a tokenized equities trading platform with BNY and Kraken in Q2 2027. Qivalis began rolling out its euro stablecoin on Ethereum, backed by 37 European banks. For the full weekly roundup, subscribe to our Substack: \u2014 link",
 "title": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc",
@@ -1349,7 +1349,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796977979.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.\n\nBTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.",
@@ -1406,11 +1406,11 @@
 "srcs": [
 "CoinCodex",
 "Cointelegraph",
+"Crypto Briefing",
 "CryptoSlate",
-"Decrypt",
-"The Block"
+"Decrypt"
 ],
-"t": 1796997361.893923,
+"t": 1796997721.446876,
 "t0": 1796983316.0,
 "tgtext": "\ud83d\udea8 ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.\n\nRecovery phrases and other Bitcoin address types remain unaffected.\n\nNews | Markets | YouTube",
 "title": "Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.",
@@ -1593,7 +1593,7 @@
 "srcs": [
 "The Daily Telegraph"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796983234.0,
 "tgtext": "",
 "title": "\u2018Disgraceful \u2026 unsanitary\u2019: Huge Aussie darknet drug network dismantled",
@@ -1724,7 +1724,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796979761.0,
 "tgtext": "Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShares MSCI South Korea ETF (EWY), iShares MSCI Brazil ETF (EWZ), iShares MSCI Brazil Small-Cap ETF (EWZS), iShares MSCI Taiwan ETF (EWT), iShares MSCI Japan ETF (EWJ), iShares Russell 2000 ETF (IWM), iShares Semiconductor ETF (SOXX), iShares Expanded Tech-Software Sector ETF (IGV), iShares Future AI & Tech ETF (ARTY), Salesforce, Inc. (CRM), and SPDR S&P 500 ETF Trust (SPY) via bStocks\n\nEligible users will receive dividends in the form of METAB, EWYB, EWZB, EWZSB, EWTB, EWJB, IWMB, SOXXB, IGVB, ARTYB, CRMB and SPYB bStocks respectively.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShares MSCI South Korea ETF (EWY), iShares MSCI Brazil ETF (EWZ), iShares MSCI Brazil Small-Cap ETF (EWZS), iShares MSCI Taiwan ETF (EW",
@@ -1905,19 +1905,6 @@
 "tgtext": "Binance Research: 35.4% of BTC Supply Has Exposed Public Keys, but Quantum Threat Is Not Imminent\n\nBinance Research said in a December 9 report that BTC fell about 32% to $40,800 between December 1 and 5 amid AI and quantum computing concerns, but there is no evidence that RSA-2048 or Bitcoin\u2019s secp256k1 cryptography has been broken. Breaking secp256k1 is estimated to require fewer than 500,000 physical qubits, roughly 420 times the capacity of the largest reported gate-based quantum computer. Surveyed experts estimate a 28%\u201349% probability of a cryptographically relevant quantum computer emerging within ten years. As of November 10, approximately 7.12 million BTC, or 35.4% of issued supply, were held at addresses with exposed public keys, primarily due to address reuse. Meanwhile, layer 1 blockchains with published post-quantum roadmaps and target timelines account for about 91% of non-stablecoin crypto market capitalization. Bitcoin developers aim to publish draft Bitcoin Improvement Proposals (BIPs) by the end of January 2027. \u2014 link",
 "title": "Binance Research: 35.4% of BTC Supply Has Exposed Public Keys, but Quantum Threat Is Not Imminent",
 "url": "https://t.me/wublockchainenglish/27118",
-"urls": []
-},
-"8e366d23a1be": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796824720.3786561,
-"t0": 1796803249.0,
-"tgtext": "Anthropic Updates Usage Policy to Prohibit Using Claude to Develop Methods for Breaking Widely Used Cryptographic Mechanisms\n\nAccording to Bloomberg, Anthropic updated its usage policy on December 8 to prohibit users from utilizing Claude to develop new methods for breaking widely used cryptographic mechanisms, improve existing attack methods, or solve mathematical problems upon which the security of such cryptography relies. The restrictions have been applied to the Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models and apply to all users, including partners in its cybersecurity verification program. Previously, Anthropic and OpenAI stated on December 5 that they had identified weaknesses in certain existing cryptographic standards, while the U.S. National Security Agency (NSA) has also urged relevant organizations to accelerate migration toward more secure encryption protocols to prevent vulnerabilities in current systems from being exploited. \u2014 link",
-"title": "Anthropic Updates Usage Policy to Prohibit Using Claude to Develop Methods for Breaking Widely Used Cryptographic Mechanisms",
-"url": "https://t.me/wublockchainenglish/27112",
 "urls": []
 },
 "8e8c746ffad6": {
@@ -2372,30 +2359,13 @@
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Rak9ab255cWlUeTdIRW1DV25ucUtpbTZyRWFWeWZIbFNPTnhRelVWVDQxOWNvbjdIeDRfN2JYbUd2TVJybWdhbDBLYnJ6UG0wVUJ3TQ?oc=5",
 "urls": []
 },
-"a8f525516c1b": {
-"coin": "bitcoin",
-"src": "PrimeXBT",
-"srcs": [
-"BigGo Finance",
-"Cointelegraph",
-"PrimeXBT"
-],
-"t": 1796824720.3786561,
-"t0": 1796814316.0,
-"tgtext": "",
-"title": "Bitcoin\u2019s realized price fell for 34 straight days before crash to $40,800",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXdMSkZZQUVxU195bFRpd2lMMUZWNHlIYnlIbkNqcHg5TEJoSFM0OVd0RmVreHlxQ1g0WGdrYjAtTzF3cGw3NnExSjZJcWhadFNMQW5Nd25wSGJyY0pmdnlDMFdWcU5xNTB2TmlZbFY3LUgzTzJHbVVVVVNwUGN1dTV2SVlEbG84ZE9velpDdDM1WXBMSU9qTTBFeUYzU00?oc=5",
-"urls": [
-"https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "a94402e5aa30": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796986970.0,
 "tgtext": "CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone\n\nCoinShares said Bitcoin\u2019s RSI has fallen below 30 to its lowest level since 2018, while MVRV is around 0.92, near previous cycle-bottom levels. The firm also argued that fears around a Google Quantum AI\u2013KTH estimate suggesting a future quantum computer could recover a Bitcoin private key in about 21 seconds are overdone, noting that the required fault-tolerant machines do not yet exist. It added that the Fed\u2019s projected 50 basis points of further tightening in 2027 remains a headwind for recovery. \u2014 link",
 "title": "CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone",
@@ -2884,7 +2854,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796990629.9632158,
+"t": 1796998042.3739696,
 "t0": 1796982413.0,
 "tgtext": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin\n\n\nBinance is excited to announce that Predict (PREDICT) will be added to Binance Simple Earn, \"Buy Crypto\", Binance Convert, Binance Margin and VIP Loan at the respective dates and timings listed.\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
@@ -2898,7 +2868,7 @@
 "Blockonomi",
 "www.tokenpost.com"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796979827.0,
 "tgtext": "",
 "title": "Bitcoin Traders Lose $3.46 Billion in 10 Days as December Liquidations Top Q3",
@@ -2987,7 +2957,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796995893.7573638,
+"t": 1796997721.446876,
 "t0": 1796980243.0,
 "tgtext": "",
 "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
@@ -3260,7 +3230,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796997361.893923,
+"t": 1796998042.3739696,
 "t0": 1796981431.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.",
@@ -3444,7 +3414,7 @@
 "The Crypto Times",
 "WSJ"
 ],
-"t": 1796997045.960049,
+"t": 1796998042.3739696,
 "t0": 1796976741.0,
 "tgtext": "",
 "title": "Bitcoin Price Today: Fed Rate Hike, November CPI Put BTC in $46K Range",
@@ -3473,44 +3443,44 @@
 "probs": {
 "013ddad412d5": 0.319,
 "04b336ea6c38": 0.14,
-"0bf80e07f2fc": 0.206,
-"0c1b37e0c49b": 0.07,
 "0de6533b24e8": 0.121,
-"1e2a4f2f5cb8": 0.264,
 "213a0a453c90": 0.08,
-"2a7fe51a3d16": 0.056,
-"3a8749e4dfbd": 0.296,
+"274e29caa811": 0.271,
+"3a8749e4dfbd": 0.176,
 "418ba418a398": 0.097,
 "447ae7d6df58": 0.067,
 "4aab81440106": 0.142,
 "4b244b56aa3c": 0.089,
+"5b2dcec11109": 0.079,
 "5bb9d8da9a3d": 0.062,
 "60d5e40fbcd0": 0.083,
 "611ca5630ce3": 0.205,
-"66e3c1d089d9": 0.674,
+"66e3c1d089d9": 0.255,
 "6beb38e5c518": 0.156,
 "73f44d7eed66": 0.068,
+"7557e705524c": 0.066,
 "80c3ef53df5f": 0.4,
-"85f0929eaf4b": 0.227,
 "8b0b862ba238": 0.076,
 "945237fdf606": 0.062,
 "97494d0d5012": 0.074,
 "99bee1018b9c": 0.056,
+"a6135f6e73cf": 0.098,
 "a6dd63a9b44a": 0.048,
 "a92c833c74b6": 0.077,
 "a94402e5aa30": 0.694,
-"b2c3a280f535": 0.049,
+"b2c3a280f535": 0.149,
 "ba8b57ad9f0d": 0.215,
 "c4c82e1562ef": 0.116,
-"c592e0d2ac28": 0.125,
+"c592e0d2ac28": 0.097,
 "ccad8c5a7f98": 0.235,
-"ceeb2f08580a": 0.202,
 "cf6a7cff3a7a": 0.108,
 "d7fe9d09e85f": 0.663,
 "e1ecb36f45e0": 0.047,
 "e4beebeb1686": 0.06,
 "e6d5683d60fc": 0.044,
-"fbe1c20092d3": 0.248
+"f400a2f41dc8": 0.121,
+"fbe1c20092d3": 0.248,
+"fd4906aca6cc": 0.436
 },
 "sent": [
 {
@@ -5146,63 +5116,63 @@
 [
 "a94402e5aa30",
 10,
-173,
+185,
 1
 ],
 [
-"66e3c1d089d9",
-58,
-234,
-6
+"d7fe9d09e85f",
+40,
+304,
+2
 ],
 [
-"d7fe9d09e85f",
-42,
-292,
-2
+"d775dc34fa0c",
+8,
+260,
+1
 ],
 [
 "eb4cc2cc90f5",
 0,
-266,
+277,
 1
 ],
 [
 "177490c2cba1",
 10,
-21,
+33,
 1
 ],
 [
 "602e90fb53fa",
-5,
-323,
+4,
+334,
 1
 ],
 [
-"50a17d3f24f3",
-0,
-354,
-1
+"fd4906aca6cc",
+11,
+355,
+2
 ],
 [
 "80c3ef53df5f",
-17,
-293,
+16,
+305,
 1
 ],
 [
 "013ddad412d5",
-27,
-233,
+26,
+245,
 2
 ],
 [
 "7841d4686b39",
-3,
-235,
+2,
+247,
 1
 ]
 ],
-"top_at": 1796997361.893923
+"top_at": 1796998042.3739696
 }
