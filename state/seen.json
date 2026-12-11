@@ -159,21 +159,6 @@
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyNWV5SG4ySTJpNkRadWQ3YVdFemFSejg2SkV5eG5ZWm90V0Q0Q1B1MUZTX3Q0OER5NFlYWFUwUTR5X2NSb25sOEQzWEVnLVJLSU1qV2RhYktnd1BBY0h5cnlVejFMemo0TGFmUUdXY2xfTDQ?oc=5",
 "urls": []
 },
-"0722d101fa12": {
-"coin": "",
-"src": "Cryptopolitan",
-"srcs": [
-"Cryptopolitan",
-"Inshorts",
-"Ticker News"
-],
-"t": 1796791498.9021828,
-"t0": 1796778887.0,
-"tgtext": "",
-"title": "US charges Chinese CEO with diverting Nvidia AI chips to China on behalf of Megaspeed",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUxHUWU2QW50ZWlqTlZzZmtuYVY5VTBvNDNVX1RCaGhld291ZDFiYlpOWUR2TUpYU1dJeU5rX0JlQnFSckVCOEFhUVY1ejRjZVRLNEZRM2hPV0Z3ak9LeEhmd1dlcHAwbHNKRWRyR0RmZU5nTm01aU9vck5XRDljcVRNUnB0eU1Xd2RGUTBvSUJFRkZKakdnaGlRMGp2RnpXam5xYmFUS1V0aWpmUnpHejVfUDNlV00?oc=5",
-"urls": []
-},
 "0988db8cbd96": {
 "coin": "",
 "src": "Cointelegraph",
@@ -220,7 +205,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964194.041784,
 "t0": 1796956496.0,
 "tgtext": "Gambler 0x0488 hasn't had much luck lately.\n\nAfter losing $3.83M on a $BTC long, he flipped short and lost another $375K.\n\nHe then flipped long again and is now down another $1M+.\nhttps://x.com/lookonchain/status/2130960484975493626",
 "title": "Gambler 0x0488 hasn't had much luck lately.",
@@ -371,7 +356,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796952676.0921946,
+"t": 1796964497.6480613,
 "t0": 1796947295.0,
 "tgtext": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research\n\nAptos Labs co-founder and CEO Avery Ching announced the appointment of Alexander Spiegelman (Sasha) as CTO, overseeing technical decisions, security priorities and network architecture. Spiegelman was Aptos Labs\u2019 first employee and previously led research into consensus and distributed systems. Ching noted that advances in AI are challenging existing cryptographic security assumptions, particularly those underlying elliptic curve cryptography, as well as blockchain code security. Aptos previously introduced post-quantum cryptography support for user accounts through AIP-137 and quantum-resistant USDC vaults, and will now prioritize post-quantum consensus research and development. \u2014 link",
 "title": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research",
@@ -445,7 +430,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -818,7 +803,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796956832.0,
 "tgtext": "Finzly Outage Disrupts Payments at Coinbase, Kraken and Other Crypto Exchanges\n\nAccording to journalist Jason Mikula, an outage at technology provider Finzly has disrupted wire transfers and ACH payments at multiple banks and crypto exchanges since December 8, potentially affecting Coinbase, Kraken, Bullish, Blockchaincom, Paxos, Customers Bank and Mercury. Multiple sources confirmed Finzly was behind the disruptions. In October, Finzly suffered a ransomware attack that compromised credentials and firewall settings used to access the Fed\u2019s payment systems. One source suggested payment rail operators had suspended Finzly\u2019s access due to a surge in fraudulent transactions, though this remains unverified. The Fed has yet to confirm any suspension, while Finzly and The Clearing House have not responded to requests for comment. \u2014 link",
 "title": "Finzly Outage Disrupts Payments at Coinbase, Kraken and Other Crypto Exchanges",
@@ -1028,7 +1013,7 @@
 "CryptoSlate",
 "Wu Blockchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796952770.0,
 "tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
 "title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
@@ -1125,7 +1110,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -2233,7 +2218,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -2522,7 +2507,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796962505.0,
 "tgtext": "Highlight Clip: Star Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin\n\nStar Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin\n\nIn an interview published by BrainBro Crypto on December 8, OKX founder and CEO Star Xu said that in his 13 years in the industry, he has never seen an investment fund outperform simply holding Bitcoin. He considers allocating a small percentage of a portfolio to Bitcoin a good strategy for most retail investors. He also said participants should understand their role in the industry: speculators need strong risk management, high-frequency traders should invest in technology, and content creators should focus on producing quality content. Describing Bitcoin as the anchor of the blockchain economy, he said holding some Bitcoin is a way to maintain a connection with the industry. He stressed that this does not mean betting all one's money on it, and that everyone should develop their own investment framework. \u2014 link",
 "title": "Highlight Clip: Star Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin",
@@ -2977,7 +2962,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796950675.0,
 "tgtext": "",
 "title": "Plunge in U.S. stocks triggers $300 million in liquidations; BTC price in KRW falls below 64 million",
@@ -3142,7 +3127,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796958360.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.\n\nThe state can still appeal the initial ruling within 20 days.\n\nNews | Markets | YouTube\nWashington State Rules Coinbase\u2019s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state\u2019s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities. Abraham said Coinbase has maintained this position from the outset and that state interpretations of securities laws should align with federal law. The ruling ends a dispute that lasted approximately three and a half years. \u2014 link",
 "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
@@ -3394,7 +3379,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796963887.2996519,
+"t": 1796964497.6480613,
 "t0": 1796955171.0,
 "tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Jim Cramer tells investors to buy the dip.",
@@ -3415,9 +3400,8 @@
 "255a41a20a6f": 0.037,
 "273675cdc24c": 0.019,
 "2afcc728f1f1": 0.076,
-"3045fd7a7ecb": 0.063,
 "35e9d456ed37": 0.698,
-"378dd4f24332": 0.094,
+"378dd4f24332": 0.286,
 "430efa3be5d6": 0.377,
 "449c56b6db60": 0.071,
 "4add172660b9": 0.732,
@@ -3426,9 +3410,10 @@
 "7599f858c3f9": 0.099,
 "8177c0280884": 0.174,
 "941d14f4e171": 0.104,
-"a2df2137fc25": 0.011,
+"a1d6a2b300e7": 0.017,
+"a2a284fe5c4f": 0.087,
 "a2ff1795721c": 0.711,
-"b6587455523c": 0.468,
+"b6587455523c": 0.389,
 "b68ccb58a242": 0.262,
 "b77876a161d1": 0.076,
 "bbfbcdbeeb81": 0.12,
@@ -3436,7 +3421,7 @@
 "c300e1bc06af": 0.071,
 "c7fac70c6e19": 0.029,
 "c82b04388a87": 0.072,
-"cb637e8bfc0f": 0.207,
+"cb637e8bfc0f": 0.122,
 "cbef183c462b": 0.137,
 "d9916df2f908": 0.025,
 "deaa86cc7fcb": 0.549,
@@ -5038,63 +5023,63 @@
 [
 "e8bed0a37923",
 38,
-92,
+102,
 3
 ],
 [
 "4add172660b9",
-24,
-181,
+23,
+191,
 1
 ],
 [
 "a2ff1795721c",
-34,
-246,
+32,
+256,
 2
 ],
 [
 "35e9d456ed37",
 40,
-118,
+128,
 1
 ],
 [
 "fd624ede345f",
 10,
-145,
+155,
 1
 ],
 [
 "deaa86cc7fcb",
-36,
-220,
+35,
+230,
+1
+],
+[
+"12506bf3dd88",
+0,
+287,
 1
 ],
 [
 "18a143a177f8",
-15,
-191,
+14,
+201,
 1
 ],
 [
 "b6587455523c",
 10,
-23,
+33,
 1
 ],
 [
 "430efa3be5d6",
-28,
-185,
+26,
+195,
 2
-],
-[
-"0c1a45e2509f",
-10,
-123,
-1
 ]
 ],
-"top_at": 1796963887.2996519
+"top_at": 1796964497.6480613
 }
