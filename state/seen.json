@@ -190,14 +190,17 @@
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
+"The Block",
 "Wu Blockchain"
 ],
-"t": 1796960834.0344405,
+"t": 1796972129.468485,
 "t0": 1796960458.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.\n\nThe state can still appeal the initial ruling within 20 days.\n\nNews | Markets | YouTube\nWashington State Rules Coinbase\u2019s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state\u2019s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities. Abraham said Coinbase has maintained this position from the outset and that state interpretations of securities laws should align with federal law. The ruling ends a dispute that lasted approximately three and a half years. \u2014 link",
 "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
 "url": "https://t.me/cointelegraph/73874",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+]
 },
 "0c1a45e2509f": {
 "coin": "",
@@ -414,7 +417,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796969380.676254,
+"t": 1796972432.8133745,
 "t0": 1796967848.0,
 "tgtext": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger\u2019s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p) addresses. Excluding exchanges and bridges, around 52,000 addresses are potentially at risk, holding 1,211 BTC, or 0.006% of Bitcoin\u2019s supply. Between December 1 and 10, 22 Taproot addresses holding a total of 1.1 BTC were emptied in a manner consistent with the reported vulnerability. The funds have not moved since. Researchers said seeds and bc1q addresses are unaffected and advised users to update the app and move their Taproot BTC to addresses derived from a fresh seed. \u2014 link",
 "title": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk",
@@ -443,7 +446,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -1008,7 +1011,7 @@
 "CryptoSlate",
 "Wu Blockchain"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796952770.0,
 "tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
 "title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
@@ -1105,7 +1108,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1547,7 +1550,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796951097.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d",
@@ -1909,7 +1912,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796967550.0,
 "tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
 "title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
@@ -2124,6 +2127,23 @@
 "title": "NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.",
 "url": "https://t.me/cointelegraph/73850",
 "urls": []
+},
+"9de0c79fef3a": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"Pluang",
+"The Block",
+"www.tokenpost.com"
+],
+"t": 1796972432.8133745,
+"t0": 1796967300.0,
+"tgtext": "",
+"title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+"url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+"urls": [
+"https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
+]
 },
 "9e2abf468bbb": {
 "coin": "",
@@ -2436,7 +2456,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796967538.0,
 "tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
 "title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
@@ -2520,7 +2540,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796971822.767246,
+"t": 1796972129.468485,
 "t0": 1796950747.0,
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
@@ -2948,7 +2968,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796971822.767246,
+"t": 1796972129.468485,
 "t0": 1796950675.0,
 "tgtext": "",
 "title": "Plunge in U.S. stocks triggers $300 million in liquidations; BTC price in KRW falls below 64 million",
@@ -3114,7 +3134,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796958360.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.\n\nThe state can still appeal the initial ruling within 20 days.\n\nNews | Markets | YouTube\nWashington State Rules Coinbase\u2019s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state\u2019s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities. Abraham said Coinbase has maintained this position from the outset and that state interpretations of securities laws should align with federal law. The ruling ends a dispute that lasted approximately three and a half years. \u2014 link",
 "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
@@ -3368,7 +3388,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796971822.767246,
+"t": 1796972432.8133745,
 "t0": 1796955171.0,
 "tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Jim Cramer tells investors to buy the dip.",
@@ -3383,43 +3403,43 @@
 "probs": {
 "0365e22a0343": 0.03,
 "0f4f325ff7cb": 0.045,
+"16e8e35b998b": 0.507,
 "1b77ad63946a": 0.02,
-"1f4955ba0c9c": 0.038,
-"22f4f924deba": 0.088,
+"22f4f924deba": 0.206,
+"2732e6a0945e": 0.03,
 "273675cdc24c": 0.025,
-"2afcc728f1f1": 0.04,
 "35e9d456ed37": 0.323,
 "3955382ba663": 0.03,
-"3bcde6cd4ba5": 0.089,
-"4271f212e6dc": 0.435,
-"430efa3be5d6": 0.539,
+"4271f212e6dc": 0.358,
 "6736c8435eac": 0.272,
 "6e42b6865303": 0.134,
-"7266ced61e3e": 0.508,
+"7266ced61e3e": 0.566,
 "7599f858c3f9": 0.175,
 "77e84c7a6f99": 0.104,
+"78f7a83e386d": 0.063,
 "79dca35c21e8": 0.042,
 "7a3dd0ba28c9": 0.072,
 "8177c0280884": 0.166,
+"859dc17d0af8": 0.043,
 "88ffb7884c25": 0.036,
+"90f611b5e031": 0.015,
 "90f699838f69": 0.948,
-"941d14f4e171": 0.055,
+"941d14f4e171": 0.069,
 "9de0c79fef3a": 0.452,
 "a2a284fe5c4f": 0.046,
 "a87fcb2fd991": 0.016,
 "adcd57436d3b": 0.664,
-"b6587455523c": 0.376,
+"b6587455523c": 0.136,
 "bbfef9c7ff79": 0.116,
 "c300e1bc06af": 0.024,
+"c6b0c7391326": 0.071,
 "c7fac70c6e19": 0.038,
-"c82b04388a87": 0.068,
 "cae6e2667f18": 0.083,
+"d3c782d02d6d": 0.216,
 "d82230bd9133": 0.035,
 "d9916df2f908": 0.033,
-"dab4a3d5e7c1": 0.216,
-"deaa86cc7fcb": 0.621,
 "e3909388c20d": 0.166,
-"e8bed0a37923": 0.862,
+"e8bed0a37923": 0.96,
 "f57a9a095390": 0.057
 },
 "sent": [
@@ -5066,65 +5086,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"e8bed0a37923",
+41,
+235,
+4
+],
+[
 "90f699838f69",
 45,
-71,
+81,
 2
 ],
 [
 "4add172660b9",
-7,
-313,
+5,
+323,
 1
-],
-[
-"e8bed0a37923",
-43,
-224,
-4
 ],
 [
 "18a143a177f8",
 0,
-323,
+333,
 1
 ],
 [
 "adcd57436d3b",
 10,
-71,
+82,
 1
 ],
 [
 "fd624ede345f",
 0,
-278,
-1
-],
-[
-"deaa86cc7fcb",
-19,
-352,
-1
-],
-[
-"b68ccb58a242",
-0,
-351,
+288,
 1
 ],
 [
 "430efa3be5d6",
-10,
-318,
+9,
+328,
 2
 ],
 [
 "7266ced61e3e",
-10,
-345,
+9,
+356,
 1
+],
+[
+"16e8e35b998b",
+10,
+76,
+1
+],
+[
+"9de0c79fef3a",
+74,
+86,
+3
 ]
 ],
-"top_at": 1796971822.767246
+"top_at": 1796972432.8133745
 }
