@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796917544.180859,
-1796919992.9836392,
 1796920910.1259897,
 1796930866.370637,
 1796931963.4664671,
@@ -13,7 +11,8 @@
 1796987207.4423773,
 1796998364.3295043,
 1797002713.0838618,
-1797003335.4267035
+1797003335.4267035,
+1797007046.9255972
 ],
 "menu": {
 "005a63f248e9": {
@@ -381,7 +380,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1796996074.0,
 "tgtext": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc\n\nAnthropic reportedly identified a flaw in elliptic curve cryptography that OpenAI later largely reproduced. Global financial regulators are urging banks to accelerate post-quantum migration. The FDIC finalized its GENIUS Act implementation rule for stablecoin issuance, while the SEC proposed new crypto custody rules for broker-dealers. Nasdaq plans to launch a tokenized equities trading platform with BNY and Kraken in Q2 2027. Qivalis began rolling out its euro stablecoin on Ethereum, backed by 37 European banks. For the full weekly roundup, subscribe to our Substack: \u2014 link\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Nasdaq to launch 24/7 tokenized stock trading in Q2 2027.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc",
@@ -1224,7 +1223,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1796998177.0,
 "tgtext": "BlackRock has seen 4 consecutive days of $ETH inflows, totaling 136,579 $ETH ($197.4M), and 3 consecutive days of $BTC inflows, totaling 4,933 $BTC ($230M).",
 "title": "BlackRock has seen 4 consecutive days of ETH inflows, totaling 136,579 ETH ($197.4M), and 3 consecutive days of BTC inflows, totaling 4,933 BTC ($230M).",
@@ -1487,15 +1486,17 @@
 },
 "6bb7ba0b0067": {
 "coin": "",
-"src": "TechRadar",
+"src": "24/7 Wall St.",
 "srcs": [
-"TechRadar"
+"24/7 Wall St.",
+"TechRadar",
+"The Globe and Mail"
 ],
-"t": 1797002109.7907429,
+"t": 1797007358.9928033,
 "t0": 1796987572.0,
 "tgtext": "",
-"title": "Cloudflare denies it has been hacked after cryptobros spread rumors online",
-"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVmVLOVJUR0p5MDBiM3I0a0V6LURvTVFiZGJ4ZUVhWVZRM2tLalZZU2l5MXNUalN2VUZGNjRuU1lsdW9ROTIwV1ZTWkl6TzA2QU5ja0xpdF8zN1ZtcmVZRDJ1M2poNWlpUHV1YW5MSVFlSXU3OWxqR2M1ckZuVVQzdW4zVS0xMFNlUjdxQjk1WDhhSklfdGhtOEVnMTNJeHJKcjdSZWVvODBHbVpTa2pqSWtGYkJkY2lzYmVQcHV6QnpmZ0tjNGRBUzFXU1FIcDdQcUQzZ2J5ZURkQ2Mwa1V3RnBMRGJ5bTBkX2xv?oc=5",
+"title": "Cloudflare\u2019s President Sold $35 Million of Stock as Hack Rumors Hit",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjhCcjNJdDd6VVB4TFV4R1R4N1p0T2dyR19hby1EbmlOSzU5dkt1NndubnJ2aVZ3MUpXQTdlOTJGREp2VGt0RGgyNGpTSVZOVS1TRWtfN3IyN05XeDZYTi10Si1wNnFINVJvdkNYZjFEWU9yNGNmb2FyOFlOcU9YaERBZ2gzVmFpczEwSjFNT2toVkczOHN1VHpnWWRfTmpnUlp5RHRBRzFNV1BBX1E?oc=5",
 "urls": []
 },
 "6c3c7c01bc34": {
@@ -2357,7 +2358,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1796986970.0,
 "tgtext": "CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone\n\nCoinShares said Bitcoin\u2019s RSI has fallen below 30 to its lowest level since 2018, while MVRV is around 0.92, near previous cycle-bottom levels. The firm also argued that fears around a Google Quantum AI\u2013KTH estimate suggesting a future quantum computer could recover a Bitcoin private key in about 21 seconds are overdone, noting that the required fault-tolerant machines do not yet exist. It added that the Fed\u2019s projected 50 basis points of further tightening in 2027 remains a headwind for recovery. \u2014 link",
 "title": "CoinShares: Bitcoin RSI Falls Below 30 to Lowest Since 2018 as Quantum Fears Look Overdone",
@@ -2603,7 +2604,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1796999420.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Wells Fargo warns US stock selling will continue until the S&P 500 rises above 7,400.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Wells Fargo warns US stock selling will continue until the S&P 500 rises above 7,400.",
@@ -2730,7 +2731,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1797002401.0,
 "tgtext": "\ud83d\udea8 UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.\n\nNews | Markets | YouTube",
 "title": "US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.",
@@ -2771,6 +2772,19 @@
 "tgtext": "Semafor: Following $6.3B Hack, Binance Bans Staff From Traveling With Primary Work Laptops and Restricts Software Downloads\n\nAccording to Semafor, Binance is urgently tightening internal IT security following a $6.3 billion hack in October. A Binance employee disclosed that the company has prohibited staff from bringing their primary work laptops on business trips and restricted software download permissions. Karl Mohan, Binance\u2019s Global Head of RWA and Tokenization, said the attack served as a wake-up call. Binance previously disclosed that an engineer\u2019s laptop served as the entry point for the hack. Currently, the vast majority of Binance\u2019s roughly 5,000 employees work remotely across nearly 100 countries. Additionally, Abu Dhabi\u2019s Financial Services Regulatory Authority (FSRA) is reviewing Binance\u2019s corporate governance, outsourcing, and crypto asset custody practices.\n\nBinance replied on X saying that the company continues to implement additional measures to further strengthen its security framework, noting that reports alleging it has restricted employees from traveling with their primary work laptops are inaccurate and that staff remain permitted to travel with their laptops in accordance with internal policies and security requirements. \u2014 link",
 "title": "Semafor: Following $6.3B Hack, Binance Bans Staff From Traveling With Primary Work Laptops and Restricts Software Downloads",
 "url": "https://t.me/wublockchainenglish/27125",
+"urls": []
+},
+"ca97f19aecef": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1797007358.9928033,
+"t0": 1797006901.0,
+"tgtext": "\u26a1\ufe0f JUST IN: Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build products and start companies.\n\nNews | Markets | YouTube",
+"title": "Coinbase CEO Brian Armstrong says countries can grow their GDP by privatizing education and teaching young people how to build products and start companies.",
+"url": "https://t.me/cointelegraph/73882",
 "urls": []
 },
 "caff7d600fc2": {
@@ -3190,7 +3204,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1797002570.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Amazon $AMZN threatens to leave New York City if Mamdani-backed bill banning the outsourcing of deliveries passes.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Amazon AMZN threatens to leave New York City if Mamdani-backed bill banning the outsourcing of deliveries passes.",
@@ -3313,9 +3327,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797006735.0557141,
+"t": 1797007358.9928033,
 "t0": 1797004935.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US regulators prepare new crypto regulations for 2027 despite Congress failing to pass major cryptocurrency legislation.\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US regulators prepare new crypto regulations for 2027 despite Congress failing to pass major cryptocurrency legislation.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US regulators prepare new crypto regulations for 2027 despite Congress failing to pass major cryptocurrency legislation.",
 "url": "https://t.me/WatcherGuru/16720",
 "urls": []
@@ -3492,6 +3506,19 @@
 "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"fc0d97b3e10e": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797007358.9928033,
+"t0": 1797006672.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"",
+"url": "https://t.me/WatcherGuru/16721",
+"urls": []
+},
 "fd057f61b575": {
 "coin": "",
 "src": "Cointelegraph",
@@ -3540,62 +3567,47 @@
 },
 "probs": {
 "027db7d6d6a3": 0.044,
-"177490c2cba1": 0.724,
+"0b5a89223e08": 0.038,
+"0c433eb02961": 0.059,
+"177490c2cba1": 0.584,
 "192971f44805": 0.022,
 "213a0a453c90": 0.392,
 "2361138d1894": 0.029,
 "274e29caa811": 0.05,
-"2a7fe51a3d16": 0.043,
-"36bd2e0bd1c9": 0.05,
 "3c1eaf2ec6f3": 0.138,
-"4120b2f8e84d": 0.138,
-"418ba418a398": 0.036,
+"3d68eb2ace55": 0.02,
 "447ae7d6df58": 0.052,
 "4696dbe4ad3a": 0.065,
-"48f5eb00851a": 0.071,
 "51af03422e4e": 0.108,
 "5308b3dfceff": 0.606,
 "5b2dcec11109": 0.053,
-"6772fcfa7dc7": 0.214,
-"6bb7ba0b0067": 0.136,
-"78f7a83e386d": 0.086,
-"966918ff0ae9": 0.037,
+"6bb7ba0b0067": 0.602,
+"6ca51be59e10": 0.085,
+"834b600afc17": 0.086,
+"8a8f132caf06": 0.348,
 "a0ed2067eda1": 0.132,
 "a6b32cad9f94": 0.018,
+"a7985b398638": 0.124,
 "a92c833c74b6": 0.052,
 "aa707d4148de": 0.018,
+"af87cec1c8bb": 0.123,
 "b469d7ea9f06": 0.139,
-"bdda2dec17de": 0.4,
+"b7b403c2f109": 0.214,
 "c85527b2fbf6": 0.83,
+"cef316cc66e3": 0.146,
+"d1eb96aad66d": 0.043,
 "d7413937db82": 0.017,
-"e098ed88a382": 0.071,
-"e4f63d6713df": 0.675,
-"e69234a9bdba": 0.251,
-"e6d5683d60fc": 0.031,
-"e911efe0f089": 0.035,
+"d87270e022a1": 0.262,
+"dbbb863dfdd2": 0.005,
+"e4b4ad33462e": 0.239,
+"e809a082d877": 0.153,
+"e9acbd33069a": 0.061,
 "ef90800354d7": 0.044,
-"fbb57bb89229": 0.275,
 "fbe1c20092d3": 0.112,
-"fc0d97b3e10e": 0.177,
-"fc6598e44d8a": 0.22,
+"fc6598e44d8a": 0.13,
 "ffd78c74189f": 0.066
 },
 "sent": [
-{
-"e": [],
-"k": [],
-"t": 1796832110.1409533,
-"u": [
-"https://t.me/WatcherGuru/16661"
-],
-"w": [
-"bitcoin",
-"cap",
-"market",
-"reclaims",
-"trillion"
-]
-},
 {
 "e": [
 "michael",
@@ -5008,71 +5020,105 @@
 "weekly",
 "wublockchain"
 ]
+},
+{
+"e": [
+"armstrong",
+"brian",
+"coinbase",
+"gdp"
+],
+"k": [],
+"t": 1797007046.9255972,
+"u": [
+"https://t.me/cointelegraph/73882"
+],
+"w": [
+"armstrong",
+"brian",
+"build",
+"can",
+"ceo",
+"coinbase",
+"companies",
+"countries",
+"education",
+"gdp",
+"grow",
+"how",
+"people",
+"privatizing",
+"products",
+"start",
+"teaching",
+"their",
+"young"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"c85527b2fbf6",
+"fc0d97b3e10e",
 18,
-72,
+11,
 1
 ],
 [
-"177490c2cba1",
-20,
-178,
-2
+"c85527b2fbf6",
+18,
+83,
+1
+],
+[
+"ca97f19aecef",
+18,
+8,
+1
 ],
 [
 "a94402e5aa30",
-1,
-329,
-1
-],
-[
-"e4f63d6713df",
-10,
-69,
+0,
+340,
 1
 ],
 [
 "5308b3dfceff",
 34,
-143,
+153,
 1
+],
+[
+"6bb7ba0b0067",
+42,
+330,
+3
+],
+[
+"e4f63d6713df",
+10,
+80,
+1
+],
+[
+"177490c2cba1",
+19,
+188,
+2
 ],
 [
 "f15869c50ad7",
 10,
-30,
+40,
 1
 ],
 [
 "bdda2dec17de",
 10,
-122,
-1
-],
-[
-"213a0a453c90",
-62,
-280,
-4
-],
-[
-"fbb57bb89229",
-42,
-352,
-8
-],
-[
-"e69234a9bdba",
-10,
-78,
+132,
 1
 ]
 ],
-"top_at": 1797006735.0557141
+"top_at": 1797007358.9928033
 }
