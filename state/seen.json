@@ -60,7 +60,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796983355.0,
 "tgtext": "",
 "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
@@ -364,7 +364,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796967848.0,
 "tgtext": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger\u2019s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p) addresses. Excluding exchanges and bridges, around 52,000 addresses are potentially at risk, holding 1,211 BTC, or 0.006% of Bitcoin\u2019s supply. Between December 1 and 10, 22 Taproot addresses holding a total of 1.1 BTC were emptied in a manner consistent with the reported vulnerability. The funds have not moved since. Researchers said seeds and bc1q addresses are unaffected and advised users to update the app and move their Taproot BTC to addresses derived from a fresh seed.\n\nLedger has issued a security advisory urging users who have sent BTC from Taproot addresses using Bitcoin app versions older than 2.6.0 to treat the entire account as potentially compromised and move their funds immediately. Recovery phrases and non-Taproot accounts are unaffected. \u2014 link",
 "title": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk",
@@ -935,7 +935,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796969824.0,
 "tgtext": "A newly created wallet (0x26ae) withdrew 541,008 $HYPE ($32.34M) from #Kraken 5 hours ago.\n\nhttps://arkm.com/explorer/address/0x26ae89Ed8CfE6BA4C78f3df8B42e0599c9F9b3e2",
 "title": "A newly created wallet (0x26ae) withdrew 541,008 HYPE ($32.34M) from Kraken 5 hours ago.",
@@ -1111,22 +1111,6 @@
 "title": "Trader 0x4b62 saw 63 Bitcoin liquidations over 10 days, involving 722 BTC valued at $36.2 million.",
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVdVdmY3VnpWREExYkxsbHNjMFhnV2xhTUZfcDNpY1V6SGRmX0hXUlEtc000aGF2NVZrUWdfV19NSUx5a1R1cncxUDY1OVpEOFhxdjlmQURpNTAtd2JBSElJaHlkdURRWlE1Sk5rc1dvVVFiVXBObGMyY3lDazFVaFNSWEwwaUE0WWVKMnRwOA?oc=5",
 "urls": []
-},
-"4fb2085b5d77": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"CryptoSlate",
-"Wu Blockchain"
-],
-"t": 1796813959.244586,
-"t0": 1796792376.0,
-"tgtext": "Strategy CEO: Bitcoin Developers Could Reach Consensus on a Quantum-Resistant Upgrade Within Weeks, Though Full Migration Across Exchanges, Wallets, and Hardware Makers Would Take Until At Least Late Q2 2027\n\nAccording to TheBlock, Mizuho analysts cited Strategy CEO Phong Le as stating that if the situation becomes urgent, Bitcoin developers could reach consensus on a quantum-resistant upgrade within weeks, though full migration across exchanges, wallets, and hardware manufacturers would not be completed until at least the end of Q2 2027. Le noted that management is not concerned about a quantum attack itself, but rather about its market narrative impact, advocating an \"upgrade first, handle coins later\" approach toward dormant Bitcoin. Mizuho pointed out that if some holders fail to migrate following a soft fork, exchanges such as Coinbase or Binance might stop accepting non-upgraded coins, making dormant holdings difficult to trade. Meanwhile, Executive Chairman Michael Saylor stated that he supports exploring new security solutions, without endorsing any specific proposal, fork, or the freezing of existing tokens. \u2014 link",
-"title": "Strategy CEO: Bitcoin Developers Could Reach Consensus on a Quantum-Resistant Upgrade Within Weeks, Though Full Migration Across Exchanges, Wallets, and Hardware Makers Would Take Until At Least Late Q2 2027",
-"url": "https://t.me/wublockchainenglish/27109",
-"urls": [
-"https://cryptoslate.com/bitcoin-can-already-process-quantum-resistant-payments-so-why-does-it-still-need-an-upgrade/"
-]
 },
 "50734ad0ed56": {
 "coin": "",
@@ -1386,7 +1370,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796966076.0,
 "tgtext": "Spot Bitcoin ETFs Record $41.05M in Net Outflows on December 10, Ending Three-Day Inflow Streak\n\nOn December 10 (ET), spot Bitcoin ETFs recorded total net outflows of $41.05 million, marking the first day of net outflows after three consecutive days of inflows. Spot Ethereum ETFs recorded total net inflows of $19.04 million, with BlackRock\u2019s ETHA leading at $86.42 million. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.\n\nBTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M\n\nNews | Markets | YouTube",
 "title": "Spot Bitcoin ETFs Record $41.05M in Net Outflows on December 10, Ending Three-Day Inflow Streak",
@@ -1801,7 +1785,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796965726.0,
 "tgtext": "\ud83d\udea8 ALERT: Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.\n\nRecovery phrases and other Bitcoin address types remain unaffected.\n\nNews | Markets | YouTube",
 "title": "Ledger urges Bitcoin Taproot users who have sent BTC using Bitcoin app versions older than 2.6.0 to move their funds immediately due to potential security risks.",
@@ -1882,7 +1866,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796967550.0,
 "tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
 "title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
@@ -2093,7 +2077,7 @@
 "The Block",
 "www.tokenpost.com"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796967300.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
@@ -2379,7 +2363,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796967538.0,
 "tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
 "title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
@@ -2815,7 +2799,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796982413.0,
 "tgtext": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin\n\n\nBinance is excited to announce that Predict (PREDICT) will be added to Binance Simple Earn, \"Buy Crypto\", Binance Convert, Binance Margin and VIP Loan at the respective dates and timings listed.\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan & Margin",
@@ -3155,7 +3139,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796986272.5288415,
+"t": 1796986890.271341,
 "t0": 1796981431.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 OpenAI establishes its first subsidiary in China.",
@@ -3368,32 +3352,31 @@
 "013ddad412d5": 0.323,
 "04b336ea6c38": 0.088,
 "0bf80e07f2fc": 0.134,
-"0f4f325ff7cb": 0.031,
+"0f4f325ff7cb": 0.039,
 "1b77ad63946a": 0.036,
+"22732372b99d": 0.024,
 "249de4e27ec3": 0.033,
 "33f9ec65fc4e": 0.043,
 "3e5531334c5a": 0.189,
 "3ebdad53b7a2": 0.014,
+"451f4cc7e0dd": 0.048,
 "46ea2271a25d": 0.038,
-"4b244b56aa3c": 0.055,
-"50a17d3f24f3": 0.267,
+"50a17d3f24f3": 0.087,
 "5a7488c0b4c0": 0.037,
-"5c736ec7d116": 0.024,
 "5c7c5171f1da": 0.061,
 "6736c8435eac": 0.297,
-"6c19cc165376": 0.094,
 "73a140174069": 0.062,
-"770b03b870c9": 0.125,
 "80c3ef53df5f": 0.218,
 "859dc17d0af8": 0.486,
 "8b0b862ba238": 0.047,
+"8fd03b748a88": 0.122,
 "90f699838f69": 0.93,
-"9838cd1d8479": 0.059,
 "9de0c79fef3a": 0.475,
 "a55417eee637": 0.047,
+"a6135f6e73cf": 0.036,
 "b066018a2457": 0.052,
 "c31d7bfca8e2": 0.046,
-"cae6e2667f18": 0.057,
+"cae6e2667f18": 0.072,
 "d207b115a33e": 0.078,
 "d775dc34fa0c": 0.392,
 "d7fe9d09e85f": 0.244,
@@ -3404,6 +3387,7 @@
 "dd50fd34eba7": 0.04,
 "e97502f90402": 0.198,
 "eb4cc2cc90f5": 0.311,
+"eb6151199d62": 0.134,
 "fc3aaa57b51a": 0.196
 },
 "sent": [
@@ -5006,64 +4990,64 @@
 "top": [
 [
 "90f699838f69",
-28,
-312,
+27,
+322,
 2
 ],
 [
 "adcd57436d3b",
 0,
-312,
+323,
 1
 ],
 [
 "16e8e35b998b",
 0,
-307,
+317,
 1
 ],
 [
 "859dc17d0af8",
-34,
-342,
+32,
+353,
 3
 ],
 [
 "9de0c79fef3a",
-56,
-316,
+55,
+327,
 3
 ],
 [
 "4271f212e6dc",
-4,
-274,
+3,
+284,
 1
 ],
 [
 "d775dc34fa0c",
 18,
-64,
+75,
 1
 ],
 [
 "013ddad412d5",
 42,
-49,
+59,
 2
 ],
 [
 "eb4cc2cc90f5",
 10,
-81,
+91,
 1
 ],
 [
 "6736c8435eac",
-32,
-337,
+30,
+347,
 2
 ]
 ],
-"top_at": 1796986272.5288415
+"top_at": 1796986890.271341
 }
