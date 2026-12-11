@@ -414,7 +414,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796967848.0,
 "tgtext": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger\u2019s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p) addresses. Excluding exchanges and bridges, around 52,000 addresses are potentially at risk, holding 1,211 BTC, or 0.006% of Bitcoin\u2019s supply. Between December 1 and 10, 22 Taproot addresses holding a total of 1.1 BTC were emptied in a manner consistent with the reported vulnerability. The funds have not moved since. Researchers said seeds and bc1q addresses are unaffected and advised users to update the app and move their Taproot BTC to addresses derived from a fresh seed. \u2014 link",
 "title": "Galaxy Research: Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk",
@@ -443,7 +443,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -1106,7 +1106,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1897,9 +1897,9 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796967550.0,
-"tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
+"tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
 "title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
 "url": "https://t.me/cointelegraph/73875",
 "urls": []
@@ -2238,7 +2238,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -2424,7 +2424,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796967538.0,
 "tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
 "title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
@@ -2534,7 +2534,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796950747.0,
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
@@ -2611,19 +2611,6 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
 "title": "President Trump says the US will extend its trade truce with China.",
 "url": "https://t.me/cointelegraph/73860",
-"urls": []
-},
-"bb9c834bd8f9": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1796796563.4557314,
-"t0": 1796775012.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 CIA is sharing top-secret economic intelligence with AI companies to maintain US dominance over China, WaPo reports.\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 CIA is sharing top-secret economic intelligence with AI companies to maintain US dominance over China, WaPo reports.",
-"url": "https://t.me/WatcherGuru/16650",
 "urls": []
 },
 "bbfbcdbeeb81": {
@@ -2989,7 +2976,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796950675.0,
 "tgtext": "",
 "title": "Plunge in U.S. stocks triggers $300 million in liquidations; BTC price in KRW falls below 64 million",
@@ -3151,15 +3138,18 @@
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
+"The Block",
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796958360.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.\n\nThe state can still appeal the initial ruling within 20 days.\n\nNews | Markets | YouTube\nWashington State Rules Coinbase\u2019s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state\u2019s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities. Abraham said Coinbase has maintained this position from the outset and that state interpretations of securities laws should align with federal law. The ruling ends a dispute that lasted approximately three and a half years. \u2014 link",
 "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
 "url": "https://t.me/cointelegraph/73874",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+]
 },
 "e925ae88cb69": {
 "coin": "",
@@ -3406,7 +3396,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796968770.1698296,
+"t": 1796969380.676254,
 "t0": 1796955171.0,
 "tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Jim Cramer tells investors to buy the dip.",
@@ -3419,46 +3409,46 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"01c8ff0a596a": 0.059,
-"0365e22a0343": 0.032,
-"0c1a45e2509f": 0.43,
-"16e8e35b998b": 0.601,
-"1b77ad63946a": 0.021,
-"22f4f924deba": 0.093,
-"255a41a20a6f": 0.02,
-"273675cdc24c": 0.049,
-"2afcc728f1f1": 0.042,
-"35e9d456ed37": 0.116,
-"3955382ba663": 0.032,
-"3bcde6cd4ba5": 0.098,
-"430efa3be5d6": 0.244,
-"4add172660b9": 0.848,
-"6736c8435eac": 0.283,
-"7599f858c3f9": 0.507,
-"77e84c7a6f99": 0.11,
-"8177c0280884": 0.174,
-"88ffb7884c25": 0.038,
-"90f699838f69": 0.958,
-"941d14f4e171": 0.058,
-"9de0c79fef3a": 0.394,
-"a2a284fe5c4f": 0.087,
-"a2ff1795721c": 0.868,
-"a87fcb2fd991": 0.017,
-"adcd57436d3b": 0.743,
-"b6587455523c": 0.389,
-"bbfef9c7ff79": 0.122,
-"c300e1bc06af": 0.105,
-"c7fac70c6e19": 0.073,
-"c82b04388a87": 0.072,
-"cb637e8bfc0f": 0.045,
-"cbef183c462b": 0.167,
-"d8530aadd914": 0.032,
-"d9916df2f908": 0.063,
-"deaa86cc7fcb": 0.764,
-"e3909388c20d": 0.23,
-"e8bed0a37923": 0.79,
-"ed606aa70b5e": 0.037,
-"f272d6e27dc2": 0.094
+"01c8ff0a596a": 0.062,
+"0365e22a0343": 0.03,
+"16e8e35b998b": 0.587,
+"1b77ad63946a": 0.02,
+"22f4f924deba": 0.088,
+"255a41a20a6f": 0.019,
+"273675cdc24c": 0.046,
+"2afcc728f1f1": 0.04,
+"35e9d456ed37": 0.111,
+"3955382ba663": 0.03,
+"3bcde6cd4ba5": 0.089,
+"430efa3be5d6": 0.234,
+"4add172660b9": 0.841,
+"6736c8435eac": 0.272,
+"7599f858c3f9": 0.493,
+"77e84c7a6f99": 0.104,
+"78f7a83e386d": 0.063,
+"8177c0280884": 0.166,
+"82ce6eae3b16": 0.336,
+"88ffb7884c25": 0.036,
+"90f699838f69": 0.943,
+"941d14f4e171": 0.055,
+"a2a284fe5c4f": 0.046,
+"a2ff1795721c": 0.861,
+"a87fcb2fd991": 0.016,
+"adcd57436d3b": 0.732,
+"b6587455523c": 0.376,
+"bbfef9c7ff79": 0.116,
+"c300e1bc06af": 0.1,
+"c7fac70c6e19": 0.069,
+"c82b04388a87": 0.068,
+"cae6e2667f18": 0.083,
+"cb637e8bfc0f": 0.059,
+"d8530aadd914": 0.03,
+"d9916df2f908": 0.033,
+"deaa86cc7fcb": 0.754,
+"e3909388c20d": 0.166,
+"e8bed0a37923": 0.96,
+"ed606aa70b5e": 0.035,
+"f272d6e27dc2": 0.089
 },
 "sent": [
 {
@@ -5078,65 +5068,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"e8bed0a37923",
+48,
+184,
+4
+],
+[
 "90f699838f69",
 53,
-20,
+31,
 2
 ],
 [
 "a2ff1795721c",
-23,
-327,
+22,
+337,
 2
 ],
 [
 "4add172660b9",
-14,
-262,
+12,
+273,
 1
 ],
 [
 "18a143a177f8",
-4,
-272,
+3,
+282,
 1
 ],
 [
-"e8bed0a37923",
-38,
-174,
-3
-],
-[
 "deaa86cc7fcb",
-25,
-302,
+24,
+312,
 1
 ],
 [
 "adcd57436d3b",
 10,
-21,
+31,
 1
 ],
 [
 "fd624ede345f",
-4,
-227,
+3,
+237,
 1
 ],
 [
 "16e8e35b998b",
 10,
-15,
+26,
 1
 ],
 [
 "b68ccb58a242",
 0,
-300,
+311,
 1
 ]
 ],
-"top_at": 1796968770.1698296
+"top_at": 1796969380.676254
 }
