@@ -403,7 +403,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796936842.0,
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
@@ -418,7 +418,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -790,7 +790,7 @@
 "Cryptonews.net",
 "FinanceFeeds"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796939831.0,
 "tgtext": "",
 "title": "Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens",
@@ -885,7 +885,7 @@
 "srcs": [
 "Forbes Middle East"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796940775.0,
 "tgtext": "",
 "title": "Trump Media Stock Hits Another Record Low",
@@ -1012,7 +1012,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796952770.0,
 "tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
 "title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
@@ -1107,7 +1107,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1940,9 +1940,10 @@
 "srcs": [
 "Bitcoin News",
 "Crypto Economy",
-"Cryptopolitan"
+"Cryptopolitan",
+"Wisevoter"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796938597.0,
 "tgtext": "",
 "title": "Binance would use frozen OP from October hack to refill SAFU fund",
@@ -2212,7 +2213,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -3310,7 +3311,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796955124.214422,
+"t": 1796955736.523346,
 "t0": 1796936409.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.",
@@ -3398,6 +3399,19 @@
 "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
 "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
 ]
+},
+"fd624ede345f": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796955736.523346,
+"t0": 1796955171.0,
+"tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
+"title": "Jim Cramer tells investors to buy the dip.",
+"url": "https://t.me/WatcherGuru/16713",
+"urls": []
 }
 },
 "movers": {
@@ -3415,7 +3429,6 @@
 "3045fd7a7ecb": 0.115,
 "344334ebcc74": 0.286,
 "378dd4f24332": 0.248,
-"39fa191f88e9": 0.147,
 "3c1fb61491d5": 0.367,
 "3cb5bdbc2933": 0.077,
 "3e994fbdb098": 0.009,
@@ -3424,14 +3437,13 @@
 "560d156ce99c": 0.035,
 "5779ce74c029": 0.101,
 "5a8a3d50ded1": 0.031,
-"6baeb960ff5c": 0.007,
+"6baeb960ff5c": 0.009,
 "6dc4500fbbe9": 0.031,
 "941d14f4e171": 0.044,
-"961bc8184747": 0.336,
+"961bc8184747": 0.39,
 "a2df2137fc25": 0.024,
 "a2ff1795721c": 0.921,
 "a33e029a8087": 0.05,
-"a41f85c2cc2f": 0.241,
 "bbfbcdbeeb81": 0.196,
 "bc4204edea97": 0.04,
 "bd686183b2f6": 0.082,
@@ -3440,11 +3452,13 @@
 "cb637e8bfc0f": 0.042,
 "d1a0163d065a": 0.041,
 "d9916df2f908": 0.026,
-"dfa3d4e55833": 0.149,
+"dfa3d4e55833": 0.181,
 "e2297c049067": 0.045,
+"e4b10a487324": 0.241,
 "ed3ca0042fad": 0.163,
 "f67a57809449": 0.056,
-"fc77899c0597": 0.029
+"fc77899c0597": 0.029,
+"fd624ede345f": 0.733
 },
 "sent": [
 {
@@ -4966,6 +4980,35 @@
 "stocks",
 "triggers"
 ]
+},
+{
+"e": [
+"binance",
+"october",
+"safu"
+],
+"k": [
+"hack",
+"outage"
+],
+"t": 1796955432.3621933,
+"u": [
+"https://news.google.com/rss/articles/CBMic0FVX3lxTFB4ZF81cDhtM2hEa19kbjdKR2RWaVRwX0ZSZ3V4NTVBZGc0cEp3aXNKNEVUdnY2eFNKaV9JdVFROWJ2RElVXzJERTNlSHdwSVFyN1dpbU9ZeFUzRk13cGFsdnJ0T2wwa0g1OWFEZi05aXpNb0U?oc=5",
+"https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1F2aVFTdWRYNkF1cldHZExtbDU3R1NRNmZxcnNFMHQtcktyWkV3bE9LRWhyRVoteGlQOE1LWGkzYWllU1lpREdzVG9FVE9XTkJsYlhCTHFxVkU1dE5CUTBTVGQzcFdrMjNtTnhkY3lQeWJWOTkybFJWWm1zWTlfU1FvNnM?oc=5",
+"https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGNXRjZXUndiNDB5YzNfMTdDd2lHc0FqWXlvYWlpTzJjV2NSMFJQWVloMFZQRkxRdXVOMnMzODUxMDcwdW5ndDFFYkZPQ1B1NWhWZ2F3dXpXcjMtRXVyMXR4ejVlMndIdEhicnktNnFmX3Z2ZlVPd1o0WXJsbWpyQTIwOEhaSld2SEFwSGFxYTFTUmFY?oc=5",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxQTFZHUW1SUDRhZFE1YTBKUXpESUtlSjlUaHo1U0EwWGdIRGZMUkxtOThaekZ2UUNIWlZ4R0NiTU92YTJLRHRVNTUyMUJNNDVEY204QWVJU2xKaUN0c2dKekY0cWY3ZlZ6blhmYXRHbHJISDFiSl9rVDJzLWtzX19hblRoRVViZVRxU3pzOWI2RGYwX2h4c1ZaWXQzeGRWd2ZXSVdoN1JpenAtdXplRk9qb0szZy0?oc=5"
+],
+"w": [
+"binance",
+"frozen",
+"fund",
+"hack",
+"october",
+"refill",
+"safu",
+"use",
+"would"
+]
 }
 ],
 "stories": {},
@@ -4974,63 +5017,63 @@
 [
 "a2ff1795721c",
 42,
-100,
+110,
 2
 ],
 [
 "4add172660b9",
 24,
-35,
+45,
 1
 ],
 [
 "f9c5ea306aaf",
 0,
-312,
+322,
 1
 ],
 [
 "18a143a177f8",
 16,
-45,
+55,
+1
+],
+[
+"fd624ede345f",
+10,
+9,
 1
 ],
 [
 "17da12f135c0",
-4,
-305,
+3,
+315,
 2
 ],
 [
-"3c1fb61491d5",
-23,
-239,
-1
+"961bc8184747",
+71,
+286,
+4
 ],
 [
-"961bc8184747",
-63,
-275,
-3
+"3c1fb61491d5",
+21,
+249,
+1
 ],
 [
 "430efa3be5d6",
 10,
-39,
+49,
 1
 ],
 [
 "344334ebcc74",
-66,
-255,
+64,
+265,
 3
-],
-[
-"378dd4f24332",
-10,
-51,
-1
 ]
 ],
-"top_at": 1796955124.214422
+"top_at": 1796955736.523346
 }
