@@ -297,7 +297,7 @@
 "Startup Fortune",
 "bloomingbit"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796936400.0,
 "tgtext": "",
 "title": "Sen. Cynthia Lummis Introduces HOLD Act Requiring Spot Crypto ETPs to Hold Forked Coins for 180 Days",
@@ -328,7 +328,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796947295.0,
 "tgtext": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research\n\nAptos Labs co-founder and CEO Avery Ching announced the appointment of Alexander Spiegelman (Sasha) as CTO, overseeing technical decisions, security priorities and network architecture. Spiegelman was Aptos Labs\u2019 first employee and previously led research into consensus and distributed systems. Ching noted that advances in AI are challenging existing cryptographic security assumptions, particularly those underlying elliptic curve cryptography, as well as blockchain code security. Aptos previously introduced post-quantum cryptography support for user accounts through AIP-137 and quantum-resistant USDC vaults, and will now prioritize post-quantum consensus research and development. \u2014 link",
 "title": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research",
@@ -551,7 +551,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796930166.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says the Federal Reserve just crashed the stock market by $2.3 trillion.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.\n\nNews | Markets | YouTube",
 "title": "President Trump calls the Fed\u2019s interest rate policy \u201cINSANE,\u201d blaming it for a $2.3 trillion stock market loss.",
@@ -722,7 +722,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796930927.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.\n\nThey also allegedly attempted to bribe UFC judges as part of the plot.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US government charges former UFC fighters with rigging their fights for bribes in gambling scheme.",
@@ -748,7 +748,7 @@
 "srcs": [
 "Audacy"
 ],
-"t": 1796948084.2198544,
+"t": 1796948696.7665079,
 "t0": 1796934000.0,
 "tgtext": "",
 "title": "Oakland County pediatric dentist federally charged with using cryptocurrency to buy child sexually abusive material",
@@ -794,7 +794,7 @@
 "Forbes",
 "Forbes Middle East"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796930871.0,
 "tgtext": "",
 "title": "Trump Media Hits Another Record Low As Bitcoin\u2019s Price Slides",
@@ -1062,7 +1062,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796929819.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Democrats introduce bill to raise federal minimum wage to $25 an hour.",
@@ -2573,6 +2573,20 @@
 "url": "https://t.me/WatcherGuru/16687",
 "urls": []
 },
+"c1ddd9e30061": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Crypto Briefing",
+"Wu Blockchain"
+],
+"t": 1796949001.004342,
+"t0": 1796937884.0,
+"tgtext": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027\n\nBybit has unveiled its initial post-quantum security action plan, prioritizing cold wallet protection and a phased migration to post-quantum cryptography (PQC). The exchange has begun assessing priority wallets and reducing unnecessary public-key exposure, though these measures do not provide full post-quantum protection. Bybit has also completed initial assessments of its cryptographic dependencies and interoperability testing of the ML-DSA signature algorithm. Deployment across critical communication links is scheduled to begin in Q1 2027, with platform-side migration targeted for completion by the end of Q3 2027. Blockchain-level authorization upgrades and associated asset migrations will depend on the readiness of each supported network. \u2014 link",
+"title": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027",
+"url": "https://t.me/wublockchainenglish/27130",
+"urls": []
+},
 "c38b8a8d4921": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2616,19 +2630,18 @@
 },
 "c84c2d7d2e2b": {
 "coin": "",
-"src": "Wisevoter",
+"src": "Bitcoin News",
 "srcs": [
 "Bitcoin News",
 "Crypto Economy",
 "Cryptopolitan",
-"Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796927664.0,
 "tgtext": "",
-"title": "Wallet Linked to Binance Hack Sells 12,626 Ether Worth $18.54 Million",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hSlFRaFloYlJrTk5lbldPTllMR2FXMWxSSTZicU00andraDhiM1JCV3R5Y1lrbkQ2UlFsZmxzZWszWVE5QnVIak5sVjFYanN2RDdabDhBcldSSE9sUGtDcEhadG5weld6ZUpDcExtcE9DVkxpQ2ZFSWhn?oc=5",
+"title": "Binance Fixes Vulnerability Exposing Private Trading Data, Weeks After $6.3B Hack",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTFZHUW1SUDRhZFE1YTBKUXpESUtlSjlUaHo1U0EwWGdIRGZMUkxtOThaekZ2UUNIWlZ4R0NiTU92YTJLRHRVNTUyMUJNNDVEY204QWVJU2xKaUN0c2dKekY0cWY3ZlZ6blhmYXRHbHJISDFiSl9rVDJzLWtzX19hblRoRVViZVRxU3pzOWI2RGYwX2h4c1ZaWXQzeGRWd2ZXSVdoN1JpenAtdXplRk9qb0szZy0?oc=5",
 "urls": []
 },
 "c86af8b5cf12": {
@@ -3178,28 +3191,13 @@
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZXYwdV9nbGRXV0s5TGl0TmstcHAxNWNzejdyZm9rUm9LZVFYMFhYTUNtbG5JRDF3ZFk1M01ad3EyUGRrNDZLOXZYbUE4dXQzbHE4akd4REtOWFFPQjk0UDlvUG9qSjVtZFBGdXRNVm0zcWRIWkY5R0tYb1FaeDluR21ld0g5WTcwYmZvLUpiYzVfM0xpWHpoSmRjZVlPT0dTUDBsNEt5V0RiczNORVhKc2xINnNQR0hGWjVORzNacHlSY2JleFg5SkEwemQ5WkRPSGlyNERRdw?oc=5",
 "urls": []
 },
-"f949363fe47a": {
-"coin": "",
-"src": "Invezz",
-"srcs": [
-"Global Banking & Finance Review",
-"Invezz",
-"The Cryptonomist"
-],
-"t": 1796775841.7707155,
-"t0": 1796754488.0,
-"tgtext": "",
-"title": "Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFhLTzZSMm9VTXNkZS1Cc2E5NHppRHpyOGZqb3ctSnlYOWJiQVhxUDB6ZktMME9jV0VxdGtKRVI3RXh0ckFleVc4VW5QYWxiaGZvNDFFdnFuSXR5dl9QZ1VScTF4d1hQRUx6WmM4S05ya1hNLUZ3Sjc5WVlvOG15eE9Ca3lBeUxkU2Uwb0tqMEpRMGZYZXRsanRaall4amNTaURxeF8xdWxCY05Vc055dHJ5TVVSX25sSXVsT1hUa2M4YXM?oc=5",
-"urls": []
-},
 "f9c5ea306aaf": {
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796936409.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.",
@@ -3229,7 +3227,7 @@
 "Koin B\u00fclteni",
 "Pluang"
 ],
-"t": 1796948388.570746,
+"t": 1796949001.004342,
 "t0": 1796928512.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
@@ -3297,10 +3295,10 @@
 "02a846420079": 0.021,
 "100af4a9f0c3": 0.31,
 "12506bf3dd88": 0.488,
-"27f2962ebbf7": 0.033,
 "2e2368a9ba31": 0.892,
-"39fa191f88e9": 0.204,
-"3c46a9e6fbda": 0.101,
+"35ee3e58a701": 0.011,
+"39fa191f88e9": 0.12,
+"3c46a9e6fbda": 0.057,
 "3cb5bdbc2933": 0.065,
 "3d962cdc8211": 0.375,
 "3e994fbdb098": 0.009,
@@ -3308,7 +3306,7 @@
 "4e5804b46d32": 0.052,
 "5158dc72f35f": 0.047,
 "560d156ce99c": 0.035,
-"5779ce74c029": 0.399,
+"5779ce74c029": 0.127,
 "5a8a3d50ded1": 0.024,
 "5d8f7e149654": 0.035,
 "6baeb960ff5c": 0.014,
@@ -3321,7 +3319,8 @@
 "a640f70be6e3": 0.047,
 "bbfbcdbeeb81": 0.018,
 "c1ddd9e30061": 0.186,
-"c84c2d7d2e2b": 0.591,
+"c84c2d7d2e2b": 0.38,
+"cdf4fc7e88a3": 0.054,
 "cf0f6a51fff5": 0.042,
 "d1a0163d065a": 0.074,
 "dbd23075822f": 0.033,
@@ -3330,7 +3329,6 @@
 "e11ea75e4c21": 0.011,
 "e4b10a487324": 0.106,
 "ed3ca0042fad": 0.163,
-"f3c4384bf559": 0.144,
 "f67a57809449": 0.056,
 "fab698128a1d": 0.383,
 "fc77899c0597": 0.029
@@ -4859,64 +4857,64 @@
 "top": [
 [
 "f9c5ea306aaf",
-8,
-200,
+7,
+210,
 1
 ],
 [
 "2e2368a9ba31",
-36,
-304,
+35,
+314,
 2
-],
-[
-"c84c2d7d2e2b",
-63,
-345,
-5
 ],
 [
 "12506bf3dd88",
 10,
-18,
+28,
 1
 ],
 [
 "50734ad0ed56",
 0,
-309,
+320,
 1
 ],
 [
-"5779ce74c029",
-40,
-213,
-3
-],
-[
 "fab698128a1d",
-65,
-331,
+64,
+341,
 9
 ],
 [
+"c84c2d7d2e2b",
+62,
+356,
+4
+],
+[
 "3d962cdc8211",
-26,
-292,
+24,
+302,
 2
 ],
 [
 "100af4a9f0c3",
-28,
-200,
+26,
+210,
 3
 ],
 [
 "36f38ebdbe6b",
 0,
-291,
+301,
 1
+],
+[
+"c1ddd9e30061",
+20,
+185,
+2
 ]
 ],
-"top_at": 1796948388.570746
+"top_at": 1796949001.004342
 }
