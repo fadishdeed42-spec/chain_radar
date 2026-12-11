@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796920910.1259897,
 1796930866.370637,
 1796931963.4664671,
 1796956868.3362617,
@@ -12,7 +11,8 @@
 1796998364.3295043,
 1797002713.0838618,
 1797003335.4267035,
-1797007046.9255972
+1797007046.9255972,
+1797009244.245035
 ],
 "menu": {
 "005a63f248e9": {
@@ -380,7 +380,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1796996074.0,
 "tgtext": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc\n\nAnthropic reportedly identified a flaw in elliptic curve cryptography that OpenAI later largely reproduced. Global financial regulators are urging banks to accelerate post-quantum migration. The FDIC finalized its GENIUS Act implementation rule for stablecoin issuance, while the SEC proposed new crypto custody rules for broker-dealers. Nasdaq plans to launch a tokenized equities trading platform with BNY and Kraken in Q2 2027. Qivalis began rolling out its euro stablecoin on Ethereum, backed by 37 European banks. For the full weekly roundup, subscribe to our Substack: \u2014 link\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Nasdaq to launch 24/7 tokenized stock trading in Q2 2027.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "WuBlockchain Weekly: Anthropic and OpenAI Reportedly Find ECC Flaw, Nasdaq Plans Tokenized Stock Trading Platform, FDIC Finalizes Stablecoin Issuer Rules, etc",
@@ -502,7 +502,7 @@
 "The Block",
 "TradingView"
 ],
-"t": 1797008297.6149256,
+"t": 1797009244.245035,
 "t0": 1796989928.0,
 "tgtext": "",
 "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
@@ -1211,7 +1211,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1796998177.0,
 "tgtext": "BlackRock has seen 4 consecutive days of $ETH inflows, totaling 136,579 $ETH ($197.4M), and 3 consecutive days of $BTC inflows, totaling 4,933 $BTC ($230M).",
 "title": "BlackRock has seen 4 consecutive days of ETH inflows, totaling 136,579 ETH ($197.4M), and 3 consecutive days of BTC inflows, totaling 4,933 BTC ($230M).",
@@ -1232,19 +1232,6 @@
 "tgtext": "",
 "title": "Media: Binance Staff Banned From Taking Work Laptops on Trips After a $6.3 Billion Hack",
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjQ2R192UWJfazc2ZXc2ZDd0Njl6SmpKNlpIWmJvWXUwZHpQbmhiMkgxeDJieldnNWFJb21uM2J2TGZybHlaV003eHk4VF9wa19VY3hLZ2tRc3FXZHVGeGRLX3R1RnE1OERLYm41UDZLdEZUeGd5Tjl2Uy1HS0NPeks4NXFINmF3TkpwM0pHbVYxSWZYZ2pwSnVRNzNRR1I1OVdTT09Dc0F6Z2Q5T2tyZA?oc=5",
-"urls": []
-},
-"55e7e97fcc25": {
-"coin": "bitcoin",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796836189.475152,
-"t0": 1796814688.0,
-"tgtext": "Aguila Trades(@AguilaTrades) is back after $BTC broke above $49,000!\n\nHe deposited 2M $USDC into Hyperliquid and opened a 40x short on 500 $BTC ($24.26M).\n\nLiq. price: $52,004.03\n\nhttps://hypurrscan.io/address/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925#perps",
-"title": "Aguila Trades(@AguilaTrades) is back after BTC broke above $49,000!",
-"url": "https://t.me/lookonchainchannel/11530",
 "urls": []
 },
 "5618a2dc40f6": {
@@ -1616,7 +1603,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797007993.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Texas buys $500,000,000 worth of gold using its emergency reserve fund.\n\nTexas Comptroller Don Huffines says the gold will help protect Texans as the US dollar loses value.\n\n\"I don't trust US fiat currency, and neither should anyone else.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Texas buys $500,000,000 worth of gold using its emergency reserve fund.",
@@ -2605,7 +2592,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797008611.338291,
+"t": 1797008924.4826732,
 "t0": 1796999420.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Wells Fargo warns US stock selling will continue until the S&P 500 rises above 7,400.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Wells Fargo warns US stock selling will continue until the S&P 500 rises above 7,400.",
@@ -2732,7 +2719,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797002401.0,
 "tgtext": "\ud83d\udea8 UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.\n\nNews | Markets | YouTube",
 "title": "US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.",
@@ -2970,11 +2957,11 @@
 "Crypto News",
 "The Block"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797002241.0,
 "tgtext": "",
 "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-"url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3NsMHlOcnZJVFBENE5IbUxpRWhieVJZY0dBXzdaSWtKdjFwaVJ5ZllnTFJxQjU3Y3Itc3h3ZTFzVEFWSktBcEFEZzR6bTFBZlo3eE5id3lBVmRXV29IZ0FRb0JVS1NQX19ZTTB1ZFhBVnc4U1FONmxBdGhVZW5MTnJnOW11cUYtNjlQN2tpSEllTWV6cGtySll4aUMtZzhUTzhlNnVvTW5CTTBuMTJfQjlrX0pYdGxkbmpyV3ZaLWIwNllsSUM2aUxsdUJnbndUYm5ka1gxaw?oc=5",
 "urls": [
 "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
 ]
@@ -3187,6 +3174,25 @@
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTFZHUW1SUDRhZFE1YTBKUXpESUtlSjlUaHo1U0EwWGdIRGZMUkxtOThaekZ2UUNIWlZ4R0NiTU92YTJLRHRVNTUyMUJNNDVEY204QWVJU2xKaUN0c2dKekY0cWY3ZlZ6blhmYXRHbHJISDFiSl9rVDJzLWtzX19hblRoRVViZVRxU3pzOWI2RGYwX2h4c1ZaWXQzeGRWd2ZXSVdoN1JpenAtdXplRk9qb0szZy0?oc=5",
 "urls": []
 },
+"e3c8ab2bc7d0": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Coinpedia",
+"Cointelegraph",
+"Crypto Briefing",
+"CryptoRank",
+"TheStreet"
+],
+"t": 1797009244.245035,
+"t0": 1796993903.0,
+"tgtext": "\ud83d\udd25 NEW: Goldman Sachs is asking the SEC to withdraw registration for its proposed Bitcoin Premium Income ETF.\n\nNews | Markets | YouTube",
+"title": "Goldman Sachs is asking the SEC to withdraw registration for its proposed Bitcoin Premium Income ETF.",
+"url": "https://t.me/cointelegraph/73883",
+"urls": [
+"https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "e4b10a487324": {
 "coin": "",
 "src": "The Block",
@@ -3208,7 +3214,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797002570.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Amazon $AMZN threatens to leave New York City if Mamdani-backed bill banning the outsourcing of deliveries passes.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Amazon AMZN threatens to leave New York City if Mamdani-backed bill banning the outsourcing of deliveries passes.",
@@ -3331,7 +3337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797004935.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US regulators prepare new crypto regulations for 2027 despite Congress failing to pass major cryptocurrency legislation.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US regulators prepare new crypto regulations for 2027 despite Congress failing to pass major cryptocurrency legislation.",
@@ -3516,7 +3522,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797008611.338291,
+"t": 1797009244.245035,
 "t0": 1797006672.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"",
@@ -3571,15 +3577,15 @@
 },
 "probs": {
 "027db7d6d6a3": 0.038,
+"0b0c131e5c67": 0.152,
 "0b5a89223e08": 0.084,
 "0c433eb02961": 0.125,
-"177490c2cba1": 0.584,
+"177490c2cba1": 0.504,
+"1814d246cdd1": 0.023,
 "192971f44805": 0.027,
-"213a0a453c90": 0.374,
+"213a0a453c90": 0.575,
 "2361138d1894": 0.065,
-"274e29caa811": 0.05,
 "2e112a95fede": 0.097,
-"36bd2e0bd1c9": 0.05,
 "3c1eaf2ec6f3": 0.138,
 "3d68eb2ace55": 0.045,
 "4120b2f8e84d": 0.138,
@@ -3588,52 +3594,30 @@
 "5308b3dfceff": 0.78,
 "58dffbcbbd0d": 0.062,
 "5b2dcec11109": 0.053,
-"6bb7ba0b0067": 0.249,
 "6ca51be59e10": 0.085,
 "9bc99484af66": 0.047,
-"a0ed2067eda1": 0.065,
 "a6b32cad9f94": 0.041,
 "a92c833c74b6": 0.052,
 "aa707d4148de": 0.04,
 "b469d7ea9f06": 0.139,
-"b7b403c2f109": 0.214,
+"b7b403c2f109": 0.171,
 "bdda2dec17de": 0.4,
 "c85527b2fbf6": 0.83,
 "ca97f19aecef": 0.375,
+"d1eb96aad66d": 0.02,
 "d7413937db82": 0.038,
 "d87270e022a1": 0.475,
 "dbbb863dfdd2": 0.011,
-"e3c8ab2bc7d0": 0.301,
+"e3c8ab2bc7d0": 0.966,
+"e809a082d877": 0.077,
 "e9acbd33069a": 0.13,
 "ef90800354d7": 0.044,
 "fbe1c20092d3": 0.112,
-"fc0d97b3e10e": 0.602,
+"fc0d97b3e10e": 0.533,
 "fc6598e44d8a": 0.13,
 "ffd78c74189f": 0.066
 },
 "sent": [
-{
-"e": [
-"michael",
-"saylor"
-],
-"k": [],
-"t": 1796834659.3153217,
-"u": [
-"https://t.me/WatcherGuru/16665"
-],
-"w": [
-"before",
-"bitcoin",
-"job",
-"long",
-"michael",
-"saylor",
-"take",
-"takes",
-"your"
-]
-},
 {
 "e": [
 "bill",
@@ -5058,71 +5042,104 @@
 "their",
 "young"
 ]
+},
+{
+"e": [
+"goldman",
+"income",
+"premium",
+"sachs"
+],
+"k": [
+"etf"
+],
+"t": 1797009244.245035,
+"u": [
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWFVNmRXZDE3WkZUdHNJVWhzcW1lZFI2VGJTMnhKYnRUNU5QejgwMW44Zml2ZU45LWRfZEV6T0hhOF9MR2JPY1NGSzVLX1pNMm40RzlSSF8xc2xGOU9Fejc2dGhaOUlIek8wRXhTbUROZnZUb0hEX3BhTGI3RGdTSzhvMHpsUWpiaWo2Q0h1aGxobUZNNy1uazVTVFdqM1RuakE?oc=5",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxQUC1DcDFoUUdsaFo5UmJZcXUtaXNXaDFBMnM3enNuMW92NFZpVE5teThUbEludEhvM1RPX2ZqMlRQX0pXR0tnYll0c3dWRTZXOVU2M2xYekN6aU16M3M0TXFZNlVEcG9idDlGVUdHVExOVDVRT1J2SkNWOUFmSlF6R0J4aTVYWTDSAYwBQVVfeXFMTnVWQ3dsbFBGdHF2Y2FDTHFWOFBqcUIxcHk3UlZ3dEl0RWNSb1h5RnFyRV9WUFRjVnhxQUx5UFNSQTE2TXlkMnlSTWh4V2dReWZXRmkzUzFfZHdUWWNxWk4xYzFSS19TNThoVjQxZnd2WmF1cEpYNjBrS1hZMnZ0R0FDc1ZnbnpBcjdKMEo?oc=5",
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
+"https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWp5anJXRFo0V21hZDV5XzNXWVRvanI4NTBIelRPdEt3OUEtUFdsTEl6Vlh0NFg5R2xMUzFvbVdfVjFsU0FDZHRDLXdYb2g2a0NIR1BfV2N4QWE5RzdmLUhXbS1VUWtPZXhCM05Wc3liSEpzOEx5cjBOVl9SZFdUSmFJc2NodmdSdVNrSEk2YUxMMjdW?oc=5",
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2szdWg1Z2lLdjBCMDZQNHBFU1FTYmJyMC1KM3UwR2JadWY2VWRDdVdoODFraV9BNDVjM1dlOGRrZi1XSUVXQ3lfNjlxdndJUkQxR3RfYlRIeW5EeXdvaXZhTVVlZjRPdDhnaGlQWmlwUzBuOEZJN1UwMjN5dHlwaXdiVzd6TGdRaWc?oc=5"
+],
+"w": [
+"asking",
+"bitcoin",
+"etf",
+"goldman",
+"income",
+"premium",
+"proposed",
+"registration",
+"sachs",
+"sec",
+"withdraw"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"73e8279ed89c",
-10,
-10,
-1
+"e3c8ab2bc7d0",
+44,
+256,
+7
 ],
 [
 "c85527b2fbf6",
 18,
-104,
+114,
 1
 ],
 [
 "5308b3dfceff",
 24,
-174,
-1
-],
-[
-"fc0d97b3e10e",
-18,
-32,
+184,
 1
 ],
 [
 "e4f63d6713df",
 10,
-101,
+111,
 1
 ],
 [
-"177490c2cba1",
-17,
-209,
-2
+"73e8279ed89c",
+10,
+21,
+1
+],
+[
+"213a0a453c90",
+47,
+322,
+5
+],
+[
+"fc0d97b3e10e",
+18,
+43,
+1
 ],
 [
 "f15869c50ad7",
 10,
-61,
+72,
 1
+],
+[
+"177490c2cba1",
+15,
+220,
+2
 ],
 [
 "d87270e022a1",
 20,
-106,
+117,
 2
-],
-[
-"bdda2dec17de",
-10,
-153,
-1
-],
-[
-"ca97f19aecef",
-18,
-29,
-1
 ]
 ],
-"top_at": 1797008611.338291
+"top_at": 1797009244.245035
 }
