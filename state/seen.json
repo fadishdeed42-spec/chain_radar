@@ -356,7 +356,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796967549.5627701,
+"t": 1796967856.4579551,
 "t0": 1796947295.0,
 "tgtext": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research\n\nAptos Labs co-founder and CEO Avery Ching announced the appointment of Alexander Spiegelman (Sasha) as CTO, overseeing technical decisions, security priorities and network architecture. Spiegelman was Aptos Labs\u2019 first employee and previously led research into consensus and distributed systems. Ching noted that advances in AI are challenging existing cryptographic security assumptions, particularly those underlying elliptic curve cryptography, as well as blockchain code security. Aptos previously introduced post-quantum cryptography support for user accounts through AIP-137 and quantum-resistant USDC vaults, and will now prioritize post-quantum consensus research and development. \u2014 link",
 "title": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research",
@@ -408,6 +408,19 @@
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjhOZFVLNzFpRFB4NnY4em1mZmFHN0RtaGdSU3lGNHhoQncyT2pOaDE5S2ppQVY2NWdZbWxSMmhqTWFBeFA4SEN6Yk9Gc1BuY3QxR1lENExUWkFrRXFGVm5NMGppdnhQUzhBQUU5RF9Ha2R5Z1BGc3NRdDh4WGx3ZGRn?oc=5",
 "urls": []
 },
+"16e8e35b998b": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1796968159.8921568,
+"t0": 1796967848.0,
+"tgtext": "Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger\u2019s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p) addresses. Excluding exchanges and bridges, around 52,000 addresses are potentially at risk, holding 1,211 BTC, or 0.006% of Bitcoin\u2019s supply. Between December 1 and 10, 22 Taproot addresses holding a total of 1.1 BTC were emptied in a manner consistent with the reported vulnerability. The funds have not moved since. Researchers said seeds and bc1q addresses are unaffected and advised users to update the app and move their Taproot BTC to addresses derived from a fresh seed. \u2014 link",
+"title": "Vulnerability in Ledger\u2019s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk",
+"url": "https://t.me/wublockchainenglish/27137",
+"urls": []
+},
 "17da12f135c0": {
 "coin": "",
 "src": "Cointelegraph",
@@ -430,7 +443,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -1093,7 +1106,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1550,7 +1563,7 @@
 "FXStreet",
 "TradingView"
 ],
-"t": 1796967245.8466713,
+"t": 1796967856.4579551,
 "t0": 1796954611.0,
 "tgtext": "",
 "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out \u2018Worst-Case Scenario\u2019 Where BTC Crash",
@@ -1875,6 +1888,19 @@
 "tgtext": "Another 500 $BTC from Clifton Collins' wallets was deposited into #CoinbasePrime 1 hour ago!\n\nThe Irish drug dealer bought 6,000 $BTC in 2011\u20132012 but lost his private keys after his arrest in 2017.\n\nIrish authorities began recovering the lost Bitcoin in March 2026 with help from Europol.\n\nSo far, 3,000 $BTC ($209.84M) has been deposited into #CoinbasePrime at an average price of $69,945, leaving 3,000 $BTC in the wallets.\n\nhttps://arkm.com/explorer/entity/clifton-collins",
 "title": "Another 500 BTC from Clifton Collins' wallets was deposited into CoinbasePrime 1 hour ago!",
 "url": "https://t.me/lookonchainchannel/11533",
+"urls": []
+},
+"90f699838f69": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1796968159.8921568,
+"t0": 1796967550.0,
+"tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n@WatcherGuru",
+"title": "\ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.",
+"url": "https://t.me/WatcherGuru/16714",
 "urls": []
 },
 "91530e6bc2f8": {
@@ -2211,7 +2237,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -2391,6 +2417,19 @@
 "url": "https://t.me/lookonchainchannel/11545",
 "urls": []
 },
+"adcd57436d3b": {
+"coin": "ethereum",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1796968159.8921568,
+"t0": 1796967538.0,
+"tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
+"title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
+"url": "https://t.me/lookonchainchannel/11556",
+"urls": []
+},
 "b0d98f9a478b": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2486,6 +2525,19 @@
 "tgtext": "Highlight Clip: Star Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin\n\nStar Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin\n\nIn an interview published by BrainBro Crypto on December 8, OKX founder and CEO Star Xu said that in his 13 years in the industry, he has never seen an investment fund outperform simply holding Bitcoin. He considers allocating a small percentage of a portfolio to Bitcoin a good strategy for most retail investors. He also said participants should understand their role in the industry: speculators need strong risk management, high-frequency traders should invest in technology, and content creators should focus on producing quality content. Describing Bitcoin as the anchor of the blockchain economy, he said holding some Bitcoin is a way to maintain a connection with the industry. He stressed that this does not mean betting all one's money on it, and that everyone should develop their own investment framework. \u2014 link",
 "title": "Highlight Clip: Star Xu: In 13 Years, I've Never Seen a Fund Outperform Holding Bitcoin",
 "url": "https://t.me/wublockchainenglish/27135",
+"urls": []
+},
+"b68ccb58a242": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1796968159.8921568,
+"t0": 1796950747.0,
+"tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
+"title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
+"url": "https://t.me/cointelegraph/73868",
 "urls": []
 },
 "b6cb2094b96e": {
@@ -2936,7 +2988,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796950675.0,
 "tgtext": "",
 "title": "Plunge in U.S. stocks triggers $300 million in liquidations; BTC price in KRW falls below 64 million",
@@ -3101,7 +3153,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796958360.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.\n\nThe state can still appeal the initial ruling within 20 days.\n\nNews | Markets | YouTube\nWashington State Rules Coinbase\u2019s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state\u2019s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities. Abraham said Coinbase has maintained this position from the outset and that state interpretations of securities laws should align with federal law. The ruling ends a dispute that lasted approximately three and a half years. \u2014 link",
 "title": "BIG: Coinbase wins its 3.5-year staking fight in Washington state after a judge rules its staking service is not a security.",
@@ -3353,7 +3405,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796967549.5627701,
+"t": 1796968159.8921568,
 "t0": 1796955171.0,
 "tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Jim Cramer tells investors to buy the dip.",
@@ -3367,44 +3419,44 @@
 },
 "probs": {
 "0365e22a0343": 0.032,
-"0c1a45e2509f": 0.135,
-"18a143a177f8": 0.831,
+"0c1a45e2509f": 0.165,
+"16e8e35b998b": 0.581,
 "1b77ad63946a": 0.021,
 "22f4f924deba": 0.093,
+"255a41a20a6f": 0.02,
 "273675cdc24c": 0.049,
-"2afcc728f1f1": 0.076,
-"3045fd7a7ecb": 0.078,
-"35bad830de2c": 0.12,
-"35e9d456ed37": 0.376,
+"2afcc728f1f1": 0.042,
+"35bad830de2c": 0.087,
+"35e9d456ed37": 0.116,
 "3955382ba663": 0.032,
 "3bcde6cd4ba5": 0.098,
-"430efa3be5d6": 0.377,
+"430efa3be5d6": 0.244,
 "4add172660b9": 0.848,
-"60e02113af76": 0.212,
 "6736c8435eac": 0.283,
+"7599f858c3f9": 0.507,
 "77e84c7a6f99": 0.11,
 "8177c0280884": 0.174,
 "88ffb7884c25": 0.038,
-"941d14f4e171": 0.104,
-"9de0c79fef3a": 0.315,
+"90f699838f69": 0.55,
+"941d14f4e171": 0.058,
+"9de0c79fef3a": 0.394,
 "a2a284fe5c4f": 0.087,
 "a2ff1795721c": 0.868,
 "a87fcb2fd991": 0.017,
+"adcd57436d3b": 0.793,
 "b6587455523c": 0.389,
-"b77876a161d1": 0.095,
 "bbfef9c7ff79": 0.122,
 "c300e1bc06af": 0.105,
 "c7fac70c6e19": 0.073,
 "c82b04388a87": 0.072,
 "cb637e8bfc0f": 0.045,
 "cbef183c462b": 0.167,
-"d78b74d4bfb4": 0.021,
 "d8530aadd914": 0.032,
 "d9916df2f908": 0.063,
 "deaa86cc7fcb": 0.764,
-"e361ea1f56e3": 0.08,
-"e3909388c20d": 0.093,
+"e3909388c20d": 0.23,
 "e8bed0a37923": 0.79,
+"ed606aa70b5e": 0.037,
 "f272d6e27dc2": 0.076
 },
 "sent": [
@@ -4989,6 +5041,27 @@
 "wins",
 "year"
 ]
+},
+{
+"e": [
+"ethereumog"
+],
+"k": [],
+"t": 1796967856.4579551,
+"u": [
+"https://t.me/lookonchainchannel/11556"
+],
+"w": [
+"dormancy",
+"eth",
+"ethereumog",
+"just",
+"test",
+"transaction",
+"transferred",
+"wallet",
+"years"
+]
 }
 ],
 "stories": {},
@@ -4996,64 +5069,64 @@
 "top": [
 [
 "a2ff1795721c",
-26,
-307,
+24,
+317,
 2
 ],
 [
 "4add172660b9",
-16,
-242,
+15,
+252,
 1
 ],
 [
 "18a143a177f8",
-7,
-252,
+6,
+262,
+1
+],
+[
+"adcd57436d3b",
+10,
+10,
 1
 ],
 [
 "e8bed0a37923",
 38,
-153,
+163,
 3
 ],
 [
 "deaa86cc7fcb",
-28,
-281,
+27,
+291,
 1
 ],
 [
 "fd624ede345f",
-7,
-206,
+6,
+216,
 1
 ],
 [
-"12506bf3dd88",
-0,
-338,
-1
-],
-[
-"b6587455523c",
+"16e8e35b998b",
 10,
-84,
+5,
 1
 ],
 [
-"430efa3be5d6",
-20,
-246,
-2
+"b68ccb58a242",
+0,
+290,
+1
 ],
 [
-"35e9d456ed37",
-40,
-179,
+"90f699838f69",
+10,
+10,
 1
 ]
 ],
-"top_at": 1796967549.5627701
+"top_at": 1796968159.8921568
 }
