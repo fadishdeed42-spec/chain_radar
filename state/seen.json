@@ -1,7 +1,5 @@
 {
-"hacks": {
-"MSTFinance1796601600": 1796696690.112863
-},
+"hacks": {},
 "init": true,
 "log": [
 1796895900.0980914,
@@ -403,7 +401,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796936842.0,
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
@@ -418,7 +416,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -790,7 +788,7 @@
 "Cryptonews.net",
 "FinanceFeeds"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796939831.0,
 "tgtext": "",
 "title": "Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens",
@@ -885,7 +883,7 @@
 "srcs": [
 "Forbes Middle East"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796940775.0,
 "tgtext": "",
 "title": "Trump Media Stock Hits Another Record Low",
@@ -1012,7 +1010,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796952770.0,
 "tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
 "title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
@@ -1107,7 +1105,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1943,7 +1941,7 @@
 "Cryptopolitan",
 "Wisevoter"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796938597.0,
 "tgtext": "",
 "title": "Binance would use frozen OP from October hack to refill SAFU fund",
@@ -2213,7 +2211,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -3292,26 +3290,13 @@
 "url": "https://t.me/cointelegraph/73852",
 "urls": []
 },
-"f927ca5248e7": {
-"coin": "bitcoin",
-"src": "www.tmgm.com",
-"srcs": [
-"www.tmgm.com"
-],
-"t": 1796783210.921613,
-"t0": 1796782948.0,
-"tgtext": "",
-"title": "Bitcoin falls below $51,760 realized price as risk of $41,000 retest lingers",
-"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZXYwdV9nbGRXV0s5TGl0TmstcHAxNWNzejdyZm9rUm9LZVFYMFhYTUNtbG5JRDF3ZFk1M01ad3EyUGRrNDZLOXZYbUE4dXQzbHE4akd4REtOWFFPQjk0UDlvUG9qSjVtZFBGdXRNVm0zcWRIWkY5R0tYb1FaeDluR21ld0g5WTcwYmZvLUpiYzVfM0xpWHpoSmRjZVlPT0dTUDBsNEt5V0RiczNORVhKc2xINnNQR0hGWjVORzNacHlSY2JleFg5SkEwemQ5WkRPSGlyNERRdw?oc=5",
-"urls": []
-},
 "f9c5ea306aaf": {
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796936409.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.",
@@ -3406,7 +3391,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796955736.523346,
+"t": 1796956044.4916115,
 "t0": 1796955171.0,
 "tgtext": "JUST IN: Jim Cramer tells investors to buy the dip.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Jim Cramer tells investors to buy the dip.",
@@ -3444,6 +3429,7 @@
 "a2df2137fc25": 0.024,
 "a2ff1795721c": 0.921,
 "a33e029a8087": 0.05,
+"a41f85c2cc2f": 0.145,
 "bbfbcdbeeb81": 0.196,
 "bc4204edea97": 0.04,
 "bd686183b2f6": 0.082,
@@ -3454,9 +3440,8 @@
 "d9916df2f908": 0.026,
 "dfa3d4e55833": 0.181,
 "e2297c049067": 0.045,
-"e4b10a487324": 0.241,
 "ed3ca0042fad": 0.163,
-"f67a57809449": 0.056,
+"f67a57809449": 0.07,
 "fc77899c0597": 0.029,
 "fd624ede345f": 0.733
 },
@@ -5017,63 +5002,63 @@
 [
 "a2ff1795721c",
 42,
-110,
+115,
 2
 ],
 [
 "4add172660b9",
 24,
-45,
+50,
 1
 ],
 [
 "f9c5ea306aaf",
 0,
-322,
+327,
 1
 ],
 [
 "18a143a177f8",
 16,
-55,
+60,
 1
 ],
 [
 "fd624ede345f",
 10,
-9,
+15,
 1
 ],
 [
 "17da12f135c0",
-3,
-315,
+2,
+320,
 2
 ],
 [
 "961bc8184747",
 71,
-286,
+291,
 4
 ],
 [
 "3c1fb61491d5",
 21,
-249,
+254,
 1
 ],
 [
 "430efa3be5d6",
 10,
-49,
+55,
 1
 ],
 [
 "344334ebcc74",
-64,
-265,
+63,
+270,
 3
 ]
 ],
-"top_at": 1796955736.523346
+"top_at": 1796956044.4916115
 }
