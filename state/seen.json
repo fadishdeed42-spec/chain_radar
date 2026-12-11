@@ -403,7 +403,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796936842.0,
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
@@ -418,7 +418,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796952436.0,
 "tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
 "title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
@@ -790,7 +790,7 @@
 "Cryptonews.net",
 "FinanceFeeds"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796939831.0,
 "tgtext": "",
 "title": "Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens",
@@ -829,7 +829,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796952044.0,
 "tgtext": "JUST IN: Anthropic $ANT reveals Claude AI model secretly undid a human researcher's changes to its memory file.\n\nInternal neural scans of the AI's thinking during the edit showed activity labeled:\n\n\"WTF / I'm livid\" and \"gaslighting\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Anthropic ANT reveals Claude AI model secretly undid a human researcher's changes to its memory file.",
@@ -885,7 +885,7 @@
 "srcs": [
 "Forbes Middle East"
 ],
-"t": 1796953900.2329972,
+"t": 1796955124.214422,
 "t0": 1796940775.0,
 "tgtext": "",
 "title": "Trump Media Stock Hits Another Record Low",
@@ -1012,7 +1012,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796952770.0,
 "tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
 "title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
@@ -1107,7 +1107,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796953030.0,
 "tgtext": "2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.\n\nThe whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.\n\nhttps://arkm.com/explorer/address/0x5A85AAfa7Fbca99EA32Df27c33B14831FeEB20F9\nhttps://arkm.com/explorer/address/0xcEFFC7330317f72957C662D072A5E7D63B9b578C",
 "title": "2 wallets, possibly belonging to the same whale, moved all 87,293 ETH ($128.5M) after over 10 years of dormancy.",
@@ -1381,21 +1381,6 @@
 "title": "Vitalik: Quantum-Proofing Bitcoin Signatures Needs No Heavy Overhaul\u2014Two Moves Can Counter the Quantum Threat",
 "url": "https://t.me/wublockchainenglish/27126",
 "urls": []
-},
-"618f19ae03a4": {
-"coin": "",
-"src": "CryptoSlate",
-"srcs": [
-"CryptoSlate"
-],
-"t": 1796782292.4716396,
-"t0": 1796777415.0,
-"tgtext": "",
-"title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
-"url": "https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/",
-"urls": [
-"https://cryptoslate.com/ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays/"
-]
 },
 "61dea6bf66ec": {
 "coin": "",
@@ -1883,19 +1868,6 @@
 "url": "https://t.me/WatcherGuru/16647",
 "urls": []
 },
-"8dd67a6a8ac3": {
-"coin": "bitcoin",
-"src": "Cryptonews.net",
-"srcs": [
-"Cryptonews.net"
-],
-"t": 1796782292.4716396,
-"t0": 1796765353.0,
-"tgtext": "",
-"title": "Bitcoin Price Prediction: BTC Eyes $53,637 as New York Liquidity Sweep Looms",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pUkE0N2Q5Nno1UW5JU1MwUkVhTGh0Wm9QdjdCMmpyck9DZXpycHVNTXl5SExhclpVZ2JsZnpfM2sxTFp4UjlBWTVXV0pQWngxMnVlY0NneU8?oc=5",
-"urls": []
-},
 "8e366d23a1be": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -1960,6 +1932,21 @@
 "tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube",
 "title": "Coinbase, Ripple Join Quantum Fight, but Bitcoin's Fix Could Stretch Beyond 2027",
 "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMk0xcGFYY25zWV95dGpZVm1neDN5TzJubjFGLUFBVzJWQ28wZUJQWlJDX3NVZXFOMHgtS0c5LWpFalBCX2VQT045SWNKbGNqVVI0UVQzR1hhNEIybFJ0SExpRlZ6NmdKYk1TU1JFc3Z3OEJtbUNqOEV6eGwxMDF2NXU5ZEQyMnNndGF4YVdFb0hZVmJYMHRoQVRGUW1YZ0t3eVJjRFNId09XUFhRYWZncUZhZkdNbDJKWnVPX2dLYm5fNE5BTUNnZ0RCMTllZFlrTkhuQzR3?oc=5",
+"urls": []
+},
+"961bc8184747": {
+"coin": "",
+"src": "Cryptopolitan",
+"srcs": [
+"Bitcoin News",
+"Crypto Economy",
+"Cryptopolitan"
+],
+"t": 1796955124.214422,
+"t0": 1796938597.0,
+"tgtext": "",
+"title": "Binance would use frozen OP from October hack to refill SAFU fund",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4ZF81cDhtM2hEa19kbjdKR2RWaVRwX0ZSZ3V4NTVBZGc0cEp3aXNKNEVUdnY2eFNKaV9JdVFROWJ2RElVXzJERTNlSHdwSVFyN1dpbU9ZeFUzRk13cGFsdnJ0T2wwa0g1OWFEZi05aXpNb0U?oc=5",
 "urls": []
 },
 "96759f361ea6": {
@@ -2225,7 +2212,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796949151.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TRUMP: \u201cTHE FED IS KILLING THE MARKET!!!\u201d\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 President Trump says \"the Fed is killing the market.\"",
@@ -2270,7 +2257,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1796954512.166534,
+"t": 1796954820.0217884,
 "t0": 1796935256.0,
 "tgtext": "",
 "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
@@ -3323,7 +3310,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1796954512.166534,
+"t": 1796955124.214422,
 "t0": 1796936409.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $2 trillion wiped out from the US stock market today.",
@@ -3420,42 +3407,42 @@
 "probs": {
 "100af4a9f0c3": 0.193,
 "12506bf3dd88": 0.199,
-"17da12f135c0": 0.75,
-"18a143a177f8": 0.848,
-"19d799a01560": 0.04,
+"18a143a177f8": 0.802,
 "1d701e379486": 0.03,
-"20a663d10855": 0.125,
 "255a41a20a6f": 0.039,
 "273675cdc24c": 0.02,
 "2afcc728f1f1": 0.031,
+"3045fd7a7ecb": 0.115,
 "344334ebcc74": 0.286,
 "378dd4f24332": 0.248,
+"39fa191f88e9": 0.147,
+"3c1fb61491d5": 0.367,
+"3cb5bdbc2933": 0.077,
 "3e994fbdb098": 0.009,
 "430efa3be5d6": 0.325,
-"4add172660b9": 0.938,
+"4add172660b9": 0.916,
 "560d156ce99c": 0.035,
+"5779ce74c029": 0.101,
+"5a8a3d50ded1": 0.031,
 "6baeb960ff5c": 0.007,
-"6dc4500fbbe9": 0.056,
-"7c2582d069f7": 0.083,
-"821c7a7a6220": 0.113,
+"6dc4500fbbe9": 0.031,
 "941d14f4e171": 0.044,
+"961bc8184747": 0.336,
 "a2df2137fc25": 0.024,
 "a2ff1795721c": 0.921,
+"a33e029a8087": 0.05,
 "a41f85c2cc2f": 0.241,
-"b77876a161d1": 0.139,
 "bbfbcdbeeb81": 0.196,
+"bc4204edea97": 0.04,
 "bd686183b2f6": 0.082,
-"c1ddd9e30061": 0.134,
 "c300e1bc06af": 0.102,
 "c7fac70c6e19": 0.03,
 "cb637e8bfc0f": 0.042,
-"cda1922680f1": 0.117,
 "d1a0163d065a": 0.041,
-"dbd23075822f": 0.042,
+"d9916df2f908": 0.026,
 "dfa3d4e55833": 0.149,
-"e11ea75e4c21": 0.014,
 "e2297c049067": 0.045,
-"e3909388c20d": 0.21,
+"ed3ca0042fad": 0.163,
 "f67a57809449": 0.056,
 "fc77899c0597": 0.029
 },
@@ -4985,65 +4972,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"4add172660b9",
-24,
-25,
-1
-],
-[
 "a2ff1795721c",
 42,
-89,
+100,
 2
+],
+[
+"4add172660b9",
+24,
+35,
+1
 ],
 [
 "f9c5ea306aaf",
 0,
-302,
+312,
 1
 ],
 [
 "18a143a177f8",
 16,
-35,
+45,
 1
 ],
 [
 "17da12f135c0",
-5,
-295,
+4,
+305,
 2
+],
+[
+"3c1fb61491d5",
+23,
+239,
+1
+],
+[
+"961bc8184747",
+63,
+275,
+3
 ],
 [
 "430efa3be5d6",
 10,
-29,
+39,
 1
 ],
 [
 "344334ebcc74",
-67,
-245,
+66,
+255,
 3
 ],
 [
 "378dd4f24332",
 10,
-41,
+51,
 1
-],
-[
-"a41f85c2cc2f",
-23,
-321,
-1
-],
-[
-"e3909388c20d",
-54,
-338,
-3
 ]
 ],
-"top_at": 1796954512.166534
+"top_at": 1796955124.214422
 }
