@@ -704,9 +704,10 @@
 "coin": "bitcoin",
 "src": "Watcher.Guru",
 "srcs": [
+"Pluang",
 "Watcher.Guru"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797091791.0,
 "tgtext": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
@@ -794,7 +795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -841,7 +842,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797096615.0,
 "tgtext": "",
 "title": "The SEC\u2019s own restrictions could make blockchain stock trading more expensive",
@@ -1528,7 +1529,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797086609.0,
 "tgtext": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
@@ -2211,7 +2212,7 @@
 "srcs": [
 "CoinDesk"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797095799.0,
 "tgtext": "",
 "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
@@ -2385,7 +2386,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797092936.0,
 "tgtext": "\u26a1 JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\nNews | Markets | YouTube",
 "title": "Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
@@ -2478,7 +2479,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -2508,7 +2509,7 @@
 "The Block",
 "Traders Union"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797091920.0,
 "tgtext": "",
 "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
@@ -3177,7 +3178,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3398,7 +3399,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797103202.7029414,
+"t": 1797103815.3298035,
 "t0": 1797087952.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.",
@@ -3496,14 +3497,14 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"0063d4e7ed4a": 0.016,
+"0063d4e7ed4a": 0.013,
 "0132ecc6b5a9": 0.017,
+"02a75581180a": 0.022,
 "03341fddb2ac": 0.028,
-"089f189c39ab": 0.018,
 "0916357fcac3": 0.034,
 "102e54e064e3": 0.01,
 "15676749b01e": 0.016,
-"27adcc53d69a": 0.386,
+"27adcc53d69a": 0.258,
 "28f378c2ac56": 0.093,
 "2fa66fb25278": 0.221,
 "319e0dc2e241": 0.009,
@@ -3512,7 +3513,7 @@
 "37890248e2fb": 0.014,
 "4222835080da": 0.048,
 "49cc70d69cb9": 0.06,
-"4aaf36aa2dad": 0.005,
+"4aaf36aa2dad": 0.006,
 "62e167612ca8": 0.055,
 "6496002a9a7e": 0.02,
 "68681e940b95": 0.143,
@@ -3522,12 +3523,11 @@
 "9f15ee1d96ad": 0.101,
 "a9e48ec3b75c": 0.202,
 "b3965f9538ed": 0.117,
-"b5b1fe606608": 0.258,
+"b5b1fe606608": 0.3,
 "b76fb5f03583": 0.033,
 "b9a3ecc42990": 0.012,
 "bb77827efc86": 0.009,
 "bc4b87d2e8f2": 0.041,
-"cabdf0e93c48": 0.02,
 "cefaf804cdc0": 0.015,
 "df0fe648a6fc": 0.049,
 "e04a927ff830": 0.028,
@@ -3535,7 +3535,8 @@
 "e56e0bc07607": 0.264,
 "e5c24f818246": 0.01,
 "e789f7a16290": 0.076,
-"ed26679c0ebc": 0.011
+"ed26679c0ebc": 0.006,
+"edfcdca4ba11": 0.019
 },
 "sent": [
 {
@@ -4440,65 +4441,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"27adcc53d69a",
-24,
-190,
-1
+"b5b1fe606608",
+69,
+198,
+5
 ],
 [
 "e56e0bc07607",
 48,
-120,
+130,
 2
 ],
 [
-"b5b1fe606608",
-70,
-188,
-5
+"27adcc53d69a",
+48,
+200,
+2
 ],
 [
 "2fa66fb25278",
 10,
-150,
+160,
 1
 ],
 [
 "fb215787d410",
-1,
-254,
+0,
+264,
 1
 ],
 [
 "a9e48ec3b75c",
 18,
-171,
+181,
 1
 ],
 [
 "68681e940b95",
-6,
-277,
+4,
+287,
 1
 ],
 [
 "b3965f9538ed",
 18,
-106,
+117,
 1
 ],
 [
 "9f15ee1d96ad",
 41,
-123,
+134,
 1
 ],
 [
 "31f3e347c2d9",
 24,
-110,
+120,
 1
 ]
 ],
-"top_at": 1797103202.7029414
+"top_at": 1797103815.3298035
 }
