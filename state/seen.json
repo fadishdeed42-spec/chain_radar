@@ -142,7 +142,7 @@
 "Cointelegraph",
 "Crypto Briefing"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797075327.0,
 "tgtext": "\ud83d\udd25 HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.\n\nHis fix is to aggressively minimize all data collection, period.\n\nNews | Markets | YouTube",
 "title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
@@ -187,7 +187,7 @@
 "srcs": [
 "bloomingbit"
 ],
-"t": 1797081916.5663004,
+"t": 1797082838.7200239,
 "t0": 1797078725.0,
 "tgtext": "",
 "title": "Trump Media Transfers Another 150 Bitcoin to Binance, Sale Possible",
@@ -473,13 +473,13 @@
 "urls": []
 },
 "19dd51fe842c": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797066780.0,
 "tgtext": "",
 "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
@@ -489,12 +489,12 @@
 ]
 },
 "1a235244c69b": {
-"coin": "",
+"coin": "ethereum",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797062046.0,
 "tgtext": "\ud83d\udd25 JUST IN: MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your $ETH is staked there, unstake and claim before the deadline.\n\nLiquid staking through Lido and Rocket Pool stays untouched.\n\nNews | Markets | YouTube",
 "title": "MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your ETH is staked there, unstake and claim before the deadline.",
@@ -672,7 +672,7 @@
 "TradingView",
 "Yahoo Finance"
 ],
-"t": 1797081916.5663004,
+"t": 1797082838.7200239,
 "t0": 1797073731.0,
 "tgtext": "",
 "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
@@ -1490,19 +1490,6 @@
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
 "urls": []
 },
-"5ffff42643ae": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796909703.832644,
-"t0": 1796908020.0,
-"tgtext": "Vitalik: Quantum-Proofing Bitcoin Signatures Needs No Heavy Overhaul\u2014Two Moves Can Counter the Quantum Threat\n\nEthereum co-founder Vitalik Buterin stated that a non-paternalistic Bitcoin quantum-resistance upgrade needs only a new Taproot version without the elliptic-curve key-spending path and a SHRINCS signature-check opcode (32-byte pubkey with remaining data in the signature) to compose spending paths via short scripts with OR/AND logic, adding that a flag asserting UTXO unspent status without spending (revocable via a hash preimage) would let users freely pick a sentinel without over-engineered protocol rules. \u2014 link",
-"title": "Vitalik: Quantum-Proofing Bitcoin Signatures Needs No Heavy Overhaul\u2014Two Moves Can Counter the Quantum Threat",
-"url": "https://t.me/wublockchainenglish/27126",
-"urls": []
-},
 "602e90fb53fa": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -1530,12 +1517,12 @@
 "urls": []
 },
 "63b12f333789": {
-"coin": "",
+"coin": "bitcoin",
 "src": "CryptoSlate",
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797075040.0,
 "tgtext": "",
 "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
@@ -1545,12 +1532,12 @@
 ]
 },
 "66d6d52cbe5e": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797073613.0,
 "tgtext": "\u26a1 LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.\n\nNews | Markets | YouTube",
 "title": "16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
@@ -2028,7 +2015,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797079391.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.",
@@ -2129,12 +2116,12 @@
 "urls": []
 },
 "9018cf1ebbed": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Investor's Business Daily",
 "srcs": [
 "Investor's Business Daily"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797081480.0,
 "tgtext": "",
 "title": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
@@ -2206,20 +2193,6 @@
 "tgtext": "",
 "title": "A proposed U.S. bill would require crypto ETPs to preserve assets from blockchain splits for at least 180 days.",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNGVuUno3RmMyUjFxY0lfemZEdFFiQ2JpbEJWOEdjczcyX0hLenhaa1AzY0RrNkJPSmdCclZLeWtEeml4cVFFLS1PNmYzWWN0UWVNU1ZlcjQ1b09XWWxUeG1hSTUyQ3NRQkFqX01BUkFOSzgtaF8zYVBXdTc4WDZZVlU3RQ?oc=5",
-"urls": []
-},
-"9579311c9d1d": {
-"coin": "bitcoin",
-"src": "Benzinga",
-"srcs": [
-"Benzinga",
-"Cointelegraph"
-],
-"t": 1796910008.4819753,
-"t0": 1796907921.0,
-"tgtext": "\ud83d\udd25 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027. \n\nNews | Markets | YouTube",
-"title": "Coinbase, Ripple Join Quantum Fight, but Bitcoin's Fix Could Stretch Beyond 2027",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMk0xcGFYY25zWV95dGpZVm1neDN5TzJubjFGLUFBVzJWQ28wZUJQWlJDX3NVZXFOMHgtS0c5LWpFalBCX2VQT045SWNKbGNqVVI0UVQzR1hhNEIybFJ0SExpRlZ6NmdKYk1TU1JFc3Z3OEJtbUNqOEV6eGwxMDF2NXU5ZEQyMnNndGF4YVdFb0hZVmJYMHRoQVRGUW1YZ0t3eVJjRFNId09XUFhRYWZncUZhZkdNbDJKWnVPX2dLYm5fNE5BTUNnZ0RCMTllZFlrTkhuQzR3?oc=5",
 "urls": []
 },
 "961bc8184747": {
@@ -2310,7 +2283,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797082222.4995809,
+"t": 1797082838.7200239,
 "t0": 1797076920.0,
 "tgtext": "",
 "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -3617,37 +3590,38 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"075aa2b103c7": 0.113,
 "0985f152b1a7": 0.549,
-"0bbddb75f570": 0.184,
-"19dd51fe842c": 0.518,
-"1a235244c69b": 0.68,
-"22aace45219b": 0.105,
-"4e1278564449": 0.111,
-"596d3c53c27c": 0.113,
-"5bcfd6833c51": 0.206,
-"5fad017e2491": 0.106,
+"0bbddb75f570": 0.146,
+"19dd51fe842c": 0.508,
+"1a235244c69b": 0.618,
+"22aace45219b": 0.082,
+"2496ba1648a3": 0.196,
+"483fbdaa2da8": 0.062,
+"4e1278564449": 0.087,
+"596d3c53c27c": 0.089,
+"5bcfd6833c51": 0.131,
+"5fad017e2491": 0.083,
 "612ba8ad50c0": 0.048,
-"62e721f90065": 0.095,
-"63b12f333789": 0.276,
-"66d6d52cbe5e": 0.43,
-"7294a004c765": 0.062,
+"62e721f90065": 0.058,
+"63b12f333789": 0.225,
+"66d6d52cbe5e": 0.365,
+"7294a004c765": 0.048,
 "78f7a83e386d": 0.126,
-"7d2816ec0178": 0.056,
-"8047319b1fab": 0.246,
+"7d2816ec0178": 0.043,
+"822f33d0b50d": 0.035,
 "84d32b3afa82": 0.463,
-"9018cf1ebbed": 0.268,
-"92ca8158d2f9": 0.045,
-"938ff83d95e4": 0.087,
-"9465077616b3": 0.172,
+"9018cf1ebbed": 0.219,
+"92ca8158d2f9": 0.035,
+"938ff83d95e4": 0.068,
+"9465077616b3": 0.137,
 "a08eae00aa3f": 0.196,
-"a2d521c66063": 0.103,
-"a6b0a725be97": 0.074,
-"ad4c46c2b1f8": 0.117,
+"a6b0a725be97": 0.057,
+"ad4c46c2b1f8": 0.092,
 "b73cd1244760": 0.129,
-"db31abea7574": 0.012,
-"de4f50b8b618": 0.154,
-"f5746c1467bf": 0.075
+"db31abea7574": 0.009,
+"de4f50b8b618": 0.122,
+"f217c89c8f3a": 0.113,
+"f5746c1467bf": 0.059
 },
 "sent": [
 {
@@ -4702,63 +4676,63 @@
 [
 "1a235244c69b",
 0,
-336,
+347,
 1
 ],
 [
 "0985f152b1a7",
 28,
-115,
+125,
 2
 ],
 [
 "19dd51fe842c",
-10,
-257,
+9,
+268,
 2
 ],
 [
 "84d32b3afa82",
 32,
-47,
+57,
 1
 ],
 [
 "66d6d52cbe5e",
 10,
-143,
+154,
 1
 ],
 [
 "63b12f333789",
 24,
-120,
+130,
 1
 ],
 [
 "9018cf1ebbed",
 18,
-12,
+23,
 1
-],
-[
-"8047319b1fab",
-40,
-142,
-2
-],
-[
-"5bcfd6833c51",
-51,
-185,
-2
 ],
 [
 "a08eae00aa3f",
 18,
-88,
+99,
+1
+],
+[
+"2496ba1648a3",
+50,
+152,
+3
+],
+[
+"0bbddb75f570",
+18,
+69,
 1
 ]
 ],
-"top_at": 1797082222.4995809
+"top_at": 1797082838.7200239
 }
