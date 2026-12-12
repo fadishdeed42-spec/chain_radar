@@ -720,7 +720,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797095339.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 United States and India to announce major breakthrough in trade deal negotiations at G20 Summit.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 United States and India to announce major breakthrough in trade deal negotiations at G20 Summit.",
@@ -781,7 +781,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -828,7 +828,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797096615.0,
 "tgtext": "",
 "title": "The SEC\u2019s own restrictions could make blockchain stock trading more expensive",
@@ -1043,10 +1043,10 @@
 "src": "24/7 Wall St.",
 "srcs": [
 "24/7 Wall St.",
-"PrimeXBT",
-"The Defiant"
+"Demokratis.co.id",
+"PrimeXBT"
 ],
-"t": 1797114565.9857113,
+"t": 1797115483.2024558,
 "t0": 1797095640.0,
 "tgtext": "",
 "title": "Bitcoin Has Fallen 9 Weeks in a Row. Can BTC Avoid a Record 10?",
@@ -1331,7 +1331,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -2185,7 +2185,7 @@
 "srcs": [
 "CoinDesk"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797095799.0,
 "tgtext": "",
 "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
@@ -2452,7 +2452,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -2465,7 +2465,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797099352.0,
 "tgtext": "",
 "title": "Ethereum (ETH) Price Today | Quotes & News",
@@ -3139,7 +3139,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3328,7 +3328,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797114870.5504763,
+"t": 1797115483.2024558,
 "t0": 1797111210.0,
 "tgtext": "\ud83d\udcca MARKET: This week only added $18.72B to the Total Crypto Market.\n\nThere are just over 2 weeks left of 2026.\n\nWhere will we end?\n\nNews | Markets | YouTube",
 "title": "MARKET: This week only added $18.72B to the Total Crypto Market.",
@@ -3486,7 +3486,6 @@
 },
 "probs": {
 "0181dc6b7e30": 0.004,
-"03341fddb2ac": 0.041,
 "0868dc71243c": 0.019,
 "0fd73abaafc9": 0.031,
 "216769062b82": 0.057,
@@ -3495,14 +3494,15 @@
 "31f3e347c2d9": 0.077,
 "3324291d3520": 0.007,
 "3502cbce63f7": 0.025,
+"399bcce6b0df": 0.008,
 "3c6405485f3f": 0.01,
-"41eb91cd5066": 0.048,
-"4222835080da": 0.048,
+"41eb91cd5066": 0.06,
+"4222835080da": 0.138,
 "438c05341966": 0.035,
-"475f90d5c3f3": 0.006,
 "558c1b6cff2a": 0.038,
 "5a3e2206b0c9": 0.016,
-"5a82fdc83480": 0.089,
+"5a82fdc83480": 0.11,
+"5e5a5f300dfc": 0.04,
 "5e7e903d2eaa": 0.016,
 "62e167612ca8": 0.065,
 "6496002a9a7e": 0.034,
@@ -3514,14 +3514,14 @@
 "9f15ee1d96ad": 0.072,
 "a19666a901ab": 0.012,
 "ad76ce363875": 0.01,
-"b92b2d82f4a2": 0.012,
 "bc4b87d2e8f2": 0.049,
+"bf8d07a6f1f1": 0.005,
 "cccbb51ccaef": 0.009,
 "d673c5b6e6d5": 0.004,
 "df0fe648a6fc": 0.035,
 "e3ed3e99486d": 0.044,
-"e56e0bc07607": 0.085,
-"ea6bd11695b4": 0.209,
+"e56e0bc07607": 0.199,
+"ea6bd11695b4": 0.055,
 "f557857c8a65": 0.317,
 "f5be09e109e5": 0.061,
 "fb8253932d32": 0.008
@@ -4427,63 +4427,63 @@
 [
 "f557857c8a65",
 25,
-61,
+71,
 1
 ],
 [
 "2fa66fb25278",
 0,
-345,
-1
-],
-[
-"ea6bd11695b4",
-40,
-187,
-1
-],
-[
-"b3965f9538ed",
-2,
-301,
-1
-],
-[
-"28f378c2ac56",
-0,
-326,
-1
-],
-[
-"5a82fdc83480",
-10,
-182,
+355,
 1
 ],
 [
 "e56e0bc07607",
-31,
-314,
+29,
+324,
 2
 ],
 [
+"b3965f9538ed",
+1,
+311,
+1
+],
+[
+"4222835080da",
+22,
+331,
+3
+],
+[
+"28f378c2ac56",
+0,
+336,
+1
+],
+[
+"5a82fdc83480",
+9,
+192,
+1
+],
+[
 "31f3e347c2d9",
-8,
-304,
+7,
+314,
 1
 ],
 [
 "9f15ee1d96ad",
-23,
-318,
+22,
+328,
 1
 ],
 [
 "b3fb00f2a02f",
 0,
-259,
+269,
 1
 ]
 ],
-"top_at": 1797114870.5504763
+"top_at": 1797115483.2024558
 }
