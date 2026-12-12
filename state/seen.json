@@ -707,7 +707,7 @@
 "Pluang",
 "Watcher.Guru"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797091791.0,
 "tgtext": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
@@ -795,7 +795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -842,7 +842,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797109336.3310292,
+"t": 1797109644.6781502,
 "t0": 1797096615.0,
 "tgtext": "",
 "title": "The SEC\u2019s own restrictions could make blockchain stock trading more expensive",
@@ -1330,7 +1330,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -1672,7 +1672,7 @@
 "CoinDesk",
 "PrimeXBT"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797097718.0,
 "tgtext": "",
 "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
@@ -2378,7 +2378,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797092936.0,
 "tgtext": "\u26a1 JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\nNews | Markets | YouTube",
 "title": "Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
@@ -2471,7 +2471,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -2495,12 +2495,13 @@
 "coin": "solana",
 "src": "Crypto Briefing",
 "srcs": [
+"Bitcoin News",
 "Crypto Briefing",
 "Pluang",
 "The Block",
 "Traders Union"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797091920.0,
 "tgtext": "",
 "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
@@ -2654,6 +2655,19 @@
 "tgtext": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027\n\nBybit has unveiled its initial post-quantum security action plan, prioritizing cold wallet protection and a phased migration to post-quantum cryptography (PQC). The exchange has begun assessing priority wallets and reducing unnecessary public-key exposure, though these measures do not provide full post-quantum protection. Bybit has also completed initial assessments of its cryptographic dependencies and interoperability testing of the ML-DSA signature algorithm. Deployment across critical communication links is scheduled to begin in Q1 2027, with platform-side migration targeted for completion by the end of Q3 2027. Blockchain-level authorization upgrades and associated asset migrations will depend on the readiness of each supported network. \u2014 link",
 "title": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027",
 "url": "https://t.me/wublockchainenglish/27130",
+"urls": []
+},
+"c3723addf127": {
+"coin": "bitcoin",
+"src": "CryptoPotato",
+"srcs": [
+"CryptoPotato"
+],
+"t": 1797109949.1558983,
+"t0": 1797088560.0,
+"tgtext": "",
+"title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUhmTDNDaHpjOWtuZXF4NHFfNy1iZF9VY3hST1ZzeFdVMmdGVWZLdjlRdXk3dXhUbktndHlSOTRNbnJBM3ZPTDN4OVRsYUVrUzdXQWhTYndrRnFYYVFrN2FYWm5VMUxJZkdvaFk2a183X3E4NG1OZTJLZ28zczBHRG1QLXA0dE00ZUJzMG0yZ2hCZkRNUEFYMm1tTUlnektDdXY5UTJnT2xhQQ?oc=5",
 "urls": []
 },
 "c5cf947f19ab": {
@@ -3083,7 +3097,7 @@
 "srcs": [
 "The Times of India"
 ],
-"t": 1797109336.3310292,
+"t": 1797109949.1558983,
 "t0": 1797099960.0,
 "tgtext": "",
 "title": "Man arrested for threatening SC judges over deepathoon order",
@@ -3162,7 +3176,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797109031.1469765,
+"t": 1797109949.1558983,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3484,42 +3498,42 @@
 "probs": {
 "0063d4e7ed4a": 0.013,
 "0181dc6b7e30": 0.004,
-"02a75581180a": 0.026,
 "03341fddb2ac": 0.033,
-"0916357fcac3": 0.027,
+"0916357fcac3": 0.021,
 "15676749b01e": 0.019,
 "226dbf785e65": 0.037,
 "241a479645e9": 0.014,
 "27adcc53d69a": 0.083,
 "2b3c07dffa8e": 0.012,
 "319e0dc2e241": 0.013,
-"31f3e347c2d9": 0.109,
+"31f3e347c2d9": 0.061,
 "3502cbce63f7": 0.025,
 "3548d297b39a": 0.019,
-"3c6405485f3f": 0.01,
 "41eb91cd5066": 0.048,
 "4222835080da": 0.031,
+"475f90d5c3f3": 0.007,
 "4a3a11351941": 0.018,
+"558c1b6cff2a": 0.034,
 "5a82fdc83480": 0.272,
 "62e167612ca8": 0.065,
-"6496002a9a7e": 0.024,
+"6496002a9a7e": 0.061,
 "73f4e5ef88d8": 0.106,
-"766a5fc325fb": 0.032,
+"7dabe72503b9": 0.007,
+"80393e452c00": 0.061,
+"826deeeff9e7": 0.004,
 "895dba7c8b1e": 0.01,
 "8e5d9275aa76": 0.015,
 "9f15ee1d96ad": 0.028,
-"a9e48ec3b75c": 0.276,
+"ad76ce363875": 0.01,
 "b3965f9538ed": 0.136,
 "b3fb00f2a02f": 0.056,
-"b5b1fe606608": 0.281,
-"b9a3ecc42990": 0.018,
-"bb77827efc86": 0.014,
+"b5b1fe606608": 0.265,
 "bc4b87d2e8f2": 0.034,
 "cccbb51ccaef": 0.009,
 "cefaf804cdc0": 0.017,
-"df0fe648a6fc": 0.032,
+"df0fe648a6fc": 0.035,
 "e3ed3e99486d": 0.08,
-"e56e0bc07607": 0.073,
+"e56e0bc07607": 0.299,
 "e789f7a16290": 0.05,
 "f9fd3b78eea3": 0.02
 },
@@ -4422,65 +4436,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"e56e0bc07607",
+42,
+232,
+2
+],
+[
 "2fa66fb25278",
-1,
-252,
+0,
+263,
 1
 ],
 [
-"b5b1fe606608",
-57,
-290,
-4
-],
-[
 "a9e48ec3b75c",
-6,
-273,
+5,
+284,
 1
 ],
 [
 "5a82fdc83480",
 10,
-90,
+100,
 1
 ],
 [
-"fb215787d410",
-0,
-356,
-1
+"b5b1fe606608",
+55,
+300,
+5
 ],
 [
 "b3965f9538ed",
-15,
-209,
-1
-],
-[
-"31f3e347c2d9",
-20,
-212,
+13,
+219,
 1
 ],
 [
 "73f4e5ef88d8",
-25,
-194,
+23,
+204,
 2
 ],
 [
 "27adcc53d69a",
-36,
-292,
+34,
+303,
 2
 ],
 [
 "e3ed3e99486d",
 28,
-156,
+166,
+1
+],
+[
+"c3723addf127",
+0,
+356,
 1
 ]
 ],
-"top_at": 1797109336.3310292
+"top_at": 1797109949.1558983
 }
