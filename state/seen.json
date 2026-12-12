@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796982850.6592748,
-1796987207.4423773,
 1796998364.3295043,
 1797002713.0838618,
 1797003335.4267035,
@@ -12,7 +10,8 @@
 1797017773.0813017,
 1797050179.694514,
 1797054157.1206307,
-1797062338.7286716
+1797062338.7286716,
+1797079051.4984946
 ],
 "menu": {
 "005a63f248e9": {
@@ -136,6 +135,20 @@
 "url": "https://t.me/wublockchainenglish/27147",
 "urls": []
 },
+"0985f152b1a7": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"Crypto Briefing"
+],
+"t": 1797079051.4984946,
+"t0": 1797075327.0,
+"tgtext": "\ud83d\udd25 HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.\n\nHis fix is to aggressively minimize all data collection, period.\n\nNews | Markets | YouTube",
+"title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
+"url": "https://t.me/cointelegraph/73891",
+"urls": []
+},
 "09c52e6e8e6b": {
 "coin": "ethereum",
 "src": "Wu Blockchain",
@@ -167,6 +180,19 @@
 "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
 "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"0bbddb75f570": {
+"coin": "bitcoin",
+"src": "bloomingbit",
+"srcs": [
+"bloomingbit"
+],
+"t": 1797079051.4984946,
+"t0": 1797078725.0,
+"tgtext": "",
+"title": "Trump Media Transfers Another 150 Bitcoin to Binance, Sale Possible",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EN3NZLXJhdzJndk1faVFlQ1FXWDlrd1ZxN01EcndOSElPcndWY2k4ZFdtY2pEeDl3blRSUXh6NGxoLTJvZ1kybkNrVXh2dkFZYklvYQ?oc=5",
+"urls": []
 },
 "0c1a45e2509f": {
 "coin": "",
@@ -450,10 +476,9 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph",
-"TradingView"
+"Cointelegraph"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797066780.0,
 "tgtext": "",
 "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
@@ -468,7 +493,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797062046.0,
 "tgtext": "\ud83d\udd25 JUST IN: MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your $ETH is staked there, unstake and claim before the deadline.\n\nLiquid staking through Lido and Rocket Pool stays untouched.\n\nNews | Markets | YouTube",
 "title": "MetaMask is shutting down Validator and Pooled Staking on January 31, 2027, so if your ETH is staked there, unstake and claim before the deadline.",
@@ -633,7 +658,7 @@
 "TradingView",
 "Yahoo Finance"
 ],
-"t": 1797077667.641624,
+"t": 1797078744.4982562,
 "t0": 1797073731.0,
 "tgtext": "",
 "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
@@ -1039,17 +1064,18 @@
 },
 "3fb4f7c3e974": {
 "coin": "",
-"src": "www.tokenpost.com",
+"src": "PrimeXBT",
 "srcs": [
-"Crypto News",
+"CoinGape",
+"PrimeXBT",
 "The Defiant",
-"www.tokenpost.com"
+"Traders Union"
 ],
-"t": 1797061421.768528,
-"t0": 1797040431.0,
+"t": 1797079051.4984946,
+"t0": 1797057991.0,
 "tgtext": "",
-"title": "Hylo Reports Exploit Destroyed 9.86 Million hyUSD in Earn Pool",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUWpuU2NFZnFWS2pUaVFkcjRzS1JBeVAtbVhIN0VyejVkY0stb1hFdTdMc2tUbkxUbkdNaTJaRV9sT1NTQjRPY05rN3JQM0F6WXlNTEtvc1BXcG8?oc=5",
+"title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD from Earn Pool",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JIS3NZQXZWemxDWHBHMUwxemdEcTZzbUlaVG9yVUNDTDFQR2VqNzY2aEczaWY1YjNnUnQ2eDJuWjZ5UnZBMlZVOGRJbGtrUi1EVHFkdWxYVnFoSlRURWlDNVY0eDhhdG9qVkNCVk1La3o4UE1icXEwZ0pfQnVpY1FLLUFhOVl1bldMTklLY3VrX085enFXbTg2dw?oc=5",
 "urls": []
 },
 "3fbc8d128818": {
@@ -1373,7 +1399,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797057840.0,
 "tgtext": "",
 "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
@@ -1507,7 +1533,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797075040.0,
 "tgtext": "",
 "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
@@ -1522,7 +1548,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797073613.0,
 "tgtext": "\u26a1 LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.\n\nNews | Markets | YouTube",
 "title": "16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
@@ -1955,7 +1981,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797076500.0,
 "tgtext": "",
 "title": "Citi Says Bitcoin\u2019s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
@@ -2274,7 +2300,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797078588.2301097,
+"t": 1797079051.4984946,
 "t0": 1797076920.0,
 "tgtext": "",
 "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -2597,19 +2623,6 @@
 "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
 ]
 },
-"b8b0369ba15f": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796906023.83087,
-"t0": 1796884489.0,
-"tgtext": "U.S. Bitcoin ETFs Draw $177 Million, Led by Fidelity's $130 Million FBTC Inflow\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded $177 million in net inflows on December 9, led by Fidelity's FBTC with $130 million. Spot Ethereum ETFs saw $6.14 million in net inflows, while BlackRock's ETHA led individual funds with $33.71 million. \u2014 link",
-"title": "U.S. Bitcoin ETFs Draw $177 Million, Led by Fidelity's $130 Million FBTC Inflow",
-"url": "https://t.me/wublockchainenglish/27123",
-"urls": []
-},
 "bb18f8ef670a": {
 "coin": "",
 "src": "Cointelegraph",
@@ -2631,7 +2644,7 @@
 "PrimeXBT",
 "Traders Union"
 ],
-"t": 1797078588.2301097,
+"t": 1797078744.4982562,
 "t0": 1797058918.0,
 "tgtext": "",
 "title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD from Earn Pool",
@@ -3595,11 +3608,14 @@
 },
 "probs": {
 "0345dcff4973": 0.03,
-"0985f152b1a7": 0.106,
+"0985f152b1a7": 0.958,
+"0bbddb75f570": 0.243,
 "13616f2c4312": 0.11,
-"19dd51fe842c": 0.45,
+"19dd51fe842c": 0.482,
 "1a235244c69b": 0.618,
+"2496ba1648a3": 0.196,
 "2a613eb1bcb6": 0.07,
+"3fb4f7c3e974": 0.582,
 "3fbc8d128818": 0.052,
 "548f6f1e0ca3": 0.095,
 "57bfb2d4f0c6": 0.214,
@@ -3609,74 +3625,20 @@
 "63b12f333789": 0.225,
 "66d6d52cbe5e": 0.365,
 "7294a004c765": 0.048,
-"8047319b1fab": 0.199,
 "81c311842fc1": 0.314,
 "92ca8158d2f9": 0.028,
 "938ff83d95e4": 0.068,
 "9465077616b3": 0.137,
 "a08eae00aa3f": 0.196,
-"a2d521c66063": 0.141,
+"a2d521c66063": 0.081,
 "a6b0a725be97": 0.102,
 "a847a0cd38b9": 0.061,
-"ad4c46c2b1f8": 0.074,
+"ad4c46c2b1f8": 0.092,
 "b73cd1244760": 0.129,
-"bb2f5fbf08cb": 0.706,
-"c5493eeda852": 0.038,
 "dcde171101e4": 0.045,
 "f5746c1467bf": 0.059
 },
 "sent": [
-{
-"e": [
-"gambler"
-],
-"k": [],
-"t": 1796895900.0980914,
-"u": [
-"https://t.me/lookonchainchannel/11548"
-],
-"w": [
-"$71",
-"0x0488",
-"500",
-"83m",
-"btc",
-"closed",
-"gambler",
-"his",
-"just",
-"long",
-"losing"
-]
-},
-{
-"e": [
-"axios",
-"thousands"
-],
-"k": [
-"hack"
-],
-"t": 1796898968.5982554,
-"u": [
-"https://t.me/WatcherGuru/16685"
-],
-"w": [
-"axios",
-"been",
-"cyberattacks",
-"disclosed",
-"exceeding",
-"far",
-"hacked",
-"powered",
-"publicly",
-"recent",
-"reports",
-"thousands",
-"what"
-]
-},
 {
 "e": [
 "can",
@@ -4696,71 +4658,96 @@
 "validator",
 "your"
 ]
+},
+{
+"e": [
+"huge",
+"vitalik"
+],
+"k": [],
+"t": 1797079051.4984946,
+"u": [
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFZ4UjJqQmk4YldEOEtOeWRnR19Xa0Z3TERSWWNNSGRVMzBwdHdCSlYyU3BNYVRuenc3RGp5YnVRNXVjSVNCUXo2bjl4NnBhSW03Wjl5b2s0dmtXUlNYUzhZMTc2bW1kYlZPQ2VPTEdyMGtySGcwMUdxb1FxWU5QVXczZ1ByX0djaGc?oc=5",
+"https://t.me/cointelegraph/73891"
+],
+"w": [
+"apocalypse",
+"backdoors",
+"cybersecurity",
+"even",
+"huge",
+"idea",
+"makes",
+"mandatory",
+"vitalik",
+"which",
+"worse"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"bb2f5fbf08cb",
-42,
-328,
-3
+"0985f152b1a7",
+28,
+62,
+2
 ],
 [
 "1a235244c69b",
-6,
-276,
+5,
+283,
 1
 ],
 [
+"3fb4f7c3e974",
+49,
+351,
+4
+],
+[
 "19dd51fe842c",
-18,
-197,
-2
+7,
+205,
+1
 ],
 [
 "66d6d52cbe5e",
 10,
-83,
+91,
 1
 ],
 [
 "81c311842fc1",
 20,
-35,
+43,
+1
+],
+[
+"0bbddb75f570",
+26,
+5,
 1
 ],
 [
 "63b12f333789",
 24,
-59,
+67,
 1
 ],
 [
 "57bfb2d4f0c6",
 0,
-346,
-2
-],
-[
-"8047319b1fab",
-40,
-81,
+354,
 2
 ],
 [
 "a08eae00aa3f",
 18,
-28,
+36,
 1
-],
-[
-"5fad017e2491",
-20,
-137,
-2
 ]
 ],
-"top_at": 1797078588.2301097
+"top_at": 1797079051.4984946
 }
