@@ -707,7 +707,7 @@
 "Pluang",
 "Watcher.Guru"
 ],
-"t": 1797107497.2075117,
+"t": 1797108722.754321,
 "t0": 1797091791.0,
 "tgtext": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
@@ -795,7 +795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -842,7 +842,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797096615.0,
 "tgtext": "",
 "title": "The SEC\u2019s own restrictions could make blockchain stock trading more expensive",
@@ -1330,7 +1330,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -1672,7 +1672,7 @@
 "CoinDesk",
 "PrimeXBT"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797097718.0,
 "tgtext": "",
 "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
@@ -2378,7 +2378,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797092936.0,
 "tgtext": "\u26a1 JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\nNews | Markets | YouTube",
 "title": "Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
@@ -2471,7 +2471,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -2495,12 +2495,12 @@
 "coin": "solana",
 "src": "Crypto Briefing",
 "srcs": [
-"Bitcoin News",
 "Crypto Briefing",
+"Pluang",
 "The Block",
 "Traders Union"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797091920.0,
 "tgtext": "",
 "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
@@ -2662,7 +2662,7 @@
 "srcs": [
 "ICBA.org"
 ],
-"t": 1797107805.5151777,
+"t": 1797108418.3687823,
 "t0": 1797096896.0,
 "tgtext": "",
 "title": "The Binance Hack Is a National Security Alarm",
@@ -3149,7 +3149,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3370,7 +3370,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797108110.0773287,
+"t": 1797108722.754321,
 "t0": 1797087952.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.",
@@ -3470,17 +3470,18 @@
 },
 "probs": {
 "0063d4e7ed4a": 0.009,
-"02a75581180a": 0.022,
+"0181dc6b7e30": 0.003,
 "03341fddb2ac": 0.028,
-"0916357fcac3": 0.018,
+"0916357fcac3": 0.023,
 "15676749b01e": 0.016,
-"216769062b82": 0.019,
+"226dbf785e65": 0.031,
 "241a479645e9": 0.012,
 "27adcc53d69a": 0.071,
+"2b3c07dffa8e": 0.01,
 "319e0dc2e241": 0.009,
 "31f3e347c2d9": 0.094,
-"3502cbce63f7": 0.053,
-"3548d297b39a": 0.029,
+"3502cbce63f7": 0.021,
+"3548d297b39a": 0.016,
 "37890248e2fb": 0.07,
 "3c6405485f3f": 0.009,
 "41eb91cd5066": 0.04,
@@ -3489,16 +3490,14 @@
 "5a82fdc83480": 0.239,
 "62e167612ca8": 0.055,
 "6496002a9a7e": 0.02,
-"64e450fb2c3a": 0.034,
 "73f4e5ef88d8": 0.091,
 "895dba7c8b1e": 0.008,
 "8e5d9275aa76": 0.01,
+"98c139487458": 0.022,
 "9f15ee1d96ad": 0.024,
-"a9e48ec3b75c": 0.243,
 "b3965f9538ed": 0.117,
 "b3fb00f2a02f": 0.048,
-"b5b1fe606608": 0.169,
-"b76fb5f03583": 0.083,
+"b5b1fe606608": 0.14,
 "b9a3ecc42990": 0.015,
 "bb77827efc86": 0.009,
 "bc4b87d2e8f2": 0.023,
@@ -3508,7 +3507,8 @@
 "e3ed3e99486d": 0.068,
 "e56e0bc07607": 0.264,
 "e789f7a16290": 0.042,
-"ed26679c0ebc": 0.004
+"ed26679c0ebc": 0.006,
+"f9fd3b78eea3": 0.017
 },
 "sent": [
 {
@@ -4410,64 +4410,64 @@
 "top": [
 [
 "e56e0bc07607",
-46,
-201,
+44,
+212,
 2
 ],
 [
 "2fa66fb25278",
-4,
-232,
+2,
+242,
 1
 ],
 [
 "a9e48ec3b75c",
-9,
-253,
+7,
+263,
 1
 ],
 [
 "5a82fdc83480",
 10,
-69,
+79,
 1
 ],
 [
 "fb215787d410",
 0,
-336,
+346,
 1
 ],
 [
 "b5b1fe606608",
-60,
-270,
+58,
+280,
 4
 ],
 [
-"68681e940b95",
-0,
-358,
-1
-],
-[
 "b3965f9538ed",
-17,
-188,
+16,
+198,
 1
 ],
 [
 "31f3e347c2d9",
-23,
-192,
+22,
+202,
 1
 ],
 [
 "73f4e5ef88d8",
 26,
-173,
+183,
+2
+],
+[
+"27adcc53d69a",
+37,
+282,
 2
 ]
 ],
-"top_at": 1797108110.0773287
+"top_at": 1797108722.754321
 }
