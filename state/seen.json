@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797002713.0838618,
-1797003335.4267035,
 1797007046.9255972,
 1797009244.245035,
 1797017773.0813017,
@@ -11,7 +9,8 @@
 1797054157.1206307,
 1797062338.7286716,
 1797079051.4984946,
-1797086863.344005
+1797086863.344005,
+1797092110.3972182
 ],
 "menu": {
 "005a63f248e9": {
@@ -142,7 +141,7 @@
 "Cointelegraph",
 "Crypto Briefing"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797075327.0,
 "tgtext": "\ud83d\udd25 HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.\n\nHis fix is to aggressively minimize all data collection, period.\n\nNews | Markets | YouTube",
 "title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
@@ -698,6 +697,19 @@
 "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
 "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"27adcc53d69a": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797092110.3972182,
+"t0": 1797091791.0,
+"tgtext": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
+"title": "Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
+"url": "https://t.me/WatcherGuru/16737",
+"urls": []
 },
 "27d83c2aff7f": {
 "coin": "",
@@ -1302,22 +1314,6 @@
 "url": "https://t.me/lookonchainchannel/11560",
 "urls": []
 },
-"54b3e56c2122": {
-"coin": "",
-"src": "Incrypted",
-"srcs": [
-"Coin Edition",
-"Coinfomania",
-"Gadgets 360",
-"Incrypted"
-],
-"t": 1796919078.442988,
-"t0": 1796897751.0,
-"tgtext": "",
-"title": "Media: Binance Staff Banned From Taking Work Laptops on Trips After a $6.3 Billion Hack",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjQ2R192UWJfazc2ZXc2ZDd0Njl6SmpKNlpIWmJvWXUwZHpQbmhiMkgxeDJieldnNWFJb21uM2J2TGZybHlaV003eHk4VF9wa19VY3hLZ2tRc3FXZHVGeGRLX3R1RnE1OERLYm41UDZLdEZUeGd5Tjl2Uy1HS0NPeks4NXFINmF3TkpwM0pHbVYxSWZYZ2pwSnVRNzNRR1I1OVdTT09Dc0F6Z2Q5T2tyZA?oc=5",
-"urls": []
-},
 "5779ce74c029": {
 "coin": "bitcoin",
 "src": "The Globe and Mail",
@@ -1369,14 +1365,17 @@
 "srcs": [
 "CoinGape",
 "KuCoin",
+"The Block",
 "Traders Union"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797071139.0,
 "tgtext": "",
 "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit",
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWFnNzVSMnhlams1UEFYOEdEaDdmcWJ4Z0ZpTlBkVlZQUWdUSDA4STEzTUJrYkozZzNkVFVjS2piVTVaMUZDSVhJVEFZOXJ2RlBlbU53Tksyd1A4VFJHMGpVeUNKZlp5YjJNcnplYVYwYnFXcVh1ZW9iQUJ2R2hqZy1RcW1iczFE?oc=5",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+]
 },
 "5be51ed4646d": {
 "coin": "bitcoin",
@@ -1492,7 +1491,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797073613.0,
 "tgtext": "\u26a1 LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.\n\nNews | Markets | YouTube",
 "title": "16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
@@ -1542,7 +1541,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797086609.0,
 "tgtext": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
@@ -1985,7 +1984,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797079391.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.",
@@ -2052,7 +2051,7 @@
 "srcs": [
 "Wisevoter"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797075693.0,
 "tgtext": "",
 "title": "APRO's AT Token Surges 266% in 24 Hours as Open Interest Jumps 1,083%",
@@ -2266,7 +2265,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797086552.030685,
+"t": 1797091804.5239372,
 "t0": 1797076920.0,
 "tgtext": "",
 "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -2574,9 +2573,10 @@
 "src": "Daijiworld",
 "srcs": [
 "Daijiworld",
+"Dynamite News",
 "The Economic Times"
 ],
-"t": 1797090256.2321093,
+"t": 1797092110.3972182,
 "t0": 1797086737.0,
 "tgtext": "",
 "title": "CBI arrests three in AI-enabled cyberattack on FinTech firm, searches across nine states",
@@ -3212,7 +3212,7 @@
 "srcs": [
 "The Tribune"
 ],
-"t": 1797091489.9855325,
+"t": 1797091804.5239372,
 "t0": 1797078444.0,
 "tgtext": "",
 "title": "ClickOptions takes on crypto liquidation risk with option-backed futures",
@@ -3453,7 +3453,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797087952.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.",
@@ -3466,7 +3466,7 @@
 "srcs": [
 "Digg"
 ],
-"t": 1797091489.9855325,
+"t": 1797092110.3972182,
 "t0": 1797081177.0,
 "tgtext": "",
 "title": "SAP confirmed a cyberattack to Der Spiegel, @kimmonismus says",
@@ -3554,109 +3554,45 @@
 "089f189c39ab": 0.092,
 "0985f152b1a7": 0.298,
 "0bbddb75f570": 0.101,
-"102e54e064e3": 0.029,
 "163b0888c193": 0.039,
+"1fc2a6852b84": 0.086,
 "20b247f522fb": 0.109,
 "22aace45219b": 0.137,
-"3900bdd94375": 0.051,
+"27adcc53d69a": 0.944,
 "4a54cb51a884": 0.144,
 "4aaf36aa2dad": 0.037,
 "4e0450c08861": 0.037,
 "4f4d924d0183": 0.037,
-"596d3c53c27c": 0.145,
-"5bcfd6833c51": 0.349,
+"596d3c53c27c": 0.083,
+"5bcfd6833c51": 0.441,
 "63b12f333789": 0.092,
 "68681e940b95": 0.284,
 "731658605757": 0.029,
 "78f7a83e386d": 0.086,
-"8047319b1fab": 0.16,
-"84d32b3afa82": 0.361,
-"8e5d9275aa76": 0.054,
+"8047319b1fab": 0.142,
+"84d32b3afa82": 0.601,
+"8e5d9275aa76": 0.021,
 "9018cf1ebbed": 0.155,
 "9334a8040a43": 0.046,
-"a08eae00aa3f": 0.138,
+"9d70677601bd": 0.075,
 "b73cd1244760": 0.121,
-"b76fb5f03583": 0.044,
+"b76fb5f03583": 0.316,
+"b97de050633c": 0.071,
 "b9a3ecc42990": 0.063,
 "bc4b87d2e8f2": 0.115,
-"c3723addf127": 0.128,
 "cabdf0e93c48": 0.047,
+"cc17aff597fe": 0.032,
 "db31abea7574": 0.016,
-"e58452aebc4e": 0.246,
+"df2c8abb1b0d": 0.078,
+"e58452aebc4e": 0.148,
 "e5c24f818246": 0.055,
 "e789f7a16290": 0.085,
-"ed26679c0ebc": 0.033,
 "edfcdca4ba11": 0.044,
 "f217c89c8f3a": 0.077,
 "f3aefbf85a2f": 0.026,
-"fb215787d410": 0.465,
 "fb6e877be682": 0.183
 },
 "sent": [
-{
-"e": [
-"avalanche",
-"clear",
-"nyse",
-"street"
-],
-"k": [],
-"t": 1796916626.8421988,
-"u": [
-"https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
-"https://t.me/cointelegraph/73862"
-],
-"w": [
-"$10",
-"affiliated",
-"annually",
-"approximately",
-"avalanche",
-"clear",
-"clearing",
-"firm",
-"instantly",
-"nyse",
-"platform",
-"processing",
-"securities",
-"settle",
-"street",
-"tokenized",
-"trades",
-"trillion",
-"upcoming",
-"use"
-]
-},
-{
-"e": [
-"world"
-],
-"k": [
-"hack"
-],
-"t": 1796917544.180859,
-"u": [
-"https://t.me/WatcherGuru/16694"
-],
-"w": [
-"$80",
-"000",
-"been",
-"beverage",
-"company",
-"confirms",
-"demanding",
-"food",
-"hacked",
-"hackers",
-"largest",
-"nestl",
-"ransom",
-"world"
-]
-},
 {
 "e": [
 "agree",
@@ -4538,71 +4474,96 @@
 "support",
 "tether"
 ]
+},
+{
+"e": [],
+"k": [
+"crash"
+],
+"t": 1797092110.3972182,
+"u": [
+"https://t.me/WatcherGuru/16737"
+],
+"w": [
+"$10",
+"000",
+"2026",
+"bitcoin",
+"highest",
+"history",
+"liquidations",
+"long",
+"officially",
+"quarterly",
+"second",
+"surpass",
+"total"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"fb215787d410",
-10,
-59,
+"27adcc53d69a",
+25,
+5,
 1
 ],
 [
 "84d32b3afa82",
-30,
-202,
+28,
+212,
 1
 ],
 [
 "5bcfd6833c51",
-40,
-339,
-3
+49,
+350,
+4
+],
+[
+"fb215787d410",
+10,
+69,
+1
 ],
 [
 "66d6d52cbe5e",
 0,
-298,
+308,
 1
 ],
 [
+"b76fb5f03583",
+48,
+90,
+3
+],
+[
 "0985f152b1a7",
-17,
-269,
+15,
+280,
 2
 ],
 [
 "68681e940b95",
 18,
-81,
-1
-],
-[
-"e58452aebc4e",
-21,
-217,
+92,
 1
 ],
 [
 "8ba854102ae8",
-9,
-263,
+8,
+274,
 1
 ],
 [
 "fb6e877be682",
 10,
-172,
+182,
 1
-],
-[
-"8047319b1fab",
-45,
-296,
-4
 ]
 ],
-"top_at": 1797091489.9855325
+"top_at": 1797092110.3972182
 }
