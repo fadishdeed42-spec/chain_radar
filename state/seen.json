@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1796998364.3295043,
 1797002713.0838618,
 1797003335.4267035,
 1797007046.9255972,
@@ -11,7 +10,8 @@
 1797050179.694514,
 1797054157.1206307,
 1797062338.7286716,
-1797079051.4984946
+1797079051.4984946,
+1797086863.344005
 ],
 "menu": {
 "005a63f248e9": {
@@ -142,7 +142,7 @@
 "Cointelegraph",
 "Crypto Briefing"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797075327.0,
 "tgtext": "\ud83d\udd25 HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.\n\nHis fix is to aggressively minimize all data collection, period.\n\nNews | Markets | YouTube",
 "title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
@@ -479,7 +479,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797066780.0,
 "tgtext": "",
 "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
@@ -1519,7 +1519,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797075040.0,
 "tgtext": "",
 "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
@@ -1534,7 +1534,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797073613.0,
 "tgtext": "\u26a1 LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.\n\nNews | Markets | YouTube",
 "title": "16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
@@ -1576,6 +1576,19 @@
 "tgtext": "Spot Bitcoin ETFs Record $41.05M in Net Outflows on December 10, Ending Three-Day Inflow Streak\n\nOn December 10 (ET), spot Bitcoin ETFs recorded total net outflows of $41.05 million, marking the first day of net outflows after three consecutive days of inflows. Spot Ethereum ETFs recorded total net inflows of $19.04 million, with BlackRock\u2019s ETHA leading at $86.42 million. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.\n\nBTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M\n\nNews | Markets | YouTube",
 "title": "Spot Bitcoin ETFs Record $41.05M in Net Outflows on December 10, Ending Three-Day Inflow Streak",
 "url": "https://t.me/wublockchainenglish/27136",
+"urls": []
+},
+"68681e940b95": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797087169.1901212,
+"t0": 1797086609.0,
+"tgtext": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.\n\n@WatcherGuru",
+"title": "Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
+"url": "https://t.me/WatcherGuru/16734",
 "urls": []
 },
 "6975c683fb2b": {
@@ -2012,7 +2025,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797079391.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.",
@@ -2118,7 +2131,7 @@
 "srcs": [
 "Investor's Business Daily"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797081480.0,
 "tgtext": "",
 "title": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
@@ -2576,7 +2589,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797071641.0,
 "tgtext": "",
 "title": "Microsoft says attackers used ARTEX AI framework to exploit NemesIIS flaw",
@@ -3263,7 +3276,7 @@
 "srcs": [
 "The Tribune"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797078444.0,
 "tgtext": "",
 "title": "ClickOptions takes on crypto liquidation risk with option-backed futures",
@@ -3504,7 +3517,7 @@
 "srcs": [
 "Digg"
 ],
-"t": 1797086552.030685,
+"t": 1797087169.1901212,
 "t0": 1797081177.0,
 "tgtext": "",
 "title": "SAP confirmed a cyberattack to Der Spiegel, @kimmonismus says",
@@ -3597,163 +3610,41 @@
 "19dd51fe842c": 0.508,
 "20b247f522fb": 0.158,
 "22aace45219b": 0.084,
-"483fbdaa2da8": 0.062,
 "4aaf36aa2dad": 0.055,
 "4e0450c08861": 0.056,
+"4e1278564449": 0.107,
 "4f4d924d0183": 0.056,
 "596d3c53c27c": 0.089,
 "5bcfd6833c51": 0.186,
 "5fad017e2491": 0.103,
 "612ba8ad50c0": 0.048,
-"62e721f90065": 0.058,
 "63b12f333789": 0.225,
 "66d6d52cbe5e": 0.421,
+"68681e940b95": 0.525,
 "7294a004c765": 0.048,
 "78f7a83e386d": 0.126,
-"7d2816ec0178": 0.043,
 "8047319b1fab": 0.052,
 "84d32b3afa82": 0.463,
 "9018cf1ebbed": 0.219,
+"90a135258429": 0.034,
 "9334a8040a43": 0.121,
 "9465077616b3": 0.167,
 "9b4a35776501": 0.135,
-"a08eae00aa3f": 0.196,
+"9f1b43c46433": 0.044,
 "ad4c46c2b1f8": 0.092,
 "b73cd1244760": 0.283,
-"b97de050633c": 0.104,
+"b76fb5f03583": 0.152,
 "cabdf0e93c48": 0.163,
 "db31abea7574": 0.024,
 "e27ba140a835": 0.144,
 "e58452aebc4e": 0.332,
+"e81f20b22d56": 0.202,
 "edfcdca4ba11": 0.066,
 "f217c89c8f3a": 0.113,
 "f5746c1467bf": 0.073,
 "fb6e877be682": 0.255
 },
 "sent": [
-{
-"e": [
-"can",
-"counter",
-"heavy",
-"moves",
-"needs",
-"overhaul",
-"proofing",
-"quantum",
-"signatures",
-"threat",
-"two",
-"vitalik"
-],
-"k": [],
-"t": 1796908168.096951,
-"u": [
-"https://t.me/wublockchainenglish/27126"
-],
-"w": [
-"bitcoin",
-"can",
-"counter",
-"heavy",
-"moves",
-"needs",
-"overhaul",
-"proofing",
-"quantum",
-"signatures",
-"threat",
-"two",
-"vitalik"
-]
-},
-{
-"e": [
-"beyond",
-"coinbase",
-"could",
-"fight",
-"fix",
-"join",
-"quantum",
-"ripple",
-"stretch"
-],
-"k": [],
-"t": 1796909090.4044852,
-"u": [
-"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMk0xcGFYY25zWV95dGpZVm1neDN5TzJubjFGLUFBVzJWQ28wZUJQWlJDX3NVZXFOMHgtS0c5LWpFalBCX2VQT045SWNKbGNqVVI0UVQzR1hhNEIybFJ0SExpRlZ6NmdKYk1TU1JFc3Z3OEJtbUNqOEV6eGwxMDF2NXU5ZEQyMnNndGF4YVdFb0hZVmJYMHRoQVRGUW1YZ0t3eVJjRFNId09XUFhRYWZncUZhZkdNbDJKWnVPX2dLYm5fNE5BTUNnZ0RCMTllZFlrTkhuQzR3?oc=5",
-"https://t.me/cointelegraph/73857"
-],
-"w": [
-"2027",
-"beyond",
-"bitcoin",
-"but",
-"coinbase",
-"could",
-"fight",
-"fix",
-"join",
-"quantum",
-"ripple",
-"stretch"
-]
-},
-{
-"e": [
-"china",
-"president",
-"trump"
-],
-"k": [],
-"t": 1796913693.0883694,
-"u": [
-"https://t.me/cointelegraph/73860"
-],
-"w": [
-"china",
-"extend",
-"president",
-"trade",
-"truce",
-"trump"
-]
-},
-{
-"e": [
-"corallo",
-"matt"
-],
-"k": [],
-"t": 1796914001.8107793,
-"u": [
-"https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-"https://t.me/WatcherGuru/16689"
-],
-"w": [
-"action",
-"against",
-"bitcoin",
-"btc",
-"corallo",
-"could",
-"cryptographic",
-"developer",
-"face",
-"failure",
-"mass",
-"matt",
-"not",
-"precautionary",
-"protect",
-"system",
-"taken",
-"theft",
-"threats",
-"warns"
-]
-},
 {
 "e": [
 "avalanche",
@@ -4675,6 +4566,30 @@
 "which",
 "worse"
 ]
+},
+{
+"e": [
+"ardoino",
+"paolo",
+"tether"
+],
+"k": [],
+"t": 1797086863.344005,
+"u": [
+"https://t.me/WatcherGuru/16734"
+],
+"w": [
+"ardoino",
+"bitcoin",
+"ceo",
+"cryptography",
+"paolo",
+"post",
+"quantum",
+"soon",
+"support",
+"tether"
+]
 }
 ],
 "stories": {},
@@ -4682,64 +4597,64 @@
 "top": [
 [
 "0985f152b1a7",
-28,
-187,
+26,
+197,
 2
 ],
 [
+"68681e940b95",
+18,
+9,
+1
+],
+[
 "19dd51fe842c",
-1,
-330,
+0,
+340,
 2
 ],
 [
 "84d32b3afa82",
 32,
-119,
+130,
 1
 ],
 [
 "66d6d52cbe5e",
-6,
-216,
+4,
+226,
 1
 ],
 [
 "e58452aebc4e",
 25,
-135,
+145,
 1
 ],
 [
 "b73cd1244760",
-26,
-249,
+25,
+259,
 1
 ],
 [
 "fb6e877be682",
 10,
-90,
+100,
 1
 ],
 [
 "63b12f333789",
-23,
-192,
+22,
+202,
 1
 ],
 [
 "9018cf1ebbed",
 18,
-85,
-1
-],
-[
-"a08eae00aa3f",
-18,
-161,
+95,
 1
 ]
 ],
-"top_at": 1797086552.030685
+"top_at": 1797087169.1901212
 }
