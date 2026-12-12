@@ -142,7 +142,7 @@
 "Cointelegraph",
 "Crypto Briefing"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797075327.0,
 "tgtext": "\ud83d\udd25 HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.\n\nHis fix is to aggressively minimize all data collection, period.\n\nNews | Markets | YouTube",
 "title": "HUGE: Vitalik says we're in a \"cybersecurity apocalypse,\" which makes mandatory backdoors an even worse idea.",
@@ -476,9 +476,10 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"TradingView"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797066780.0,
 "tgtext": "",
 "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
@@ -671,7 +672,7 @@
 "TradingView",
 "Yahoo Finance"
 ],
-"t": 1797083773.8860562,
+"t": 1797084394.9918306,
 "t0": 1797073731.0,
 "tgtext": "",
 "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
@@ -1287,6 +1288,20 @@
 "url": "https://t.me/binance_announcements/9232",
 "urls": []
 },
+"5295cbcd0cfc": {
+"coin": "bitcoin",
+"src": "Bitcoin News",
+"srcs": [
+"Bitcoin News",
+"bloomingbit"
+],
+"t": 1797084703.2331326,
+"t0": 1797077656.0,
+"tgtext": "",
+"title": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcENiZUNmNHVMVGpfMHpBTXNOalZianBEbEZsYlhtLWZqWGtqVWRlWXNiYlkzZ3BRN2M3TERaZVFjOC1XU2JKdjl5ZHI3c0pWTDBoSGYzMXc1Sy1yZWN3WThhWnlQaC01SjVjckZmaTNCRXhrVGhLWU5xdE9rM3JCZlpKalBtQ21XSkE5VnppRE5hX1dyZGU0RUtlQ3E?oc=5",
+"urls": []
+},
 "52c71d6c0cc9": {
 "coin": "",
 "src": "bloomingbit",
@@ -1398,7 +1413,7 @@
 "CoinGape",
 "Traders Union"
 ],
-"t": 1797084083.433555,
+"t": 1797084394.9918306,
 "t0": 1797071139.0,
 "tgtext": "",
 "title": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit",
@@ -1504,7 +1519,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797075040.0,
 "tgtext": "",
 "title": "The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market",
@@ -1519,7 +1534,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797073613.0,
 "tgtext": "\u26a1 LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.\n\nNews | Markets | YouTube",
 "title": "16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
@@ -1889,7 +1904,7 @@
 "BigGo Finance",
 "Yahoo Finance"
 ],
-"t": 1797083462.076726,
+"t": 1797084703.2331326,
 "t0": 1797073731.0,
 "tgtext": "",
 "title": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak",
@@ -1997,7 +2012,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797079391.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.\n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 Britain's nuclear agency suspends multiple operations following cyberattack.",
@@ -2103,7 +2118,7 @@
 "srcs": [
 "Investor's Business Daily"
 ],
-"t": 1797083773.8860562,
+"t": 1797084703.2331326,
 "t0": 1797081480.0,
 "tgtext": "",
 "title": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
@@ -2265,7 +2280,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797076920.0,
 "tgtext": "",
 "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
@@ -3486,7 +3501,7 @@
 "srcs": [
 "Digg"
 ],
-"t": 1797084083.433555,
+"t": 1797084703.2331326,
 "t0": 1797081177.0,
 "tgtext": "",
 "title": "SAP confirmed a cyberattack to Der Spiegel, @kimmonismus says",
@@ -3572,24 +3587,38 @@
 "rain": 1796907863.5553443
 },
 "probs": {
+"075aa2b103c7": 0.088,
 "0985f152b1a7": 0.549,
-"0bbddb75f570": 0.146,
-"19dd51fe842c": 0.482,
+"09c0c74c9b4f": 0.08,
+"19dd51fe842c": 0.508,
+"22aace45219b": 0.084,
+"5295cbcd0cfc": 0.339,
 "596d3c53c27c": 0.089,
 "5bcfd6833c51": 0.186,
+"5fad017e2491": 0.083,
+"612ba8ad50c0": 0.048,
 "62e721f90065": 0.058,
 "63b12f333789": 0.225,
 "66d6d52cbe5e": 0.365,
+"7294a004c765": 0.048,
 "78f7a83e386d": 0.126,
+"7d2816ec0178": 0.043,
+"8047319b1fab": 0.199,
 "822f33d0b50d": 0.035,
 "84d32b3afa82": 0.463,
+"9018cf1ebbed": 0.219,
+"92ca8158d2f9": 0.035,
 "938ff83d95e4": 0.068,
+"9465077616b3": 0.167,
 "a08eae00aa3f": 0.196,
 "a6b0a725be97": 0.057,
 "ad4c46c2b1f8": 0.092,
 "b73cd1244760": 0.129,
+"cabdf0e93c48": 0.07,
+"cd0122207021": 0.12,
 "db31abea7574": 0.024,
 "f217c89c8f3a": 0.113,
+"f5746c1467bf": 0.073,
 "fb6e877be682": 0.255
 },
 "sent": [
@@ -4645,63 +4674,63 @@
 [
 "0985f152b1a7",
 28,
-146,
+156,
 2
 ],
 [
 "19dd51fe842c",
-0,
-288,
-1
+5,
+299,
+2
 ],
 [
 "84d32b3afa82",
 32,
-78,
+89,
 1
 ],
 [
 "66d6d52cbe5e",
 10,
-175,
+185,
 1
+],
+[
+"5295cbcd0cfc",
+28,
+117,
+2
 ],
 [
 "fb6e877be682",
 10,
-48,
+59,
 1
 ],
 [
 "63b12f333789",
 24,
-151,
+161,
 1
+],
+[
+"9018cf1ebbed",
+18,
+54,
+1
+],
+[
+"8047319b1fab",
+40,
+183,
+2
 ],
 [
 "a08eae00aa3f",
 18,
-119,
-1
-],
-[
-"5bcfd6833c51",
-47,
-216,
-2
-],
-[
-"0bbddb75f570",
-18,
-89,
-1
-],
-[
-"b73cd1244760",
-32,
-207,
+130,
 1
 ]
 ],
-"top_at": 1797084083.433555
+"top_at": 1797084703.2331326
 }
