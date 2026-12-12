@@ -795,7 +795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -842,7 +842,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797106884.3523493,
+"t": 1797108110.0773287,
 "t0": 1797096615.0,
 "tgtext": "",
 "title": "The SEC\u2019s own restrictions could make blockchain stock trading more expensive",
@@ -1330,7 +1330,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -1507,7 +1507,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797086609.0,
 "tgtext": "JUST IN: Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Tether CEO Paolo Ardoino says Bitcoin will soon support post-quantum cryptography.",
@@ -1663,6 +1663,20 @@
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Texas buys $500,000,000 worth of gold using its emergency reserve fund.\n\nTexas Comptroller Don Huffines says the gold will help protect Texans as the US dollar loses value.\n\n\"I don't trust US fiat currency, and neither should anyone else.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Texas buys $500,000,000 worth of gold using its emergency reserve fund.",
 "url": "https://t.me/WatcherGuru/16723",
+"urls": []
+},
+"73f4e5ef88d8": {
+"coin": "bitcoin",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk",
+"PrimeXBT"
+],
+"t": 1797108110.0773287,
+"t0": 1797097718.0,
+"tgtext": "",
+"title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
 "urls": []
 },
 "7599f858c3f9": {
@@ -2364,7 +2378,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797092936.0,
 "tgtext": "\u26a1 JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\nNews | Markets | YouTube",
 "title": "Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
@@ -2457,7 +2471,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -2481,12 +2495,12 @@
 "coin": "solana",
 "src": "Crypto Briefing",
 "srcs": [
+"Bitcoin News",
 "Crypto Briefing",
-"Pluang",
 "The Block",
 "Traders Union"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797091920.0,
 "tgtext": "",
 "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
@@ -2586,19 +2600,6 @@
 "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
 ]
 },
-"bb18f8ef670a": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1796935024.343869,
-"t0": 1796913468.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says the US will extend its trade truce with China.\n\nNews | Markets | YouTube",
-"title": "President Trump says the US will extend its trade truce with China.",
-"url": "https://t.me/cointelegraph/73860",
-"urls": []
-},
 "bb2f5fbf08cb": {
 "coin": "",
 "src": "PrimeXBT",
@@ -2653,6 +2654,19 @@
 "tgtext": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027\n\nBybit has unveiled its initial post-quantum security action plan, prioritizing cold wallet protection and a phased migration to post-quantum cryptography (PQC). The exchange has begun assessing priority wallets and reducing unnecessary public-key exposure, though these measures do not provide full post-quantum protection. Bybit has also completed initial assessments of its cryptographic dependencies and interoperability testing of the ML-DSA signature algorithm. Deployment across critical communication links is scheduled to begin in Q1 2027, with platform-side migration targeted for completion by the end of Q3 2027. Blockchain-level authorization upgrades and associated asset migrations will depend on the readiness of each supported network. \u2014 link",
 "title": "Bybit Targets Platform-Side Post-Quantum Cryptography Migration by End of Q3 2027",
 "url": "https://t.me/wublockchainenglish/27130",
+"urls": []
+},
+"c5cf947f19ab": {
+"coin": "",
+"src": "ICBA.org",
+"srcs": [
+"ICBA.org"
+],
+"t": 1797107805.5151777,
+"t0": 1797096896.0,
+"tgtext": "",
+"title": "The Binance Hack Is a National Security Alarm",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczFFMURpQWl0cVlNcUdWY0tpZmJqV25sYThIZ3dTU1g2VExUSEFSLXhVb1FNVmNfWDZDQlRRZjZnd1JGZHQxRVN6RFdjS3BGSlhYU3NSMWx4elFvVE9WQmwwelJqaU16NEdRa25tODFFdUY4WVR5bzVTQTJzaWkydGdzRDk0SlhR?oc=5",
 "urls": []
 },
 "c7dd9b9a3157": {
@@ -3135,7 +3149,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3356,7 +3370,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797107497.2075117,
+"t": 1797108110.0773287,
 "t0": 1797087952.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank of America says 4 of 10 bear market warning signs are now flashing red.",
@@ -3456,34 +3470,36 @@
 },
 "probs": {
 "0063d4e7ed4a": 0.009,
+"02a75581180a": 0.022,
 "03341fddb2ac": 0.028,
 "0916357fcac3": 0.018,
 "15676749b01e": 0.016,
+"216769062b82": 0.019,
 "241a479645e9": 0.012,
-"27adcc53d69a": 0.258,
-"28f378c2ac56": 0.033,
-"2fa66fb25278": 0.264,
+"27adcc53d69a": 0.071,
 "319e0dc2e241": 0.009,
 "31f3e347c2d9": 0.094,
 "3502cbce63f7": 0.053,
 "3548d297b39a": 0.029,
 "37890248e2fb": 0.07,
+"3c6405485f3f": 0.009,
 "41eb91cd5066": 0.04,
-"4222835080da": 0.048,
-"558c1b6cff2a": 0.025,
+"4222835080da": 0.026,
+"475f90d5c3f3": 0.005,
 "5a82fdc83480": 0.239,
 "62e167612ca8": 0.055,
 "6496002a9a7e": 0.02,
+"64e450fb2c3a": 0.034,
 "73f4e5ef88d8": 0.091,
-"7d0418d825e0": 0.01,
 "895dba7c8b1e": 0.008,
 "8e5d9275aa76": 0.01,
-"9f15ee1d96ad": 0.101,
-"a9e48ec3b75c": 0.202,
+"9f15ee1d96ad": 0.024,
+"a9e48ec3b75c": 0.243,
 "b3965f9538ed": 0.117,
-"b5b1fe606608": 0.187,
+"b3fb00f2a02f": 0.048,
+"b5b1fe606608": 0.169,
 "b76fb5f03583": 0.083,
-"b9a3ecc42990": 0.012,
+"b9a3ecc42990": 0.015,
 "bb77827efc86": 0.009,
 "bc4b87d2e8f2": 0.023,
 "cccbb51ccaef": 0.008,
@@ -3491,10 +3507,8 @@
 "df0fe648a6fc": 0.03,
 "e3ed3e99486d": 0.068,
 "e56e0bc07607": 0.264,
-"e5c24f818246": 0.013,
 "e789f7a16290": 0.042,
-"ed26679c0ebc": 0.006,
-"f9fd3b78eea3": 0.017
+"ed26679c0ebc": 0.004
 },
 "sent": [
 {
@@ -4396,64 +4410,64 @@
 "top": [
 [
 "e56e0bc07607",
-47,
-191,
+46,
+201,
 2
 ],
 [
 "2fa66fb25278",
-5,
-222,
+4,
+232,
 1
 ],
 [
-"27adcc53d69a",
-40,
-262,
-2
+"a9e48ec3b75c",
+9,
+253,
+1
 ],
 [
 "5a82fdc83480",
 10,
-59,
+69,
 1
 ],
 [
 "fb215787d410",
 0,
-326,
-1
-],
-[
-"a9e48ec3b75c",
-10,
-243,
+336,
 1
 ],
 [
 "b5b1fe606608",
-61,
-260,
+60,
+270,
 4
 ],
 [
 "68681e940b95",
 0,
-348,
+358,
 1
 ],
 [
 "b3965f9538ed",
-18,
-178,
+17,
+188,
 1
 ],
 [
-"9f15ee1d96ad",
-40,
-195,
+"31f3e347c2d9",
+23,
+192,
 1
+],
+[
+"73f4e5ef88d8",
+26,
+173,
+2
 ]
 ],
-"top_at": 1797107497.2075117
+"top_at": 1797108110.0773287
 }
