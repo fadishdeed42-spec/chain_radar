@@ -707,7 +707,7 @@
 "Pluang",
 "Watcher.Guru"
 ],
-"t": 1797113012.637538,
+"t": 1797113320.9314969,
 "t0": 1797091791.0,
 "tgtext": "JUST IN: Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin long liquidations officially surpass $10,000,000,000 in Q4 2026, the second-highest quarterly total in history.",
@@ -734,7 +734,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797095339.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 United States and India to announce major breakthrough in trade deal negotiations at G20 Summit.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 United States and India to announce major breakthrough in trade deal negotiations at G20 Summit.",
@@ -795,7 +795,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797094194.0,
 "tgtext": "JUST IN: Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.\n\nThe affected airlines include Ryanair, Jet2 and Wizz Air.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Hackers steal personal data of more than 575,000 passengers across three major European airlines in latest cyberattacks.",
@@ -1060,7 +1060,7 @@
 "PrimeXBT",
 "The Defiant"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797095640.0,
 "tgtext": "",
 "title": "Bitcoin Has Fallen 9 Weeks in a Row. Can BTC Avoid a Record 10?",
@@ -1345,7 +1345,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -2176,23 +2176,6 @@
 "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
 ]
 },
-"9cc3b5382e05": {
-"coin": "ethereum",
-"src": "Wu Blockchain",
-"srcs": [
-"The Block",
-"Watcher.Guru",
-"Wu Blockchain"
-],
-"t": 1796940423.9614654,
-"t0": 1796918833.0,
-"tgtext": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade\n\nVitalik Buterin stated that core developers agreed at the just-concluded ACD call to remove non-critical EIPs from the H* upgrade to clear the way for a fast-track post-quantum and post-AI (PQAI) consensus upgrade, discussing the detailed spec proposal \"PQ-Orbit.\" Because BLS signatures are not quantum-safe, STARK aggregation via leanVM will not mature until 2027, and un-aggregated hash-based signatures would bloat blocks to 64 MB, the proposal adopts a simplified version of the 2024 Orbit single-slot finality design: high-balance validators (e.g., over 2,048 ETH or dynamically the top 4,000\u20138,000) attest every block and provide economic finality, while smaller stakers attest only when randomly selected\u2014with both earning similar rewards and remaining slashable\u2014capping signature overhead at ~500 kB per block (~256 validators per slot) so the consensus layer can reach full PQAI safety alongside the execution layer, with spec finalization and devnets already underway. \u2014 link\nJUST IN: Ethereum founder Vitalik Buterin says developers have agreed to fast-track a quantum-resistant network upgrade.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Vitalik: Ethereum Core Devs Agree to Remove Non-Critical EIPs From H to Clear Path for Fast-Track Post-Quantum and Post-AI Consensus Upgrade",
-"url": "https://t.me/wublockchainenglish/27128",
-"urls": [
-"https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
-]
-},
 "9de0c79fef3a": {
 "coin": "bitcoin",
 "src": "The Block",
@@ -2390,7 +2373,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797092936.0,
 "tgtext": "\u26a1 JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\nNews | Markets | YouTube",
 "title": "Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
@@ -2483,7 +2466,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797096819.0,
 "tgtext": "\u26a1\ufe0f SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"\n\nNews | Markets | YouTube",
 "title": "SAYLOR: \"Bitcoin\u2019s elliptic curve cryptography is secure.\"",
@@ -3091,7 +3074,7 @@
 "srcs": [
 "The Times of India"
 ],
-"t": 1797112708.2185242,
+"t": 1797113643.9891398,
 "t0": 1797099960.0,
 "tgtext": "",
 "title": "Man arrested for threatening SC judges over deepathoon order",
@@ -3170,7 +3153,7 @@
 "BigGo Finance",
 "The Defiant"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797096029.0,
 "tgtext": "",
 "title": "Australian Crypto App Bamboo Halts Withdrawals, Leaving A$18.5 Million in Customer Funds Stranded",
@@ -3286,6 +3269,19 @@
 "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
 ]
 },
+"ea6bd11695b4": {
+"coin": "bitcoin",
+"src": "Pluang",
+"srcs": [
+"Pluang"
+],
+"t": 1797113643.9891398,
+"t0": 1797103650.0,
+"tgtext": "",
+"title": "Bitcoin long liquidations reached $9.97 billion in Q4 2026, on track for crypto\u2019s second-largest quarterly wave.",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlBFVEJxelVVRVpXa1QwWEFZTUZ3VHhOOEh3ZGFpaENnWnBkeGlORE8yODI4eFE1RzJMWDNLOG9lTW5lMm5kREZrZW9wb1J1b0FwNk9Yb0sxRUN5R0c0LV9JVXJOV3h0dGxOS1U5RE50eFEwcDQ4Nl8teWJiSzZ4eUtxX05JUmxTb1E?oc=5",
+"urls": []
+},
 "eb4cc2cc90f5": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -3346,7 +3342,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797113012.637538,
+"t": 1797113643.9891398,
 "t0": 1797111210.0,
 "tgtext": "\ud83d\udcca MARKET: This week only added $18.72B to the Total Crypto Market.\n\nThere are just over 2 weeks left of 2026.\n\nWhere will we end?\n\nNews | Markets | YouTube",
 "title": "MARKET: This week only added $18.72B to the Total Crypto Market.",
@@ -3504,17 +3500,16 @@
 },
 "probs": {
 "0181dc6b7e30": 0.004,
-"03341fddb2ac": 0.033,
+"03341fddb2ac": 0.041,
 "0868dc71243c": 0.019,
 "0fd73abaafc9": 0.031,
 "216769062b82": 0.057,
 "22211896b961": 0.042,
 "241a479645e9": 0.017,
-"27adcc53d69a": 0.195,
 "2b3c07dffa8e": 0.012,
 "31f3e347c2d9": 0.061,
+"3324291d3520": 0.007,
 "3502cbce63f7": 0.025,
-"3548d297b39a": 0.024,
 "3c6405485f3f": 0.01,
 "41eb91cd5066": 0.048,
 "4222835080da": 0.259,
@@ -3531,15 +3526,16 @@
 "9f15ee1d96ad": 0.072,
 "a19666a901ab": 0.012,
 "ad76ce363875": 0.01,
-"b3965f9538ed": 0.167,
-"b5b1fe606608": 0.228,
 "b92b2d82f4a2": 0.016,
 "bc4b87d2e8f2": 0.049,
+"c5cf947f19ab": 0.034,
 "cccbb51ccaef": 0.009,
-"cefaf804cdc0": 0.022,
+"d673c5b6e6d5": 0.004,
 "df0fe648a6fc": 0.035,
 "e3ed3e99486d": 0.08,
 "e56e0bc07607": 0.085,
+"ea6bd11695b4": 0.209,
+"ef577d5dd955": 0.063,
 "f557857c8a65": 0.317,
 "f5be09e109e5": 0.061,
 "fb8253932d32": 0.008
@@ -4445,63 +4441,63 @@
 [
 "f557857c8a65",
 25,
-30,
+41,
 1
 ],
 [
 "2fa66fb25278",
 0,
-314,
+324,
 1
 ],
 [
 "a9e48ec3b75c",
 0,
-335,
+345,
 1
 ],
 [
 "4222835080da",
-28,
-290,
+26,
+300,
 3
 ],
 [
-"b5b1fe606608",
-49,
-352,
-4
-],
-[
-"27adcc53d69a",
-27,
-354,
-2
+"ea6bd11695b4",
+40,
+167,
+1
 ],
 [
 "b3965f9538ed",
-7,
-270,
+5,
+280,
 1
 ],
 [
 "28f378c2ac56",
 0,
-295,
+305,
 1
 ],
 [
 "5a82fdc83480",
 10,
-151,
+161,
 1
 ],
 [
 "e56e0bc07607",
-35,
-283,
+33,
+294,
 2
+],
+[
+"e3ed3e99486d",
+22,
+228,
+1
 ]
 ],
-"top_at": 1797113012.637538
+"top_at": 1797113643.9891398
 }
