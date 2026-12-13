@@ -149,19 +149,6 @@
 "url": "https://t.me/cointelegraph/73891",
 "urls": []
 },
-"09c52e6e8e6b": {
-"coin": "ethereum",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1796949613.301293,
-"t0": 1796933504.0,
-"tgtext": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027\n\nAccording to CoinDesk, 18 Ethereum layer 2 networks collected approximately $4.6 million in transaction fees in the 30 days ending November 29, with Base, Robinhood Chain and Arbitrum One accounting for over 90% of the total. The remaining 15 networks collected just $360,000 combined. Despite low settlement costs on Ethereum, operating an independent L2 still entails infrastructure, personnel and bridge maintenance costs. Sophon previously disclosed annual blockchain operating costs of approximately $3.4 million and expects to save $3 million annually by migrating its applications to Base.\n\nSophon, Blast, Lisk and Polygon zkEVM have announced or completed network shutdowns, while Abstract plans to cease operations on December 15. Network shutdowns also pose asset recovery challenges. Ahead of its shutdown, Polygon zkEVM held approximately $6.05 million in assets that could be valued, including $1.19 million held in smart contracts that cannot be recovered through standard self-service claims. CoinDesk suggests that more blockchains could shut down in 2027 as fee revenue remains highly concentrated and some networks struggle to cover operating costs. \u2014 link",
-"title": "CoinDesk: Three Ethereum L2s Account for Over 90% of Fees in an 18-Network Sample, More Blockchains May Shut Down in 2027",
-"url": "https://t.me/wublockchainenglish/27129",
-"urls": []
-},
 "0ab5b21d3652": {
 "coin": "",
 "src": "Cointelegraph",
@@ -579,7 +566,7 @@
 "srcs": [
 "PrimeXBT"
 ],
-"t": 1797121807.3967035,
+"t": 1797122116.4477026,
 "t0": 1797109354.0,
 "tgtext": "",
 "title": "Strategy's 853,000 Bitcoin Sit 37% Below Its $64.32 Billion Cost",
@@ -1045,7 +1032,7 @@
 "srcs": [
 "shattered.io"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797103850.0,
 "tgtext": "",
 "title": "Retail Buys 17,400 BTC, FTX Bottom Saw 3x the Rush",
@@ -1206,10 +1193,9 @@
 "src": "Demokratis.co.id",
 "srcs": [
 "Demokratis.co.id",
-"PrimeXBT",
-"The Defiant"
+"PrimeXBT"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797107880.0,
 "tgtext": "",
 "title": "Bitcoin Miners Face Record Revenue Squeeze as Hashprice Falls",
@@ -1361,7 +1347,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797103956.0,
 "tgtext": "\ud83d\udea8 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.\n\nNews | Markets | YouTube",
 "title": "BIG: There's 3.4x more ETH waiting to leave staking than to get in right now.",
@@ -1500,7 +1486,7 @@
 "srcs": [
 "24/7 Wall St."
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797101580.0,
 "tgtext": "",
 "title": "Arthur Hayes Says the Fed Is Printing Money Again by Buying $10 Billion in Treasury Bills. Is That Good for Bitcoin?",
@@ -1762,6 +1748,19 @@
 "tgtext": "",
 "title": "Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out \u2018Worst-Case Scenario\u2019 Where BTC Crash",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDZqZjlva0ZMTHA5TmhwV2t2YS02RE9kQ29JY2I4UGM0T3lHUWNsSDd2Qkstcm1ZYThGRjAwejFLaEFUN2ZGOGlsN2Ywdk1UT1FPX1BHUDVqTEVwcGE3VjdudVVKcjNFTzVxQ3ZXNnplMEI0TExSamNISmRiTGpzTUNmT1VKRmlpN0xncjd3YzZmVUJ3dEQ5U3REQ0gydklzb2hRQ1dzR3d1VmlyUGNOUHVtTQ?oc=5",
+"urls": []
+},
+"76a1833a6afa": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1797122422.592478,
+"t0": 1797122052.0,
+"tgtext": "\ud83d\udea8 HUGE: Over $30B in $BTC left quantum-exposed addresses in about a week after the NSA warning, per Chainalysis.\n\nThat took 610,000+ transactions, and only 3% of the tracked dormant coins went straight to exchanges.\n\nNews | Markets | YouTube",
+"title": "HUGE: Over $30B in BTC left quantum-exposed addresses in about a week after the NSA warning, per Chainalysis.",
+"url": "https://t.me/cointelegraph/73896",
 "urls": []
 },
 "781e15f6b906": {
@@ -2333,11 +2332,24 @@
 "srcs": [
 "todoalicante.es"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797118225.0,
 "tgtext": "",
 "title": "From 'Cryptospain' to 'El Hormiguero' contributor: the darker side of social media stardom",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEgycEJQUE9fRzctWnh3YXk0alhqR200ZTN5MmJiSzdOSlZIOFZ0bWIzcV9NSUs4WmlHanBOYUJFNEpkMExMUEhYdFlGSENXLXJweGFEZTEwdjFJUE1xakxpLTlNbnM2ZEpnVFJRM05PRlROVXZQOGxwNDU0Ynd3WmhvQ1lsV2tGRFRrYlBNR1hhdm1zYzVyR1RhekJiVFHSAaQBQVVfeXFMTVNMdXRYbW96TWRFdjIzbDJvaDdESHVmMEp3UzVEZ2Z1TmlpXzhlbXBjeUpJZGtIUXk4TTI2Y04yeU92VmVfOFNqd1B4bF9YUWRYTG5qZ1cyMUgtQXRmNTBDbThCN2pVeUM0RnlTNTlVeGFhSlBEcy0tQ1ppWDJpTzdYRGxFcWhTZ1V3UThNODk5SXdyUXBjY242WnZZNnYxajljT24?oc=5",
+"urls": []
+},
+"aaae096c808f": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797122422.592478,
+"t0": 1797122134.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump orders US government to use AI to defend against cyberattacks.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 President Trump orders US government to use AI to defend against cyberattacks.",
+"url": "https://t.me/WatcherGuru/16743",
 "urls": []
 },
 "accca1584072": {
@@ -3193,7 +3205,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797103650.0,
 "tgtext": "",
 "title": "Bitcoin long liquidations reached $9.97 billion in Q4 2026, on track for crypto\u2019s second-largest quarterly wave.",
@@ -3260,7 +3272,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797111210.0,
 "tgtext": "\ud83d\udcca MARKET: This week only added $18.72B to the Total Crypto Market.\n\nThere are just over 2 weeks left of 2026.\n\nWhere will we end?\n\nNews | Markets | YouTube",
 "title": "MARKET: This week only added $18.72B to the Total Crypto Market.",
@@ -3273,7 +3285,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797121807.3967035,
+"t": 1797122422.592478,
 "t0": 1797109920.0,
 "tgtext": "",
 "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
@@ -3437,72 +3449,43 @@
 "0fd73abaafc9": 0.06,
 "196394fa2122": 0.059,
 "22211896b961": 0.08,
-"241a479645e9": 0.034,
 "2b3c07dffa8e": 0.013,
 "3324291d3520": 0.013,
 "3502cbce63f7": 0.067,
 "399bcce6b0df": 0.016,
 "3ac0cc48b6ee": 0.072,
-"3c6405485f3f": 0.052,
-"41eb91cd5066": 0.113,
+"3c6405485f3f": 0.029,
 "438c05341966": 0.068,
-"4c851d993585": 0.126,
-"5a82fdc83480": 0.486,
+"4c851d993585": 0.093,
+"4f97c995318e": 0.062,
 "5e5a5f300dfc": 0.077,
 "5e7e903d2eaa": 0.031,
 "60699378ee95": 0.078,
 "62e167612ca8": 0.146,
 "64b95f905570": 0.019,
 "6dd6a9584514": 0.025,
+"76a1833a6afa": 0.945,
 "7c2da4b97d5e": 0.044,
-"7dabe72503b9": 0.016,
+"7c4009999d31": 0.066,
 "826deeeff9e7": 0.009,
+"85fd572a4247": 0.013,
 "895dba7c8b1e": 0.04,
 "8eef3360f60b": 0.054,
 "a19666a901ab": 0.033,
 "aaaaae3972ac": 0.095,
+"aaae096c808f": 0.723,
 "ad76ce363875": 0.024,
-"b92b2d82f4a2": 0.024,
+"b92b2d82f4a2": 0.027,
 "bab4bd6b900f": 0.019,
-"cefaf804cdc0": 0.042,
 "d673c5b6e6d5": 0.017,
 "db3186e177da": 0.022,
-"df0fe648a6fc": 0.056,
+"df0fe648a6fc": 0.091,
 "ea6bd11695b4": 0.235,
 "f557857c8a65": 0.195,
 "f5be09e109e5": 0.14,
 "fb8253932d32": 0.015
 },
 "sent": [
-{
-"e": [
-"fed",
-"insane",
-"president",
-"trump"
-],
-"k": [],
-"t": 1796931963.4664671,
-"u": [
-"https://t.me/WatcherGuru/16706",
-"https://t.me/cointelegraph/73867"
-],
-"w": [
-"blaming",
-"calls",
-"fed",
-"insane",
-"interest",
-"loss",
-"market",
-"policy",
-"president",
-"rate",
-"stock",
-"trillion",
-"trump"
-]
-},
 {
 "e": [
 "china",
@@ -4366,71 +4349,98 @@
 "there",
 "waiting"
 ]
+},
+{
+"e": [
+"chainalysis",
+"huge",
+"nsa"
+],
+"k": [],
+"t": 1797122116.4477026,
+"u": [
+"https://t.me/cointelegraph/73896"
+],
+"w": [
+"$30b",
+"about",
+"addresses",
+"btc",
+"chainalysis",
+"exposed",
+"huge",
+"left",
+"nsa",
+"per",
+"quantum",
+"warning",
+"week"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"76a1833a6afa",
+25,
+6,
+1
+],
+[
+"aaae096c808f",
+18,
+5,
+1
+],
+[
 "5a82fdc83480",
 0,
-298,
+308,
 1
 ],
 [
 "ea6bd11695b4",
-24,
-303,
+23,
+313,
 1
 ],
 [
 "f557857c8a65",
 25,
-177,
+187,
 1
 ],
 [
 "62e167612ca8",
-19,
-337,
+17,
+347,
 1
 ],
 [
 "f5be09e109e5",
-8,
-198,
+7,
+208,
 1
-],
-[
-"4c851d993585",
-36,
-232,
-3
 ],
 [
 "41eb91cd5066",
 0,
-299,
+310,
 1
 ],
 [
 "aaaaae3972ac",
 10,
-60,
+70,
 1
 ],
 [
-"22211896b961",
-22,
-208,
-1
-],
-[
-"60699378ee95",
-32,
-19,
-1
+"4c851d993585",
+24,
+242,
+2
 ]
 ],
-"top_at": 1797121807.3967035
+"top_at": 1797122422.592478
 }
