@@ -221,7 +221,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797148727.0,
 "tgtext": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target\n\nAlliance DAO co-founder Qiao Wang said he is holding ETH for the first time in five years, citing institutional preference for BTC and ETH, Ethereum\u2019s expected execution-layer resistance to quantum and AI-related attacks in Q1 2027, and signs of full capitulation in ETH on higher time frames. Wang set a take-profit target of $8,888 with no stop-loss. He also described ETH as the institutional quantum-resistant cryptocurrency and ZEC as its counterpart for ordinary users. \u2014 link",
 "title": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target",
@@ -337,12 +337,12 @@
 "src": "BitKE",
 "srcs": [
 "BitKE",
+"Coinfomania",
 "Cointelegraph",
-"Mena FN",
-"NewsCord",
-"PrimeXBT"
+"Crypto Briefing",
+"Mena FN"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797145620.0,
 "tgtext": "",
 "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation",
@@ -358,7 +358,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797159446.0,
 "tgtext": "",
 "title": "Bitcoin Falls 1.21% in One Hour to $47,665, Sparking $6.44 Million in Long Liquidations",
@@ -849,7 +849,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797156660.0,
 "tgtext": "",
 "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -1388,7 +1388,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797159806.0,
 "tgtext": "",
 "title": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost",
@@ -2203,7 +2203,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797162339.6772187,
+"t": 1797163869.9796934,
 "t0": 1797149340.0,
 "tgtext": "",
 "title": "\u2018Short-Only\u2019 Whale Adds to $52.9M Bitcoin Short: Is BTC\u2019s Price in Trouble Again?",
@@ -2421,7 +2421,7 @@
 "srcs": [
 "Yahoo Finance"
 ],
-"t": 1797158744.9597435,
+"t": 1797163869.9796934,
 "t0": 1797147660.0,
 "tgtext": "",
 "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -2608,7 +2608,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797157949.0,
 "tgtext": "\ud83d\udea8 PAIN: Bitcoin has fallen below Fire Sale.\n\nThis has happened before, but Bitcoin has never fallen this deep before.\n\nNews | Markets | YouTube",
 "title": "PAIN: Bitcoin has fallen below Fire Sale.",
@@ -2675,23 +2675,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOUhCMnBGR2piTGpfZDIzNFVhZU82SVFuOVpyT3pMUGlpVnNQVW9BbkMzdmFtUUN4RldYaWdocExxdm80Q3BkQnZydHJMUEU4cG94elhGQUc0UQ?oc=5",
 "urls": []
 },
-"d82230bd9133": {
-"coin": "bitcoin",
-"src": "Howl.Link",
-"srcs": [
-"CoinDesk",
-"Crypto News",
-"Howl.Link",
-"PrimeXBT",
-"The Cryptonomist"
-],
-"t": 1796990629.9632158,
-"t0": 1796969206.0,
-"tgtext": "",
-"title": "Goldman Sachs drops Bitcoin Premium Income ETF before launch | The Moon Show",
-"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fakpQYnl3Rmh1cGdqWV95VjU4ay1DNVEtcFRwVm80cHhLcU5PazVZSzROM1dYM0RjYlpN?oc=5",
-"urls": []
-},
 "d87270e022a1": {
 "coin": "bitcoin",
 "src": "The Block",
@@ -2723,19 +2706,6 @@
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
 ]
-},
-"dab4a3d5e7c1": {
-"coin": "bitcoin",
-"src": "Invezz",
-"srcs": [
-"Invezz"
-],
-"t": 1796990944.941796,
-"t0": 1796971747.0,
-"tgtext": "",
-"title": "Bitcoin price today: is another 12% crash looming as crypto recovery unravels?",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXkzbUYzUTd2Y2VTZDg1YWhpcF91M0p1NG5PTXMwd0VzWGVrcHhzOXVwXzZnTUpBTjFwX0l3c3VhaTBCUVl3RzBLM2FobGVBdkdaeEJqVWFfS2M0M0xuYU5wMzVOWmgxbmdzaEJlRS1Ha3hvT0dudGFWb1ExeTNRVUdYRUllZGVxdV9KaFdNSjVsWDVIZnJubW9ZNnNqaTE3OUVVTUVLUkVFTXh0cFlMSg?oc=5",
-"urls": []
 },
 "df0fe648a6fc": {
 "coin": "bitcoin",
@@ -2960,7 +2930,7 @@
 "srcs": [
 "Yahoo Finance"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797143220.0,
 "tgtext": "",
 "title": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
@@ -3012,7 +2982,7 @@
 "srcs": [
 "Startup Fortune"
 ],
-"t": 1797163257.55565,
+"t": 1797163869.9796934,
 "t0": 1797149220.0,
 "tgtext": "",
 "title": "Bitcoin ETFs lose $197 million as the price sits under $50,000",
@@ -3207,22 +3177,21 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"0353aeb5d4a4": 0.433,
+"05a185323f5c": 0.034,
 "075aa2b103c7": 0.088,
 "114604c7177b": 0.118,
 "14e924c78526": 0.08,
 "15e2d5d4ae2d": 0.866,
-"1a5982212973": 0.602,
+"1a5982212973": 0.71,
 "1d38a269d923": 0.586,
 "20463f48a698": 0.031,
 "2dd95d88d299": 0.152,
 "3c6405485f3f": 0.054,
 "3ed2048fe452": 0.327,
-"40667fece254": 0.11,
+"40667fece254": 0.136,
 "4998ef4bb0bf": 0.046,
 "4c292f2201f6": 0.14,
 "5153a9e7ae86": 0.082,
-"547ed96e4bc4": 0.145,
 "602d3613153a": 0.098,
 "6680823746c6": 0.293,
 "6b5ce8eacac1": 0.088,
@@ -3237,14 +3206,15 @@
 "aac065a2e8f1": 0.058,
 "aeba9b994e68": 0.224,
 "bbfe04e386bf": 0.081,
+"bf5090dbf643": 0.362,
 "c8212efed8f4": 0.071,
 "d57019298d95": 0.189,
 "d5a1a2f5e65f": 0.466,
+"d6f9b7abec09": 0.062,
 "daaa4fa4530c": 0.217,
 "e358f498287e": 0.086,
 "e42bcd3b7d36": 0.069,
 "ea8416418631": 0.235,
-"f03170a20f65": 0.475,
 "f1d75e86e318": 0.257,
 "f8121ca49a8d": 0.079
 },
@@ -3939,64 +3909,64 @@
 "top": [
 [
 "15e2d5d4ae2d",
-2,
-242,
+1,
+252,
 1
 ],
 [
 "1a5982212973",
-56,
-294,
-7
+69,
+304,
+9
 ],
 [
 "1d38a269d923",
 41,
-64,
+74,
 2
-],
-[
-"f03170a20f65",
-41,
-94,
-1
 ],
 [
 "d5a1a2f5e65f",
 10,
-88,
+99,
 1
 ],
 [
-"0353aeb5d4a4",
-10,
-260,
+"bf5090dbf643",
+8,
+270,
 1
 ],
 [
 "3ed2048fe452",
 20,
-110,
+120,
 2
 ],
 [
 "6680823746c6",
 10,
-58,
+68,
 1
 ],
 [
 "f1d75e86e318",
-9,
-234,
+8,
+244,
 1
 ],
 [
 "ea8416418631",
 0,
-334,
+344,
+1
+],
+[
+"aeba9b994e68",
+16,
+242,
 1
 ]
 ],
-"top_at": 1797163257.55565
+"top_at": 1797163869.9796934
 }
