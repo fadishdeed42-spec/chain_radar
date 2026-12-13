@@ -329,19 +329,6 @@
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGpzZ25fRm40Q005Tk1HQUxEaFJIOVM3Q0lBSDNvZkNMRVkwSHlNOG1MN0s1NTV4RlJYXzdJNUJ2NDNqMXV3Y1VLWUR2RDFqRkM0LWN6SWNud25KMDRBZTQwMVBKME5qSmNTLTdiRmlZNWJ3R25ObWd0cnJ1aWViakl2RThTTjA?oc=5",
 "urls": []
 },
-"18a143a177f8": {
-"coin": "bitcoin",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796973960.5031831,
-"t0": 1796952436.0,
-"tgtext": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.\n\nhttps://arkm.com/explorer/entity/usg",
-"title": "The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 BTC ($1.64M), 256.55 ETH ($375K), and 25,425 USDC.",
-"url": "https://t.me/lookonchainchannel/11550",
-"urls": []
-},
 "196394fa2122": {
 "coin": "",
 "src": "www.tokenpost.com",
@@ -386,15 +373,17 @@
 },
 "1a5982212973": {
 "coin": "solana",
-"src": "Cointelegraph",
+"src": "Startup Fortune",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"Startup Fortune",
+"TradingView"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797145620.0,
 "tgtext": "",
-"title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-"url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"title": "Hylo offers its Solana attacker a 10% bounty after a 9.86M hyUSD pool drain",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJSZWx0aU5zU0M2TWNxZkxBWk9mbFBicnFkYThjcmpKa0FnR2hBRF9YUlJoTTZ1cVpjVTJFaHNTZlBVcFNBMFE5Vm96aXBTcUxfZFd2R1BGWHhzQmVmV01jNXB6NnJOSEo3SFRBMWxoYzlmMWVDSkI3MHBFR2xNUWV5bUhJa3JNQ3Bfc0Y2V0M1eG5FTVkzLTNwUWJ0NVRjalJr?oc=5",
 "urls": [
 "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
@@ -451,7 +440,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797128449.0,
 "tgtext": "Highlight Clip: Why Venezuelans Swap Their Paycheck for USDT Right Away\n\nWhy Venezuelans Swap Their Paycheck for USDT Right Away\n\nFabi\u00e1n Salazar, who leads Conflux Network's Latin America business, said on WuBlockchain Podcast that Venezuelans do not want to hold their own currency. He said inflation in Venezuela is very high, with the exchange rate changing three or four times a day, and the local currency keeps losing value. He added that the official rate cannot buy dollars at banks, so people have to go to the parallel market at a higher rate, and even then they mostly swap their local currency for USDT as soon as they get it.\n\nFollow Wu Blockchain on YouTube for more crypto interviews, podcasts, and short videos (Fabi\u00e1n Salazar is a global ambassador for Conflux Network and leads its Latin America business. He has worked in blockchain for about five years.) \u2014 link",
 "title": "Highlight Clip: Why Venezuelans Swap Their Paycheck for USDT Right Away",
@@ -712,7 +701,7 @@
 "srcs": [
 "Hassan KOHEN"
 ],
-"t": 1797146480.242309,
+"t": 1797146788.351754,
 "t0": 1797142688.0,
 "tgtext": "",
 "title": "Arrested in France for Travelling on Someone Else's Passport: The Charge, the Relative Who Lent It and the Asylum Defence",
@@ -783,7 +772,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797139857.0,
 "tgtext": "Trump Media deposited 300 $BTC($14.2M) to #Binance in the past 2 days.\n\nhttps://arkm.com/explorer/entity/trump-media",
 "title": "Trump Media deposited 300 BTC($14.2M) to Binance in the past 2 days.",
@@ -796,7 +785,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797140404.0,
 "tgtext": "Whale 0x6337 deposited 6,000 $ETH ($8.82M) into #Coinbase after over 3 years of dormancy.\n\nThese 6,000 $ETH were worth $12.42M when he received them 3 years ago.\n\nAfter holding for over 3 years, he's down $3.6M!\n\nhttps://arkm.com/explorer/address/0x63375e76E54080bAFD3EE355C1F4ae4e0d51992A",
 "title": "Whale 0x6337 deposited 6,000 ETH ($8.82M) into Coinbase after over 3 years of dormancy.",
@@ -1035,22 +1024,6 @@
 "title": "Upbit and Bithumb Suspend CFX Deposits and Withdrawals Due to Conflux Block Production Issues",
 "url": "https://t.me/wublockchainenglish/27149",
 "urls": []
-},
-"430efa3be5d6": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"CryptoSlate",
-"Wu Blockchain"
-],
-"t": 1796974263.8771174,
-"t0": 1796952770.0,
-"tgtext": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nAdam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been thoroughly tested could instead introduce new security risks. He believes hash-based signature schemes such as SHRINCS are a more reliable choice than lattice-based cryptography. Their relatively simple mathematical structure leaves less room for AI to discover breakthrough mathematical patterns and makes it harder for quantum computers to gain an advantage by exploiting specific mathematical structures. Development of this technology has already reached a relatively advanced stage. \u2014 link",
-"title": "Highlight Clip: Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities",
-"url": "https://t.me/wublockchainenglish/27132",
-"urls": [
-"https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/"
-]
 },
 "438c05341966": {
 "coin": "solana",
@@ -1695,7 +1668,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797139544.0,
 "tgtext": "ZachXBT Accuses Shane Qiu of Manipulating BTW Token and Orchestrating a Pump-and-Dump\n\nOn-chain investigator ZachXBT accused Shane Qiu of controlling 99% of BTW\u2019s token supply and manipulating its price to reach a $45 billion fully diluted valuation (FDV) through a pump-and-dump scheme involving platforms such as Binance Alpha, Bitget, and Gate. ZachXBT also accused Qiu of falsely portraying himself as affiliated with various crypto projects and founders. \u2014 link",
 "title": "ZachXBT Accuses Shane Qiu of Manipulating BTW Token and Orchestrating a Pump-and-Dump",
@@ -1721,7 +1694,7 @@
 "srcs": [
 "www.tokenpost.com"
 ],
-"t": 1797144026.6506293,
+"t": 1797147092.566015,
 "t0": 1797139610.0,
 "tgtext": "",
 "title": "Aave Jumps 4.10% in One Hour to $93.38 in Spot Trading",
@@ -1854,7 +1827,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797133793.0,
 "tgtext": "Arthur Hayes (@CryptoHayes) bought more $UNI and $ENA!\n\nOver the past week, he has bought a total of:\n\n17,038 $HYPE ($1M) at $59.17\n10.52M $ENA ($1.1M) at $0.105\n133,429 $UNI ($506K) at $3.79\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes (@CryptoHayes) bought more UNI and ENA!",
@@ -2130,7 +2103,7 @@
 "srcs": [
 "BigGo Finance"
 ],
-"t": 1797146480.242309,
+"t": 1797146788.351754,
 "t0": 1797141300.0,
 "tgtext": "",
 "title": "Babylon Bitcoin Staking Deposits Plunge 92% as Kraken Pulls 33,000 BTC",
@@ -2553,7 +2526,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797146480.242309,
+"t": 1797147092.566015,
 "t0": 1797132638.0,
 "tgtext": "\u26a1 JUST IN: One of Kaspa's biggest wallets just got emptied, and the on-chain message left behind blames a Ledger signing bug.\n\nNews | Markets | YouTube",
 "title": "One of Kaspa's biggest wallets just got emptied, and the on-chain message left behind blames a Ledger signing bug.",
@@ -3109,6 +3082,19 @@
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlBFVEJxelVVRVpXa1QwWEFZTUZ3VHhOOEh3ZGFpaENnWnBkeGlORE8yODI4eFE1RzJMWDNLOG9lTW5lMm5kREZrZW9wb1J1b0FwNk9Yb0sxRUN5R0c0LV9JVXJOV3h0dGxOS1U5RE50eFEwcDQ4Nl8teWJiSzZ4eUtxX05JUmxTb1E?oc=5",
 "urls": []
 },
+"ea8416418631": {
+"coin": "",
+"src": "Yahoo Finance",
+"srcs": [
+"Yahoo Finance"
+],
+"t": 1797147092.566015,
+"t0": 1797143220.0,
+"tgtext": "",
+"title": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHpsb3JLb0FlQThoaXBxcjVUWDVlREttVmNXX24zQ0lUN0VlRi1HVUJPZV81TVo3T2RXcHkyc1Q4VlV0WlJaUmZfdzd2UW1jaUJHekRmbXRKV0tUbXRDRzdVWkZDblFtTnF0NU85X21fb0IwdTZkdWMtQTVFZ1Y3S0pTOVlOYUJMUnFoeVdqMjdQVzR3alJKWA?oc=5",
+"urls": []
+},
 "eb4cc2cc90f5": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -3141,7 +3127,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797140000.8289359,
+"t": 1797147092.566015,
 "t0": 1797127754.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Social Security Administration cuts off data access for state unemployment systems following cyberattacks, disrupting unemployment benefits.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US Social Security Administration cuts off data access for state unemployment systems following cyberattacks, disrupting unemployment benefits.",
@@ -3322,40 +3308,32 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"07e2d0c8f999": 0.04,
+"07e2d0c8f999": 0.012,
 "0b3a765fd14d": 0.037,
 "138baf73bfa0": 0.047,
-"1a5982212973": 0.203,
+"1a5982212973": 0.33,
 "1e36770b6908": 0.018,
 "1fe4feee8269": 0.359,
-"2dd95d88d299": 0.112,
 "30163cbcc176": 0.012,
 "3364c0035ea4": 0.893,
 "3367ec7166dc": 0.781,
 "3e84d6347197": 0.031,
-"429bc8fd4166": 0.472,
 "48b1e46f99ad": 0.05,
 "4aab9c741a40": 0.035,
 "4c292f2201f6": 0.051,
-"602d3613153a": 0.049,
 "655143bcd22a": 0.067,
-"6d35637142b6": 0.052,
 "75f828cedcf9": 0.171,
 "76d229bd7769": 0.106,
 "7fe7ac5ba43c": 0.142,
 "80a430bd014a": 0.049,
-"9c36143fc770": 0.194,
-"c0e95791f5af": 0.038,
 "c177d8f3353d": 0.208,
 "d57019298d95": 0.08,
 "db4746cf98a2": 0.081,
-"dc8fddf26dec": 0.034,
 "e24cce4c5534": 0.045,
 "e6092873a079": 0.046,
 "ea8416418631": 0.103,
 "f14b80b787a1": 0.059,
 "f33e6d1b4391": 0.085,
-"f47bad52e988": 0.054,
 "f7c43d657a51": 0.031
 },
 "sent": [
@@ -4141,63 +4119,63 @@
 [
 "3364c0035ea4",
 24,
-110,
+121,
 1
 ],
 [
 "3367ec7166dc",
 32,
-101,
+111,
 1
-],
-[
-"429bc8fd4166",
-29,
-359,
-3
 ],
 [
 "1fe4feee8269",
 0,
-301,
-1
-],
-[
-"c177d8f3353d",
-4,
-231,
+311,
 1
 ],
 [
 "1a5982212973",
-41,
-14,
-1
+69,
+25,
+3
 ],
 [
-"9c36143fc770",
-20,
-86,
+"c177d8f3353d",
+2,
+241,
 1
 ],
 [
 "75f828cedcf9",
 35,
-116,
+126,
 1
 ],
 [
 "7fe7ac5ba43c",
-6,
-211,
+5,
+222,
 1
 ],
 [
-"2dd95d88d299",
-28,
-63,
+"76d229bd7769",
+10,
+125,
+1
+],
+[
+"ea8416418631",
+16,
+65,
+1
+],
+[
+"f33e6d1b4391",
+0,
+322,
 1
 ]
 ],
-"top_at": 1797146480.242309
+"top_at": 1797147092.566015
 }
