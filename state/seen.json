@@ -49,7 +49,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797147660.0,
 "tgtext": "",
 "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -234,7 +234,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797148727.0,
 "tgtext": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target\n\nAlliance DAO co-founder Qiao Wang said he is holding ETH for the first time in five years, citing institutional preference for BTC and ETH, Ethereum\u2019s expected execution-layer resistance to quantum and AI-related attacks in Q1 2027, and signs of full capitulation in ETH on higher time frames. Wang set a take-profit target of $8,888 with no stop-loss. He also described ETH as the institutional quantum-resistant cryptocurrency and ZEC as its counterpart for ordinary users. \u2014 link",
 "title": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target",
@@ -369,10 +369,10 @@
 "BitKE",
 "Cointelegraph",
 "Mena FN",
-"PrimeXBT",
-"TradingView"
+"NewsCord",
+"PrimeXBT"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797145620.0,
 "tgtext": "",
 "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation",
@@ -388,7 +388,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797159446.0,
 "tgtext": "",
 "title": "Bitcoin Falls 1.21% in One Hour to $47,665, Sparking $6.44 Million in Long Liquidations",
@@ -792,7 +792,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797161417.770192,
+"t": 1797161726.722857,
 "t0": 1797140404.0,
 "tgtext": "Whale 0x6337 deposited 6,000 $ETH ($8.82M) into #Coinbase after over 3 years of dormancy.\n\nThese 6,000 $ETH were worth $12.42M when he received them 3 years ago.\n\nAfter holding for over 3 years, he's down $3.6M!\n\nhttps://arkm.com/explorer/address/0x63375e76E54080bAFD3EE355C1F4ae4e0d51992A",
 "title": "Whale 0x6337 deposited 6,000 ETH ($8.82M) into Coinbase after over 3 years of dormancy.",
@@ -896,7 +896,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797159357.2964935,
+"t": 1797162031.3439991,
 "t0": 1797156660.0,
 "tgtext": "",
 "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -1428,6 +1428,19 @@
 "urls": [
 "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/"
 ]
+},
+"6680823746c6": {
+"coin": "bitcoin",
+"src": "TradingView",
+"srcs": [
+"TradingView"
+],
+"t": 1797162031.3439991,
+"t0": 1797159806.0,
+"tgtext": "",
+"title": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVWxzZEszVFVNZS15QVRDeGFiRHFldW5fYWFQTVVLVlNIaHZZampsTHlONi1mb2IxUi04UnhnQ2RPTFJOdWtsT1BLbWp4M0tQVjExeF92eVJSMTYxRjVvdzFOZ1JqbHh3cC1wZ3VxMVJJeDItcllrMmxiNUtKSTM2NU1WQ2tEX25XYkV5STBVOUFYT1NQSkpjbGttdUl3ajlxaWJZcE1hOVh3OTFTOVVaYlNScS05Zi1zMjJHcnI2aExPcVAtd0ZDek5KYw?oc=5",
+"urls": []
 },
 "66d6d52cbe5e": {
 "coin": "bitcoin",
@@ -1975,20 +1988,6 @@
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
 "urls": []
 },
-"90f699838f69": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"Watcher.Guru"
-],
-"t": 1796989083.5217104,
-"t0": 1796967550.0,
-"tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand's central bank takes its website offline over cybersecurity vulnerabilities.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddf3\ud83c\uddff NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\nNews | Markets | YouTube",
-"title": "NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
-"url": "https://t.me/cointelegraph/73875",
-"urls": []
-},
 "930f9854debb": {
 "coin": "hyperliquid",
 "src": "Wu Blockchain",
@@ -2022,7 +2021,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797158337.0,
 "tgtext": "Asia's weekly TOP10 crypto news\n\nMalaysia Launches National Blockchain Policy, SGX Plans Asia's First Regulated Prediction Market, Hong Kong Extends Family Office Tax Relief to Crypto Gains, DBS Launches Tokenized Physical Gold, Russia Sees Early Crypto Trading Demand\n\nFor the complete article and weekly curated reports, subscribe to our Substack: \u2014 link",
 "title": "Asia's weekly TOP10 crypto news",
@@ -2054,23 +2053,6 @@
 "title": "Babylon Bitcoin Staking Deposits Plunge 92% as Kraken Pulls 33,000 BTC",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVjNzQml6bldpNk9oeGZEQjJqNDFiZkl1bHdieEpPZ0xGN1IxLUhSa0VJdE5MSmFpb1VGUjZpaldydTVxYXF3eWk2T2M0OVJ1RFhWRE04c2dSSXhnVHN0ZUp5ckI1d3RHRUN2X1VoT1ZQdFJfZmc?oc=5",
 "urls": []
-},
-"9de0c79fef3a": {
-"coin": "bitcoin",
-"src": "The Block",
-"srcs": [
-"Pluang",
-"The Block",
-"www.tokenpost.com"
-],
-"t": 1796988770.414919,
-"t0": 1796967300.0,
-"tgtext": "",
-"title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-"url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-"urls": [
-"https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
-]
 },
 "9f15ee1d96ad": {
 "coin": "",
@@ -2249,19 +2231,6 @@
 "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
 ]
 },
-"adcd57436d3b": {
-"coin": "ethereum",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1796989083.5217104,
-"t0": 1796967538.0,
-"tgtext": "An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.\n\nThe OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M \u2014 a 4,668x return!\n\nhttps://etherscan.io/txs?a=0x5E731b55ceD452bB3F3fE871ddc3ed7Ee6510a8F",
-"title": "An EthereumOG wallet just transferred 0.1 ETH as a test transaction after over 11 years of dormancy.",
-"url": "https://t.me/lookonchainchannel/11556",
-"urls": []
-},
 "ae38f470df7c": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2281,7 +2250,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797149340.0,
 "tgtext": "",
 "title": "\u2018Short-Only\u2019 Whale Adds to $52.9M Bitcoin Short: Is BTC\u2019s Price in Trouble Again?",
@@ -2686,7 +2655,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797157949.0,
 "tgtext": "\ud83d\udea8 PAIN: Bitcoin has fallen below Fire Sale.\n\nThis has happened before, but Bitcoin has never fallen this deep before.\n\nNews | Markets | YouTube",
 "title": "PAIN: Bitcoin has fallen below Fire Sale.",
@@ -3064,7 +3033,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1797161417.770192,
+"t": 1797162031.3439991,
 "t0": 1797157623.0,
 "tgtext": "",
 "title": "Reflect pauses eHYUSD market after $9.86 million exploit",
@@ -3288,20 +3257,18 @@
 "0353aeb5d4a4": 0.313,
 "075aa2b103c7": 0.054,
 "114604c7177b": 0.074,
-"14e924c78526": 0.191,
+"14e924c78526": 0.049,
 "15e2d5d4ae2d": 0.5,
-"1a5982212973": 0.594,
+"1a5982212973": 0.473,
 "1d38a269d923": 0.458,
+"20463f48a698": 0.019,
 "2dd95d88d299": 0.078,
-"3364c0035ea4": 0.876,
-"3367ec7166dc": 0.865,
 "3c6405485f3f": 0.06,
 "3ed2048fe452": 0.224,
 "40667fece254": 0.069,
 "4998ef4bb0bf": 0.028,
 "4c292f2201f6": 0.089,
-"5153a9e7ae86": 0.04,
-"547ed96e4bc4": 0.036,
+"5153a9e7ae86": 0.05,
 "602d3613153a": 0.061,
 "6680823746c6": 0.198,
 "6b5ce8eacac1": 0.054,
@@ -3320,11 +3287,13 @@
 "c8212efed8f4": 0.044,
 "d57019298d95": 0.122,
 "d5a1a2f5e65f": 0.342,
+"daaa4fa4530c": 0.141,
+"e358f498287e": 0.053,
 "ea8416418631": 0.155,
 "f03170a20f65": 0.35,
 "f1d75e86e318": 0.14,
 "f47bad52e988": 0.083,
-"f8121ca49a8d": 0.039
+"f8121ca49a8d": 0.048
 },
 "sent": [
 {
@@ -4016,65 +3985,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"3364c0035ea4",
-1,
-359,
-1
-],
-[
-"3367ec7166dc",
-10,
-350,
+"15e2d5d4ae2d",
+5,
+222,
 1
 ],
 [
 "1a5982212973",
-60,
-263,
-6
-],
-[
-"15e2d5d4ae2d",
-6,
-212,
-1
+59,
+274,
+7
 ],
 [
 "1d38a269d923",
 49,
-33,
+43,
 2
 ],
 [
 "f03170a20f65",
 41,
-63,
+73,
 1
 ],
 [
 "d5a1a2f5e65f",
 10,
-58,
+68,
 1
 ],
 [
 "0353aeb5d4a4",
-14,
-229,
+13,
+240,
 1
 ],
 [
 "9469dcb736a5",
 10,
-51,
+62,
 1
 ],
 [
 "aeba9b994e68",
-22,
-201,
+20,
+212,
+1
+],
+[
+"3ed2048fe452",
+20,
+90,
+2
+],
+[
+"6680823746c6",
+10,
+37,
 1
 ]
 ],
-"top_at": 1797161417.770192
+"top_at": 1797162031.3439991
 }
