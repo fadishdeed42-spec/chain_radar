@@ -1450,7 +1450,7 @@
 "srcs": [
 "CoinDesk"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797175782.0,
 "tgtext": "",
 "title": "ETH news: Ethereum's 25-day staking wait has flipped from getting in to getting out",
@@ -1724,7 +1724,7 @@
 "srcs": [
 "CoinDesk"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797175877.0,
 "tgtext": "",
 "title": "BTC news: Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
@@ -1866,7 +1866,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797178020.0,
 "tgtext": "",
 "title": "Ethereum Price Analysis: ETH Bounces Hits Critical Wall - Is a Liquidation Sweep Below $1.4K Next?",
@@ -1921,7 +1921,7 @@
 "srcs": [
 "PrimeXBT"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797170517.0,
 "tgtext": "",
 "title": "Bitcoin Whales Cut Holdings by About 40,000 BTC in a Week, Ali Martinez Says",
@@ -1986,7 +1986,7 @@
 "srcs": [
 "Quantisnow"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797177763.0,
 "tgtext": "",
 "title": "A 1-for-30 reverse split was the only IREN news on Friday, and the stock fell 12.2% anyway",
@@ -2368,7 +2368,7 @@
 "PrimeXBT",
 "Watcher.Guru"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797170349.0,
 "tgtext": "JUST IN: Vitalik Buterin promises to not sell his $ETH and says Ethereum will survive the \"AI cybersecurity apocalypse.\"\n\n\"If Ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling.\n\n We're gonna survive the AI cybersecurity apocalypse.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Vitalik Buterin promises to not sell his ETH and says Ethereum will survive the \"AI cybersecurity apocalypse.\"",
@@ -2647,7 +2647,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797180684.0,
 "tgtext": "JUST IN: 70,000 blocks remaining until Bitcoin Halving.\n\n\ud83d\udd34Live Bitcoin Halving Countdown\n\n@WatcherGuru",
 "title": "70,000 blocks remaining until Bitcoin Halving.",
@@ -2678,7 +2678,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797179271.0,
 "tgtext": "\ud83d\udd25 BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 $BTC stack, teasing another buy. \n\nIs he coming for Saylor's playbook?\n\nNews | Markets | YouTube",
 "title": "BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 BTC stack, teasing another buy.",
@@ -2801,12 +2801,12 @@
 "src": "Kriptofoni",
 "srcs": [
 "CryptoSlate",
+"FinanceFeeds",
 "Hokanews",
 "Kriptofoni",
-"Wisevoter",
-"shattered.io"
+"Wisevoter"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797164100.0,
 "tgtext": "",
 "title": "Solana-Based Hylo Exploit Takes New Turn as Hacker Moves $2.09 Million in Ethereum",
@@ -2895,7 +2895,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797183626.6046388,
+"t": 1797184237.1407578,
 "t0": 1797164100.0,
 "tgtext": "",
 "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
@@ -3073,7 +3073,6 @@
 "probs": {
 "00a55507b36c": 0.074,
 "010eb7f615ff": 0.026,
-"0ec6de4764d3": 0.011,
 "194f31cb2ce9": 0.067,
 "1e5278979f7f": 0.072,
 "31413b2db2da": 0.034,
@@ -3087,10 +3086,10 @@
 "4ec0465c29e1": 0.042,
 "5c727c977277": 0.087,
 "5f55161cb8ea": 0.074,
-"602d3613153a": 0.037,
 "6c12b074115d": 0.044,
 "6f4962c86a0b": 0.029,
 "70e408283b56": 0.234,
+"803f97722f07": 0.03,
 "84533cde9021": 0.25,
 "89a401a8964a": 0.127,
 "8b6896f9b460": 0.041,
@@ -3104,10 +3103,11 @@
 "c04161675642": 0.006,
 "c6b8903fcdbc": 0.04,
 "c92425903bc2": 0.042,
-"cd66074b6de7": 0.028,
+"cd8fc9994d78": 0.116,
 "dad9a1641751": 0.116,
+"dc2734b00c93": 0.241,
 "e2f61fc0208e": 0.481,
-"e7588e6d1a45": 0.449,
+"e7588e6d1a45": 0.463,
 "f0c05c2c62a3": 0.051,
 "f0c7af17ae4b": 0.274,
 "f306028ae980": 0.127
@@ -3794,64 +3794,64 @@
 "top": [
 [
 "bcde67cb105b",
-43,
-221,
+42,
+231,
 4
 ],
 [
 "e2f61fc0208e",
 10,
-73,
+83,
 1
 ],
 [
 "e7588e6d1a45",
-66,
-325,
-5
+65,
+336,
+6
 ],
 [
 "9a017f94912b",
-13,
-218,
-1
-],
-[
-"dc2734b00c93",
-10,
-49,
+12,
+229,
 1
 ],
 [
 "9376495fcfc7",
 25,
-93,
+104,
 1
 ],
 [
 "f0c7af17ae4b",
-23,
-325,
+22,
+336,
 2
 ],
 [
 "84533cde9021",
 16,
-129,
+139,
+1
+],
+[
+"dc2734b00c93",
+10,
+59,
 1
 ],
 [
 "70e408283b56",
 10,
-131,
+141,
 1
 ],
 [
 "9ffddb782f9e",
 10,
-98,
+108,
 1
 ]
 ],
-"top_at": 1797183626.6046388
+"top_at": 1797184237.1407578
 }
