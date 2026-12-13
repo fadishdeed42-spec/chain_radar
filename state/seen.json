@@ -192,7 +192,7 @@
 "srcs": [
 "Incrypted"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797158893.0,
 "tgtext": "",
 "title": "Weekly: Quantum Threat, Record Crypto Industry Losses, and the Fed Rate",
@@ -716,7 +716,7 @@
 "srcs": [
 "MoneyWise.com"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797168667.0,
 "tgtext": "",
 "title": "\u2018It always comes back\u2019: Bitcoin\u2019s crash wiped out one investor's $425,000 savings. The brutal reality of leverage",
@@ -1357,7 +1357,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797159806.0,
 "tgtext": "",
 "title": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost",
@@ -1476,16 +1476,19 @@
 "coin": "ethereum",
 "src": "Kriptofoni",
 "srcs": [
+"CryptoSlate",
 "Kriptofoni",
 "NewsCord",
 "shattered.io"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797160765.0,
 "tgtext": "",
 "title": "Solana-Based Hylo Exploit Takes New Turn as Hacker Moves $2.09 Million in Ethereum",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OVVBUQ2RRQUVGV3pubkVMMmN4OEhtMTRkWDBQTjRrNkxyQXZ0MmFwRWVUcGRUbVBxbHR0NFhJVmlqZmV1QU5FYmJfUUY0bU1uZWxXUGZnT0hKbXNkeWtOYTBoTUxjQjVyR1BMYW1vM2ZyUDlpSU5qSmV0Z25udw?oc=5",
-"urls": []
+"urls": [
+"https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/"
+]
 },
 "70788856171f": {
 "coin": "",
@@ -1789,7 +1792,7 @@
 "srcs": [
 "Seeking Alpha"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797166505.0,
 "tgtext": "",
 "title": "I'm Sitting Out This Bitcoin Crash (BTC-USD)",
@@ -2404,7 +2407,7 @@
 "PrimeXBT",
 "Watcher.Guru"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797170349.0,
 "tgtext": "JUST IN: Vitalik Buterin promises to not sell his $ETH and says Ethereum will survive the \"AI cybersecurity apocalypse.\"\n\n\"If Ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling.\n\n We're gonna survive the AI cybersecurity apocalypse.\"\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Vitalik Buterin promises to not sell his ETH and says Ethereum will survive the \"AI cybersecurity apocalypse.\"",
@@ -2605,7 +2608,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797157949.0,
 "tgtext": "\ud83d\udea8 PAIN: Bitcoin has fallen below Fire Sale.\n\nThis has happened before, but Bitcoin has never fallen this deep before.\n\nNews | Markets | YouTube",
 "title": "PAIN: Bitcoin has fallen below Fire Sale.",
@@ -2666,7 +2669,7 @@
 "The Globe and Mail",
 "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797166548.0,
 "tgtext": "",
 "title": "The 5 Best Crypto ETFs to Buy for 2027",
@@ -2910,7 +2913,7 @@
 "Bitcoin Sistemi",
 "Crypto Briefing"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797157623.0,
 "tgtext": "",
 "title": "Reflect pauses eHYUSD market after $9.86 million exploit",
@@ -2924,7 +2927,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797174967.553639,
+"t": 1797175583.3981936,
 "t0": 1797164100.0,
 "tgtext": "",
 "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
@@ -3117,6 +3120,7 @@
 "quant-network": 1797105965.75649
 },
 "probs": {
+"00a55507b36c": 0.041,
 "0ec6de4764d3": 0.021,
 "114604c7177b": 0.189,
 "1d38a269d923": 0.169,
@@ -3127,29 +3131,28 @@
 "462327fc8859": 0.035,
 "4998ef4bb0bf": 0.078,
 "4c0a1ffc974b": 0.064,
+"5008c5c6c086": 0.027,
 "572db42a8f05": 0.022,
 "58c45282a12b": 0.04,
 "602d3613153a": 0.037,
 "6ac36edc077d": 0.076,
 "6b5ce8eacac1": 0.143,
-"6fa66a044f41": 0.337,
+"6fa66a044f41": 0.249,
 "78f7a83e386d": 0.086,
 "7983e66209e2": 0.049,
 "83c093682786": 0.258,
 "8b6896f9b460": 0.073,
 "97646dc85025": 0.058,
 "9a5e751dcf36": 0.082,
-"a0259cd1a69d": 0.049,
 "a3befa4ec3b6": 0.018,
 "b48d48e0f070": 0.028,
 "bcde67cb105b": 0.594,
 "c04161675642": 0.004,
-"c4ae362315f4": 0.033,
-"c7cb1d13c9a5": 0.065,
-"c8212efed8f4": 0.033,
+"c4ae362315f4": 0.041,
+"c7cb1d13c9a5": 0.081,
 "c92425903bc2": 0.016,
 "cd66074b6de7": 0.028,
-"d6f9b7abec09": 0.041,
+"d6f9b7abec09": 0.052,
 "d7a47f18ed4e": 0.28,
 "dad9a1641751": 0.116,
 "e3ea3ecc5195": 0.027,
@@ -3841,63 +3844,63 @@
 [
 "bcde67cb105b",
 28,
-77,
+87,
 2
 ],
 [
 "d5a1a2f5e65f",
 0,
-284,
+294,
 1
 ],
 [
 "f0c7af17ae4b",
-42,
-181,
+41,
+191,
 2
 ],
 [
 "f03170a20f65",
-51,
-289,
+50,
+299,
 2
-],
-[
-"6fa66a044f41",
-54,
-237,
-3
 ],
 [
 "d7a47f18ed4e",
 20,
-140,
+151,
 2
 ],
 [
 "83c093682786",
 20,
-141,
+151,
 1
 ],
 [
 "6680823746c6",
-1,
-253,
+0,
+263,
 1
+],
+[
+"6fa66a044f41",
+77,
+247,
+4
 ],
 [
 "318f673e5a9d",
 20,
-105,
+115,
 1
 ],
 [
 "114604c7177b",
-25,
-268,
+23,
+278,
 1
 ]
 ],
-"top_at": 1797174967.553639
+"top_at": 1797175583.3981936
 }
