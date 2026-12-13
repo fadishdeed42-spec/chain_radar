@@ -221,7 +221,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797148727.0,
 "tgtext": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target\n\nAlliance DAO co-founder Qiao Wang said he is holding ETH for the first time in five years, citing institutional preference for BTC and ETH, Ethereum\u2019s expected execution-layer resistance to quantum and AI-related attacks in Q1 2027, and signs of full capitulation in ETH on higher time frames. Wang set a take-profit target of $8,888 with no stop-loss. He also described ETH as the institutional quantum-resistant cryptocurrency and ZEC as its counterpart for ordinary users. \u2014 link",
 "title": "Alliance DAO Co-Founder Qiao Wang Holds ETH for the First Time in Five Years, Sets $8,888 Price Target",
@@ -342,7 +342,7 @@
 "Crypto Briefing",
 "Kriptofoni"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797145620.0,
 "tgtext": "",
 "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation",
@@ -358,7 +358,7 @@
 "Wisevoter",
 "www.tokenpost.com"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797159446.0,
 "tgtext": "",
 "title": "Bitcoin Falls 1.21% in One Hour to $47,665, Sparking $6.44 Million in Long Liquidations",
@@ -832,7 +832,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797156660.0,
 "tgtext": "",
 "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -1358,7 +1358,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797159806.0,
 "tgtext": "",
 "title": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost",
@@ -2173,7 +2173,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797149340.0,
 "tgtext": "",
 "title": "\u2018Short-Only\u2019 Whale Adds to $52.9M Bitcoin Short: Is BTC\u2019s Price in Trouble Again?",
@@ -2391,7 +2391,7 @@
 "srcs": [
 "Yahoo Finance"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797147660.0,
 "tgtext": "",
 "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
@@ -2592,7 +2592,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797157949.0,
 "tgtext": "\ud83d\udea8 PAIN: Bitcoin has fallen below Fire Sale.\n\nThis has happened before, but Bitcoin has never fallen this deep before.\n\nNews | Markets | YouTube",
 "title": "PAIN: Bitcoin has fallen below Fire Sale.",
@@ -2954,7 +2954,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797164100.0,
 "tgtext": "",
 "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
@@ -2982,7 +2982,7 @@
 "srcs": [
 "Startup Fortune"
 ],
-"t": 1797165710.9688787,
+"t": 1797166324.3958597,
 "t0": 1797149220.0,
 "tgtext": "",
 "title": "Bitcoin ETFs lose $197 million as the price sits under $50,000",
@@ -3177,10 +3177,11 @@
 "rain": 1796907863.5553443
 },
 "probs": {
-"075aa2b103c7": 0.088,
-"0ec6de4764d3": 0.053,
+"075aa2b103c7": 0.109,
+"0ec6de4764d3": 0.012,
 "114604c7177b": 0.118,
 "14e924c78526": 0.19,
+"15e2d5d4ae2d": 0.866,
 "1a5982212973": 0.714,
 "1d38a269d923": 0.586,
 "20463f48a698": 0.031,
@@ -3206,17 +3207,16 @@
 "bbfe04e386bf": 0.1,
 "bf5090dbf643": 0.362,
 "c04161675642": 0.036,
-"c0e95791f5af": 0.095,
 "c7cb1d13c9a5": 0.096,
 "c8212efed8f4": 0.071,
 "d5a1a2f5e65f": 0.466,
 "d6f9b7abec09": 0.062,
+"daaa4fa4530c": 0.217,
 "ddf5dbf012ba": 0.062,
 "e358f498287e": 0.107,
 "e42bcd3b7d36": 0.069,
 "f0c7af17ae4b": 0.393,
-"f1d75e86e318": 0.257,
-"f8121ca49a8d": 0.079
+"f1d75e86e318": 0.257
 },
 "sent": [
 {
@@ -3910,63 +3910,63 @@
 [
 "15e2d5d4ae2d",
 0,
-283,
+293,
 1
 ],
 [
 "1a5982212973",
-65,
-335,
+63,
+345,
 10
 ],
 [
 "1d38a269d923",
 41,
-104,
+115,
 2
 ],
 [
 "d5a1a2f5e65f",
 10,
-129,
+140,
 1
 ],
 [
 "f0c7af17ae4b",
 50,
-27,
+37,
 2
 ],
 [
 "bf5090dbf643",
-4,
-301,
+3,
+311,
 1
 ],
 [
 "3ed2048fe452",
 20,
-151,
+161,
 2
 ],
 [
 "6680823746c6",
 10,
-98,
+109,
 1
 ],
 [
 "f1d75e86e318",
-4,
-275,
+2,
+285,
 1
 ],
 [
 "aeba9b994e68",
-12,
-273,
+11,
+283,
 1
 ]
 ],
-"top_at": 1797165710.9688787
+"top_at": 1797166324.3958597
 }
