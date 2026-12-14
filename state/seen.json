@@ -22,9 +22,10 @@
 "srcs": [
 "Cointelegraph",
 "The Block",
-"The Defiant"
+"The Defiant",
+"bloomingbit"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797233750.0,
 "tgtext": "\ud83d\udea8 ALERT: Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.\n\nNews | Markets | YouTube",
 "title": "Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.",
@@ -457,7 +458,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797254002.0,
 "tgtext": "JUST IN: Tether says it froze over $3.7 billion in illicit $USDT in 2026.\n\n@WatcherGuru",
 "title": "Tether says it froze over $3.7 billion in illicit USDT in 2026.",
@@ -528,7 +529,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797248909.0,
 "tgtext": "\ud83d\udea8 ALERT: A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.\n\nResearcher lostfnm says it affects iOS 15.0 through 27.3 RC and remains unpatched.\n\nCrypto wallets storing data outside Apple\u2019s Keychain could be exposed, though no thefts have been reported.\n\nNews | Markets | YouTube",
 "title": "A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.",
@@ -674,7 +675,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797253618.0,
 "tgtext": "Strategy Raises $364.9M From MSTR Sales, Uses $307.2M for STRC Buybacks and $23.8M for Bitcoin\n\nStrategy sold 5.55 million MSTR shares for $364.9 million from December 7 to 13, using $307.2 million to repurchase 3.34 million STRC shares, $23.8 million to buy 500 BTC at an average price of $47,590, and $33.9 million for USD Cash. The company now holds 853,500 BTC acquired for about $64.35 billion at an average cost of $75,392. Strategy also increased its digital credit securities repurchase authorization from $4 billion to $5 billion, with $1.29 billion remaining available as of December 13. \u2014 link",
 "title": "Strategy Raises $364.9M From MSTR Sales, Uses $307.2M for STRC Buybacks and $23.8M for Bitcoin",
@@ -687,7 +688,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797244418.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf9 JUST IN: Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.\n\nNews | Markets | YouTube",
 "title": "Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.",
@@ -776,7 +777,7 @@
 "TradingView",
 "Watcher.Guru"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797233520.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 $BTC over the past week.\n\nNews | Markets | YouTube",
 "title": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
@@ -1060,7 +1061,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797252253.0,
 "tgtext": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin\n\nDavid Chaum has released Q-Proof, an open-source wallet-layer tool that lets Bitcoin holders bind existing coins to a post-quantum \u201cshadow key\u201d using NIST-standardized SLH-DSA, without changing Bitcoin\u2019s protocol or requiring a fork. Transactions signed only with the original Bitcoin key can still confirm on-chain, so Q-Proof\u2019s protection depends on supporting wallets and market participants recognizing the additional shadow-key signature. \u2014 link",
 "title": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin",
@@ -1124,20 +1125,6 @@
 "tgtext": "",
 "title": "Nigeria\u2019s SEC licenses Blockchain local exchange, firm says",
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2NWMFo4cVFkdG5jOWhlNEQ1UDJvS041Snctb0hQTG1QU0VkNUtUMC1kcUpnek94TnMzNVptTEhrVzA1dTFYSkhVZ0VxMVlYUjZVR3IwSnFobFVRbWtPWDhCbFdYRXFqc3ctaHVhSThuQ3BSaGt5bEphMVFHU3I1Q3lEdExaazhialAw?oc=5",
-"urls": []
-},
-"5fad017e2491": {
-"coin": "bitcoin",
-"src": "Yahoo Finance",
-"srcs": [
-"Yahoo Finance",
-"Yahoo! Finance Canada"
-],
-"t": 1797081607.553399,
-"t0": 1797070396.0,
-"tgtext": "",
-"title": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)?",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
 "urls": []
 },
 "5fe171ce4967": {
@@ -1573,7 +1560,7 @@
 "The Block",
 "Traders Union"
 ],
-"t": 1797254231.7724955,
+"t": 1797254545.8126674,
 "t0": 1797236282.0,
 "tgtext": "",
 "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
@@ -1714,7 +1701,7 @@
 "CCN.com",
 "bloomingbit"
 ],
-"t": 1797253607.9135523,
+"t": 1797254851.6453826,
 "t0": 1797247936.0,
 "tgtext": "",
 "title": "Binance\u2019s 7,000 BTC Hack: Ex-Employee Exposes Lies and Security Failures",
@@ -1731,7 +1718,7 @@
 "The Himalayan Times",
 "The Rising Nepal"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797238432.0,
 "tgtext": "",
 "title": "Two arrested in Chitwan over alleged cryptocurrency transactions worth Rs 39.1 million",
@@ -1778,19 +1765,6 @@
 "tgtext": "",
 "title": "Solana DeFi Protocol Hylo Suffers $9.86 Million Hack, Offers Attacker 10% Bounty",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JclVJdTdVQm8xeGtHNzlvQWlwYnF2YVRUWFpGSTIxTVF5c0RqU2VzU1JzU0tQZkZpcTdjR0hFcW9Ra3pWNEo1T05UR0dsN1dfbmc2MQ?oc=5",
-"urls": []
-},
-"9465077616b3": {
-"coin": "bitcoin",
-"src": "Crypto News",
-"srcs": [
-"Crypto News"
-],
-"t": 1797081916.5663004,
-"t0": 1797072052.0,
-"tgtext": "",
-"title": "Bitcoin price falls 7.5% in a week, is $37,500 next?",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZnlwcldJckMwckYtcjI3eUk5ZVhXMzd1dzhIZ3lfTC1uZ0s0NjNnaFpvU1hZbVRYTV9kZ3hudVdaVUY5US1QS0EtRFdwWjZrZVRkWE1DcEc3RW10SlhKT0F0N281eGg0c1NPNFZuR29nUQ?oc=5",
 "urls": []
 },
 "9469dcb736a5": {
@@ -3028,7 +3002,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797254231.7724955,
+"t": 1797254851.6453826,
 "t0": 1797244897.0,
 "tgtext": "A Bitcoin OG wallet just moved all 700 $BTC($32.76M) after over 13 years of dormancy, possibly to #GalaxyDigital to sell.\n\nThe wallet received 700 $BTC from #MtGox 13+ years ago when #Bitcoin was trading at $123.\n\nThat's a $32.7M profit and a 380x return!\n\nhttps://arkm.com/explorer/address/1EsSSgpJorNT2mjCLn9PtyJt2DxrhBk5LV",
 "title": "A Bitcoin OG wallet just moved all 700 BTC($32.76M) after over 13 years of dormancy, possibly to GalaxyDigital to sell.",
@@ -3102,25 +3076,24 @@
 },
 "probs": {
 "01f7436b1945": 0.057,
-"023d8aa54c2d": 0.803,
+"023d8aa54c2d": 0.951,
+"06bb43ce1b91": 0.392,
 "11443cb07dc5": 0.034,
-"27f77a159d25": 0.923,
+"27f77a159d25": 0.468,
 "284fd5452793": 0.038,
 "2a5ef9f1bb87": 0.407,
 "2c8cb223a19a": 0.161,
 "2d0075956fde": 0.759,
 "2e3c5130cbe1": 0.365,
-"378fa64111a8": 0.953,
+"378fa64111a8": 0.661,
 "384d03c75441": 0.532,
 "396571c4b690": 0.192,
-"3a88b92ffbd5": 0.122,
-"411be3b55ef7": 0.989,
-"43f975e7234c": 0.12,
-"4b0c63c9cf8e": 0.075,
+"411be3b55ef7": 0.986,
 "4df25e785daf": 0.186,
 "510bf04dd52d": 0.049,
 "6d4ba32ed4f5": 0.108,
-"7d2f4713856a": 0.726,
+"6f99d0fc4718": 0.14,
+"7d2f4713856a": 0.416,
 "8637f6b424b5": 0.147,
 "87dc70ed4906": 0.066,
 "8c9c33ae4a3e": 0.507,
@@ -3130,11 +3103,12 @@
 "a0105214546a": 0.295,
 "a1cbdc28474a": 0.076,
 "a389e99c3868": 0.442,
+"ad9fd0aaeb86": 0.093,
 "b10f310b9be2": 0.278,
-"b25d8a111123": 0.038,
 "b30292f94479": 0.273,
 "b7b931c07016": 0.132,
 "c97943b5d49a": 0.081,
+"d521f94c88db": 0.203,
 "dd1f601684d9": 0.064,
 "ed8ca6ce3482": 0.047,
 "f1daf1980bcd": 0.17,
@@ -3876,64 +3850,64 @@
 "top": [
 [
 "411be3b55ef7",
-32,
-345,
+31,
+356,
 4
 ],
 [
-"378fa64111a8",
-16,
-10,
-1
-],
-[
-"27f77a159d25",
-33,
-4,
-1
+"023d8aa54c2d",
+43,
+352,
+4
 ],
 [
 "fc67b15f9457",
 16,
-156,
+166,
 1
-],
-[
-"023d8aa54c2d",
-34,
-341,
-3
 ],
 [
 "2d0075956fde",
 35,
-89,
+99,
 1
 ],
 [
 "5b0898145ab8",
 10,
-33,
+43,
 1
 ],
 [
-"7d2f4713856a",
-53,
-299,
-5
+"378fa64111a8",
+16,
+21,
+1
 ],
 [
 "8d8937f428c1",
-53,
-263,
+52,
+274,
 6
 ],
 [
 "384d03c75441",
 10,
-164,
+174,
+1
+],
+[
+"8c9c33ae4a3e",
+65,
+115,
+2
+],
+[
+"27f77a159d25",
+33,
+14,
 1
 ]
 ],
-"top_at": 1797254231.7724955
+"top_at": 1797254851.6453826
 }
