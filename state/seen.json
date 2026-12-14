@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797170636.428022,
 1797207504.5006115,
 1797212420.2109807,
 1797213649.6865833,
@@ -14,7 +13,8 @@
 1797250825.6539176,
 1797253302.1242213,
 1797254231.7724955,
-1797256139.303435
+1797256139.303435,
+1797270322.4456475
 ],
 "menu": {
 "023d8aa54c2d": {
@@ -69,7 +69,7 @@
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797254646.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NASA, Department of Energy and nearly 80 other US government agencies hit by AI cyberattacks exploiting a flaw in Microsoft software.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NASA, Department of Energy and nearly 80 other US government agencies hit by AI cyberattacks exploiting a flaw in Microsoft software.",
@@ -199,7 +199,7 @@
 "Finviz",
 "Wu Blockchain"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797255208.0,
 "tgtext": "BitMine ETH Holdings Reach 6.109M, 4.99% of Supply, as Company Repurchases $121M of Its Own Stock\n\nBitMine said it acquired 7,578 ETH over the past week, bringing total holdings to 6,109,405 ETH, or 4.99% of Ethereum\u2019s supply. The company also repurchased 10.266 million shares for about $121 million at an average price of $11.81, while 5,227,037 ETH remain staked, generating estimated annualized staking revenue of about $205 million. Total crypto, cash, marketable securities and other investments stand at roughly $9.5 billion. \u2014 link\n\ud83d\udd25 JUST IN: Bitmine acquires 7,578 $ETH over the past week, bringing its holdings to 6.109M ETH, or 4.99% of total supply.\n\nBitmine needs approximately 5,595 more $ETH to reach its 5% target.\n\nNews | Markets | YouTube",
 "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion",
@@ -520,6 +520,19 @@
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemxvVHZRZTlzb3BpcldHZXBCMmVXczRUUlh6dG4wcTlkdVdLN1pEQi04RW1JLW45U0dISl9PM3MyUkRpdmNMS0UwZlhPN1RDc1FLWFltTTBVQUo5ZHZwOGM5dkV6WWtCcHJuYnJCTUM5Q1pST1ZNSXhuTVdqbTVEZTByVnpZQVQ4YXZZcEQ0eTloYVA4YVE?oc=5",
 "urls": []
 },
+"2b20188e1d4a": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797269960.202658,
+"t0": 1797269717.0,
+"tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 UK Prime Minister warns AI could lead to catastrophe.\n\n@WatcherGuru",
+"title": "\ud83c\uddec\ud83c\udde7 UK Prime Minister warns AI could lead to catastrophe.",
+"url": "https://t.me/WatcherGuru/16763",
+"urls": []
+},
 "2c3feccaf855": {
 "coin": "usd-coin",
 "src": "Cointelegraph",
@@ -539,7 +552,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797248909.0,
 "tgtext": "\ud83d\udea8 ALERT: A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.\n\nResearcher lostfnm says it affects iOS 15.0 through 27.3 RC and remains unpatched.\n\nCrypto wallets storing data outside Apple\u2019s Keychain could be exposed, though no thefts have been reported.\n\nNews | Markets | YouTube",
 "title": "A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.",
@@ -758,7 +771,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797261816.0,
 "tgtext": "Trezor Shipping Partner Breach Exposes Data of 114,000 Customers, Phishing Texts Already Reported\n\nHardware wallet maker Trezor said a data breach at logistics partner Skladon affected 114,133 customers, exposing names, phone numbers, delivery addresses, emails and order details. Most affected records were older orders from 2021 that had not been anonymized as required. Some customers have already received targeted phishing texts. Trezor said wallet recovery seeds and private keys were not affected. \u2014 link\n\ud83d\udea8 ALERT: Trezor confirms 114K customers were affected by a data breach at its logistics partner Skladon.\n\nThe partner failed to anonymize customer data as required by Trezor\u2019s data policy.\n\nNews | Markets | YouTube",
 "title": "Trezor Shipping Partner Breach Exposes Data of 114,000 Customers, Phishing Texts Already Reported",
@@ -1108,7 +1121,7 @@
 "Bitcoin Magazine",
 "Wu Blockchain"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797252253.0,
 "tgtext": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin\n\nDavid Chaum has released Q-Proof, an open-source wallet-layer tool that lets Bitcoin holders bind existing coins to a post-quantum \u201cshadow key\u201d using NIST-standardized SLH-DSA, without changing Bitcoin\u2019s protocol or requiring a fork. Transactions signed only with the original Bitcoin key can still confirm on-chain, so Q-Proof\u2019s protection depends on supporting wallets and market participants recognizing the additional shadow-key signature. \u2014 link",
 "title": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin",
@@ -1330,7 +1343,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797266206.0,
 "tgtext": "JUST IN: Microsoft $MSFT confirms network outage affecting multiple Microsoft 365 services.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "Microsoft MSFT confirms network outage affecting multiple Microsoft 365 services.",
@@ -1369,7 +1382,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797257857.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX $SPCX shares.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX SPCX shares.",
@@ -1971,6 +1984,21 @@
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSMkk5YjdOZC1kcXZ4cV9JeGxwdW1OUFFnSzhDLXZrWWhQMFB6Wk1uc091N3VOQWFhZDA2ZXJadG5YbktLTEIybDN3cmZiSzNmMEJZ0gFTQVVfeXFMUFIySTliN05kLWRxdnhxX0l4bHB1bU5QUWdLOEMtdmtZaFAwUHpaTW5zT3U3dU5BYWFkMDZlclp0blhuS0tMQjJsM3dyZmJLM2YwQlk?oc=5",
 "urls": []
 },
+"a4d9ce06501a": {
+"coin": "",
+"src": "Investing.com",
+"srcs": [
+"Investing.com",
+"Investing.com India",
+"Quantisnow"
+],
+"t": 1797270271.606116,
+"t0": 1797268108.0,
+"tgtext": "",
+"title": "Hashdex Nasdaq CME Crypto Index ETF enters staking agreement with Figment",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUdiNDZnOTVDVGFMSDFDVDVkTV9qemgzZ09JdFJha2lYNzhXZGZQM2FDZGJNR3B1S3ZraWQ0STNmX0REZHlBLXZYZ1dnUWstRENMQVR2WTF3TE84X2VEd0Rud0FIWlRxb3pTUTJxNEczU0JZdTV4Z3lBWmhTTXh5cFFIUjBIR3hLcjZxaEZuNFRyZ3BFZXltNVRPajBxOWRna2J0b3lLMzMyMm5XMUtUNUFXVFEwcUxuTkMtUi15b2p3RXhyZXJqYQ?oc=5",
+"urls": []
+},
 "a61dcb588267": {
 "coin": "",
 "src": "Lookonchain",
@@ -2384,12 +2412,11 @@
 "src": "The Block",
 "srcs": [
 "Bitbo",
-"Bloomberg",
-"CoinMarketCap",
 "Cointelegraph",
-"The Block"
+"The Block",
+"Watcher.Guru"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797253028.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 $BTC over the past week.\n\nNews | Markets | YouTube",
 "title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
@@ -2573,11 +2600,11 @@
 "srcs": [
 "Crypto Briefing",
 "Cryptonews.net",
-"Watcher.Guru",
-"Wu Blockchain",
-"bloomingbit"
+"Cryptopolitan",
+"FinanceFeeds",
+"Watcher.Guru"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797251300.0,
 "tgtext": "JUST IN: Tether says it froze over $3.7 billion in illicit $USDT in 2026.\n\n@WatcherGuru\nTether Says It Froze More Than $3.7B in Illicit Assets in 2026, Including $1.7B Tied to Binance Hack\n\nTether said it froze more than $3.7 billion in illicit assets during 2026, including about $1.7 billion linked to the North Korea-attributed Binance hack and nearly $550 million in Iran-linked USDT. Over the past year, the company also blocked more than 3,800 wallets and said its cumulative secondary-market freezes now exceed $7.2 billion, with about $1.2 billion returned to rightful owners and law enforcement through reissuance. \u2014 link",
 "title": "Binance\u2019s USDC balance hits post-hack high as stablecoin flows turn positive",
@@ -2829,7 +2856,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797269651.209009,
+"t": 1797270271.606116,
 "t0": 1797264504.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa FBI disrupts one of the world's largest ransomware groups, Russia-based Akira, believed to be behind over 1,800 US cyberattacks and $400 million in ransom payments.\n\nAuthorities seized over $3,000,000 in cryptocurrency and took hundreds of servers and domains offline.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa FBI disrupts one of the world's largest ransomware groups, Russia-based Akira, believed to be behind over 1,800 US cyberattacks and $400 million in ransom payments.",
@@ -3063,7 +3090,6 @@
 "228d593dcf77": 0.012,
 "35545124b478": 0.159,
 "37a4ca8aa6d0": 0.044,
-"380dec98dea7": 0.017,
 "3e6ad48e1a52": 0.866,
 "4364be76e390": 0.031,
 "44043b0cc530": 0.085,
@@ -3071,120 +3097,33 @@
 "49eccc01f2bb": 0.185,
 "59250cd7c82a": 0.094,
 "5e7aeb6e113e": 0.106,
+"6e7dd020812f": 0.318,
 "71937e8f21fe": 0.559,
-"75d3e051082b": 0.742,
 "864184662ed2": 0.045,
-"95d7a7306b92": 0.426,
 "969ece2b65b7": 0.376,
 "a04c0da0f019": 0.16,
 "a389e99c3868": 0.232,
-"a4d9ce06501a": 0.226,
+"a4d9ce06501a": 0.369,
 "b40d082f9ec3": 0.197,
 "b6f713f1acb9": 0.154,
+"becb07c7f2a2": 0.076,
 "c04017680032": 0.105,
 "c66ef1e5f9c7": 0.113,
-"c702cfa166ac": 0.986,
-"dd9f4ee98063": 0.974,
+"c702cfa166ac": 0.993,
+"c9086ccbdd4c": 0.136,
+"dd9f4ee98063": 0.896,
 "e020aafb47d2": 0.041,
 "e57b05819f20": 0.217,
 "e903fce47fa6": 0.252,
 "e9c3e7d9eadd": 0.062,
 "ed8ca6ce3482": 0.079,
 "f1a336fa5a68": 0.084,
-"f2bb0fb9e64e": 0.047,
+"f2bb0fb9e64e": 0.026,
 "f62de399ff58": 0.034,
 "f6c90ebed4d8": 0.17,
 "ffaef4793132": 0.232
 },
 "sent": [
-{
-"e": [
-"ardoino",
-"paolo",
-"tether"
-],
-"k": [],
-"t": 1797086863.344005,
-"u": [
-"https://t.me/WatcherGuru/16734"
-],
-"w": [
-"ardoino",
-"bitcoin",
-"ceo",
-"cryptography",
-"paolo",
-"post",
-"quantum",
-"soon",
-"support",
-"tether"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1797092110.3972182,
-"u": [
-"https://t.me/WatcherGuru/16737"
-],
-"w": [
-"$10",
-"000",
-"2026",
-"bitcoin",
-"highest",
-"history",
-"liquidations",
-"long",
-"officially",
-"quarterly",
-"second",
-"surpass",
-"total"
-]
-},
-{
-"e": [
-"elon",
-"musk"
-],
-"k": [],
-"t": 1797093348.8957324,
-"u": [
-"https://t.me/cointelegraph/73892"
-],
-"w": [
-"100",
-"2028",
-"arriving",
-"elon",
-"musk",
-"probability",
-"puts",
-"superintelligence"
-]
-},
-{
-"e": [
-"saylor"
-],
-"k": [],
-"t": 1797097061.7969465,
-"u": [
-"https://t.me/cointelegraph/73893"
-],
-"w": [
-"bitcoin",
-"cryptography",
-"curve",
-"elliptic",
-"saylor",
-"secure"
-]
-},
 {
 "e": [
 "attacker",
@@ -3865,71 +3804,100 @@
 "tokens",
 "total"
 ]
+},
+{
+"e": [
+"cme",
+"figment",
+"hashdex",
+"index",
+"nasdaq"
+],
+"k": [
+"etf"
+],
+"t": 1797270271.606116,
+"u": [
+"https://news.google.com/rss/articles/CBMiowFBVV95cUxPaC1Cc1ExdzNmdE1Za3dITXRuc2pFVk5yUFU2ZlRiOF80bDVWQ3FJUUJfRzhrT2pqWG54R0I1STF3VUVjZ2ljY1B0ZHQ4eFltTDgxUFJVX19SYWJrc3I4cDBvYXczT2JCR2tFdEdKUmR2TEZjNUxMeE92ZmJkSktRS0x2b3NZTEg5Z3hJbF9ER1pxcEM0VVNONldSTm05dWQwZVlZ?oc=5",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUdiNDZnOTVDVGFMSDFDVDVkTV9qemgzZ09JdFJha2lYNzhXZGZQM2FDZGJNR3B1S3ZraWQ0STNmX0REZHlBLXZYZ1dnUWstRENMQVR2WTF3TE84X2VEd0Rud0FIWlRxb3pTUTJxNEczU0JZdTV4Z3lBWmhTTXh5cFFIUjBIR3hLcjZxaEZuNFRyZ3BFZXltNVRPajBxOWRna2J0b3lLMzMyMm5XMUtUNUFXVFEwcUxuTkMtUi15b2p3RXhyZXJqYQ?oc=5",
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxPakJZc2hWa05ZdGFxMFV5U3FLMUpVcFpFU3UzQXJqb2p5Q01yY0hsZTdwMjViUUFVRGw0dlZtd1BBSXdPanNqaTYwN016Ty1yWmcxeGw1bzA0ZTZRVE9SZ1R6MVBOUGQzLVdzdnk4bE9Pc1hDMVlYWGhORk9QSFI5TVZYdUkzbW9iTTdjR19vVGswbm1BUVVUWmxSRW1uNzNLZVVBOVBpNG1ULUpaVHVQN3dnSnFmY1lVYXlDYg?oc=5"
+],
+"w": [
+"agreement",
+"cme",
+"enters",
+"etf",
+"figment",
+"hashdex",
+"index",
+"nasdaq",
+"staking"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"c702cfa166ac",
+40,
+287,
+4
+],
+[
 "1681c9c3780d",
-43,
-241,
+42,
+251,
 3
 ],
 [
-"c702cfa166ac",
-54,
-277,
-6
-],
-[
 "dd9f4ee98063",
-69,
-306,
-5
+67,
+316,
+7
 ],
 [
 "3e6ad48e1a52",
 55,
-131,
+141,
 3
 ],
 [
 "2d0075956fde",
-13,
-346,
+12,
+356,
 1
 ],
 [
 "f0e0fe816313",
 16,
-86,
+96,
 1
 ],
 [
 "75d3e051082b",
-16,
-197,
+15,
+207,
 1
 ],
 [
 "0440402219a9",
-46,
-250,
+45,
+260,
 3
 ],
 [
 "71937e8f21fe",
 32,
-57,
+68,
 1
 ],
 [
 "5b0898145ab8",
-6,
-290,
+4,
+300,
 2
 ]
 ],
-"top_at": 1797269651.209009
+"top_at": 1797270271.606116
 }
