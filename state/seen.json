@@ -2,16 +2,11 @@
 "hacks": {},
 "init": true,
 "log": [
-1797086863.344005,
-1797092110.3972182,
-1797093348.8957324,
-1797097061.7969465,
-1797098914.1005685,
-1797104124.9141088,
 1797148928.9892542,
 1797155057.31408,
 1797158133.1518664,
-1797170636.428022
+1797170636.428022,
+1797207504.5006115
 ],
 "menu": {
 "0353aeb5d4a4": {
@@ -378,6 +373,19 @@
 "url": "https://t.me/wublockchainenglish/27150",
 "urls": []
 },
+"2038f54897fc": {
+"coin": "",
+"src": "Startup Fortune",
+"srcs": [
+"Startup Fortune"
+],
+"t": 1797207809.9161932,
+"t0": 1797194791.0,
+"tgtext": "",
+"title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78%",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGNlX2tVMlFkaHJNaGUyaDVmRnhlemlVSXMzZUVYbjVOd0s0dmpRNno0SGtQeml3aXhXa3l2WlQ5WXFvbmRlb1ZraVVPMExUdWJITEFhWTFuYVNFOFd3NVFFU01MLXIyWTluaG1oNDQzb0pCeFFLX2VBc0hYUjFiSVVIbWpBTWI5VUdGWWgtWmd4NjBKQVEtZ2lXV3pHQVlxMGo3R0JETGhsQQ?oc=5",
+"urls": []
+},
 "204e2837ffc5": {
 "coin": "",
 "src": "Cointelegraph",
@@ -716,7 +724,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797199321.0,
 "tgtext": "\u26a1 TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.\n\nNews | Markets | YouTube",
 "title": "TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.",
@@ -1084,7 +1092,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797187855.0,
 "tgtext": "",
 "title": "C4ADS says Megaspeed chip diversion case is just the tip of the iceberg",
@@ -1924,7 +1932,7 @@
 "srcs": [
 "BeInCrypto"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797197355.0,
 "tgtext": "",
 "title": "US Leveraged Chip ETFs Repeat Korea's $12 Billion Wipeout",
@@ -2269,7 +2277,7 @@
 "srcs": [
 "www.onlinemarketplaces.com"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797195131.0,
 "tgtext": "",
 "title": "Reitium's Thomas Park Pitches Portals $100 Property Shares For Unconverted Leads",
@@ -2364,12 +2372,11 @@
 "coin": "",
 "src": "The Block",
 "srcs": [
-"BigGo Finance",
 "PrimeXBT",
 "The Block",
 "bloomingbit"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797191340.0,
 "tgtext": "",
 "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
@@ -2498,21 +2505,6 @@
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcUUxaEh3Y0V5bk5XRjNDMFNadTZ6eVlqS0NKb0FiaVVlLTV5aWlORmpTS2JHZG05dElaMVFUcEotdzBab0NPYjZYNW1WcDI5TlVVeWhQSmdjMmN5VlZabVVndlFJVDIwYjdDV01BMDg0QzhUTWNOQkRWY0RqZ2dsSUl3Zm1uYzRDTGhLX1ZCQnNxMnhmaWV4cTlUMVdhWlNyMkhuTUVxdjlkU2trOGZ3TUJhbV93Wm82dk9vZGF4bk8?oc=5",
 "urls": []
 },
-"d396ec3181fe": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797034417.344596,
-"t0": 1797019179.0,
-"tgtext": "",
-"title": "Ledger finds 7 more apps affected by private key vulnerability",
-"url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"urls": [
-"https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "d57019298d95": {
 "coin": "ethereum",
 "src": "Kriptofoni",
@@ -2586,7 +2578,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797202663.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.",
@@ -2889,7 +2881,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797205648.0,
 "tgtext": "",
 "title": "Binance XRP long liquidations averaged $772,200 over seven days through Dec. 12, down 89.5% from the prior week.",
@@ -2998,11 +2990,24 @@
 "srcs": [
 "www.mcgoo.com.au"
 ],
-"t": 1797207195.7646062,
+"t": 1797207809.9161932,
 "t0": 1797199975.0,
 "tgtext": "",
 "title": "$67 Million Through Stolen IDs \u2014 Epoch Times Man Jailed",
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWF5dktDN3JYNmszaWlKUUx2SWNrcFNOZVpYQWlRaUpJVGhDSjhtdnpjRVRDTE1jbnlmaXA4d1FQUXpkLW9pb3pCYlFEVTNlQ3lvMDFsU1I0R3NGeEdjUEdVa2Y1Z2NMN3RMdWhtWmtOSWtFc3gySWduV08wOHk0UUVoSWY?oc=5",
+"urls": []
+},
+"fd9fa6314955": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797207809.9161932,
+"t0": 1797207207.0,
+"tgtext": "Exclusive: Inside Binance\u2019s 2019 7,000 BTC Hack \u2014 How an Employee\u2019s Lie and Security Failures Led to the Breach\n\nA former Binance security employee who investigated the exchange\u2019s 2019 hack told WuBlockchain that the security team had detected signs of intrusion as early as April 13.\n\nHowever, one employee falsely claimed that a compromised computer was a personal device, allowing it to escape a company-wide reimaging effort.\n\nA DevOps employee also failed to reset a shared plaintext JumpServer administrator password, while the administrator account had no 2FA enabled.\n\nAccording to the former employee, attackers ultimately compromised the production environment and inserted 70 withdrawal requests of 100 BTC each, draining nearly all of Binance\u2019s hot wallet assets.\n\nThe former employee described the incident as \u201csuccessful detection, failed response.\u201d Binance acknowledged to WuBlockchain shortcomings in asset management, access and password management, and cross-team incident response, saying the seven-year-old incident should be revisited so the industry can learn from it. \u2014 link",
+"title": "Exclusive: Inside Binance\u2019s 2019 7,000 BTC Hack \u2014 How an Employee\u2019s Lie and Security Failures Led to the Breach",
+"url": "https://t.me/wublockchainenglish/27154",
 "urls": []
 },
 "fe369fb61c0e": {
@@ -3027,10 +3032,10 @@
 "quant-network": 1797105965.75649
 },
 "probs": {
-"05301a5d72ed": 0.672,
 "07c0fa0bb809": 0.056,
 "1118565f3e2c": 0.035,
 "143fe75dbf4b": 0.076,
+"2038f54897fc": 0.376,
 "277d75dff625": 0.108,
 "32a7a304c74f": 0.039,
 "3d82a78cb324": 0.139,
@@ -3042,18 +3047,19 @@
 "83bdbee13a97": 0.034,
 "8d17c6308b1e": 0.029,
 "98b538e32242": 0.021,
+"9dbe4f9194fe": 0.04,
 "9e60ef16a5b1": 0.114,
 "acdbc23ea729": 0.047,
 "b532ede50186": 0.025,
 "b573023848e1": 0.054,
 "b5d79651d62b": 0.108,
 "b869bb0c0468": 0.014,
-"be8ddcf272c4": 0.499,
+"be8ddcf272c4": 0.662,
 "c0d19f78c815": 0.059,
 "c4dc5e9d328e": 0.074,
 "cb36c2952cf2": 0.015,
 "cb6dfa91f4aa": 0.061,
-"cdf369d59e3d": 0.01,
+"cdf369d59e3d": 0.019,
 "ce872487298c": 0.01,
 "cf0f6a51fff5": 0.042,
 "daf5266745fe": 0.137,
@@ -3061,209 +3067,10 @@
 "ea14079a6df8": 0.046,
 "f3530f3c86af": 0.464,
 "fc64df078148": 0.206,
-"fc9d2b800eec": 0.032
+"fc9d2b800eec": 0.032,
+"fd9fa6314955": 0.914
 },
 "sent": [
-{
-"e": [
-"blackrock"
-],
-"k": [],
-"t": 1796998364.3295043,
-"u": [
-"https://t.me/lookonchainchannel/11560"
-],
-"w": [
-"$197",
-"$230m",
-"136",
-"579",
-"933",
-"blackrock",
-"btc",
-"consecutive",
-"days",
-"eth",
-"inflows",
-"seen",
-"totaling"
-]
-},
-{
-"e": [
-"nvidia",
-"trump"
-],
-"k": [],
-"t": 1797002713.0838618,
-"u": [
-"https://t.me/cointelegraph/73880"
-],
-"w": [
-"administration",
-"both",
-"chip",
-"export",
-"handling",
-"intelligence",
-"lawmakers",
-"nvidia",
-"officials",
-"parties",
-"policies",
-"question",
-"seeking",
-"sensitive",
-"trump"
-]
-},
-{
-"e": [
-"anthropic",
-"ecc",
-"fdic",
-"finalizes",
-"find",
-"flaw",
-"issuer",
-"nasdaq",
-"openai",
-"plans",
-"platform",
-"reportedly",
-"rules",
-"stablecoin",
-"stock",
-"tokenized",
-"trading",
-"weekly",
-"wublockchain"
-],
-"k": [],
-"t": 1797003335.4267035,
-"u": [
-"https://t.me/wublockchainenglish/27140",
-"https://t.me/WatcherGuru/16719"
-],
-"w": [
-"anthropic",
-"ecc",
-"etc",
-"fdic",
-"finalizes",
-"find",
-"flaw",
-"issuer",
-"nasdaq",
-"openai",
-"plans",
-"platform",
-"reportedly",
-"rules",
-"stablecoin",
-"stock",
-"tokenized",
-"trading",
-"weekly",
-"wublockchain"
-]
-},
-{
-"e": [
-"armstrong",
-"brian",
-"coinbase",
-"gdp"
-],
-"k": [],
-"t": 1797007046.9255972,
-"u": [
-"https://t.me/cointelegraph/73882"
-],
-"w": [
-"armstrong",
-"brian",
-"build",
-"can",
-"ceo",
-"coinbase",
-"companies",
-"countries",
-"education",
-"gdp",
-"grow",
-"how",
-"people",
-"privatizing",
-"products",
-"start",
-"teaching",
-"their",
-"young"
-]
-},
-{
-"e": [
-"goldman",
-"income",
-"premium",
-"sachs"
-],
-"k": [
-"etf"
-],
-"t": 1797009244.245035,
-"u": [
-"https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWFVNmRXZDE3WkZUdHNJVWhzcW1lZFI2VGJTMnhKYnRUNU5QejgwMW44Zml2ZU45LWRfZEV6T0hhOF9MR2JPY1NGSzVLX1pNMm40RzlSSF8xc2xGOU9Fejc2dGhaOUlIek8wRXhTbUROZnZUb0hEX3BhTGI3RGdTSzhvMHpsUWpiaWo2Q0h1aGxobUZNNy1uazVTVFdqM1RuakE?oc=5",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxQUC1DcDFoUUdsaFo5UmJZcXUtaXNXaDFBMnM3enNuMW92NFZpVE5teThUbEludEhvM1RPX2ZqMlRQX0pXR0tnYll0c3dWRTZXOVU2M2xYekN6aU16M3M0TXFZNlVEcG9idDlGVUdHVExOVDVRT1J2SkNWOUFmSlF6R0J4aTVYWTDSAYwBQVVfeXFMTnVWQ3dsbFBGdHF2Y2FDTHFWOFBqcUIxcHk3UlZ3dEl0RWNSb1h5RnFyRV9WUFRjVnhxQUx5UFNSQTE2TXlkMnlSTWh4V2dReWZXRmkzUzFfZHdUWWNxWk4xYzFSS19TNThoVjQxZnd2WmF1cEpYNjBrS1hZMnZ0R0FDc1ZnbnpBcjdKMEo?oc=5",
-"https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
-"https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
-"https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWp5anJXRFo0V21hZDV5XzNXWVRvanI4NTBIelRPdEt3OUEtUFdsTEl6Vlh0NFg5R2xMUzFvbVdfVjFsU0FDZHRDLXdYb2g2a0NIR1BfV2N4QWE5RzdmLUhXbS1VUWtPZXhCM05Wc3liSEpzOEx5cjBOVl9SZFdUSmFJc2NodmdSdVNrSEk2YUxMMjdW?oc=5",
-"https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2szdWg1Z2lLdjBCMDZQNHBFU1FTYmJyMC1KM3UwR2JadWY2VWRDdVdoODFraV9BNDVjM1dlOGRrZi1XSUVXQ3lfNjlxdndJUkQxR3RfYlRIeW5EeXdvaXZhTVVlZjRPdDhnaGlQWmlwUzBuOEZJN1UwMjN5dHlwaXdiVzd6TGdRaWc?oc=5"
-],
-"w": [
-"asking",
-"bitcoin",
-"etf",
-"goldman",
-"income",
-"premium",
-"proposed",
-"registration",
-"sachs",
-"sec",
-"withdraw"
-]
-},
-{
-"e": [
-"christopher",
-"fed",
-"governor",
-"waller"
-],
-"k": [],
-"t": 1797017773.0813017,
-"u": [
-"https://t.me/WatcherGuru/16727"
-],
-"w": [
-"bros",
-"building",
-"central",
-"christopher",
-"fed",
-"goal",
-"gone",
-"governor",
-"institutions",
-"long",
-"outside",
-"system",
-"trustless",
-"waller"
-]
-},
 {
 "e": [
 "arthur",
@@ -3738,71 +3545,108 @@
 "survive",
 "vitalik"
 ]
+},
+{
+"e": [
+"binance",
+"breach",
+"employee",
+"exclusive",
+"failures",
+"hack",
+"inside",
+"led",
+"lie",
+"security"
+],
+"k": [
+"hack"
+],
+"t": 1797207504.5006115,
+"u": [
+"https://t.me/wublockchainenglish/27154"
+],
+"w": [
+"000",
+"2019",
+"binance",
+"breach",
+"btc",
+"employee",
+"exclusive",
+"failures",
+"hack",
+"how",
+"inside",
+"led",
+"lie",
+"security"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"05301a5d72ed",
-42,
-355,
-2
+"fd9fa6314955",
+43,
+10,
+1
 ],
 [
 "be8ddcf272c4",
-58,
-264,
-4
+47,
+274,
+3
 ],
 [
 "f3530f3c86af",
 41,
-26,
+36,
+1
+],
+[
+"2038f54897fc",
+51,
+217,
 1
 ],
 [
 "fc64df078148",
 41,
-120,
+131,
 1
 ],
 [
 "3d82a78cb324",
 18,
-131,
+141,
 1
 ],
 [
 "56edccd3c301",
 0,
-322,
+333,
 1
 ],
 [
 "daf5266745fe",
 10,
-76,
+86,
 1
 ],
 [
 "9e60ef16a5b1",
 25,
-164,
+174,
 1
 ],
 [
 "b5d79651d62b",
-8,
-201,
+6,
+211,
 1
-],
-[
-"277d75dff625",
-54,
-215,
-2
 ]
 ],
-"top_at": 1797207195.7646062
+"top_at": 1797207809.9161932
 }
