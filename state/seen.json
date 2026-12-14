@@ -379,7 +379,7 @@
 "srcs": [
 "Startup Fortune"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797194791.0,
 "tgtext": "",
 "title": "Reflect freezes eHYUSD withdrawals after the Hylo exploit cuts its value by 78%",
@@ -724,7 +724,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797199321.0,
 "tgtext": "\u26a1 TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.\n\nNews | Markets | YouTube",
 "title": "TODAY: CZ says BNB Chain's post-quantum migration is moving along, with a demo prototype ready and testnet coming soon.",
@@ -1092,7 +1092,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797187855.0,
 "tgtext": "",
 "title": "C4ADS says Megaspeed chip diversion case is just the tip of the iceberg",
@@ -1926,13 +1926,29 @@
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVjNzQml6bldpNk9oeGZEQjJqNDFiZkl1bHdieEpPZ0xGN1IxLUhSa0VJdE5MSmFpb1VGUjZpaldydTVxYXF3eWk2T2M0OVJ1RFhWRE04c2dSSXhnVHN0ZUp5ckI1d3RHRUN2X1VoT1ZQdFJfZmc?oc=5",
 "urls": []
 },
+"9d949b6dfcf6": {
+"coin": "ripple",
+"src": "Pluang",
+"srcs": [
+"CryptoQuant",
+"Cryptonews.net",
+"Pluang",
+"www.tokenpost.com"
+],
+"t": 1797209038.556237,
+"t0": 1797192384.0,
+"tgtext": "",
+"title": "Binance XRP long liquidations averaged $772,200 over seven days through Dec. 12, down 89.5% from the prior week.",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EM3Y1VVZ2bE56WmhLZnVXTVNVZjBXc0dKRjlhUVFjMnd3WUtObGxoOWRGOFkxMVNXejc5dVphb0pKMlJrWVVMRWZ1Z19ELXNkbWFmaDdzTmZPVEo4Rk1EY1ExNUtJUFpXODd4OENpZUlfWFdwcF95aU5nUmhvQQ?oc=5",
+"urls": []
+},
 "9e60ef16a5b1": {
 "coin": "",
 "src": "BeInCrypto",
 "srcs": [
 "BeInCrypto"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797197355.0,
 "tgtext": "",
 "title": "US Leveraged Chip ETFs Repeat Korea's $12 Billion Wipeout",
@@ -2377,7 +2393,7 @@
 "The Block",
 "bloomingbit"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797191340.0,
 "tgtext": "",
 "title": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
@@ -2579,7 +2595,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797202663.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.",
@@ -2796,7 +2812,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1797205661.6966684,
+"t": 1797209038.556237,
 "t0": 1797200420.0,
 "tgtext": "",
 "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
@@ -2991,7 +3007,7 @@
 "srcs": [
 "www.mcgoo.com.au"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797199975.0,
 "tgtext": "",
 "title": "$67 Million Through Stolen IDs \u2014 Epoch Times Man Jailed",
@@ -3004,7 +3020,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797208424.3163753,
+"t": 1797209038.556237,
 "t0": 1797207207.0,
 "tgtext": "Exclusive: Inside Binance\u2019s 2019 7,000 BTC Hack \u2014 How an Employee\u2019s Lie and Security Failures Led to the Breach\n\nA former Binance security employee who investigated the exchange\u2019s 2019 hack told WuBlockchain that the security team had detected signs of intrusion as early as April 13.\n\nHowever, one employee falsely claimed that a compromised computer was a personal device, allowing it to escape a company-wide reimaging effort.\n\nA DevOps employee also failed to reset a shared plaintext JumpServer administrator password, while the administrator account had no 2FA enabled.\n\nAccording to the former employee, attackers ultimately compromised the production environment and inserted 70 withdrawal requests of 100 BTC each, draining nearly all of Binance\u2019s hot wallet assets.\n\nThe former employee described the incident as \u201csuccessful detection, failed response.\u201d Binance acknowledged to WuBlockchain shortcomings in asset management, access and password management, and cross-team incident response, saying the seven-year-old incident should be revisited so the industry can learn from it. \u2014 link",
 "title": "Exclusive: Inside Binance\u2019s 2019 7,000 BTC Hack \u2014 How an Employee\u2019s Lie and Security Failures Led to the Breach",
@@ -3035,11 +3051,10 @@
 "probs": {
 "07c0fa0bb809": 0.056,
 "1118565f3e2c": 0.035,
-"143fe75dbf4b": 0.076,
 "2038f54897fc": 0.478,
-"277d75dff625": 0.108,
 "32a7a304c74f": 0.039,
 "3d82a78cb324": 0.139,
+"40fab4066a37": 0.046,
 "46ba72c31404": 0.015,
 "4c2b49fc8719": 0.014,
 "56edccd3c301": 0.137,
@@ -3049,22 +3064,23 @@
 "83bdbee13a97": 0.034,
 "8d17c6308b1e": 0.029,
 "98b538e32242": 0.021,
+"9d949b6dfcf6": 0.15,
 "9dbe4f9194fe": 0.04,
 "9e60ef16a5b1": 0.114,
 "acdbc23ea729": 0.047,
-"b532ede50186": 0.025,
+"b532ede50186": 0.064,
 "b573023848e1": 0.054,
 "b5d79651d62b": 0.108,
 "be8ddcf272c4": 0.499,
 "c0d19f78c815": 0.073,
-"c4dc5e9d328e": 0.074,
+"c4dc5e9d328e": 0.092,
 "cb36c2952cf2": 0.015,
 "cb6dfa91f4aa": 0.053,
 "cdf369d59e3d": 0.019,
 "cf0f6a51fff5": 0.053,
 "daf5266745fe": 0.137,
 "ea14079a6df8": 0.046,
-"f3530f3c86af": 0.464,
+"eb46dac7ae07": 0.116,
 "f9a960c9e72a": 0.02,
 "fc64df078148": 0.206,
 "fc9d2b800eec": 0.032,
@@ -3590,63 +3606,63 @@
 [
 "fd9fa6314955",
 43,
-20,
+31,
 1
 ],
 [
 "be8ddcf272c4",
-56,
-285,
+54,
+295,
 4
 ],
 [
 "2038f54897fc",
-49,
-227,
-1
-],
-[
-"f3530f3c86af",
-41,
-46,
+48,
+237,
 1
 ],
 [
 "fc64df078148",
 41,
-141,
+151,
 1
+],
+[
+"9d949b6dfcf6",
+65,
+278,
+4
 ],
 [
 "3d82a78cb324",
 18,
-152,
+162,
 1
 ],
 [
 "56edccd3c301",
 0,
-343,
+353,
 1
 ],
 [
 "daf5266745fe",
 10,
-96,
+106,
+1
+],
+[
+"eb46dac7ae07",
+20,
+144,
 1
 ],
 [
 "9e60ef16a5b1",
-25,
-184,
-1
-],
-[
-"b5d79651d62b",
-5,
-222,
+24,
+195,
 1
 ]
 ],
-"top_at": 1797208424.3163753
+"top_at": 1797209038.556237
 }
