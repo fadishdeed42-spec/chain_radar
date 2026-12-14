@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797155057.31408,
-1797158133.1518664,
 1797170636.428022,
 1797207504.5006115,
 1797212420.2109807,
@@ -21,7 +19,7 @@
 "The Block",
 "The Defiant"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797233750.0,
 "tgtext": "\ud83d\udea8 ALERT: Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.\n\nNews | Markets | YouTube",
 "title": "Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.",
@@ -157,12 +155,12 @@
 ]
 },
 "1040bdaf1a4e": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797231240.0,
 "tgtext": "Strategy Spends $2.02B on STRC Buybacks in Q4, Over Five Times Its Bitcoin Purchases\n\nStrategy co-founder Michael Saylor again posted a Bitcoin purchase tracker, hinting at a seventh consecutive week of purchases. SEC filings show that from October 1 to December 6, Strategy spent $2.02 billion repurchasing approximately 20.5 million STRC preferred shares, versus $378.3 million on Bitcoin. Strategy holds 853,000 BTC at a total cost of $64.32 billion, with unrealized losses of approximately $23.5 billion at $47,800 per BTC. The company said its reserves would still cover STRC's face value and senior claims even if Bitcoin fell 74% to $12,309. \u2014 link",
 "title": "Strategy Spends $2.02B on STRC Buybacks in Q4, Over Five Times Its Bitcoin Purchases",
@@ -670,12 +668,14 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797244418.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf9 JUST IN: Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.\n\nNews | Markets | YouTube",
 "title": "Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.",
 "url": "https://t.me/cointelegraph/73912",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "3a643158a5bf": {
 "coin": "",
@@ -1108,19 +1108,6 @@
 "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
 ]
 },
-"5c8fd037b667": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797073368.1235123,
-"t0": 1797052037.0,
-"tgtext": "Highlight Clip: Nic Carter: Bitcoin May Have Only 18 Months to Become Quantum-Resistant in a Worst-Case Scenario\n\nNic Carter: Bitcoin May Have Only 18 Months to Become Quantum-Resistant in a Worst-Case Scenario\n\nCastle Island Ventures founding partner Nic Carter said in a December 7 interview with threadguy that Bitcoin could have only about 18 months to respond if cryptographic attacks follow the historical pattern of attacks on the discrete logarithm problem. His research found that in some past cases, cryptographic security declined by an average of around 15 bits per year after an initial breakthrough. Under several assumptions, an attack requiring trillions of dollars in GPU resources today could cost about $1 billion a year later and just a few million dollars the following year. However, Carter stressed that the details of any such attack remain unknown, and the 18-month timeline is only a hypothetical projection. \u2014 link",
-"title": "Highlight Clip: Nic Carter: Bitcoin May Have Only 18 Months to Become Quantum-Resistant in a Worst-Case Scenario",
-"url": "https://t.me/wublockchainenglish/27146",
-"urls": []
-},
 "5d3b7fa5a0f3": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -1530,6 +1517,19 @@
 "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"7bf7bf4bd675": {
+"coin": "",
+"src": "24/7 Wall St.",
+"srcs": [
+"24/7 Wall St."
+],
+"t": 1797246174.5271788,
+"t0": 1797243720.0,
+"tgtext": "",
+"title": "\"Cash Will Be King.\" Robert Kiyosaki Is Raising Cash As He Makes Grim Prediction: \"I Anticipate The World Economy To Crash\"",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM24tN1BqYzBWUWdCWHV5LXJmdDQ0LUJXN0Y3QW1HZDlkWnhjNlFTYUhQdXY1RWEwcHBLWF9yYTluQ0JLbm4tT1ZEamdXNUNRTEtRaTFNd0ZqbTdZSzZpb1hXY0ZlSlA1YXVDUUZ2akcxU2JCQUhBQlRoTnc5MmNZSDlPdUN2LXpRbzI1YlV6WkM1aTZJcFBNby1RQ2lHNlRCZVZUeGRwUVgzMXJSbktvOVd1U2g2Q2VlY1BjcUowQk9KSjRaRTNRMmVGYUxHQWFkQk9ITWNuSHBNUS1FZ2x6Z191N2hjZmxNVkFtTFdGZUJQUVU?oc=5",
+"urls": []
+},
 "7c2382c20ecf": {
 "coin": "bitcoin",
 "src": "Cryptonews.net",
@@ -1581,7 +1581,7 @@
 "The Block",
 "Traders Union"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797236282.0,
 "tgtext": "",
 "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
@@ -1752,7 +1752,7 @@
 "OnlineKhabar English News",
 "The Himalayan Times"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797238432.0,
 "tgtext": "",
 "title": "Two arrested in Chitwan over alleged cryptocurrency transactions worth Rs 39.1 million",
@@ -1828,12 +1828,12 @@
 "urls": []
 },
 "95d7a7306b92": {
-"coin": "",
+"coin": "bitcoin",
 "src": "CoinDesk",
 "srcs": [
 "CoinDesk"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797229794.0,
 "tgtext": "",
 "title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
@@ -2145,7 +2145,7 @@
 "srcs": [
 "varindia"
 ],
-"t": 1797244939.603911,
+"t": 1797245864.69504,
 "t0": 1797234863.0,
 "tgtext": "",
 "title": "Hackers Exploit Dead People\u2019s Identities in US Cyberattack",
@@ -2571,13 +2571,13 @@
 "urls": []
 },
 "d757949ca8d1": {
-"coin": "",
+"coin": "bitcoin",
 "src": "bloomingbit",
 "srcs": [
 "PrimeXBT",
 "bloomingbit"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797231391.0,
 "tgtext": "",
 "title": "10x Research Says Bitcoin Forced Liquidations Are Ending, Puts This Cycle\u2019s Low at $40,864",
@@ -2656,12 +2656,12 @@
 ]
 },
 "e26586f59b63": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797229553.0,
 "tgtext": "\ud83d\udea8 LATEST: Nearly $1B in dormant 2009\u20132010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.\n\nNews | Markets | YouTube",
 "title": "Nearly $1B in dormant 2009\u20132010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.",
@@ -3050,12 +3050,12 @@
 "urls": []
 },
 "fc67b15f9457": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Lookonchain",
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797245555.2849495,
+"t": 1797246174.5271788,
 "t0": 1797244897.0,
 "tgtext": "A Bitcoin OG wallet just moved all 700 $BTC($32.76M) after over 13 years of dormancy, possibly to #GalaxyDigital to sell.\n\nThe wallet received 700 $BTC from #MtGox 13+ years ago when #Bitcoin was trading at $123.\n\nThat's a $32.7M profit and a 380x return!\n\nhttps://arkm.com/explorer/address/1EsSSgpJorNT2mjCLn9PtyJt2DxrhBk5LV",
 "title": "A Bitcoin OG wallet just moved all 700 BTC($32.76M) after over 13 years of dormancy, possibly to GalaxyDigital to sell.",
@@ -3124,49 +3124,50 @@
 "movers": {
 "bitway": 1797026742.9210713,
 "crypto-com-chain": 1797235448.1418965,
-"quant-network": 1797105965.75649
+"quant-network": 1797105965.75649,
+"rain": 1797246174.5271788
 },
 "probs": {
 "023d8aa54c2d": 0.879,
-"0e1fecc87e62": 0.074,
-"1040bdaf1a4e": 0.651,
-"25eabd5b3ae9": 0.236,
-"284fd5452793": 0.055,
-"2c8cb223a19a": 0.178,
+"1040bdaf1a4e": 0.587,
+"284fd5452793": 0.043,
+"2c8cb223a19a": 0.141,
+"384d03c75441": 0.484,
 "396571c4b690": 0.124,
-"3a88b92ffbd5": 0.13,
-"411be3b55ef7": 0.169,
-"43356b16049b": 0.051,
-"4b0c63c9cf8e": 0.106,
-"4df25e785daf": 0.063,
-"4f9fa4170a64": 0.031,
+"411be3b55ef7": 0.134,
+"43356b16049b": 0.039,
+"4b0c63c9cf8e": 0.083,
+"4df25e785daf": 0.049,
+"4f9fa4170a64": 0.024,
 "50246c01985c": 0.044,
-"510bf04dd52d": 0.051,
-"575f1f30c69f": 0.023,
-"60fa9b4cc9a4": 0.079,
-"64f1607d1e89": 0.101,
+"510bf04dd52d": 0.03,
+"575f1f30c69f": 0.018,
+"64f1607d1e89": 0.079,
 "6d4ba32ed4f5": 0.026,
+"7bf7bf4bd675": 0.303,
 "7d2f4713856a": 0.472,
 "825337f0ede7": 0.044,
-"868cb8a4d316": 0.038,
+"868cb8a4d316": 0.022,
 "8d8937f428c1": 0.412,
-"912af1f82da4": 0.055,
+"90cb511fce04": 0.047,
+"912af1f82da4": 0.043,
 "93ce2db721d6": 0.051,
-"949259f0c2b4": 0.078,
+"949259f0c2b4": 0.061,
+"95880d92dff5": 0.023,
 "a1cbdc28474a": 0.047,
 "b10f310b9be2": 0.079,
-"b25d8a111123": 0.034,
+"b25d8a111123": 0.026,
 "b30292f94479": 0.277,
 "b8dee6565237": 0.045,
-"d2f2fbd12557": 0.341,
-"d466743d85b7": 0.031,
-"d757949ca8d1": 0.368,
-"d7e7016b22b4": 0.06,
-"e26586f59b63": 0.418,
+"d2f2fbd12557": 0.222,
+"d466743d85b7": 0.024,
+"d757949ca8d1": 0.308,
+"d7e7016b22b4": 0.046,
+"e26586f59b63": 0.353,
 "ea0fbf82542c": 0.261,
 "f762c832926b": 0.152,
-"fb4cc514468e": 0.045,
-"fc67b15f9457": 0.986
+"fb4cc514468e": 0.035,
+"fc67b15f9457": 0.841
 },
 "sent": [
 {
@@ -3835,65 +3836,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"fc67b15f9457",
-16,
-11,
-1
-],
-[
 "023d8aa54c2d",
-53,
-197,
+52,
+207,
 3
 ],
 [
+"fc67b15f9457",
+16,
+21,
+1
+],
+[
 "1040bdaf1a4e",
-18,
-239,
+16,
+249,
 1
 ],
 [
 "384d03c75441",
-10,
-19,
-1
-],
-[
-"95d7a7306b92",
-9,
-263,
+18,
+29,
 1
 ],
 [
 "7d2f4713856a",
 68,
-155,
+165,
 4
 ],
 [
-"e26586f59b63",
-14,
-267,
+"95d7a7306b92",
+8,
+273,
 1
 ],
 [
 "8d8937f428c1",
 64,
-119,
+129,
 4
 ],
 [
+"e26586f59b63",
+13,
+277,
+1
+],
+[
 "d757949ca8d1",
-42,
-236,
+41,
+246,
 2
 ],
 [
-"d2f2fbd12557",
+"7bf7bf4bd675",
 20,
-159,
-2
+41,
+1
 ]
 ],
-"top_at": 1797245555.2849495
+"top_at": 1797246174.5271788
 }
