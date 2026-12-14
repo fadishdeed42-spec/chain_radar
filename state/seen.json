@@ -12,7 +12,8 @@
 1797248343.8530564,
 1797249273.6847715,
 1797250825.6539176,
-1797253302.1242213
+1797253302.1242213,
+1797254231.7724955
 ],
 "menu": {
 "023d8aa54c2d": {
@@ -23,7 +24,7 @@
 "The Block",
 "The Defiant"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797233750.0,
 "tgtext": "\ud83d\udea8 ALERT: Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.\n\nNews | Markets | YouTube",
 "title": "Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.",
@@ -366,19 +367,6 @@
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1QtaXJGRjBCaEdqbjhRTFkxdGFYQVlsRWlmeF83VnVJQW5SVGJkYzVmY0RIbHNwVHloS2I2N1NwVmxVTjRGWjhxcFlrVUVoVDFJVU56NjBBSHlTRVJ4NzNuTmJqeHo5V0NDY1BzRXZXREtvS0lqRVJ1S2szZzhqcW00ZWNIWW5qcjFpQk9VUmltYjFiYVl5Sl80VQ?oc=5",
 "urls": []
 },
-"22aace45219b": {
-"coin": "bitcoin",
-"src": "Yahoo Finance",
-"srcs": [
-"Yahoo Finance"
-],
-"t": 1797080991.4034073,
-"t0": 1797076500.0,
-"tgtext": "",
-"title": "Citi Says Bitcoin\u2019s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5",
-"urls": []
-},
 "2496ba1648a3": {
 "coin": "bitcoin",
 "src": "TradingView",
@@ -463,6 +451,19 @@
 "url": "https://t.me/WatcherGuru/16737",
 "urls": []
 },
+"27f77a159d25": {
+"coin": "tether",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797254231.7724955,
+"t0": 1797254002.0,
+"tgtext": "JUST IN: Tether says it froze over $3.7 billion in illicit $USDT in 2026.\n\n@WatcherGuru",
+"title": "Tether says it froze over $3.7 billion in illicit USDT in 2026.",
+"url": "https://t.me/WatcherGuru/16756",
+"urls": []
+},
 "28f378c2ac56": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -527,7 +528,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797248909.0,
 "tgtext": "\ud83d\udea8 ALERT: A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.\n\nResearcher lostfnm says it affects iOS 15.0 through 27.3 RC and remains unpatched.\n\nCrypto wallets storing data outside Apple\u2019s Keychain could be exposed, though no thefts have been reported.\n\nNews | Markets | YouTube",
 "title": "A public iPhone exploit, \u201cHotd0g,\u201d lets malicious apps bypass iOS\u2019s sandbox and access other apps\u2019 files.",
@@ -667,13 +668,26 @@
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzZCbVNHZjhtZjJscnVha0dtMVNZV2JiX0RLSU9Mc0F2Nkg4Sm5zOGQtazM2czI3YjFCaE1xaXdWeXVsUHJrbWNjTVloNlZBZ093M0VNckFTbDZNdTAtb0x2cENYbTFBcWR6VHJBSW5wVlFIZWJsVFpzQlZZbjJrSVJ5XzloZnNzTHgtLVVncEtqVXBUY29rb2tmR0FYcXMzYWJZMDdHNUNjTVdxcWVoMFVURUZaLUhPa3o2Z0pLaDdDOVk?oc=5",
 "urls": []
 },
+"378fa64111a8": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797254231.7724955,
+"t0": 1797253618.0,
+"tgtext": "Strategy Raises $364.9M From MSTR Sales, Uses $307.2M for STRC Buybacks and $23.8M for Bitcoin\n\nStrategy sold 5.55 million MSTR shares for $364.9 million from December 7 to 13, using $307.2 million to repurchase 3.34 million STRC shares, $23.8 million to buy 500 BTC at an average price of $47,590, and $33.9 million for USD Cash. The company now holds 853,500 BTC acquired for about $64.35 billion at an average cost of $75,392. Strategy also increased its digital credit securities repurchase authorization from $4 billion to $5 billion, with $1.29 billion remaining available as of December 13. \u2014 link",
+"title": "Strategy Raises $364.9M From MSTR Sales, Uses $307.2M for STRC Buybacks and $23.8M for Bitcoin",
+"url": "https://t.me/wublockchainenglish/27161",
+"urls": []
+},
 "384d03c75441": {
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797244418.0,
 "tgtext": "\ud83c\uddee\ud83c\uddf9 JUST IN: Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.\n\nNews | Markets | YouTube",
 "title": "Bitwise plans to list 10 crypto ETPs for retail investors on Italy\u2019s stock exchange on Jan. 11, pending approval.",
@@ -688,7 +702,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797253607.9135523,
+"t": 1797253922.390419,
 "t0": 1797232462.0,
 "tgtext": "Highlight Clip: Fields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies\n\nFields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies\n\nIn a December 10, 2026 appearance on The Daily Show, Fields Medalist Terence Tao said breaking encryption used in cryptocurrencies or on the internet amounts to solving complex mathematical puzzles. Companies have invested hundreds of millions of dollars in improving AI\u2019s ability to solve math problems, raising concerns that these tools could also solve some cryptographic puzzles. He said no major breach had occurred so far, but the risks warranted attention. Some cryptocurrencies could be compromised, he added, though the issues might still be fixed. \u2014 link",
 "title": "Highlight Clip: Fields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies",
@@ -752,6 +766,24 @@
 "title": "Binance 2019 Hack: Former Employee Details Security Gaps",
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWDZZSTd6ZndscjAtSDZvUlRWMkgxZktMdVpSWkJucHdrcTRvbm5STUh5RVRwM3ptc1RxcE9hSHRWQ1Uyb1kxZlh0RzNKOFhrUkV4NzV5ajhFcGhjSTFvU1pDZnUya0JxX19meUhfYzg1ZEdpeGlER3BvY1MzQVJSc2VFQURySFFf?oc=5",
 "urls": []
+},
+"411be3b55ef7": {
+"coin": "bitcoin",
+"src": "TradingView",
+"srcs": [
+"Cointelegraph",
+"The Block",
+"TradingView",
+"Watcher.Guru"
+],
+"t": 1797254231.7724955,
+"t0": 1797233520.0,
+"tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 $BTC over the past week.\n\nNews | Markets | YouTube",
+"title": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
+"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOTnZOa3VJejVPaUR6N21XVC1PbUs1OUxfMjJfQzRUUlN1N00zSkJTdzhpYzRPekRVRXc4Ymt4al9ISXdVUmtnT3RRU1V6VktYY2V0a19NMkpRTDFZT1MzZzA3LTN3TmJZSDNIZ00wZGl4aGNRSnFyRW5TWGpoaTZrMFl6SGYxUmhLR0dnaE5qTUtzNXRHSWd1M0kwRFMxN1VsbDZkUG14VG9YUkI3Z3lWbmp6U1RSb1c2VEwzLXpSNzdoeHFRYVIyTGRWQVc3MFpzdzhuVWFLYWhTMjZVdURiT0hCY3NOSGtiOUtwVE5CUUYzZ0hMQll0aVlzOU1aV2JmVW01SklNSjE1NmhORGxsQUdn?oc=5",
+"urls": [
+"https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+]
 },
 "41b477670303": {
 "coin": "bitcoin",
@@ -1028,7 +1060,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797252253.0,
 "tgtext": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin\n\nDavid Chaum has released Q-Proof, an open-source wallet-layer tool that lets Bitcoin holders bind existing coins to a post-quantum \u201cshadow key\u201d using NIST-standardized SLH-DSA, without changing Bitcoin\u2019s protocol or requiring a fork. Transactions signed only with the original Bitcoin key can still confirm on-chain, so Q-Proof\u2019s protection depends on supporting wallets and market participants recognizing the additional shadow-key signature. \u2014 link",
 "title": "eCash Inventor David Chaum Launches No-Fork Post-Quantum Protection Tool for Bitcoin",
@@ -1541,7 +1573,7 @@
 "The Block",
 "Traders Union"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797236282.0,
 "tgtext": "",
 "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
@@ -1699,7 +1731,7 @@
 "The Himalayan Times",
 "The Rising Nepal"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797238432.0,
 "tgtext": "",
 "title": "Two arrested in Chitwan over alleged cryptocurrency transactions worth Rs 39.1 million",
@@ -2996,7 +3028,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797253607.9135523,
+"t": 1797254231.7724955,
 "t0": 1797244897.0,
 "tgtext": "A Bitcoin OG wallet just moved all 700 $BTC($32.76M) after over 13 years of dormancy, possibly to #GalaxyDigital to sell.\n\nThe wallet received 700 $BTC from #MtGox 13+ years ago when #Bitcoin was trading at $123.\n\nThat's a $32.7M profit and a 380x return!\n\nhttps://arkm.com/explorer/address/1EsSSgpJorNT2mjCLn9PtyJt2DxrhBk5LV",
 "title": "A Bitcoin OG wallet just moved all 700 BTC($32.76M) after over 13 years of dormancy, possibly to GalaxyDigital to sell.",
@@ -3071,23 +3103,25 @@
 "probs": {
 "01f7436b1945": 0.057,
 "023d8aa54c2d": 0.803,
-"03003dbd02d9": 0.48,
+"11443cb07dc5": 0.034,
+"27f77a159d25": 0.923,
 "284fd5452793": 0.038,
-"2c8cb223a19a": 0.067,
+"2a5ef9f1bb87": 0.407,
+"2c8cb223a19a": 0.161,
 "2d0075956fde": 0.759,
 "2e3c5130cbe1": 0.365,
+"378fa64111a8": 0.953,
+"384d03c75441": 0.532,
 "396571c4b690": 0.192,
 "3a88b92ffbd5": 0.122,
+"411be3b55ef7": 0.989,
 "43f975e7234c": 0.12,
 "4b0c63c9cf8e": 0.075,
 "4df25e785daf": 0.186,
 "510bf04dd52d": 0.049,
-"64f1607d1e89": 0.071,
 "6d4ba32ed4f5": 0.108,
-"6f99d0fc4718": 0.233,
-"7bf7bf4bd675": 0.152,
 "7d2f4713856a": 0.726,
-"8637f6b424b5": 0.301,
+"8637f6b424b5": 0.147,
 "87dc70ed4906": 0.066,
 "8c9c33ae4a3e": 0.507,
 "8d8937f428c1": 0.647,
@@ -3100,11 +3134,9 @@
 "b25d8a111123": 0.038,
 "b30292f94479": 0.273,
 "b7b931c07016": 0.132,
-"c702cfa166ac": 0.999,
 "c97943b5d49a": 0.081,
-"d521f94c88db": 0.087,
-"dd1f601684d9": 0.035,
-"ec32a7e53f35": 0.225,
+"dd1f601684d9": 0.064,
+"ed8ca6ce3482": 0.047,
 "f1daf1980bcd": 0.17,
 "f762c832926b": 0.091,
 "fc67b15f9457": 0.829,
@@ -3819,71 +3851,89 @@
 "strategy",
 "worth"
 ]
+},
+{
+"e": [
+"tether"
+],
+"k": [],
+"t": 1797254231.7724955,
+"u": [
+"https://t.me/WatcherGuru/16756"
+],
+"w": [
+"2026",
+"billion",
+"froze",
+"illicit",
+"tether",
+"usdt"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"c702cfa166ac",
-42,
+"411be3b55ef7",
+32,
+345,
+4
+],
+[
+"378fa64111a8",
+16,
 10,
-2
+1
+],
+[
+"27f77a159d25",
+33,
+4,
+1
 ],
 [
 "fc67b15f9457",
 16,
-145,
+156,
 1
 ],
 [
 "023d8aa54c2d",
-35,
-331,
+34,
+341,
 3
 ],
 [
 "2d0075956fde",
 35,
-78,
+89,
 1
 ],
 [
 "5b0898145ab8",
 10,
-23,
+33,
 1
 ],
 [
 "7d2f4713856a",
-54,
-289,
+53,
+299,
 5
 ],
 [
-"3a643158a5bf",
-0,
-352,
-1
-],
-[
 "8d8937f428c1",
-55,
-253,
+53,
+263,
 6
 ],
 [
 "384d03c75441",
 10,
-153,
+164,
 1
-],
-[
-"8c9c33ae4a3e",
-65,
-95,
-2
 ]
 ],
-"top_at": 1797253607.9135523
+"top_at": 1797254231.7724955
 }
