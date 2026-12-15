@@ -188,7 +188,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797323198.0,
 "tgtext": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services\n\nHashKey MENA, a Dubai-licensed digital asset exchange under HashKey Group, announced on December 14 that it has signed a memorandum of understanding (MoU) with UAE bank Mashreq to explore collaboration in digital assets, retail banking, technology, and customer experience. The partnership aims to connect HashKey MENA\u2019s regulated digital asset services with Mashreq\u2019s banking services and marks further progress in HashKey\u2019s \u201cAsia Connect\u201d strategy across Asia and the Middle East. \u2014 link",
 "title": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services",
@@ -389,25 +389,6 @@
 "title": "Highlight Clip: Vitalik: A Stable Protocol and an Active Community Are Both Essential",
 "url": "https://t.me/wublockchainenglish/27155",
 "urls": []
-},
-"1a5982212973": {
-"coin": "solana",
-"src": "BitKE",
-"srcs": [
-"BitKE",
-"Coinfomania",
-"Cointelegraph",
-"Crypto Briefing",
-"Kriptofoni"
-],
-"t": 1797166936.652465,
-"t0": 1797145620.0,
-"tgtext": "",
-"title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
-"urls": [
-"https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "1b13384efbbf": {
 "coin": "bitcoin",
@@ -655,7 +636,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797329936.0,
 "tgtext": "The \"Spot-to-20x\" Trader sold 29.89 $BTC ($1.33M) on #Hyperliquid and then opened a 20x long on 590.87 $BTC ($26.63M).\n\nHe's now up $441K.\n\nEntry price: $44,341.5\nLiquidation price: $42,660.4\n\nhttps://hypurrscan.io/address/0xf17ee7727b73d356efcca6156f96e0be27de1332#perps",
 "title": "The \"Spot-to-20x\" Trader sold 29.89 BTC ($1.33M) on Hyperliquid and then opened a 20x long on 590.87 BTC ($26.63M).",
@@ -1069,7 +1050,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797332700.0,
 "tgtext": "Zama Deploys Protocol on BNB Smart Chain Testnet, Plans Mainnet Launch in 2027\n\nFully homomorphic encryption (FHE) protocol Zama announced that it has deployed Zama Protocol on the BNB Smart Chain (BSC) testnet, with a mainnet launch planned for 2027, initially focusing on confidential stablecoins and treasury management. The protocol allows existing BEP-20 tokens to be wrapped into ERC-7984-compliant confidential tokens, encrypting balances and transfer amounts while keeping transaction addresses, token contracts and timestamps public. \u2014 link",
 "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
@@ -1166,19 +1147,6 @@
 "urls": [
 "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"547ed96e4bc4": {
-"coin": "",
-"src": "TradingView",
-"srcs": [
-"TradingView"
-],
-"t": 1797166936.652465,
-"t0": 1797149220.0,
-"tgtext": "",
-"title": "Kaspa Ledger Exploited, Funds Stolen: Kaspa Blames Ledger Signing Software",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOWVuS2lZb3ZxQ24tbUxjZ3dUMHlfTDc0bUdoZHcwY2NBS1JzTGpFYmZJQWFGRXB2OWE1aTR0cDRpZHFyUXROS1hkT21DVVRmdDNpUEViR3dqNVpRVnp4LTgwVU10Q1BUdXp5alNWXzVRX01SdnJQVGE4bzV6ZlRuNzFVWGNEd0VMR25IYnV1cnM1ZzlsZE5tUi1hQzhGSnliZGUxcEhMMTVBajZhWUM1THFKTVRvSklCUFk1ZHRJYTYxdE5fMTE1a1ln?oc=5",
-"urls": []
 },
 "56edccd3c301": {
 "coin": "",
@@ -1500,10 +1468,10 @@
 "BeInCrypto",
 "Bloomberg.com",
 "CoinGape",
-"CryptoSlate",
-"FinanceFeeds"
+"CryptoRank",
+"CryptoSlate"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797320190.0,
 "tgtext": "",
 "title": "Crypto Price Today: BTC Crashes Back Under $45K, ETH Below $1,400 as Liquidations Hit $728M",
@@ -1779,13 +1747,13 @@
 "coin": "",
 "src": "Crypto News",
 "srcs": [
-"CCN.com",
 "Coin Edition",
 "Crypto News",
 "PrimeXBT",
+"Yahoo Finance",
 "bloomingbit"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797320040.0,
 "tgtext": "",
 "title": "Crypto hack losses hit record $9 billion in 2026 as North Korea accounts for 83%: TRM Labs",
@@ -1832,20 +1800,6 @@
 "tgtext": "\ud83d\udd25 BIG: Amazon is investing a further S$12B in Singapore cloud infrastructure from 2024 to 2028.\n\nNews | Markets | YouTube",
 "title": "BIG: Amazon is investing a further S$12B in Singapore cloud infrastructure from 2024 to 2028.",
 "url": "https://t.me/cointelegraph/73921",
-"urls": []
-},
-"81943e5e5402": {
-"coin": "",
-"src": "theopenpress.in",
-"srcs": [
-"Gujarat Samachar",
-"theopenpress.in"
-],
-"t": 1797166936.652465,
-"t0": 1797148200.0,
-"tgtext": "",
-"title": "CBI Fintech Cyberattack: Three Arrested in AI-Enabled Rs 26 Crore Fraud, Raids Across Nine States",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMUhiYlkzSEduaERZUDJvVm5FenJHUUJxNHc3cDhadDNQeE9fS0hyS3hPdzdkYmRVVHctQkRhenVhN21lT0VyMjRPa3liTXRndHFsNWl2NXFxTGFDMzZjT0FBYUg2NS1KaE56ME9sUUZmdldsS2U4b29pNEU5UndNWHRidnBGZmo1WWlLSkZLTXB2bEYxVk1YUy13?oc=5",
 "urls": []
 },
 "83c093682786": {
@@ -2054,19 +2008,6 @@
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JclVJdTdVQm8xeGtHNzlvQWlwYnF2YVRUWFpGSTIxTVF5c0RqU2VzU1JzU0tQZkZpcTdjR0hFcW9Ra3pWNEo1T05UR0dsN1dfbmc2MQ?oc=5",
 "urls": []
 },
-"9469dcb736a5": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797166936.652465,
-"t0": 1797158337.0,
-"tgtext": "Asia's weekly TOP10 crypto news\n\nMalaysia Launches National Blockchain Policy, SGX Plans Asia's First Regulated Prediction Market, Hong Kong Extends Family Office Tax Relief to Crypto Gains, DBS Launches Tokenized Physical Gold, Russia Sees Early Crypto Trading Demand\n\nFor the complete article and weekly curated reports, subscribe to our Substack: \u2014 link",
-"title": "Asia's weekly TOP10 crypto news",
-"url": "https://t.me/wublockchainenglish/27153",
-"urls": []
-},
 "95aff9e0a424": {
 "coin": "bitcoin",
 "src": "TradingView",
@@ -2176,19 +2117,6 @@
 "tgtext": "",
 "title": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks",
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNlk4akZsMGRVSEJrVjhXN0tYT3hTdmJGVm9FZnFLNF9TTnRQUnM2MlZwQ3dfaWdUSVZXSDZseG5BR18xREtNaXN6SUJZb1ZCNGxkdG5VMW10NFFuRzNGRW96ck5VUUdxWEU2ck9SbUM4Z3pvSmc?oc=5",
-"urls": []
-},
-"9f2551763ee5": {
-"coin": "",
-"src": "The Globe and Mail",
-"srcs": [
-"The Globe and Mail"
-],
-"t": 1797166936.652465,
-"t0": 1797166381.0,
-"tgtext": "",
-"title": "The 5 Best Crypto ETFs to Buy for 2027",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1lOUFdrMUREQTNLMXA0NTE0SmhsOW0zTi1YQS05ZGh6NTF6aXBrcmh1OENvWG5wYTA2aVhXbkN4QXZsRjlCNzl2UlpWbnZsaV91VnFaTm5oNTV4X0dzVjFzMmUyNkhpSjRCTmpBRGtFWHR4TUtEZEtPa2dWWmp3ZE53TGc1VGNYaW1xM1lVRUVfYlpxVGU5RHpPZjB2VExpbGkwcWR3aks3ZnpoYlQyZXdYdXVJTU9EWjQta1J6a1NuYUE?oc=5",
 "urls": []
 },
 "9f3d9510fa6c": {
@@ -2304,7 +2232,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797333755.0,
 "tgtext": "ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.\n\nNow that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.\n\nThe whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026.\n\nHe's now down $42M in total.\n\nhttps://arkm.com/explorer/address/0xd4f962494c3f70244bF3dD3a2C55132Da56dA880",
 "title": "ETH whale 0xd4f9 unstaked 8,147 ETH ($15.82M) a month ago when ETH was trading at $1,942, but held off on selling.",
@@ -2765,7 +2693,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797333451.0,
 "tgtext": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves\n\nAccording to Bloomberg, Tether held $19.08 billion in physical gold and $8.37 billion in Bitcoin at the end of September, with excess reserves of $7.95 billion. Based on recent market lows, the two holdings would have incurred a combined paper loss of $6.06 billion, reducing its excess reserves by roughly 76% to $1.9 billion, assuming no other changes in assets or liabilities. Tether responded that its current excess reserves exceed $6 billion, USDT remains fully backed and overcollateralized, and the company continues to generate operating profits and cash flows from interest-bearing assets. Tether did not provide an updated breakdown of its reserves or liabilities. \u2014 link",
 "title": "Tether\u2019s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
@@ -2800,6 +2728,19 @@
 "tgtext": "South Korean Brokerage Giant Mirae Asset Securities Among First Hong Kong Brokerages to Integrate Stocks, Crypto and RWAs in One App\n\nMirae Asset Securities, one of South Korea\u2019s largest brokerages, launched its tokenized asset platform RWA Arena on December 15 through its Hong Kong investment app MAPS, integrating traditional equities, virtual assets and RWAs into a single platform. RWA Arena offers tokenized funds and notes, with plans to explore tokenized commodities, pre-IPO investments and other asset classes. Eligible investors pay no platform fees (0%) when investing in RWA Products. \u2014 link",
 "title": "South Korean Brokerage Giant Mirae Asset Securities Among First Hong Kong Brokerages to Integrate Stocks, Crypto and RWAs in One App",
 "url": "https://t.me/wublockchainenglish/27166",
+"urls": []
+},
+"cd8d2e16d760": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797340101.1292832,
+"t0": 1797339933.0,
+"tgtext": "JUST IN: \ud83c\uddea\ud83c\uddfa EU countries approve Tesla $TSLA Assisted Driving (Supervised Full Self-Driving).\n\n@WatcherGuru",
+"title": "\ud83c\uddea\ud83c\uddfa EU countries approve Tesla TSLA Assisted Driving (Supervised Full Self-Driving).",
+"url": "https://t.me/WatcherGuru/16779",
 "urls": []
 },
 "ce7b8ecda865": {
@@ -2921,7 +2862,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797339488.0007215,
+"t": 1797339796.3775773,
 "t0": 1797329921.0,
 "tgtext": "JUST IN: Circle to make $USDC and its core product keys resistant to quantum computing attacks by March 2027.\n\n@WatcherGuru",
 "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
@@ -2964,7 +2905,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797336724.0,
 "tgtext": "Whales are accumulating $ETH!\n\n5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours.\n\nhttps://arkm.com/explorer/address/0x4a1bB7BB6374BC467EFE3C14Ca904f24C133412d\nhttps://arkm.com/explorer/address/0xaD638Acce990eB00AAB1a9D958e1D560992C0620\nhttps://arkm.com/explorer/address/0x1123772A0ff9A58fd9b15CA2202F45c75e3664F4\nhttps://arkm.com/explorer/address/0x7C7544469dBCEA5034a5A6e954aaff851C211D80\nhttps://arkm.com/explorer/address/0x8aCfc6b06BDcc30F0fBC055a0cA97E0f736b7a2F",
 "title": "Whales are accumulating ETH!",
@@ -3310,7 +3251,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797339488.0007215,
+"t": 1797340101.1292832,
 "t0": 1797328097.0,
 "tgtext": "James Wynn(@JamesWynnReal) is now living off referral rewards!\n\nHe has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.\n\nSince returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.\n\nToday, he claimed another $255.95.\n\nhttps://hypurrscan.io/address/0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6#txs",
 "title": "James Wynn(@JamesWynnReal) is now living off referral rewards!",
@@ -3624,26 +3565,24 @@
 "rain": 1797246174.5271788
 },
 "probs": {
-"01727ff49cff": 0.112,
+"07c4b5d3c833": 0.064,
 "0d9a51eb946d": 0.075,
 "133531cbb02a": 0.139,
+"163f186da331": 0.036,
 "1bb11a2e3e34": 0.051,
 "2bb3e63e66e0": 0.578,
 "3a09352d9296": 0.149,
 "3c25bfe7401b": 0.018,
-"3f16b9f4a0f7": 0.413,
-"435050f93056": 0.807,
+"435050f93056": 0.759,
 "4c25f29a1ddd": 0.193,
 "50b632649cb6": 0.089,
 "57de0dfd4acd": 0.177,
+"59f6211c0d15": 0.473,
 "5ca476b91140": 0.178,
 "62c6449bc108": 0.044,
-"683806a254fc": 0.059,
 "6d1b8a950e90": 0.116,
-"6f9aa11f921b": 0.929,
-"705618313b8b": 0.175,
-"7f1307e1c4fa": 0.858,
-"7f733569b176": 0.062,
+"6f9aa11f921b": 0.829,
+"7f1307e1c4fa": 0.745,
 "882b37be40c8": 0.215,
 "8bb99ff4e5db": 0.041,
 "97c8b673a0b4": 0.089,
@@ -3651,16 +3590,18 @@
 "a39dc2c1ffc2": 0.748,
 "a9e2f24bc252": 0.278,
 "ab63914f1bc6": 0.294,
+"ae7d3db169b5": 0.048,
 "c473ddaea4b4": 0.119,
 "c6777756872f": 0.054,
+"c74c8c25cc4b": 0.521,
 "c813999373cd": 0.085,
 "c93304d5c79b": 0.948,
+"cd5bd52b306e": 0.144,
+"cd8d2e16d760": 0.808,
 "d7f70656b8ba": 0.542,
 "d94316cc0e16": 0.24,
 "da857ac65ab4": 0.784,
-"dbf04a548a03": 0.058,
 "dc0ce05f1a7e": 0.202,
-"e1e1f59df50b": 0.116,
 "e4a50e90de47": 0.117,
 "eaa53aa58f69": 0.504,
 "f7a9159c7fc9": 0.301
@@ -4806,63 +4747,63 @@
 [
 "c93304d5c79b",
 63,
-101,
+111,
 3
 ],
 [
 "6f9aa11f921b",
-67,
-322,
-7
-],
-[
-"7f1307e1c4fa",
-66,
-324,
-5
+65,
+332,
+8
 ],
 [
 "ed2f6a563354",
-9,
-190,
+8,
+200,
+1
+],
+[
+"cd8d2e16d760",
+18,
+3,
+1
+],
+[
+"da857ac65ab4",
+18,
+56,
 1
 ],
 [
 "435050f93056",
 20,
-113,
+123,
 2
-],
-[
-"da857ac65ab4",
-18,
-46,
-1
 ],
 [
 "a39dc2c1ffc2",
 24,
-96,
+106,
 1
+],
+[
+"7f1307e1c4fa",
+65,
+334,
+5
 ],
 [
 "0ae2cd797848",
 0,
-272,
+282,
 1
 ],
 [
 "2bb3e63e66e0",
 16,
-159,
+169,
 1
-],
-[
-"d7f70656b8ba",
-20,
-159,
-2
 ]
 ],
-"top_at": 1797339488.0007215
+"top_at": 1797340101.1292832
 }
