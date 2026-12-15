@@ -2,9 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797253302.1242213,
-1797254231.7724955,
-1797256139.303435,
 1797270322.4456475,
 1797274609.0167785,
 1797299557.5739834,
@@ -15,7 +12,8 @@
 1797329349.922903,
 1797335488.9215946,
 1797335793.660926,
-1797338567.4005113
+1797338567.4005113,
+1797343486.6588292
 ],
 "menu": {
 "0088c8b96a57": {
@@ -188,7 +186,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343486.6588292,
 "t0": 1797323198.0,
 "tgtext": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services\n\nHashKey MENA, a Dubai-licensed digital asset exchange under HashKey Group, announced on December 14 that it has signed a memorandum of understanding (MoU) with UAE bank Mashreq to explore collaboration in digital assets, retail banking, technology, and customer experience. The partnership aims to connect HashKey MENA\u2019s regulated digital asset services with Mashreq\u2019s banking services and marks further progress in HashKey\u2019s \u201cAsia Connect\u201d strategy across Asia and the Middle East. \u2014 link",
 "title": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services",
@@ -251,9 +249,11 @@
 "coin": "bitcoin",
 "src": "CoinGape",
 "srcs": [
-"CoinGape"
+"CoinGape",
+"Incrypted",
+"Pluang"
 ],
-"t": 1797337334.6520743,
+"t": 1797343811.1227171,
 "t0": 1797325661.0,
 "tgtext": "",
 "title": "Crypto Price Today: BTC Crashes Back Under $45K, ETH Below $1,400 as Liquidations Hit $728M",
@@ -458,14 +458,17 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"The Block",
 "Wu Blockchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343486.6588292,
 "t0": 1797342614.0,
 "tgtext": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps\n\nHardware wallet maker Ledger published a technical report on December 15, identifying a bias in Ledger OS\u2019s random number generation function as the root cause of a vulnerability that could allow attackers to recover private keys from sufficient publicly available signatures. Ledger confirmed that the vulnerability affected not only Bitcoin Taproot but also seven other applications: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. A fix was released on December 11, but users who previously signed transactions with affected keys still need to migrate their assets. \u2014 link",
 "title": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps",
 "url": "https://t.me/wublockchainenglish/27173",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+]
 },
 "24f06149f67c": {
 "coin": "",
@@ -619,19 +622,19 @@
 },
 "2b1932a68b67": {
 "coin": "bitcoin",
-"src": "Crypto Briefing",
+"src": "TradingView",
 "srcs": [
 "BeInCrypto",
-"Crypto Briefing",
 "Incrypted",
 "Pluang",
+"TradingView",
 "www.tokenpost.com"
 ],
-"t": 1797343176.6112792,
+"t": 1797343486.6588292,
 "t0": 1797325988.0,
 "tgtext": "",
 "title": "Bitcoin back above $45,000 after dip below $44,000, with $450 million in longs liquidated",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHdzhRS3IxWXA4SjZaZG5LcTBjbENqSGpzNS1xSzM4blhrS3Z2OHBBcHFHdG9IZS1yYUJxT19jX0VhNThFNWNhUThzUHZVVDB0TU1STHVhOTlFcTByWkxHRTF4aDdMRUNjSDBXTzhSZk9EMVAwMGlXNW5n?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjRZMGYyNUNiMjMwVDU3RnBVLUp3QVU2NGJNaG5GWUc3NzZIQWs2aWxsRjBaZ0dxVF9pMzRtY0ZJM09CUzdnZkFyNUU3NHdhUXFzVW1Femw1a01PZDd1OVZPYlJ0QTc0U1pTNEdLRUVCbFdvMlVRQkRjZk91R3NIQ3pMVEhjejJOUzZKc2xHdFJxY1U0c2w0ZVZnazJNOXJiME96WS11LVVjSDFnRXU3VHpETFY4ZGFxN3F3ZGxUdTMwckJSVGFUc1hITU94bUhJWlpndkNNbzZfQnNXMG5zYXpldUU?oc=5",
 "urls": []
 },
 "2b20188e1d4a": {
@@ -1050,13 +1053,32 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797332700.0,
 "tgtext": "Zama Deploys Protocol on BNB Smart Chain Testnet, Plans Mainnet Launch in 2027\n\nFully homomorphic encryption (FHE) protocol Zama announced that it has deployed Zama Protocol on the BNB Smart Chain (BSC) testnet, with a mainnet launch planned for 2027, initially focusing on confidential stablecoins and treasury management. The protocol allows existing BEP-20 tokens to be wrapped into ERC-7984-compliant confidential tokens, encrypting balances and transfer amounts while keeping transaction addresses, token contracts and timestamps public. \u2014 link",
 "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
 "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVVRlMFFaa0ljWGF4QUJNLUM4QTdhZmZlOVcwQ1VIMU5rWEFYYkFXTTh6VlgzaU5tNXVYX1dua05ObXZxVEM0X1BvaUtYZmFWUUJseF9KbHlvWWlYc1lUblVCclBBNXEtOHpxdFBxSUpmMXFXLVg0QUdOeWVOR1hpWC0tLXJxa0gwODVuSmtHVTVTQlBLTFFNLUVTTGlWeDljenF6ZzhoRUxicFd3eGtLS1FtWUZzVUh4UmxmeVhWZjJxYU5yN19Tb3hKM190eFVfTEF2R3dZQUx4NGI0QkF4NC1LQQ?oc=5",
 "urls": [
 "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300"
+]
+},
+"436ec6a1fde7": {
+"coin": "bitcoin",
+"src": "TradingView",
+"srcs": [
+"BeInCrypto",
+"Bloomberg",
+"CryptoSlate",
+"MLQ.ai",
+"TradingView"
+],
+"t": 1797343811.1227171,
+"t0": 1797327832.0,
+"tgtext": "",
+"title": "Bitcoin back above $45,000 after dip below $44,000, with $450 million in longs liquidated",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjRZMGYyNUNiMjMwVDU3RnBVLUp3QVU2NGJNaG5GWUc3NzZIQWs2aWxsRjBaZ0dxVF9pMzRtY0ZJM09CUzdnZkFyNUU3NHdhUXFzVW1Femw1a01PZDd1OVZPYlJ0QTc0U1pTNEdLRUVCbFdvMlVRQkRjZk91R3NIQ3pMVEhjejJOUzZKc2xHdFJxY1U0c2w0ZVZnazJNOXJiME96WS11LVVjSDFnRXU3VHpETFY4ZGFxN3F3ZGxUdTMwckJSVGFUc1hITU94bUhJWlpndkNNbzZfQnNXMG5zYXpldUU?oc=5",
+"urls": [
+"https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/"
 ]
 },
 "468fcf9ab41c": {
@@ -1154,7 +1176,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797341414.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US PPI falls to 5.7%, lower than expectations.\n\nDetected instantly on WG Terminal\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US PPI falls to 5.7%, lower than expectations.",
@@ -1815,6 +1837,26 @@
 "url": "https://t.me/cointelegraph/73921",
 "urls": []
 },
+"80e4bafffd12": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Bitcoin Magazine",
+"Cointelegraph",
+"The Block",
+"Wu Blockchain"
+],
+"t": 1797343811.1227171,
+"t0": 1797338998.0,
+"tgtext": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps\n\nHardware wallet maker Ledger published a technical report on December 15, identifying a bias in Ledger OS\u2019s random number generation function as the root cause of a vulnerability that could allow attackers to recover private keys from sufficient publicly available signatures. Ledger confirmed that the vulnerability affected not only Bitcoin Taproot but also seven other applications: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. A fix was released on December 11, but users who previously signed transactions with affected keys still need to migrate their assets. \u2014 link",
+"title": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps",
+"url": "https://t.me/wublockchainenglish/27173",
+"urls": [
+"https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+"https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+]
+},
 "83c093682786": {
 "coin": "bitcoin",
 "src": "Seeking Alpha",
@@ -2245,7 +2287,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797333755.0,
 "tgtext": "ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.\n\nNow that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.\n\nThe whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026.\n\nHe's now down $42M in total.\n\nhttps://arkm.com/explorer/address/0xd4f962494c3f70244bF3dD3a2C55132Da56dA880",
 "title": "ETH whale 0xd4f9 unstaked 8,147 ETH ($15.82M) a month ago when ETH was trading at $1,942, but held off on selling.",
@@ -2630,7 +2672,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797342966.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs raises odds of a US recession and warns the Federal Reserve could crash the economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs raises odds of a US recession and warns the Federal Reserve could crash the economy.",
@@ -2691,7 +2733,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797333451.0,
 "tgtext": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves\n\nAccording to Bloomberg, Tether held $19.08 billion in physical gold and $8.37 billion in Bitcoin at the end of September, with excess reserves of $7.95 billion. Based on recent market lows, the two holdings would have incurred a combined paper loss of $6.06 billion, reducing its excess reserves by roughly 76% to $1.9 billion, assuming no other changes in assets or liabilities. Tether responded that its current excess reserves exceed $6 billion, USDT remains fully backed and overcollateralized, and the company continues to generate operating profits and cash flows from interest-bearing assets. Tether did not provide an updated breakdown of its reserves or liabilities. \u2014 link",
 "title": "Tether\u2019s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
@@ -2903,7 +2945,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797336724.0,
 "tgtext": "Whales are accumulating $ETH!\n\n5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours.\n\nhttps://arkm.com/explorer/address/0x4a1bB7BB6374BC467EFE3C14Ca904f24C133412d\nhttps://arkm.com/explorer/address/0xaD638Acce990eB00AAB1a9D958e1D560992C0620\nhttps://arkm.com/explorer/address/0x1123772A0ff9A58fd9b15CA2202F45c75e3664F4\nhttps://arkm.com/explorer/address/0x7C7544469dBCEA5034a5A6e954aaff851C211D80\nhttps://arkm.com/explorer/address/0x8aCfc6b06BDcc30F0fBC055a0cA97E0f736b7a2F",
 "title": "Whales are accumulating ETH!",
@@ -3249,7 +3291,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797343176.6112792,
+"t": 1797343811.1227171,
 "t0": 1797328097.0,
 "tgtext": "James Wynn(@JamesWynnReal) is now living off referral rewards!\n\nHe has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.\n\nSince returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.\n\nToday, he claimed another $255.95.\n\nhttps://hypurrscan.io/address/0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6#txs",
 "title": "James Wynn(@JamesWynnReal) is now living off referral rewards!",
@@ -3551,35 +3593,37 @@
 },
 "probs": {
 "01727ff49cff": 0.063,
-"0b33e14d1c56": 0.136,
-"0eb363ee7b9b": 0.17,
-"133531cbb02a": 0.139,
+"0661d733d8ba": 0.044,
+"1472690c3900": 0.885,
 "1bb11a2e3e34": 0.051,
-"2b1932a68b67": 0.898,
 "2bb3e63e66e0": 0.578,
+"2f0d3f73b5d1": 0.062,
+"3523535f12bf": 0.084,
 "3a09352d9296": 0.149,
+"3f07c5ce9c81": 0.246,
 "435050f93056": 0.695,
-"436ec6a1fde7": 0.31,
-"4c25f29a1ddd": 0.39,
+"436ec6a1fde7": 0.731,
+"4c25f29a1ddd": 0.318,
 "50b632649cb6": 0.089,
 "683806a254fc": 0.059,
-"6d1b8a950e90": 0.574,
-"7a8e0fa7147f": 0.31,
+"6bed3315994e": 0.298,
+"702d90104576": 0.062,
 "7bbb10560537": 0.087,
-"7ec9dd2abb71": 0.433,
+"80e4bafffd12": 0.961,
+"8113c609921d": 0.174,
 "8bb99ff4e5db": 0.103,
+"91d31f9249f5": 0.02,
 "9b9cc2c823b1": 0.043,
 "a39dc2c1ffc2": 0.682,
 "a9e2f24bc252": 0.278,
 "ad7d50221fce": 0.147,
-"ae7d3db169b5": 0.048,
+"b765a744da3a": 0.149,
+"ba650476a213": 0.104,
 "bef2221e1597": 0.147,
-"c2741fcac26d": 0.911,
+"c2741fcac26d": 0.977,
 "c473ddaea4b4": 0.119,
-"c6777756872f": 0.054,
-"c813999373cd": 0.085,
-"c8edf9ab903a": 0.114,
 "c93304d5c79b": 0.931,
+"cb5bb97a197e": 0.042,
 "cd8d2e16d760": 0.396,
 "d60a7a68635a": 0.148,
 "d7f70656b8ba": 0.387,
@@ -3587,35 +3631,9 @@
 "da857ac65ab4": 0.733,
 "dc0ce05f1a7e": 0.202,
 "e4a50e90de47": 0.117,
-"eaa53aa58f69": 0.504,
-"f7a9159c7fc9": 0.301,
-"ffe9d41f76da": 0.345
+"e78263ec7d01": 0.159
 },
 "sent": [
-{
-"e": [
-"buterin",
-"vitalik"
-],
-"k": [],
-"t": 1797170636.428022,
-"u": [
-"https://t.me/WatcherGuru/16746"
-],
-"w": [
-"apocalypse",
-"buterin",
-"cybersecurity",
-"eth",
-"ethereum",
-"his",
-"not",
-"promises",
-"sell",
-"survive",
-"vitalik"
-]
-},
 {
 "e": [
 "binance",
@@ -4724,71 +4742,114 @@
 "tokens",
 "zama"
 ]
+},
+{
+"e": [
+"affecting",
+"apps",
+"bias",
+"cause",
+"generation",
+"identified",
+"ledger",
+"number",
+"other",
+"random",
+"root",
+"seven",
+"signature",
+"taproot",
+"vulnerability"
+],
+"k": [],
+"t": 1797343486.6588292,
+"u": [
+"https://t.me/wublockchainenglish/27173",
+"https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+],
+"w": [
+"affecting",
+"apps",
+"bias",
+"bitcoin",
+"cause",
+"generation",
+"identified",
+"ledger",
+"number",
+"other",
+"random",
+"root",
+"seven",
+"signature",
+"taproot",
+"vulnerability"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"c2741fcac26d",
+34,
+14,
+1
+],
+[
+"80e4bafffd12",
+40,
+80,
+4
+],
+[
 "c93304d5c79b",
 63,
-162,
+173,
 3
 ],
 [
-"c2741fcac26d",
-34,
-4,
-1
-],
-[
-"2172f52ceb63",
-10,
-9,
-1
-],
-[
-"2b1932a68b67",
-47,
-286,
-5
+"1472690c3900",
+45,
+303,
+3
 ],
 [
 "ed2f6a563354",
-1,
-251,
+0,
+262,
 1
 ],
 [
 "da857ac65ab4",
 18,
-108,
+118,
 1
+],
+[
+"436ec6a1fde7",
+74,
+266,
+6
 ],
 [
 "435050f93056",
 20,
-175,
+185,
 2
 ],
 [
 "5458410b50a0",
 10,
-29,
+40,
 1
 ],
 [
 "a39dc2c1ffc2",
 24,
-157,
-1
-],
-[
-"0ae2cd797848",
-0,
-333,
+168,
 1
 ]
 ],
-"top_at": 1797343176.6112792
+"top_at": 1797343811.1227171
 }
