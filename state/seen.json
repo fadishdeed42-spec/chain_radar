@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797274609.0167785,
 1797299557.5739834,
 1797301086.3480728,
 1797302008.152968,
@@ -15,7 +14,8 @@
 1797343486.6588292,
 1797345183.3449483,
 1797345795.9729173,
-1797358978.8010218
+1797358978.8010218,
+1797374915.7393157
 ],
 "menu": {
 "0088c8b96a57": {
@@ -225,6 +225,22 @@
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzb19KelE3a002S2lyanItRndOWVpYWVVnMzFCV3AwUWZLREo3Mk5obmpDRXZGb05pYlphVWUxd0doSHNCV2djOW85eHJRLWtjLTlab0plTmw?oc=5",
 "urls": []
 },
+"0fd5085b1bd8": {
+"coin": "bitcoin",
+"src": "KuCoin",
+"srcs": [
+"Bitcoin News",
+"Bloomberg.com",
+"Forbes",
+"KuCoin"
+],
+"t": 1797374915.7393157,
+"t0": 1797360039.0,
+"tgtext": "",
+"title": "Bitcoin Falls Below $45,000 as Hyperliquid Sees $70.64M Liquidated in Two Minutes",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzBmZFdIMXp1Rl93UF9tb0tZY3c1RGNZVVlNN0VlRldjLWZhS3VIWTEtTDlCR3E2WkhDa3V5QWV0N29STjU1UVZjajdLX21CWHJUUkt2RzA3UEJ4bjFJY3NiSzBOVlFFeFViTHdyVFJteHFDWlJWc0FUSG1XWHo4Y0pLTEZMdEpWX01OMnJBeEk1dVUyM3dMZ2N6Sklqb0FtNy1iRVpfV2tnczJsY3drQURzSQ?oc=5",
+"urls": []
+},
 "1040bdaf1a4e": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -278,7 +294,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797360151.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f UPDATE: Polymarket traders now see an 86% chance of the AI bubble bursting by the end of 2026 and a 95% chance by June 2027.\n\nNews | Markets | YouTube",
 "title": "Polymarket traders now see an 86% chance of the AI bubble bursting by the end of 2026 and a 95% chance by June 2027.",
@@ -342,7 +358,7 @@
 "CryptoPotato",
 "Pluang"
 ],
-"t": 1797374300.1197608,
+"t": 1797374609.0789125,
 "t0": 1797353198.0,
 "tgtext": "",
 "title": "Crypto theft losses hit a record $9.62 billion in 2026, with the Binance hack accounting for about two-thirds.",
@@ -625,10 +641,11 @@
 "coin": "bitcoin",
 "src": "TradingView",
 "srcs": [
+"Bitcoin News",
 "TradingView",
 "www.tokenpost.com"
 ],
-"t": 1797372146.3110888,
+"t": 1797374915.7393157,
 "t0": 1797355998.0,
 "tgtext": "",
 "title": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
@@ -1233,13 +1250,13 @@
 "coin": "bitcoin",
 "src": "KuCoin",
 "srcs": [
+"Benzinga",
 "Bitcoin News",
 "Bloomberg.com",
 "Forbes",
-"KuCoin",
-"Tekedia"
+"KuCoin"
 ],
-"t": 1797374300.1197608,
+"t": 1797374609.0789125,
 "t0": 1797353124.0,
 "tgtext": "",
 "title": "Bitcoin Falls Below $45,000 as Hyperliquid Sees $70.64M Liquidated in Two Minutes",
@@ -1359,7 +1376,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797372495.0,
 "tgtext": "JUST IN: OpenAI's GPT-6.3 Astra can reconstruct shredded documents using a single scan of the pieces.\n\n@WatcherGuru",
 "title": "OpenAI's GPT-6.3 Astra can reconstruct shredded documents using a single scan of the pieces.",
@@ -1655,7 +1672,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797355000.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US senators introduce bipartisan bill to let Trump administration block AI models that threaten national security.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US senators introduce bipartisan bill to let Trump administration block AI models that threaten national security.",
@@ -2297,7 +2314,7 @@
 "24/7 Wall St.",
 "Cointelegraph"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797359580.0,
 "tgtext": "\ud83d\udea8 BIG: Michael Saylor\u2019s Strategy is now sitting on a $25.4 billion unrealized Bitcoin loss, exceeding its $24.2 billion market capitalization.\n\nNews | Markets | YouTube",
 "title": "Michael Saylor's Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
@@ -2705,7 +2722,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797360129.0,
 "tgtext": "JUST IN: Anthropic $ANT says AI agents now \"substantially outnumber employees\" at the company.\n\n\"Almost all communication at Anthropic now involves agents.\"\n\n@WatcherGuru",
 "title": "Anthropic ANT says AI agents now \"substantially outnumber employees\" at the company.",
@@ -3294,6 +3311,19 @@
 "url": "https://t.me/wublockchainenglish/27169",
 "urls": []
 },
+"dffc4fba592e": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1797374609.0789125,
+"t0": 1797353062.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 TODAY: Trump says the US rejects global attempts to overregulate AI but remains open to establishing AI guardrails with China.\n\nNews | Markets | YouTube",
+"title": "TODAY: Trump says the US rejects global attempts to overregulate AI but remains open to establishing AI guardrails with China.",
+"url": "https://t.me/cointelegraph/73944",
+"urls": []
+},
 "e0ba725e7863": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -3326,7 +3356,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797358501.0,
 "tgtext": "\u26a1\ufe0f LATEST: OpenAI CEO Sam Altman says federal AI safety regulations should target models during development, not just deployment, per POLITICO. \n\nAltman is calling for common limits on AI capabilities and standardized testing across all companies.\n\nNews | Markets | YouTube",
 "title": "OpenAI CEO Sam Altman says federal AI safety regulations should target models during development, not just deployment, per POLITICO.",
@@ -3695,6 +3725,23 @@
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOMkgtSFU0M0tKYXptRHl1dGFyR3dfM3VudnNVbS1jUDFpekpab3A2cGZXaXR2blFud25hS2FjX2ItQ0RCRkRyYW55a2ZPX196cnpad2IyTWRNMTJqbC1UZFJWc2xPQWRlTzd1VGxaM3A?oc=5",
 "urls": []
 },
+"f6b69d06b573": {
+"coin": "",
+"src": "CryptoPotato",
+"srcs": [
+"Bitcoin Foundation",
+"Bitcoin News",
+"CryptoPotato",
+"Cryptonews.net",
+"unchainedcrypto.com"
+],
+"t": 1797374915.7393157,
+"t0": 1797354000.0,
+"tgtext": "",
+"title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
+"urls": []
+},
 "f6c90ebed4d8": {
 "coin": "",
 "src": "Crypto Briefing",
@@ -3829,7 +3876,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797374300.1197608,
+"t": 1797374915.7393157,
 "t0": 1797370731.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Nasdaq officially wipes out all of its 2026 gains and turns negative for the year.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Nasdaq officially wipes out all of its 2026 gains and turns negative for the year.",
@@ -3845,44 +3892,44 @@
 "probs": {
 "01c39e458b18": 0.103,
 "072f336c642f": 0.034,
+"0fd5085b1bd8": 0.663,
 "11c133bad222": 0.045,
 "162fe735e939": 0.102,
-"16ef7bb7904f": 0.904,
 "1886857791e1": 0.036,
 "1ab7474becaf": 0.025,
+"27e92ffd69e1": 0.767,
 "2e6a082b8162": 0.012,
 "3a5fadc30d06": 0.125,
 "3ab519401f41": 0.106,
-"441a25133a25": 0.815,
 "44793ef57388": 0.012,
 "45530982c885": 0.046,
 "45cff78ffd05": 0.016,
 "48fc3a9a0d9b": 0.015,
 "52fcc2011c4a": 0.023,
 "53fef63aa096": 0.03,
-"5de91bca009e": 0.138,
 "5fb21ccc5f1f": 0.091,
 "64996e248a6b": 0.026,
 "7b5902ce87fe": 0.055,
-"86f9afe27ec9": 0.048,
+"86f9afe27ec9": 0.026,
 "9057736247ac": 0.022,
-"9059d957a754": 0.152,
+"9059d957a754": 0.088,
 "93da0dad3134": 0.819,
 "96e928307b8c": 0.011,
 "9b7a90091e79": 0.01,
 "9bf182f5b454": 0.02,
-"c285f3ec3c2f": 0.149,
+"c27506579a9a": 0.044,
+"c285f3ec3c2f": 0.157,
 "c2baebef050e": 0.03,
 "cb88d65a57e0": 0.01,
 "d0330b663d32": 0.065,
 "d9ea81fef979": 0.066,
 "db686176ea57": 0.081,
-"dfaa6fb35449": 0.032,
 "e01312bf44c7": 0.047,
+"e37909f6e451": 0.003,
 "ec006c357222": 0.152,
 "f63a22e2527f": 0.01,
-"f9d3cd663cd0": 0.016,
-"fdcc6d4bb2f8": 0.005
+"f6b69d06b573": 0.754,
+"f9d3cd663cd0": 0.016
 },
 "sent": [
 {
@@ -5271,71 +5318,112 @@
 "trillion",
 "wisdomtree"
 ]
+},
+{
+"e": [
+"buyers",
+"crash",
+"glassnode",
+"low",
+"near",
+"orders",
+"real",
+"retest",
+"risk",
+"stack",
+"warns"
+],
+"k": [
+"crash"
+],
+"t": 1797374915.7393157,
+"u": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDYVh0ZDBlYy1QTk0yM09teEgzbmY2YWdjaWV5b09JajNoM0N4QUphQklkaWttNm8wRE43NTVVbmREYzRnWGRVelE3eUVMcURpRHVlVFVkOU13dw?oc=5",
+"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDA0ZTl0OVREM2tQRUR2Vl9RLTRBN1RIYzFNMUxNWHlHUGhkVy1IS0prSTFqUjd6Q3lGVHhVazllS3I5VVB0MWlQalJDQW5QbUNKSzZmWm9EdW1TZW1VcmMzQXhfRndVTWVPM21MRUtvRVY2Y1JkWGVESWoteU56NXFlUkdOdng5Z3RZTkNVWWQwWXRQWnUzSThsX0RtOUoxdE1PejV5dG1OdXJ0WFlleEs3azJuWFdBTVpFQ3pvcHVTVEJPX2NHTHc3QVhtQUVFaG0zTkJPeGdhTU9UdG9YdEROSWhnekJoRnRZRng3alRVZmRVVGh2RFc4RkN2cUU?oc=5",
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5",
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5"
+],
+"w": [
+"$250m",
+"$40k",
+"bitcoin",
+"buyers",
+"crash",
+"glassnode",
+"low",
+"near",
+"orders",
+"real",
+"retest",
+"risk",
+"stack",
+"warns"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"16ef7bb7904f",
-63,
-352,
-6
-],
-[
 "93da0dad3134",
-45,
-245,
+43,
+256,
 2
 ],
 [
-"441a25133a25",
-48,
-353,
-6
+"27e92ffd69e1",
+43,
+315,
+3
 ],
 [
-"27f4ef62ed49",
-5,
-355,
-2
+"f6b69d06b573",
+63,
+349,
+5
+],
+[
+"0fd5085b1bd8",
+62,
+248,
+4
 ],
 [
 "6d0c071b961b",
 0,
-322,
+332,
 1
 ],
 [
 "b286a5411f3c",
-3,
-236,
+2,
+246,
 1
 ],
 [
 "ff19eb9cd7dd",
 10,
-59,
+70,
 1
 ],
 [
 "14a281d2d893",
-3,
-236,
+2,
+246,
 1
 ],
 [
 "e169ae39b523",
 0,
-263,
+274,
 1
 ],
 [
 "55f25c743cce",
 10,
-30,
+40,
 1
 ]
 ],
-"top_at": 1797374300.1197608
+"top_at": 1797374915.7393157
 }
