@@ -274,7 +274,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797360151.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f\ufe0f UPDATE: Polymarket traders now see an 86% chance of the AI bubble bursting by the end of 2026 and a 95% chance by June 2027.\n\nNews | Markets | YouTube",
 "title": "Polymarket traders now see an 86% chance of the AI bubble bursting by the end of 2026 and a 95% chance by June 2027.",
@@ -495,16 +495,20 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Bitcoin Magazine",
+"Decrypt",
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797343486.6588292,
+"t": 1797361126.2802856,
 "t0": 1797342614.0,
 "tgtext": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps\n\nHardware wallet maker Ledger published a technical report on December 15, identifying a bias in Ledger OS\u2019s random number generation function as the root cause of a vulnerability that could allow attackers to recover private keys from sufficient publicly available signatures. Ledger confirmed that the vulnerability affected not only Bitcoin Taproot but also seven other applications: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. A fix was released on December 11, but users who previously signed transactions with affected keys still need to migrate their assets. \u2014 link",
 "title": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps",
 "url": "https://t.me/wublockchainenglish/27173",
 "urls": [
-"https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+"https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+"https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+"https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw"
 ]
 },
 "24f06149f67c": {
@@ -601,7 +605,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797353007.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 President Donald Trump \"totally rejects\" global efforts to restrict or overregulate AI at G20 summit.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 TODAY: Trump says the US rejects global attempts to overregulate AI but remains open to establishing AI guardrails with China.\n\nNews | Markets | YouTube",
 "title": "TODAY: Trump says the US rejects global attempts to overregulate AI but remains open to establishing AI guardrails with China.",
@@ -940,7 +944,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797351909.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 84% of leaders across the developing world say President Trump's tariffs made the US a worse economic partner, and more see China as the top economic power.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 84% of leaders across the developing world say President Trump's tariffs made the US a worse economic partner, and more see China as the top economic power.",
@@ -1101,6 +1105,25 @@
 "title": "A BitcoinOG moved all 3,901 BTC ($185.85M) 3 hours ago after over 6 years of dormancy.",
 "url": "https://t.me/lookonchainchannel/11577",
 "urls": []
+},
+"41f6cb499313": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"BeInCrypto",
+"BigGo Finance",
+"Bloomberg.com",
+"Crypto Briefing",
+"CryptoSlate"
+],
+"t": 1797361126.2802856,
+"t0": 1797341474.0,
+"tgtext": "JUST IN: Dormant Bitcoin wallet moves 1,000 $BTC worth $45.8 million for the first time since 2011.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
+"title": "Dormant Bitcoin wallet moves 1,000 BTC worth $45.8 million for the first time since 2011.",
+"url": "https://t.me/WatcherGuru/16787",
+"urls": [
+"https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/"
+]
 },
 "425a887f5a6a": {
 "coin": "",
@@ -1679,7 +1702,7 @@
 "Koin B\u00fclteni",
 "bloomingbit"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797342437.0,
 "tgtext": "",
 "title": "WisdomTree Gets SEC No-Action Letter for Tokenized ETF Structure, Targeting $16.17 Trillion US Market",
@@ -2534,7 +2557,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797349745.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 80% chance the Fed hikes interest rates by 25 basis points again at next month's FOMC meeting.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 80% chance the Fed hikes interest rates by 25 basis points again at next month's FOMC meeting.",
@@ -2614,7 +2637,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797360129.0,
 "tgtext": "JUST IN: Anthropic $ANT says AI agents now \"substantially outnumber employees\" at the company.\n\n\"Almost all communication at Anthropic now involves agents.\"\n\n@WatcherGuru",
 "title": "Anthropic ANT says AI agents now \"substantially outnumber employees\" at the company.",
@@ -2849,7 +2872,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797342966.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs raises odds of a US recession and warns the Federal Reserve could crash the economy.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 LATEST: Goldman Sachs raises its US recession probability from 15% to 20%, warning that the Fed\u2019s hawkish monetary policy could push the economy into a downturn.\n\nNews | Markets | YouTube",
 "title": "Goldman Sachs raises its US recession probability from 15% to 20%, warning that the Fed\u2019s hawkish monetary policy could push the economy into a downturn.",
@@ -2991,17 +3014,16 @@
 },
 "d161d48dea7f": {
 "coin": "bitcoin",
-"src": "Watcher.Guru",
+"src": "Lookonchain",
 "srcs": [
 "Cointelegraph",
-"Lookonchain",
-"Watcher.Guru"
+"Lookonchain"
 ],
-"t": 1797360510.9553082,
+"t": 1797361126.2802856,
 "t0": 1797344610.0,
-"tgtext": "A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy.\n\nWhen this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26.\n\nThat's a 1,733x return!\n\nhttps://arkm.com/explorer/address/1KVyYVs7qbzuZt4s6M1hKRwtQZm2QQZLiA\nJUST IN: Dormant Bitcoin wallet moves 1,000 $BTC worth $45.8 million for the first time since 2011.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83d\udc0b NEW: A Bitcoin whale moved 1,000 $BTC worth $46 million after 15.5 years of dormancy.\n\nNews | Markets | YouTube",
-"title": "Dormant Bitcoin wallet moves 1,000 BTC worth $45.8 million for the first time since 2011.",
-"url": "https://t.me/WatcherGuru/16787",
+"tgtext": "A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy.\n\nWhen this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26.\n\nThat's a 1,733x return!\n\nhttps://arkm.com/explorer/address/1KVyYVs7qbzuZt4s6M1hKRwtQZm2QQZLiA\n\ud83d\udc0b NEW: A Bitcoin whale moved 1,000 $BTC worth $46 million after 15.5 years of dormancy.\n\nNews | Markets | YouTube",
+"title": "A BitcoinOG wallet (1KVyYV) moved all 1,000 BTC ($45.67M) after over 15 years of dormancy.",
+"url": "https://t.me/lookonchainchannel/11615",
 "urls": []
 },
 "d2f2fbd12557": {
@@ -3755,45 +3777,45 @@
 },
 "probs": {
 "072f336c642f": 0.011,
-"0972e13fad0d": 0.042,
+"0972e13fad0d": 0.063,
 "180a491198a0": 0.041,
 "1c282053ed52": 0.27,
-"1f25dc86d3ac": 0.015,
+"1c3221b14c9d": 0.057,
+"2172f52ceb63": 0.363,
 "2226a7887324": 0.032,
 "27f4ef62ed49": 0.781,
 "2ce1a1f0693e": 0.108,
-"30d3a8fb452d": 0.411,
+"2db1bade5e17": 0.328,
+"38a876a3a9c5": 0.023,
 "3d216d1dda16": 0.543,
-"409f56d626e1": 0.088,
+"41f6cb499313": 0.552,
 "44793ef57388": 0.007,
 "448557e49fc1": 0.19,
 "5b51dd74d300": 0.039,
-"609f91216b08": 0.095,
+"609f91216b08": 0.053,
 "6934ac85512a": 0.009,
 "6d0c071b961b": 0.337,
 "725c69ab6c94": 0.56,
-"7537fc00fee1": 0.008,
 "792ecfb083dc": 0.009,
-"80e4bafffd12": 0.679,
 "8723d6c8c901": 0.009,
 "8e86a50a1a1b": 0.113,
 "9059d957a754": 0.054,
 "91b1c0a9f184": 0.024,
 "a3877252ecab": 0.087,
 "aac51c535e17": 0.518,
+"b7efbe5bbe29": 0.014,
 "ba650476a213": 0.035,
 "bb72c48ff523": 0.128,
-"c2741fcac26d": 0.412,
+"c2741fcac26d": 0.72,
 "c4aef8558aaa": 0.068,
 "c8d625a9ce00": 0.018,
 "cf1631940e0f": 0.016,
-"d161d48dea7f": 0.961,
+"d161d48dea7f": 0.856,
 "db686176ea57": 0.027,
 "dfaa6fb35449": 0.01,
 "e0ba725e7863": 0.052,
-"e78263ec7d01": 0.022,
 "ec006c357222": 0.281,
-"ffe73955acc1": 0.208
+"ffe73955acc1": 0.145
 },
 "sent": [
 {
@@ -5189,64 +5211,64 @@
 "top": [
 [
 "d161d48dea7f",
-33,
-265,
-3
-],
-[
-"b286a5411f3c",
-10,
-6,
-1
+22,
+275,
+2
 ],
 [
 "27f4ef62ed49",
 28,
-125,
+135,
 2
 ],
 [
-"14a281d2d893",
-10,
-6,
-1
-],
-[
-"80e4bafffd12",
-17,
-359,
-5
+"c2741fcac26d",
+28,
+303,
+2
 ],
 [
 "725c69ab6c94",
-69,
-301,
+68,
+311,
 5
+],
+[
+"41f6cb499313",
+64,
+328,
+9
 ],
 [
 "3d216d1dda16",
 18,
-143,
+154,
 1
 ],
 [
 "aac51c535e17",
-24,
-179,
+23,
+190,
 1
 ],
 [
-"c2741fcac26d",
-30,
-292,
-2
+"b286a5411f3c",
+10,
+17,
+1
 ],
 [
-"30d3a8fb452d",
-56,
-358,
-5
+"14a281d2d893",
+10,
+16,
+1
+],
+[
+"2172f52ceb63",
+23,
+309,
+4
 ]
 ],
-"top_at": 1797360510.9553082
+"top_at": 1797361126.2802856
 }
