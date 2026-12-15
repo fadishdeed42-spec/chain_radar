@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797233924.1999335,
 1797248343.8530564,
 1797249273.6847715,
 1797250825.6539176,
@@ -15,7 +14,8 @@
 1797301086.3480728,
 1797302008.152968,
 1797307584.4683292,
-1797309440.4248662
+1797309440.4248662,
+1797329349.922903
 ],
 "menu": {
 "0088c8b96a57": {
@@ -199,7 +199,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797323198.0,
 "tgtext": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services\n\nHashKey MENA, a Dubai-licensed digital asset exchange under HashKey Group, announced on December 14 that it has signed a memorandum of understanding (MoU) with UAE bank Mashreq to explore collaboration in digital assets, retail banking, technology, and customer experience. The partnership aims to connect HashKey MENA\u2019s regulated digital asset services with Mashreq\u2019s banking services and marks further progress in HashKey\u2019s \u201cAsia Connect\u201d strategy across Asia and the Middle East. \u2014 link",
 "title": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services",
@@ -364,7 +364,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797328123.8210876,
+"t": 1797329349.922903,
 "t0": 1797311869.0,
 "tgtext": "\ud83c\udde7\ud83c\uddf7 NEW: Circle applies for a Brazil crypto license to expand its stablecoin reach in Latin America's largest economy.\n\nNews | Markets | YouTube",
 "title": "Circle applies for a Brazil crypto license to expand its stablecoin reach in Latin America's largest economy.",
@@ -651,7 +651,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797309254.0,
 "tgtext": "\ud83d\udea8 JUST IN: Over $86M liquidated in one hour, nearly all longs, as $BTC fell below $45K.\n\nNews | Markets | YouTube",
 "title": "Over $86M liquidated in one hour, nearly all longs, as BTC fell below $45K.",
@@ -858,7 +858,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797311837.0,
 "tgtext": "Gambler 0x0488 closed his long on 850 $BTC ($38.2M) 1 hour ago, losing $2.82M.\n\nHe then flipped short on 300 $BTC ($13.43M) with a liquidation price of $46,148.8.\n\nThis guy is a true gambler \u2014 loses on longs, flips short; loses on shorts, flips long again.\nhttps://x.com/lookonchain/status/2131216118782230967",
 "title": "Gambler 0x0488 closed his long on 850 BTC ($38.2M) 1 hour ago, losing $2.82M.",
@@ -1306,7 +1306,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797309924.0,
 "tgtext": "The Binance hacker keeps dumping $ETH, having sold another 26,487 $ETH ($38.07M) over the past 24 hours.\n\nThe hacker still holds 158,872 $ETH ($219M).\n\nhttps://arkm.com/explorer/entity/binance-hacker-2\nhttps://x.com/lookonchain/status/2130942493361619310",
 "title": "The Binance hacker keeps dumping ETH, having sold another 26,487 ETH ($38.07M) over the past 24 hours.",
@@ -1694,7 +1694,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797311292.0,
 "tgtext": "Whale 0xdd6a, who has staked 20.22M $ASTER ($7.68M), is shorting $ETH, $BTC, $SOL, $XRP, and $DOGE with 20x leverage on Aster \u2014 all in profit!\n\nThe whale has made a total profit of $15.16M, including $14.97M in realized profit and $192K in unrealized profit.\n\nhttps://www.asterdex.com/en/explorer/address/0xdd6a9af268992508a227b834a43c3895ca1dc065",
 "title": "Whale 0xdd6a, who has staked 20.22M ASTER ($7.68M), is shorting ETH, BTC, SOL, XRP, and DOGE with 20x leverage on Aster \u2014 all in profit!",
@@ -2314,7 +2314,7 @@
 "FinanceFeeds",
 "Pluang"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797309437.0,
 "tgtext": "",
 "title": "Solana fell 2.62% in one hour to $55.07, while long liquidations totaled $3.44 million across three exchanges.",
@@ -2566,7 +2566,7 @@
 "Watcher.Guru",
 "www.tokenpost.com"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797308160.0,
 "tgtext": "JUST IN: Bitcoin falls under $44,000\n\n$745 million liquidated from the crypto market in the past 24 hours.\n\n@WatcherGuru",
 "title": "Bitcoin Falls Toward $44,000 as Crypto Liquidations Top $660 Million",
@@ -2605,6 +2605,19 @@
 "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
 "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
 ]
+},
+"c74c8c25cc4b": {
+"coin": "hyperliquid",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797329654.4888923,
+"t0": 1797329540.0,
+"tgtext": "Arthur Hayes(@CryptoHayes) is buying the tokens he's been shilling \u2014 $HYPE, $UNI, and $ENA.\n\nOn-chain data shows that he has already bought $7.58M worth of tokens, including:\n\n75,061 $HYPE ($4.52M) at $60.22\n15.5M $ENA ($1.6M) at $0.103\n381,430 $UNI ($1.46M) at $3.82\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
+"title": "Arthur Hayes(@CryptoHayes) is buying the tokens he's been shilling \u2014 HYPE, UNI, and ENA.",
+"url": "https://t.me/lookonchainchannel/11608",
+"urls": []
 },
 "cb6dfa91f4aa": {
 "coin": "bitcoin",
@@ -3115,7 +3128,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797329041.5514762,
+"t": 1797329654.4888923,
 "t0": 1797328097.0,
 "tgtext": "James Wynn(@JamesWynnReal) is now living off referral rewards!\n\nHe has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.\n\nSince returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.\n\nToday, he claimed another $255.95.\n\nhttps://hypurrscan.io/address/0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6#txs",
 "title": "James Wynn(@JamesWynnReal) is now living off referral rewards!",
@@ -3275,6 +3288,23 @@
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jb3lsdW5ZLW0yeGhHbVkteDgzaWhlUTdFNUNmVjRmZkF0MWVzVEhVaExJUEVOTXhiYko3eHMzZXROR3liZGNrT0tVZEY5YUJQMk5jbDlLZ21YdG9BRkVLR0FGeERhSTUycExILXhXQXFNbUZ3?oc=5",
 "urls": []
 },
+"f7137dc88aca": {
+"coin": "bitcoin",
+"src": "CoinGape",
+"srcs": [
+"CoinGape",
+"CryptoRank",
+"MLQ.ai",
+"TradingView",
+"Yahoo Finance"
+],
+"t": 1797329654.4888923,
+"t0": 1797309660.0,
+"tgtext": "",
+"title": "Crypto Price Today: BTC Crashes Back Under $45K, ETH Below $1,400 as Liquidations Hit $728M",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0NjczFtT0lWR2R3VUx1Uy04Sk1fMFpvY0pGQmUxdWFnR0ptVUhuVmJndksxT3h2NUFMZU5KTldwblJMR25hdFFhUUhDWU82c2R5YjRYNjU0dFVhLTZjeGhNcjhKbk04a2xiUkY3MC1BYzVmOTluNk14LXJXWlRtdmoydFpraHJJUE5RUy00dFJxcEp4V1F4UkN6NXA5ODVHcG9BNi1JX3V0OTQ?oc=5",
+"urls": []
+},
 "f762c832926b": {
 "coin": "",
 "src": "Yahoo Finance",
@@ -3391,118 +3421,39 @@
 "1706618ab4d2": 0.297,
 "1b6c7dba3852": 0.223,
 "1e40c2bf21b1": 0.013,
-"28d0d68313b7": 0.034,
+"28d0d68313b7": 0.044,
 "2c1167814a5f": 0.672,
 "2ce4bda3b56f": 0.038,
+"33003a3dc1dc": 0.032,
 "359a280dc74e": 0.044,
-"4389a3d733c2": 0.056,
 "4c25f29a1ddd": 0.255,
 "4f661c7f0c8b": 0.08,
 "573741acec61": 0.15,
 "5af29c89832d": 0.112,
 "5ca476b91140": 0.083,
 "663c52d7d224": 0.972,
-"6d1b8a950e90": 0.474,
+"6d1b8a950e90": 0.052,
 "7f1307e1c4fa": 0.206,
 "7f733569b176": 0.068,
 "85c6c639f90a": 0.025,
 "882b37be40c8": 0.14,
 "97c8b673a0b4": 0.09,
+"98f041b3c61f": 0.046,
 "9b9cc2c823b1": 0.047,
 "9d55465cc5be": 0.038,
 "a7844bac7592": 0.047,
+"ae2167ceb05c": 0.237,
 "ae29bac9052b": 0.43,
 "b0d2a620f1eb": 0.04,
-"b5964602b027": 0.046,
 "c15843b406ba": 0.856,
+"dc0ce05f1a7e": 0.131,
 "de1be0712239": 0.092,
-"df47779c9f4b": 0.045,
-"ecdf5c042065": 0.023,
-"ed43c81540d7": 0.2,
 "f0bcd029850c": 0.168,
+"f7137dc88aca": 0.663,
 "f7a9159c7fc9": 0.152,
 "ff157ae91e1f": 0.023
 },
 "sent": [
-{
-"e": [
-"alliance",
-"first",
-"five",
-"founder",
-"holds",
-"qiao",
-"sets",
-"target",
-"time",
-"wang",
-"years"
-],
-"k": [],
-"t": 1797148928.9892542,
-"u": [
-"https://t.me/wublockchainenglish/27152"
-],
-"w": [
-"888",
-"alliance",
-"dao",
-"eth",
-"first",
-"five",
-"founder",
-"holds",
-"price",
-"qiao",
-"sets",
-"target",
-"time",
-"wang",
-"years"
-]
-},
-{
-"e": [
-"address",
-"exploit",
-"funds",
-"kaspa",
-"large",
-"ledger",
-"moves",
-"possible",
-"signing",
-"software",
-"users",
-"warns"
-],
-"k": [
-"hack"
-],
-"t": 1797155057.31408,
-"u": [
-"https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUl4Nmo1YVp6NkI0V1RwQlI0NWFtZjBub3ZFSGl0N3pxcGI0V1RPMzlfZ1NKMG1wZGdCVkdTN3dVbGpUcUx1UE1tWGJrclZkRlJZX2d5WWRUZDg4NGNMc0lERURsb3NRRjFTd2tnWm1JQlRyR3hidTh1V2pqN3pPTElEMTJrckNWZzA3UjYydTVqaE5lSU9jUUhFS3ROTFZTTGZQUmJPaFAtRHNPblMzSm1nVVdrelY4Zl9Zd1VlUTItcUYwbVpEeg?oc=5",
-"https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXZMV2ZWQTBFNjA0UEl1bzJvYnRPSUJnZmRUeVFyYjhVTWJEbHRxbXN6TG9EbUhHV2JZcXpzb1Z0enUtVWh1d2VDX3QxUEFkSkNzSDZPRTUyY1p0VjQyQjNmenRMOGRGVVczck1Wd0NvcFdLQ1p4RkRQdHN5S3RZamdmbmZNS0tIYTMtaFhJOVlzRWJDM25tVk9URQ?oc=5",
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWxvTTZLaEp6Z0hoUHk4WGVRWk16SVo0Zm5TU3l1TVRRYnlQOE5DRE44RFRxSURPc2FVdFhiWk9RQ3NVS2xfS1M2T2JiOEt6NUR6UW5qdDBUcnB0R2tPYXY3MnU3clJVZXJ0Uk5lNlJtMVl1NTEzenZyVVVieC1VX3NtenR3blAyRGQ3TVlYa2hmT2xpSExfdA?oc=5",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVlxZEhLNE04c1hCaU4xQVNyam5JLXpxa0hxSmxhMHR6NG9WVjhpaXNRZkN5c1RvTHkyb0JkMDA1b2M1cktPbnhwQXg1RDNmQTZlSUdGNWp3bnhwZ2FKTWFLMWFscDdoelNnVVNzZVhzVHdOSU5rSlB4QTV6WGtsT2pWbnBWZDNrT1Bqbko2WVZUcDJ4VFo0MGFSNWc2ZXo0bWx5ZTltOHFSLVU?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JclVJdTdVQm8xeGtHNzlvQWlwYnF2YVRUWFpGSTIxTVF5c0RqU2VzU1JzU0tQZkZpcTdjR0hFcW9Ra3pWNEo1T05UR0dsN1dfbmc2MQ?oc=5"
-],
-"w": [
-"address",
-"exploit",
-"funds",
-"kaspa",
-"large",
-"ledger",
-"moves",
-"possible",
-"signing",
-"software",
-"users",
-"warns"
-]
-},
 {
 "e": [
 "fire",
@@ -4384,6 +4335,42 @@
 "million",
 "triggered"
 ]
+},
+{
+"e": [
+"back",
+"below",
+"crashes",
+"hit",
+"liquidations",
+"today",
+"under"
+],
+"k": [
+"crash"
+],
+"t": 1797329349.922903,
+"u": [
+"https://news.google.com/rss/articles/CBMixwFBVV95cUxOY21PQkxReHFUZ2U0ZGh4T093NFFXMmhpTWdPVnVVWVNRN0pfYlpxNVpPaEhxZnJJSGNEMTFlRDZqYlV4QUF6VFFzUWNsdWs0el9ITHpNRGRHMGNkZG5EZnV0WUpoc2Q2WkI3cHRzek1TUDh2ZGlWOUZQaWlXLXJUZ2w0VjgxR3c5X0hrek9saGZTTENRYUhsWU1QZExNb1lvUG1Ya0t2X3BWUUlMOWpmVm8zSnQ0WERlVXNhY2czVjlaLWdFaUNr?oc=5",
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1hJeFdsNUFfSkV5UHVHdEZYMGpwS050bERza2RYQTVGaU1FR1RERlhUejV1Nk5wNjdTN0t3LVQ1V0hQVmZTT19yWTBfbUF0Y0dqVFdKUlBCcEp6VjBrMk50QmNlaWpid2o1dkdDem4xOFpHSVN0bGlKODNhWEw0akRIeTZBeGJiZHNVOFFBOG1ZU00?oc=5",
+"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0NjczFtT0lWR2R3VUx1Uy04Sk1fMFpvY0pGQmUxdWFnR0ptVUhuVmJndksxT3h2NUFMZU5KTldwblJMR25hdFFhUUhDWU82c2R5YjRYNjU0dFVhLTZjeGhNcjhKbk04a2xiUkY3MC1BYzVmOTluNk14LXJXWlRtdmoydFpraHJJUE5RUy00dFJxcEp4V1F4UkN6NXA5ODVHcG9BNi1JX3V0OTQ?oc=5",
+"https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWlfYURuWlBJdDgwWTA3Yms4eW5scjlTdFhHaGxMZndCcG9tZGZHb2RnYWVDSHVhMXJDZHdvMm9YSGJZbjFLQzZ5TUZUS3ZaS05Jb2ItSmkwYjJEWEhqeW1wVUdiQU5WZWtyNnR4ZU5lREdCbjJOQ3dkTEZYZGxUeFJFdi0wbkV5RldJMVlhak9fU1AzV2c?oc=5"
+],
+"w": [
+"$45k",
+"$728m",
+"400",
+"back",
+"below",
+"btc",
+"crashes",
+"eth",
+"hit",
+"liquidations",
+"price",
+"today",
+"under"
+]
 }
 ],
 "stories": {},
@@ -4391,64 +4378,64 @@
 "top": [
 [
 "663c52d7d224",
-16,
-319,
+15,
+329,
 1
 ],
 [
 "ed2f6a563354",
 10,
-16,
+26,
 1
 ],
 [
 "c15843b406ba",
-29,
-348,
+28,
+358,
 3
 ],
 [
 "7f37c65a31d6",
-9,
-296,
+8,
+306,
 1
-],
-[
-"95aff9e0a424",
-7,
-360,
-2
 ],
 [
 "2c1167814a5f",
-12,
-330,
+10,
+340,
 1
+],
+[
+"f7137dc88aca",
+65,
+333,
+5
 ],
 [
 "3cce249ed3c9",
-2,
-287,
+1,
+297,
 1
 ],
 [
-"6d1b8a950e90",
-51,
-170,
-2
+"c74c8c25cc4b",
+10,
+2,
+1
 ],
 [
 "ae29bac9052b",
-22,
-327,
+21,
+337,
 2
 ],
 [
 "0ae2cd797848",
 10,
-97,
+108,
 1
 ]
 ],
-"top_at": 1797329041.5514762
+"top_at": 1797329654.4888923
 }
