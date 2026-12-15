@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797248343.8530564,
-1797249273.6847715,
 1797250825.6539176,
 1797253302.1242213,
 1797254231.7724955,
@@ -15,7 +13,9 @@
 1797302008.152968,
 1797307584.4683292,
 1797309440.4248662,
-1797329349.922903
+1797329349.922903,
+1797335488.9215946,
+1797335793.660926
 ],
 "menu": {
 "0088c8b96a57": {
@@ -82,7 +82,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797335180.4712973,
+"t": 1797335488.9215946,
 "t0": 1797329880.0,
 "tgtext": "JUST IN: Circle to make $USDC and its core product keys resistant to quantum computing attacks by March 2027.\n\n@WatcherGuru",
 "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
@@ -667,7 +667,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797329936.0,
 "tgtext": "The \"Spot-to-20x\" Trader sold 29.89 $BTC ($1.33M) on #Hyperliquid and then opened a 20x long on 590.87 $BTC ($26.63M).\n\nHe's now up $441K.\n\nEntry price: $44,341.5\nLiquidation price: $42,660.4\n\nhttps://hypurrscan.io/address/0xf17ee7727b73d356efcca6156f96e0be27de1332#perps",
 "title": "The \"Spot-to-20x\" Trader sold 29.89 BTC ($1.33M) on Hyperliquid and then opened a 20x long on 590.87 BTC ($26.63M).",
@@ -1258,7 +1258,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797330314.0,
 "tgtext": "JUST IN: AI detects potentially fabricated data in 500 scientific papers, including one authored by a Nobel Prize winner.\n\n@WatcherGuru",
 "title": "AI detects potentially fabricated data in 500 scientific papers, including one authored by a Nobel Prize winner.",
@@ -1554,6 +1554,19 @@
 "url": "https://t.me/cointelegraph/73907",
 "urls": []
 },
+"75bedda4214c": {
+"coin": "bitcoin",
+"src": "CCN.com",
+"srcs": [
+"CCN.com"
+],
+"t": 1797335793.660926,
+"t0": 1797335236.0,
+"tgtext": "",
+"title": "Bloomberg Analyst\u2019s $10,000 Bitcoin Crash Call Would Leave Saylor\u2019s Strategy $56B Underwater",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1lmMGFFSFc5a0pYNUktZnA1cDZwZ0gwTmV0NlVwNVQ5Y3pMa3UyMjB0VHFLOExGOGNEeTU2MXRsaXdCRWRRbDdqd3k0eVZwOWN2SFRyVGt0Wi1VWmZnTEZGOGxWNFRaWjJwRzhieS1pRGxCaVFreUdNMXp1T3NOWThyUHMxYWppUmVMbXREVl82TzNHNnc?oc=5",
+"urls": []
+},
 "75d3e051082b": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1729,18 +1742,19 @@
 },
 "7f1307e1c4fa": {
 "coin": "",
-"src": "Crypto News",
+"src": "NewsCord",
 "srcs": [
 "CCN.com",
 "Crypto News",
+"NewsCord",
 "PrimeXBT",
 "bloomingbit"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797320040.0,
 "tgtext": "",
-"title": "Crypto hack losses hit record $9 billion in 2026 as North Korea accounts for 83%: TRM Labs",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpeHdOTjJpZWRYN0RJMi1jOXpTNkVPR09UT3JCWHpqMGFraUo0c3BMdVQ5OTJjVVJnbVZnUlkwRmJkRWlwX0FWVGUxcE10NUpjTTZrMDh4Szc0Nzdsd2p6U0t0WXI2LUJQYWtaWmRMQ29Odw?oc=5",
+"title": "Crypto Theft Losses Set 2026 Record, Estimates Range From Nearly $9 Billion to $9.6 Billion: who 6 outlets blamed",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSGJBMEJHckFxeHY3Z0FfNVdJOWU4SC1XRVY5Y0F1SlpDM1BRV3IyWms5WUM4dTJYVjFaRWxfNDBVSUtscEM2LWxhLVl3eEJib01LNW1fcG13bG9Zb3RRbkllT2JiOWdPRDBVb2xRVTZXV2FScDdBdTE2YTFiaUZNN3BRNktjajZHeEdnckVRZ1VHWjZROXZTeGR5NzhvRDk1ZUVGd0VrYlZsS3c1Z3BPRXF6aUhwNjNQWEEtUWdXQTFQTnpHWkh2U2ZENkRWVGtfb3Fpc3F0WUxSRHNFYUU3djZ4cjBJcjB6?oc=5",
 "urls": []
 },
 "7f2444f74749": {
@@ -1871,6 +1885,19 @@
 "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
 "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"882b37be40c8": {
+"coin": "",
+"src": "Binance",
+"srcs": [
+"Binance"
+],
+"t": 1797335488.9215946,
+"t0": 1797327191.0,
+"tgtext": "Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18\n\nBinance Margin and Loans will delist and cease trading on all trading pairs for heyAura (ADX), Decred (DCR), MovieBloc (MBL) and Siacoin (SC) at 2026-12-18 10:00 (UTC).\n\n\ud83d\udc49\ud83c\udffbLearn more here\nBinance Margin Will Delist PNUT on 2026-12-16\n\nBinance Margin will delist and cease trading on all trading pairs for Peanut the Squirrel (PNUT) at 2026-12-16 10:00 (UTC).\n\n\ud83d\udc49\ud83c\udffbLearn more here",
+"title": "Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18",
+"url": "https://t.me/binance_announcements/9239",
+"urls": []
 },
 "8942b9ec4650": {
 "coin": "bitcoin",
@@ -2242,7 +2269,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797333755.0,
 "tgtext": "ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.\n\nNow that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.\n\nThe whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026.\n\nHe's now down $42M in total.\n\nhttps://arkm.com/explorer/address/0xd4f962494c3f70244bF3dD3a2C55132Da56dA880",
 "title": "ETH whale 0xd4f9 unstaked 8,147 ETH ($15.82M) a month ago when ETH was trading at $1,942, but held off on selling.",
@@ -2561,19 +2588,6 @@
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd29PSlB6T0liNW9RbjRQWDl2cDZzZ1hKczlRalRFaTc4czFmVG5xclZkZ3BFT0k5TXRPTHVZSVdPYkdGQzR4WXNYVGpvdzNWUXhPbE5lQlpuNmUwbkdZd3M0a1EtcXBLNGVlRXlNaFpIZ0ZpLWI5V2VhQ2JqVGxlcXB3cmJMZkEwLVVGUzdB?oc=5",
 "urls": []
 },
-"b933d40e6da0": {
-"coin": "tether",
-"src": "Crypto News",
-"srcs": [
-"Crypto News"
-],
-"t": 1797162953.15951,
-"t0": 1797153109.0,
-"tgtext": "",
-"title": "Tether says it has frozen over $7 billion in USDT linked to illicit activity",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XbzhiVWd5T1ZmcG5lTHE2d2YyZnFOaXduN19Xei1ZRjdMbDlfc2RnRjl1V2poWVJydHVBZG11UUo1ekdKZlZwbG5YX0V5djBzVFhIQ05YMllxUkJScGZPUjRtcTBQSXMwN2U4aGlsLW5GT2E3?oc=5",
-"urls": []
-},
 "bcde67cb105b": {
 "coin": "ethereum",
 "src": "Watcher.Guru",
@@ -2701,11 +2715,25 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797329540.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) is buying the tokens he's been shilling \u2014 $HYPE, $UNI, and $ENA.\n\nOn-chain data shows that he has already bought $7.58M worth of tokens, including:\n\n75,061 $HYPE ($4.52M) at $60.22\n15.5M $ENA ($1.6M) at $0.103\n381,430 $UNI ($1.46M) at $3.82\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes(@CryptoHayes) is buying the tokens he's been shilling \u2014 HYPE, UNI, and ENA.",
 "url": "https://t.me/lookonchainchannel/11608",
+"urls": []
+},
+"c93304d5c79b": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Bloomberg.com",
+"Wu Blockchain"
+],
+"t": 1797335793.660926,
+"t0": 1797333451.0,
+"tgtext": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves\n\nAccording to Bloomberg, Tether held $19.08 billion in physical gold and $8.37 billion in Bitcoin at the end of September, with excess reserves of $7.95 billion. Based on recent market lows, the two holdings would have incurred a combined paper loss of $6.06 billion, reducing its excess reserves by roughly 76% to $1.9 billion, assuming no other changes in assets or liabilities. Tether responded that its current excess reserves exceed $6 billion, USDT remains fully backed and overcollateralized, and the company continues to generate operating profits and cash flows from interest-bearing assets. Tether did not provide an updated breakdown of its reserves or liabilities. \u2014 link",
+"title": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves",
+"url": "https://t.me/wublockchainenglish/27171",
 "urls": []
 },
 "cb6dfa91f4aa": {
@@ -2871,7 +2899,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797334567.6226268,
+"t": 1797335793.660926,
 "t0": 1797329921.0,
 "tgtext": "JUST IN: Circle to make $USDC and its core product keys resistant to quantum computing attacks by March 2027.\n\n@WatcherGuru",
 "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
@@ -3054,7 +3082,7 @@
 "srcs": [
 "Crypto News"
 ],
-"t": 1797335180.4712973,
+"t": 1797335488.9215946,
 "t0": 1797315600.0,
 "tgtext": "",
 "title": "South Korea\u2019s GOPAX to replace wallets for six crypto assets after hacking threat",
@@ -3260,7 +3288,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797328097.0,
 "tgtext": "James Wynn(@JamesWynnReal) is now living off referral rewards!\n\nHe has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.\n\nSince returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.\n\nToday, he claimed another $255.95.\n\nhttps://hypurrscan.io/address/0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6#txs",
 "title": "James Wynn(@JamesWynnReal) is now living off referral rewards!",
@@ -3272,12 +3300,12 @@
 "src": "CoinGape",
 "srcs": [
 "BeInCrypto",
+"Bloomberg.com",
 "CoinGape",
-"Coinpedia",
 "FinanceFeeds",
 "Incrypted"
 ],
-"t": 1797335180.4712973,
+"t": 1797335793.660926,
 "t0": 1797315280.0,
 "tgtext": "JUST IN: Bitcoin falls under $44,000\n\n$745 million liquidated from the crypto market in the past 24 hours.\n\n@WatcherGuru",
 "title": "Crypto Price Today: BTC Crashes Back Under $45K, ETH Below $1,400 as Liquidations Hit $728M",
@@ -3562,7 +3590,7 @@
 },
 "probs": {
 "01727ff49cff": 0.07,
-"0388db736e27": 0.493,
+"04c28bb59eae": 0.086,
 "0d9a51eb946d": 0.083,
 "133531cbb02a": 0.153,
 "1bb11a2e3e34": 0.031,
@@ -3577,16 +3605,17 @@
 "5ca476b91140": 0.194,
 "62c6449bc108": 0.049,
 "6d1b8a950e90": 0.128,
-"7f1307e1c4fa": 0.53,
-"7f733569b176": 0.068,
+"705618313b8b": 0.112,
+"75bedda4214c": 0.429,
+"7f1307e1c4fa": 0.637,
+"7f733569b176": 0.038,
 "87c970109ba0": 0.048,
-"882b37be40c8": 0.041,
+"882b37be40c8": 0.23,
 "8bb99ff4e5db": 0.025,
 "97c8b673a0b4": 0.098,
 "9b9cc2c823b1": 0.047,
-"a39dc2c1ffc2": 0.96,
-"a7844bac7592": 0.087,
-"a9bb44c2a42c": 0.1,
+"a39dc2c1ffc2": 0.7,
+"a9e2f24bc252": 0.186,
 "ab63914f1bc6": 0.14,
 "ae2167ceb05c": 0.237,
 "b0d2a620f1eb": 0.022,
@@ -3594,12 +3623,11 @@
 "bad2933e371f": 0.042,
 "c473ddaea4b4": 0.075,
 "c813999373cd": 0.02,
-"c93304d5c79b": 0.018,
+"c93304d5c79b": 0.798,
+"d7f70656b8ba": 0.493,
 "dc0ce05f1a7e": 0.131,
 "eaa53aa58f69": 0.284,
-"ee42dca3ae7f": 0.937,
-"f20a10048930": 0.062,
-"f308985e56ee": 0.038,
+"ee42dca3ae7f": 0.946,
 "f7a9159c7fc9": 0.324
 },
 "sent": [
@@ -4612,71 +4640,129 @@
 "whale",
 "when"
 ]
+},
+{
+"e": [
+"adx",
+"binance",
+"dcr",
+"delist",
+"loans",
+"margin",
+"mbl"
+],
+"k": [
+"list"
+],
+"t": 1797335488.9215946,
+"u": [
+"https://t.me/binance_announcements/9239",
+"https://t.me/binance_announcements/9240"
+],
+"w": [
+"2026",
+"adx",
+"binance",
+"dcr",
+"delist",
+"loans",
+"margin",
+"mbl"
+]
+},
+{
+"e": [
+"bloomberg",
+"could",
+"eroded",
+"excess",
+"gold",
+"reserves",
+"rout",
+"tether"
+],
+"k": [],
+"t": 1797335793.660926,
+"u": [
+"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWxTSlpVYzZfYzZGbkY5a0VaTlJGNVR6c1gwc0xlR3JxZ1hRbkNSa29qYzRYQVh5X3JEVnVvUnBIdGliUDg3dnNna3RYYS1pNkFjeEIxVFI2YnRYWm5kendlOWtMVktWLW5GdDgtQkkzYXFOWTdMeVpwTEpVbzZjODFUeGNjdEtYRjdDTGptREMxM0xPalJ5RHBYdElyOVFJNVRQb3h5ZE5HSnIzZnZBT0ZuNUo2ZlU?oc=5",
+"https://t.me/wublockchainenglish/27171"
+],
+"w": [
+"bitcoin",
+"bloomberg",
+"could",
+"eroded",
+"excess",
+"gold",
+"reserves",
+"rout",
+"tether"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"a39dc2c1ffc2",
-24,
-24,
-1
-],
-[
 "ee42dca3ae7f",
-65,
-332,
+64,
+342,
 8
 ],
 [
-"6bed3315994e",
-10,
-16,
+"c93304d5c79b",
+51,
+39,
+2
+],
+[
+"a39dc2c1ffc2",
+24,
+34,
 1
 ],
 [
 "ed2f6a563354",
 10,
-118,
+128,
 1
 ],
 [
 "7f1307e1c4fa",
-76,
-252,
-4
+74,
+263,
+5
 ],
 [
 "2bb3e63e66e0",
 16,
-87,
+98,
 1
 ],
 [
-"0388db736e27",
+"d7f70656b8ba",
 20,
-88,
+98,
 2
 ],
 [
 "c74c8c25cc4b",
 10,
-94,
+104,
+1
+],
+[
+"75bedda4214c",
+43,
+9,
 1
 ],
 [
 "59f6211c0d15",
 10,
-81,
-1
-],
-[
-"e4c17fce57fe",
-0,
-326,
+91,
 1
 ]
 ],
-"top_at": 1797335180.4712973
+"top_at": 1797335793.660926
 }
