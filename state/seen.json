@@ -2,8 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797207504.5006115,
-1797212420.2109807,
 1797213649.6865833,
 1797215495.3629045,
 1797218570.5909894,
@@ -15,7 +13,8 @@
 1797254231.7724955,
 1797256139.303435,
 1797270322.4456475,
-1797274609.0167785
+1797274609.0167785,
+1797299557.5739834
 ],
 "menu": {
 "0088c8b96a57": {
@@ -24,7 +23,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797297349.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) bought another 16,570 $HYPE($1M) and 186,001 $UNI($707K) in the past 2 hours.\n\nSince Dec 8, he has bought a total of:\n\n50,108 $HYPE ($3.03M) at $60.4\n381,430 $UNI ($1.46M) at $3.82\n10.52M $ENA ($1.1M) at $0.105\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes(@CryptoHayes) bought another 16,570 HYPE($1M) and 186,001 UNI($707K) in the past 2 hours.",
@@ -278,7 +277,7 @@
 "PrimeXBT",
 "The Economic Times"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797278524.0,
 "tgtext": "",
 "title": "Bitcoin price prediction: Will BTC USD crash below $45,000 as Fed rate hike bets rise for 2027, BoJ decisi",
@@ -727,6 +726,20 @@
 "url": "https://t.me/lookonchainchannel/11571",
 "urls": []
 },
+"33affa821bf4": {
+"coin": "",
+"src": "www.tokenpost.com",
+"srcs": [
+"TOKENPOST",
+"www.tokenpost.com"
+],
+"t": 1797299861.042823,
+"t0": 1797293460.0,
+"tgtext": "",
+"title": "Crypto Markets See $269 Million in Liquidations Over Four Hours",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUMUlFZDM2ZElTQjVhcll2QjltWFJoRGV3cmNjeTYybUZZbHNkQzNSNEhvZXNxbzd6VlBndVJ5SlcwQ0Y3Q0IzY3BNUGRlUVdpVDBfNEMtRWZ4QQ?oc=5",
+"urls": []
+},
 "33df3c78071e": {
 "coin": "bitcoin",
 "src": "Mashable",
@@ -850,7 +863,7 @@
 "Al Jazeera",
 "NewsCord"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797289318.0,
 "tgtext": "",
 "title": "French Prosecutors Say Joint Cyprus Operation Dismantled Crypto Scam Network Affecting 2,600 Victims",
@@ -937,7 +950,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797283448.0,
 "tgtext": "JUST IN: Solana developers successfully test quantum-resistant prototype network capable of processing 18,000 transactions per second.\n\n@WatcherGuru",
 "title": "Solana developers successfully test quantum-resistant prototype network capable of processing 18,000 transactions per second.",
@@ -1154,7 +1167,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797287982.0,
 "tgtext": "JUST IN: Bitcoin falls under $46,000 and ETH drops below $1,400\n\n$145,000,000 liquidated from the crypto market in the past 5 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru\n\ud83d\udea8 ALERT: Bitcoin falls below $46,000, down 5.21% in the past 24 hours.\n\nNews | Markets | YouTube",
 "title": "Bitcoin falls under $46,000 and ETH drops below $1,400",
@@ -1285,7 +1298,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797298464.0,
 "tgtext": "Aguila Trades (@AguilaTrades) is back in action!\n\nHe opened a 40x long on 1,500 $BTC ($68.34M) at an entry price of $45,468.90.\n\nLiquidation price: $44,626.47\n\nhttps://hypurrscan.io/address/0x1f250Df59A777d61Cb8bd043c12970F3AFE4F925#perps",
 "title": "Aguila Trades (@AguilaTrades) is back in action!",
@@ -1304,19 +1317,6 @@
 "tgtext": "\ud83d\udea8 LATEST: Nearly $1B in dormant 2009\u20132010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.\n\nNews | Markets | YouTube",
 "title": "Nearly $1B in dormant 2009\u20132010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.",
 "url": "https://t.me/cointelegraph/73909",
-"urls": []
-},
-"5e5a5f300dfc": {
-"coin": "",
-"src": "NewsGhana",
-"srcs": [
-"NewsGhana"
-],
-"t": 1797126465.7803638,
-"t0": 1797114773.0,
-"tgtext": "",
-"title": "Nigeria\u2019s SEC licenses Blockchain local exchange, firm says",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2NWMFo4cVFkdG5jOWhlNEQ1UDJvS041Snctb0hQTG1QU0VkNUtUMC1kcUpnek94TnMzNVptTEhrVzA1dTFYSkhVZ0VxMVlYUjZVR3IwSnFobFVRbWtPWDhCbFdYRXFqc3ctaHVhSThuQ3BSaGt5bEphMVFHU3I1Q3lEdExaazhialAw?oc=5",
 "urls": []
 },
 "60699378ee95": {
@@ -1864,7 +1864,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797281761.0,
 "tgtext": "\ud83d\udea8 UPDATE: Bitcoin demand has turned positive for the first time since October, reaching 70,057 $BTC after hitting its lowest level since 2016 in November, according to CryptoQuant.\n\nNews | Markets | YouTube",
 "title": "Bitcoin demand has turned positive for the first time since October, reaching 70,057 BTC after hitting its lowest level since 2016 in November, according to CryptoQuant.",
@@ -2477,7 +2477,7 @@
 "Pluang",
 "www.tokenpost.com"
 ],
-"t": 1797299250.3906446,
+"t": 1797299557.5739834,
 "t0": 1797281695.0,
 "tgtext": "",
 "title": "Four Ethereum DeFi lending markets liquidated $759 million in collateral, with just $0.29 in bad debt.",
@@ -2984,6 +2984,19 @@
 "url": "https://t.me/cointelegraph/73920",
 "urls": []
 },
+"eaea2c88efc7": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797299861.042823,
+"t0": 1797299323.0,
+"tgtext": "Another day of liquidations!\n\nTrader 0x7c4b went long on 400 $BTC ($18.07M) and got fully liquidated in just 14 hours, losing $821K.\n\nTrader 0x8119 went long on $BTC twice and got liquidated within hours both times, with a total of 384.24 $BTC ($17.53M) liquidated.\n\nhttps://hyperbot.network/trader/0x8119b363fc4b1020ad263a8ba677824ad832335d\nhttps://hyperbot.network/trader/0x7c4b71c1d8a11ed426f301c372a72e06f528e00b",
+"title": "Another day of liquidations!",
+"url": "https://t.me/lookonchainchannel/11591",
+"urls": []
+},
 "eb2344055661": {
 "coin": "",
 "src": "NewsCord",
@@ -3041,7 +3054,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797299250.3906446,
+"t": 1797299861.042823,
 "t0": 1797298917.0,
 "tgtext": "\ud83d\udea8 NOW: Vitalik Buterin says Ethereum should move to 160-bit security long term, citing the risk of AI-driven cryptanalysis.\n\nNews | Markets | YouTube",
 "title": "NOW: Vitalik Buterin says Ethereum should move to 160-bit security long term, citing the risk of AI-driven cryptanalysis.",
@@ -3375,100 +3388,36 @@
 "1871bdb22570": 0.043,
 "1a14231c6845": 0.078,
 "1d6e7ef6e2a0": 0.035,
-"22a8c478b36d": 0.037,
 "22b7804dfc7a": 0.171,
 "24f63f616a1f": 0.122,
-"33affa821bf4": 0.068,
+"2a03ddd5f653": 0.062,
+"33affa821bf4": 0.469,
 "3465e2955303": 0.07,
-"380ce8b09241": 0.289,
-"3866eab2a496": 0.047,
-"38bcaf9d5f16": 0.017,
+"3866eab2a496": 0.025,
 "3b9e0106e19c": 0.431,
-"44401ebddff8": 0.03,
+"3dc10c9e78de": 0.293,
+"3edf60c2a456": 0.049,
 "4f9ea082ba2e": 0.754,
 "64985ee5b3bb": 0.08,
 "672dd74bc742": 0.166,
-"7716a235d3c0": 0.146,
+"7716a235d3c0": 0.259,
 "78f7a83e386d": 0.07,
 "9a2760691ab8": 0.073,
 "9d382312d786": 0.212,
 "a8cb66e126ca": 0.145,
-"b79d4bb586e0": 0.47,
 "be555b05abf3": 0.174,
 "ca3284a1084d": 0.021,
 "dabfc8d28bdb": 0.023,
 "e294d1489ffa": 0.106,
 "e36457e9d64c": 0.226,
+"eaea2c88efc7": 0.825,
 "eb2344055661": 0.294,
 "ed23b2de0465": 0.671,
 "ee7e41d1b632": 0.058,
-"efb905b88acc": 0.126
+"efb905b88acc": 0.126,
+"f14aad4bcbac": 0.108
 },
 "sent": [
-{
-"e": [
-"chainalysis",
-"huge",
-"nsa"
-],
-"k": [],
-"t": 1797122116.4477026,
-"u": [
-"https://t.me/cointelegraph/73896"
-],
-"w": [
-"$30b",
-"about",
-"addresses",
-"btc",
-"chainalysis",
-"exposed",
-"huge",
-"left",
-"nsa",
-"per",
-"quantum",
-"warning",
-"week"
-]
-},
-{
-"e": [
-"bithumb",
-"block",
-"cfx",
-"conflux",
-"deposits",
-"due",
-"issues",
-"production",
-"suspend",
-"upbit",
-"withdrawals"
-],
-"k": [
-"legal",
-"outage"
-],
-"t": 1797125222.3251069,
-"u": [
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ja1VoU2pleVRkeS1Fa3FTbHVJUE5kTVkxbHY2Rm54MVdCZFpoZGVRdnRjazFLMnVwb1FXSUE0TU5LdUdGY1hYUGNndXJGcEdEbk4yTHRNMVFEams?oc=5",
-"https://t.me/wublockchainenglish/27149"
-],
-"w": [
-"bithumb",
-"block",
-"cfx",
-"conflux",
-"deposits",
-"due",
-"issues",
-"production",
-"suspend",
-"upbit",
-"withdrawals"
-]
-},
 {
 "e": [
 "accuses",
@@ -4203,71 +4152,88 @@
 "russia",
 "world"
 ]
+},
+{
+"e": [
+"another"
+],
+"k": [
+"crash"
+],
+"t": 1797299557.5739834,
+"u": [
+"https://t.me/lookonchainchannel/11591"
+],
+"w": [
+"another",
+"day",
+"liquidations"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"eaea2c88efc7",
+25,
+9,
+1
+],
+[
 "4f9ea082ba2e",
-19,
-188,
+18,
+198,
 2
 ],
 [
 "0088c8b96a57",
 16,
-32,
+42,
 1
 ],
 [
 "ed23b2de0465",
 18,
-6,
+16,
 1
 ],
 [
 "8942b9ec4650",
 0,
-291,
+302,
 1
+],
+[
+"33affa821bf4",
+41,
+107,
+2
 ],
 [
 "5d1244356c2c",
 10,
-13,
+23,
 1
-],
-[
-"b79d4bb586e0",
-26,
-293,
-2
 ],
 [
 "409e3069a491",
 0,
-263,
+274,
 1
 ],
 [
 "3b9e0106e19c",
 44,
-166,
+176,
 2
 ],
 [
 "1851c373e47c",
-32,
-345,
+31,
+356,
 3
-],
-[
-"cbf7e017906b",
-10,
-36,
-1
 ]
 ],
-"top_at": 1797299250.3906446
+"top_at": 1797299861.042823
 }
