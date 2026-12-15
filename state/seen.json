@@ -513,6 +513,25 @@
 "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087"
 ]
 },
+"2676adb2b9d7": {
+"coin": "",
+"src": "FinanceFeeds",
+"srcs": [
+"Bankingnews",
+"Crypto Briefing",
+"CryptoDaily",
+"Decrypt",
+"FinanceFeeds"
+],
+"t": 1797347020.9132411,
+"t0": 1797325965.0,
+"tgtext": "",
+"title": "CertiK: Web3 Hack Losses Hit Record $9.6 Billion in 2026 as Binance Theft Makes Up Two-Thirds",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51TXIycGh2dTBxV05nUWE4M2FtVnVESUp5U3BCYktSbS03MFJZOE5NZWRBYzlldDBKV3V4WWczYzRYM0dBTjhkVHhLQzJpZDF3NlRIV3NpQVpNekE2dkFOamgyM3FHUDJMeTVKQ002ZkhRSDVwSkNleG15ZjFyUQ?oc=5",
+"urls": [
+"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+]
+},
 "2779c11ec18b": {
 "coin": "bitcoin",
 "src": "Crypto Briefing",
@@ -592,23 +611,6 @@
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDNhcTdPLWphOVZwbTkxR1FkcWNhNExCMmJ0WmY5VkgtN3FuTEhFTHRyZnljVzhHQ0xSdzZuSEtXZURxSDlUenk4RGw3ckthaGpkZEJONlcyYmVSZnY2b3A3aHJrVUdfckZRX3FuNGJ2VjZiSWJ2SU1XaHdOTVdHVGx4WQ?oc=5",
 "urls": []
 },
-"2935fff073c2": {
-"coin": "solana",
-"src": "BitKE",
-"srcs": [
-"BitKE",
-"Kriptofoni",
-"MENAFN.com",
-"NewsCord",
-"bloomingbit"
-],
-"t": 1797174019.9165018,
-"t0": 1797152449.0,
-"tgtext": "",
-"title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
-"urls": []
-},
 "2a5ef9f1bb87": {
 "coin": "",
 "src": "Yahoo Finance",
@@ -658,7 +660,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797329936.0,
 "tgtext": "The \"Spot-to-20x\" Trader sold 29.89 $BTC ($1.33M) on #Hyperliquid and then opened a 20x long on 590.87 $BTC ($26.63M).\n\nHe's now up $441K.\n\nEntry price: $44,341.5\nLiquidation price: $42,660.4\n\nhttps://hypurrscan.io/address/0xf17ee7727b73d356efcca6156f96e0be27de1332#perps",
 "title": "The \"Spot-to-20x\" Trader sold 29.89 BTC ($1.33M) on Hyperliquid and then opened a 20x long on 590.87 BTC ($26.63M).",
@@ -1083,18 +1085,19 @@
 "src": "TradingView",
 "srcs": [
 "BeInCrypto",
+"BigGo Finance",
 "Bloomberg",
 "CryptoSlate",
-"MLQ.ai",
-"TradingView"
+"MLQ.ai"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797327832.0,
 "tgtext": "",
 "title": "Bitcoin back above $45,000 after dip below $44,000, with $450 million in longs liquidated",
 "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjRZMGYyNUNiMjMwVDU3RnBVLUp3QVU2NGJNaG5GWUc3NzZIQWs2aWxsRjBaZ0dxVF9pMzRtY0ZJM09CUzdnZkFyNUU3NHdhUXFzVW1Femw1a01PZDd1OVZPYlJ0QTc0U1pTNEdLRUVCbFdvMlVRQkRjZk91R3NIQ3pMVEhjejJOUzZKc2xHdFJxY1U0c2w0ZVZnazJNOXJiME96WS11LVVjSDFnRXU3VHpETFY4ZGFxN3F3ZGxUdTMwckJSVGFUc1hITU94bUhJWlpndkNNbzZfQnNXMG5zYXpldUU?oc=5",
 "urls": [
-"https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/"
+"https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
+"https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/"
 ]
 },
 "468fcf9ab41c": {
@@ -1125,6 +1128,26 @@
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMVGJPTTF5M09hYXpIMDFUSmRROHhoRFJ0Ti00bVZycUdpN1VyRjBCSzFrRjBnSUJCQThwb1FnVFFXYjdPa0wzMGdrYlJqX2dKTVpQZA?oc=5",
 "urls": [
 "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127"
+]
+},
+"4c25f29a1ddd": {
+"coin": "",
+"src": "Decrypt",
+"srcs": [
+"Cointelegraph",
+"Crypto Briefing",
+"Decrypt",
+"The Defiant",
+"TradingView"
+],
+"t": 1797346716.499296,
+"t0": 1797328107.0,
+"tgtext": "",
+"title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+"url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+"urls": [
+"https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
 ]
 },
 "4db84479d807": {
@@ -1192,9 +1215,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797344211.3790793,
+"t": 1797347020.9132411,
 "t0": 1797341414.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US PPI falls to 5.7%, lower than expectations.\n\nDetected instantly on WG Terminal\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US PPI falls to 5.7%, lower than expectations.\n\n\ud83d\udd34Detected instantly on WG Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US PPI falls to 5.7%, lower than expectations.",
 "url": "https://t.me/WatcherGuru/16780",
 "urls": []
@@ -1879,7 +1902,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797338998.0,
 "tgtext": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps\n\nHardware wallet maker Ledger published a technical report on December 15, identifying a bias in Ledger OS\u2019s random number generation function as the root cause of a vulnerability that could allow attackers to recover private keys from sufficient publicly available signatures. Ledger confirmed that the vulnerability affected not only Bitcoin Taproot but also seven other applications: Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar. A fix was released on December 11, but users who previously signed transactions with affected keys still need to migrate their assets. \u2014 link",
 "title": "Ledger OS Random Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot and Seven Other Apps",
@@ -2075,7 +2098,7 @@
 "Wu Blockchain",
 "Yahoo Finance UK"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797333451.0,
 "tgtext": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves\n\nAccording to Bloomberg, Tether held $19.08 billion in physical gold and $8.37 billion in Bitcoin at the end of September, with excess reserves of $7.95 billion. Based on recent market lows, the two holdings would have incurred a combined paper loss of $6.06 billion, reducing its excess reserves by roughly 76% to $1.9 billion, assuming no other changes in assets or liabilities. Tether responded that its current excess reserves exceed $6 billion, USDT remains fully backed and overcollateralized, and the company continues to generate operating profits and cash flows from interest-bearing assets. Tether did not provide an updated breakdown of its reserves or liabilities. \u2014 link",
 "title": "Tether\u2019s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
@@ -2348,7 +2371,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797346408.336761,
+"t": 1797346716.499296,
 "t0": 1797333755.0,
 "tgtext": "ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.\n\nNow that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.\n\nThe whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026.\n\nHe's now down $42M in total.\n\nhttps://arkm.com/explorer/address/0xd4f962494c3f70244bF3dD3a2C55132Da56dA880",
 "title": "ETH whale 0xd4f9 unstaked 8,147 ETH ($15.82M) a month ago when ETH was trading at $1,942, but held off on selling.",
@@ -2733,7 +2756,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797342966.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Goldman Sachs raises odds of a US recession and warns the Federal Reserve could crash the economy.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Goldman Sachs raises odds of a US recession and warns the Federal Reserve could crash the economy.",
@@ -2879,7 +2902,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797344610.0,
 "tgtext": "A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy.\n\nWhen this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26.\n\nThat's a 1,733x return!\n\nhttps://arkm.com/explorer/address/1KVyYVs7qbzuZt4s6M1hKRwtQZm2QQZLiA",
 "title": "A BitcoinOG wallet (1KVyYV) moved all 1,000 BTC ($45.67M) after over 15 years of dormancy.",
@@ -3019,7 +3042,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797336724.0,
 "tgtext": "Whales are accumulating $ETH!\n\n5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours.\n\nhttps://arkm.com/explorer/address/0x4a1bB7BB6374BC467EFE3C14Ca904f24C133412d\nhttps://arkm.com/explorer/address/0xaD638Acce990eB00AAB1a9D958e1D560992C0620\nhttps://arkm.com/explorer/address/0x1123772A0ff9A58fd9b15CA2202F45c75e3664F4\nhttps://arkm.com/explorer/address/0x7C7544469dBCEA5034a5A6e954aaff851C211D80\nhttps://arkm.com/explorer/address/0x8aCfc6b06BDcc30F0fBC055a0cA97E0f736b7a2F",
 "title": "Whales are accumulating ETH!",
@@ -3370,7 +3393,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797346408.336761,
+"t": 1797347020.9132411,
 "t0": 1797328097.0,
 "tgtext": "James Wynn(@JamesWynnReal) is now living off referral rewards!\n\nHe has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.\n\nSince returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.\n\nToday, he claimed another $255.95.\n\nhttps://hypurrscan.io/address/0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6#txs",
 "title": "James Wynn(@JamesWynnReal) is now living off referral rewards!",
@@ -3671,46 +3694,46 @@
 "rain": 1797246174.5271788
 },
 "probs": {
-"05335c6148cc": 0.135,
-"0661d733d8ba": 0.044,
-"1472690c3900": 0.627,
-"1bb11a2e3e34": 0.125,
-"1c3221b14c9d": 0.315,
-"2676adb2b9d7": 0.441,
-"2ce1a1f0693e": 0.446,
-"3523535f12bf": 0.084,
-"3a09352d9296": 0.149,
-"435050f93056": 0.549,
-"436ec6a1fde7": 0.769,
-"4c25f29a1ddd": 0.254,
-"50b632649cb6": 0.207,
-"5fb9316e7949": 0.449,
-"683806a254fc": 0.059,
-"792ecfb083dc": 0.076,
-"7a8e0fa7147f": 0.089,
-"7bbb10560537": 0.087,
-"80e4bafffd12": 0.948,
-"82d129e65881": 0.238,
-"8bb99ff4e5db": 0.103,
-"92b72e399ce4": 0.912,
-"a39dc2c1ffc2": 0.682,
-"a9e2f24bc252": 0.278,
-"b771c40bf00c": 0.025,
-"ba650476a213": 0.104,
-"bef2221e1597": 0.147,
-"c2741fcac26d": 0.753,
-"c473ddaea4b4": 0.119,
-"c6777756872f": 0.054,
-"c813999373cd": 0.047,
-"c8edf9ab903a": 0.114,
-"cd8d2e16d760": 0.322,
-"d161d48dea7f": 0.991,
-"d60a7a68635a": 0.085,
-"d94316cc0e16": 0.145,
-"da857ac65ab4": 0.665,
-"dc0ce05f1a7e": 0.119,
-"e4a50e90de47": 0.117,
-"e78263ec7d01": 0.159
+"05335c6148cc": 0.052,
+"0661d733d8ba": 0.029,
+"0eb363ee7b9b": 0.118,
+"1472690c3900": 0.523,
+"1bb11a2e3e34": 0.085,
+"1c3221b14c9d": 0.231,
+"1f25dc86d3ac": 0.077,
+"2676adb2b9d7": 0.616,
+"2ce1a1f0693e": 0.345,
+"3a09352d9296": 0.103,
+"435050f93056": 0.443,
+"436ec6a1fde7": 0.662,
+"4c25f29a1ddd": 0.182,
+"50b632649cb6": 0.146,
+"587569ddb990": 0.136,
+"792ecfb083dc": 0.051,
+"7a8e0fa7147f": 0.06,
+"7bbb10560537": 0.059,
+"80e4bafffd12": 0.897,
+"8bb99ff4e5db": 0.038,
+"92b72e399ce4": 0.871,
+"a39dc2c1ffc2": 0.428,
+"a9e2f24bc252": 0.201,
+"ae7d3db169b5": 0.032,
+"b771c40bf00c": 0.016,
+"ba650476a213": 0.071,
+"bef2221e1597": 0.101,
+"c2741fcac26d": 0.667,
+"c6777756872f": 0.036,
+"c8edf9ab903a": 0.078,
+"cd5bd52b306e": 0.035,
+"cd8d2e16d760": 0.237,
+"d161d48dea7f": 0.871,
+"d60a7a68635a": 0.057,
+"d94316cc0e16": 0.099,
+"da857ac65ab4": 0.565,
+"dc0ce05f1a7e": 0.081,
+"e4a50e90de47": 0.079,
+"e78263ec7d01": 0.11,
+"ffe9d41f76da": 0.256
 },
 "sent": [
 {
@@ -4928,65 +4951,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"d161d48dea7f",
-16,
-30,
-1
-],
-[
 "80e4bafffd12",
 40,
-124,
+134,
 4
 ],
 [
 "92b72e399ce4",
-59,
-216,
+57,
+226,
 3
 ],
 [
-"810f563cdda8",
-10,
-13,
+"d161d48dea7f",
+16,
+40,
 1
 ],
 [
 "ed2f6a563354",
 0,
-305,
+315,
 1
-],
-[
-"436ec6a1fde7",
-68,
-310,
-6
 ],
 [
 "c2741fcac26d",
 34,
-57,
+68,
 1
 ],
 [
-"a39dc2c1ffc2",
-20,
-211,
-1
+"436ec6a1fde7",
+67,
+320,
+8
+],
+[
+"2676adb2b9d7",
+63,
+351,
+9
 ],
 [
 "da857ac65ab4",
 18,
-161,
+172,
 1
 ],
 [
 "2bb3e63e66e0",
-4,
-275,
+3,
+285,
+1
+],
+[
+"5458410b50a0",
+10,
+93,
 1
 ]
 ],
-"top_at": 1797346408.336761
+"top_at": 1797347020.9132411
 }
