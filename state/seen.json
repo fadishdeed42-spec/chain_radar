@@ -2,9 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797302008.152968,
-1797307584.4683292,
-1797309440.4248662,
 1797329349.922903,
 1797335488.9215946,
 1797335793.660926,
@@ -14,7 +11,8 @@
 1797345795.9729173,
 1797358978.8010218,
 1797374915.7393157,
-1797387549.7169182
+1797387549.7169182,
+1797406988.1008294
 ],
 "menu": {
 "0088c8b96a57": {
@@ -245,7 +243,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797404345.0,
 "tgtext": "One of Genesis Trading's largest creditors deposited 9,950 $ETH ($14M) into #CoinbasePrime today after over a year of inactivity.\n\nThe creditor has received a total of 136,705 $ETH ($428.7M) in repayments at an average price of $3,136, with an estimated 37,131 $ETH ($51.6M) yet to be repaid.\n\nhttps://arkm.com/explorer/address/0x999E77c988C4C1451d3B1c104a6cca7813A9946E",
 "title": "One of Genesis Trading's largest creditors deposited 9,950 ETH ($14M) into CoinbasePrime today after over a year of inactivity.",
@@ -639,7 +637,7 @@
 "Gotrade",
 "Yahoo Finance"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797393600.0,
 "tgtext": "",
 "title": "Bitcoin price nears $45,000 as weekly buy signal raises hopes of a recovery",
@@ -1019,7 +1017,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797398192.0,
 "tgtext": "Galaxy Digital deposited 36,000 $ETH($50.29M) into #OKX and #Bybit 2 hours ago.\n\nhttps://arkm.com/explorer/address/0x440616960690EC8321511bd1f0DC35ab7F13C284",
 "title": "Galaxy Digital deposited 36,000 ETH($50.29M) into OKX and Bybit 2 hours ago.",
@@ -1314,7 +1312,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797387302.0,
 "tgtext": "This guy could have walked away with $14M+ in profit, but held on for $ETH staking rewards and ended up losing $4M.\n\nHe bought 5,502 $ETH ($12.12M) at $2,202 in Feb and Mar 2025 and staked them, earning 256 $ETH ($356K) in rewards.\n\nAt the peak, he was up over $14M.\n\nJust 6 hours ago, he sold all 5,757 $ETH ($8.11M) at a loss of $4M.\n\nhttps://arkm.com/explorer/address/0x49bbc1aB80B16b31d356eF08416612e70a112a84\nhttps://arkm.com/explorer/address/0x21E46c6911EeD52b6C8Cd08518E4EE6a1054e583\nhttps://arkm.com/explorer/address/0xd0E0D9b32F4fc5FeEEf525B3b5645A1c5628E395\nhttps://arkm.com/explorer/address/0x1f16668bd2933AF285672dd6E8AA240A45c282F9",
 "title": "This guy could have walked away with $14M+ in profit, but held on for ETH staking rewards and ended up losing $4M.",
@@ -1327,7 +1325,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797388976.0,
 "tgtext": "Another miner wallet woke up after over 16 years of dormancy, moving 50 $BTC ($2.23M) to 10 new wallets.\n\nhttps://arkm.com/explorer/address/1DnvYZgM6pJ1VfYgCNiDraTKfEhgSSjas",
 "title": "Another miner wallet woke up after over 16 years of dormancy, moving 50 BTC ($2.23M) to 10 new wallets.",
@@ -1643,7 +1641,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797388526.0,
 "tgtext": "A mysterious whale is swapping $BTC for $ETH!\n\n9 wallets, possibly belonging to the same whale, swapped a total of 516.42 $BTC ($23M) for 16,680 $ETH ($23M) via THORChain over the past 16 hours.\n\n0x9d4D72E8eB6002C920B1a29a3Ea0029D073Ef381\n0xD97E94cfDA1bdC4D63CB09b6cC10E7a692c06b1b\n0xB9c35904B92F74a988ffD122c25802F259027aA1\n0x4069907f05dD4E4d84c2caeFEb141c86E77BC024\n0xbE4f9c1540904263737a9Ed4D00242aF8D2D701E\n0x337e9D5251dA70c03bdd3dD83f1a51a1E6248625\n0x8371EBab9c5634d8f2AF6B789ae0ae4a06B57815\n0x859f72232D4d7b3FaC798311FE0dF61AfbA23e99\n0x78cb2E6b76E25646D1763B009178B8Fc5A609cBC",
 "title": "A mysterious whale is swapping BTC for ETH!",
@@ -1977,19 +1975,6 @@
 "urls": [
 "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"7beb6684acb1": {
-"coin": "hyperliquid",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1797234227.5589347,
-"t0": 1797212629.0,
-"tgtext": "Arthur Hayes(@CryptoHayes) bought another 16,500 $HYPE ($1.01M) and 62,000 $UNI ($245.5K).\n\nSince Dec 8, he has bought a total of:\n\n33,538 $HYPE ($2.02M) at $60.19.\n10.52M $ENA ($1.1M) at $0.105.\n195,429 $UNI ($751K) at $3.84.\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
-"title": "Arthur Hayes(@CryptoHayes) bought another 16,500 HYPE ($1.01M) and 62,000 UNI ($245.5K).",
-"url": "https://t.me/lookonchainchannel/11574",
-"urls": []
 },
 "7bf7bf4bd675": {
 "coin": "",
@@ -2412,7 +2397,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797390319.0,
 "tgtext": "\ud83d\udea8 LATEST: Coinbase will move more of its cold-storage Bitcoin to single-use-key addresses over the next few days to guard against quantum attacks.\n\nThe exchange says no funds will be sold and it expects no downtime.\n\nNews | Markets | YouTube",
 "title": "Coinbase will move more of its cold-storage Bitcoin to single-use-key addresses over the next few days to guard against quantum attacks.",
@@ -2712,6 +2697,19 @@
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUdiNDZnOTVDVGFMSDFDVDVkTV9qemgzZ09JdFJha2lYNzhXZGZQM2FDZGJNR3B1S3ZraWQ0STNmX0REZHlBLXZYZ1dnUWstRENMQVR2WTF3TE84X2VEd0Rud0FIWlRxb3pTUTJxNEczU0JZdTV4Z3lBWmhTTXh5cFFIUjBIR3hLcjZxaEZuNFRyZ3BFZXltNVRPajBxOWRna2J0b3lLMzMyMm5XMUtUNUFXVFEwcUxuTkMtUi15b2p3RXhyZXJqYQ?oc=5",
 "urls": []
 },
+"a5a15cbe824f": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797407296.6028566,
+"t0": 1797406669.0,
+"tgtext": "The number of new accounts on #TRON surged 29.92% to 265,941 yesterday.\n\nhttps://tronscan.org/data/charts/accounts/new-accounts",
+"title": "The number of new accounts on TRON surged 29.92% to 265,941 yesterday.",
+"url": "https://t.me/lookonchainchannel/11631",
+"urls": []
+},
 "a61dcb588267": {
 "coin": "",
 "src": "Lookonchain",
@@ -2998,7 +2996,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797395195.0,
 "tgtext": "Rumors have been circulating that Huobi founder Li Lin has returned to mainland China to face an investigation.\n\nBitfire told WuBlockchain that Li is currently in Hong Kong and that \"everything is as it should be.\"\n\nA 2007 Tsinghua University graduate, Li founded Huobi\u2014once China\u2019s largest cryptocurrency exchange\u2014in May 2013 before exiting the company in 2022. \u2014 link",
 "title": "Rumors have been circulating that Huobi founder Li Lin has returned to mainland China to face an investigation.",
@@ -3198,7 +3196,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797406679.275952,
+"t": 1797407296.6028566,
 "t0": 1797402798.0,
 "tgtext": "Highlight Clip: The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nThe Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nInvestor Steve Eisman, one of the real-life figures portrayed in The Big Short, said in a November 23 interview with The Diary Of A CEO that he had hedged most of his technology stock holdings by establishing short positions about four months earlier to reduce risk. Using Nvidia as an example, he explained that selling shares held for years could trigger capital gains taxes of around 30%\u201335%, so temporarily shorting part of the position can reduce market exposure without selling the shares. Eisman said he still holds a long position in Nvidia but has shorted roughly half of it. His portfolio also includes Microsoft, Eli Lilly, Moody's, and Visa. \u2014 link",
 "title": "Highlight Clip: The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk",
@@ -3870,6 +3868,7 @@
 "rain": 1797246174.5271788
 },
 "probs": {
+"0a98f436df72": 0.067,
 "106260a2bbe9": 0.84,
 "1359878d3f7f": 0.024,
 "1f9f9fc9b6c1": 0.275,
@@ -3884,7 +3883,6 @@
 "66fd296f3ec4": 0.103,
 "684bf7490e4e": 0.147,
 "6f03251b5a7b": 0.03,
-"73cd8dc7d849": 0.013,
 "78f7a83e386d": 0.063,
 "7c022a9a756a": 0.018,
 "7e697eaebd84": 0.034,
@@ -3896,7 +3894,7 @@
 "969ec13e9969": 0.02,
 "9d43d91d79f9": 0.022,
 "a01e3df9d640": 0.204,
-"a418dab97543": 0.048,
+"a5a15cbe824f": 0.995,
 "b186bc79c6a9": 0.114,
 "b4b5c1a79120": 0.034,
 "b5736c800a88": 0.267,
@@ -3909,62 +3907,9 @@
 "f7f7b6d1f87e": 0.01,
 "f9691a5606e4": 0.099,
 "fc530c47e82c": 0.175,
-"fe8248ea2495": 0.172
+"fd39d20dafbd": 0.043
 },
 "sent": [
-{
-"e": [
-"buybacks",
-"five",
-"purchases",
-"spends",
-"strategy",
-"strc",
-"times"
-],
-"k": [],
-"t": 1797231482.7658694,
-"u": [
-"https://t.me/wublockchainenglish/27157"
-],
-"w": [
-"02b",
-"bitcoin",
-"buybacks",
-"five",
-"purchases",
-"spends",
-"strategy",
-"strc",
-"times"
-]
-},
-{
-"e": [
-"etherscan",
-"microsoft"
-],
-"k": [
-"hack"
-],
-"t": 1797233924.1999335,
-"u": [
-"https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnYtSVMzbjhwcmUwa0U3anVYQ3AyRkxsTmhfUE9WVUp0UE9QRmg2S2JvUExoS0VkZ2pTS2JpbTFfVkpWY21nNWo2ODBIZ3c2LWVtZDFCem9VYnhmVm9rWWJmOEJ5QmpFdkZmcmNXeU5lQngzMHBHTEZQSlFLYkVRVjE3MmlDYTBYS1JvbVV3Sm9CeVNHeFE?oc=5",
-"https://t.me/cointelegraph/73910"
-],
-"w": [
-"breach",
-"discloses",
-"etherscan",
-"investigation",
-"involving",
-"microsoft",
-"ongoing",
-"security",
-"two",
-"vulnerabilities"
-]
-},
 {
 "e": [
 "wintermute"
@@ -5283,71 +5228,90 @@
 "spot",
 "total"
 ]
+},
+{
+"e": [
+"tron"
+],
+"k": [],
+"t": 1797406988.1008294,
+"u": [
+"https://t.me/lookonchainchannel/11631"
+],
+"w": [
+"265",
+"941",
+"accounts",
+"number",
+"surged",
+"tron",
+"yesterday"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"a5a15cbe824f",
+20,
+10,
+1
+],
+[
 "106260a2bbe9",
 16,
-39,
+49,
 1
 ],
 [
 "d7daab5cdd3b",
 10,
-65,
+75,
 1
 ],
 [
 "61685cde2d60",
-2,
-303,
+1,
+313,
 1
 ],
 [
 "48cff90519a1",
-1,
-295,
+0,
+305,
 1
 ],
 [
 "471f95dbb894",
 0,
-323,
+333,
 1
 ],
 [
 "38ce0fa6df92",
 16,
-141,
+152,
 1
 ],
 [
 "95797636cdf8",
-6,
-273,
+5,
+283,
 1
 ],
 [
 "bf3dc595524c",
-9,
-191,
+8,
+202,
 1
 ],
 [
 "2641a6deb951",
-25,
-218,
+24,
+228,
 3
-],
-[
-"5efc2f2b76a5",
-10,
-104,
-1
 ]
 ],
-"top_at": 1797406679.275952
+"top_at": 1797407296.6028566
 }
