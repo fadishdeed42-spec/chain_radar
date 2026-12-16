@@ -135,19 +135,6 @@
 "url": "https://t.me/wublockchainenglish/27170",
 "urls": []
 },
-"0b3c9ed4eb39": {
-"coin": "ethereum",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797277692.910614,
-"t0": 1797256242.0,
-"tgtext": "\ud83d\udd25 JUST IN: Bitmine acquires 7,578 $ETH over the past week, bringing its holdings to 6.109M ETH, or 4.99% of total supply.\n\nBitmine needs approximately 5,595 more $ETH to reach its 5% target.\n\nNews | Markets | YouTube",
-"title": "Bitmine acquires 7,578 ETH over the past week, bringing its holdings to 6.109M ETH, or 4.99% of total supply.",
-"url": "https://t.me/cointelegraph/73917",
-"urls": []
-},
 "0b42bb3b44d5": {
 "coin": "",
 "src": "FinanceFeeds",
@@ -742,7 +729,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797449057.2192302,
+"t": 1797450587.4316716,
 "t0": 1797435860.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f LATEST: OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.\n\nNews | Markets | YouTube",
 "title": "OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.",
@@ -778,7 +765,7 @@
 "Kriptofoni",
 "PrimeXBT"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797431643.0,
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
 "title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
@@ -1171,7 +1158,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797436861.0,
 "tgtext": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).\n\nIn December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!\n\nHe still has 43,411 $ETH ($57.27M) on Aave.\n\nNew liquidation price: $1,283.21.\n\nhttps://debank.com/profile/0xc70ad21c69cbf3631637f2796a42e94c42013810",
 "title": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 ETH ($37.24M).",
@@ -1201,7 +1188,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797449974.298672,
+"t": 1797450282.9791572,
 "t0": 1797433801.0,
 "tgtext": "\ud83d\udea8 ALERT: The US mortgage market remains \u201cfrozen\u201d despite 30-year mortgage rates easing to 7.32%, according to the MBA. \n\nRefinancing applications fell 56% year-over-year, while home purchase applications dropped 16%.\n\nNews | Markets | YouTube",
 "title": "The US mortgage market remains \u201cfrozen\u201d despite 30-year mortgage rates easing to 7.32%, according to the MBA.",
@@ -1511,22 +1498,6 @@
 "tgtext": "A mysterious whale is swapping $BTC for $ETH!\n\n9 wallets, possibly belonging to the same whale, swapped a total of 516.42 $BTC ($23M) for 16,680 $ETH ($23M) via THORChain over the past 16 hours.\n\n0x9d4D72E8eB6002C920B1a29a3Ea0029D073Ef381\n0xD97E94cfDA1bdC4D63CB09b6cC10E7a692c06b1b\n0xB9c35904B92F74a988ffD122c25802F259027aA1\n0x4069907f05dD4E4d84c2caeFEb141c86E77BC024\n0xbE4f9c1540904263737a9Ed4D00242aF8D2D701E\n0x337e9D5251dA70c03bdd3dD83f1a51a1E6248625\n0x8371EBab9c5634d8f2AF6B789ae0ae4a06B57815\n0x859f72232D4d7b3FaC798311FE0dF61AfbA23e99\n0x78cb2E6b76E25646D1763B009178B8Fc5A609cBC",
 "title": "A mysterious whale is swapping BTC for ETH!",
 "url": "https://t.me/lookonchainchannel/11623",
-"urls": []
-},
-"6401aa368d79": {
-"coin": "tether",
-"src": "Wu Blockchain",
-"srcs": [
-"Cryptonews.net",
-"Cryptopolitan",
-"FinanceFeeds",
-"Wu Blockchain"
-],
-"t": 1797277692.910614,
-"t0": 1797256267.0,
-"tgtext": "Tether Says It Froze More Than $3.7B in Illicit Assets in 2026, Including $1.7B Tied to Binance Hack\n\nTether said it froze more than $3.7 billion in illicit assets during 2026, including about $1.7 billion linked to the North Korea-attributed Binance hack and nearly $550 million in Iran-linked USDT. Over the past year, the company also blocked more than 3,800 wallets and said its cumulative secondary-market freezes now exceed $7.2 billion, with about $1.2 billion returned to rightful owners and law enforcement through reissuance. \u2014 link",
-"title": "Tether Says It Froze More Than $3.7B in Illicit Assets in 2026, Including $1.7B Tied to Binance Hack",
-"url": "https://t.me/wublockchainenglish/27163",
 "urls": []
 },
 "6469aebefac4": {
@@ -2010,7 +1981,7 @@
 "Ratopati",
 "Watcher.Guru"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797434268.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -2104,7 +2075,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797442501.0,
 "tgtext": "\ud83d\udea8 JUST IN: Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.\n\nNews | Markets | YouTube",
 "title": "Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.",
@@ -2212,7 +2183,7 @@
 "Protos | Informed crypto news",
 "The Block"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797437220.0,
 "tgtext": "",
 "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -2274,7 +2245,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797446887.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.",
@@ -2341,7 +2312,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797437435.0,
 "tgtext": "JUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $43,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $43,000",
@@ -2400,7 +2371,7 @@
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1797449974.298672,
+"t": 1797450587.4316716,
 "t0": 1797440788.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
 "title": "Signs Emerge of Hack on US Justice Department Emergency Alert System; AI Tools Raise Risk of Staff Data Exposure",
@@ -2946,6 +2917,19 @@
 "tgtext": "",
 "title": "Peter Schiff Expected BTC to Rise as 'Fools Rushed to Buy,' but Now Sees a Price Crash to $3K in The Near-Term",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OT2NzTHloejkwbmtEcDJaUUgyczUwYWN3U21oU1BfZFVubVA5eFpReDFkSFJsYm1jTkpYczZtLWdsX1JEbUVfMkpMSm5ZNnpEMHlHTlBESnQ0T1pMQmZIcWRjV1NEd3Y0aTF4bmxtZGIxU3RRdG85RjlfclBpUEE?oc=5",
+"urls": []
+},
+"c59b3b8196c7": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797450587.4316716,
+"t0": 1797450298.0,
+"tgtext": "Bybit Card Third-Party Payment Processor Suffers Data Breach, Exposing Some Cardholders\u2019 Personal Information\n\nAccording to emails shared by community members, Bybit notified some affected users that Thredd, one of the third-party payment processors supporting the Bybit Card program, experienced a security incident that exposed personal information of some current and former cardholders, including names, email addresses, and postal addresses used for physical card delivery. Bybit stated that Thredd\u2019s systems are separate from its core account and asset custody infrastructure, and that account passwords, user IDs, trading history, and account balance information have never been shared with Thredd. Bybit said user assets held on the platform remain safe. \u2014 link",
+"title": "Bybit Card Third-Party Payment Processor Suffers Data Breach, Exposing Some Cardholders\u2019 Personal Information",
+"url": "https://t.me/wublockchainenglish/27185",
 "urls": []
 },
 "c74c8c25cc4b": {
@@ -3766,24 +3750,22 @@
 },
 "probs": {
 "03407984c79c": 0.023,
-"1399d059184d": 0.017,
 "1ae811fa8fe1": 0.26,
 "2409ea460f59": 0.01,
 "26f89485387d": 0.042,
 "2716de4b4e5c": 0.094,
-"27a52c13dfd0": 0.016,
+"27a52c13dfd0": 0.01,
 "30c7bfd90fc3": 0.281,
 "333626655c35": 0.72,
 "39c1c233cadc": 0.11,
-"3bc2d2001794": 0.003,
 "3c76f1820274": 0.015,
-"3d0e08dee4cb": 0.014,
 "3da5d89e6118": 0.008,
 "40a872382d50": 0.165,
 "47451fd55b78": 0.579,
-"48c348fa3b10": 0.304,
+"48c348fa3b10": 0.189,
 "50e228351dc2": 0.185,
-"58f63b2cc56f": 0.024,
+"6166f30ecbb2": 0.076,
+"684c6a939639": 0.013,
 "69aaad1f4b16": 0.15,
 "71997e7cc98e": 0.023,
 "76dc0eef20b2": 0.025,
@@ -3791,18 +3773,20 @@
 "8cfb460aa4a2": 0.021,
 "8ffb025e2d35": 0.349,
 "93f0c3412aae": 0.037,
-"94ff6fa592d4": 0.206,
 "96928dd5d730": 0.348,
 "96fde6dd151f": 0.033,
 "9c682153e540": 0.808,
 "a2d4142d7b3d": 0.032,
 "a4b44d5b4b38": 0.183,
 "a54fb36e0c2f": 0.029,
-"b0982ae2315e": 0.028,
-"c58feac06d5a": 0.018,
+"bca652e59174": 0.018,
+"bd9291993c74": 0.028,
+"c59b3b8196c7": 0.694,
 "d27f044463ae": 0.015,
 "d49d364c15fb": 0.012,
 "d8289e44ec65": 0.022,
+"ef2880b2da73": 0.048,
+"f15eaec6d0c2": 0.023,
 "f58ec165d7c7": 0.087,
 "f6542faa050b": 0.011
 },
@@ -5370,64 +5354,64 @@
 "top": [
 [
 "81f491921378",
-65,
-262,
+63,
+272,
 3
 ],
 [
 "9c682153e540",
 65,
-153,
+163,
 4
 ],
 [
-"d721d30ecc78",
-10,
-25,
-1
-],
-[
 "333626655c35",
-69,
-306,
-9
+67,
+316,
+8
 ],
 [
-"93481521e1ac",
-10,
-51,
+"c59b3b8196c7",
+35,
+5,
 1
 ],
 [
 "47451fd55b78",
-34,
-219,
+33,
+229,
+1
+],
+[
+"93481521e1ac",
+10,
+62,
 1
 ],
 [
 "8ffb025e2d35",
-47,
-213,
+46,
+223,
 2
 ],
 [
 "96928dd5d730",
-17,
-209,
-1
-],
-[
-"48c348fa3b10",
-21,
-270,
+15,
+219,
 1
 ],
 [
 "87592f9826dc",
 10,
-125,
+135,
+1
+],
+[
+"30c7bfd90fc3",
+17,
+245,
 1
 ]
 ],
-"top_at": 1797449974.298672
+"top_at": 1797450587.4316716
 }
