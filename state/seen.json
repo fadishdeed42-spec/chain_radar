@@ -255,7 +255,7 @@
 "Crypto Headlines",
 "Lookonchain"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797425035.0,
 "tgtext": "Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago.\n\nhttps://arkm.com/explorer/entity/microstrategy\n\ud83e\udd14 \u0421 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 Strategy \u041c\u0430\u0439\u043a\u043b\u0430 \u0421\u044d\u0439\u043b\u043e\u0440\u0430 \u043f\u0435\u0440\u0435\u0432\u0435\u043b\u0438 29,967 BTC ($1,18b) \u043d\u0430 \u043d\u043e\u0432\u044b\u0435 \u0430\u0434\u0440\u0435\u0441\u0430 \u2013 \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c\n\n\u0420\u0430\u043d\u0435\u0435: \n- \u043e\u0448\u0438\u0431\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \n- \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 \u043d\u0430 Coinbase\n\nCrypto Headlines",
 "title": "Strategy's wallets moved 26,967 BTC ($1.18B) 3 hours ago.",
@@ -696,26 +696,6 @@
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOMkgtSFU0M0tKYXptRHl1dGFyR3dfM3VudnNVbS1jUDFpekpab3A2cGZXaXR2blFud25hS2FjX2ItQ0RCRkRyYW55a2ZPX196cnpad2IyTWRNMTJqbC1UZFJWc2xPQWRlTzd1VGxaM3A?oc=5",
 "urls": []
 },
-"289e0ba630e9": {
-"coin": "bitcoin",
-"src": "The Block",
-"srcs": [
-"Bitbo",
-"CoinMarketCap",
-"Cointelegraph",
-"Decrypt",
-"The Block"
-],
-"t": 1797269037.7641215,
-"t0": 1797247717.0,
-"tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 500 Bitcoin worth $23.4 million.\n\n@WatcherGuru\n\ud83d\udd25 JUST IN: Michael Saylor\u2019s Strategy buys another 500 $BTC over the past week.\n\nNews | Markets | YouTube",
-"title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGJfemVjMWNWS2dMSmxjQmdLemlvb1Q3S01QTUljaHdoU2w5dEdwbk1CSmg3bnlzYTlGaWFqLXFlcHBwZ3Frd1V6OVZRdjJVX0M1c0xPTHpoS3ZaN24zMFZqd3R6YmFHLXNZaFg0S0VJdUtpb19LVl91enBBbXppX1EyR3dMeDEwVGdSczMtVVZ0bWczaGpBZ1pLMkh5WEx1eHZGT0pvM3NkZG84Z3dQOG45Q3NJVG1salBhOW1CY3NJRVl5ajdBRENHOFQ?oc=5",
-"urls": [
-"https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-"https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
-]
-},
 "2a355a4429b2": {
 "coin": "",
 "src": "Cointelegraph",
@@ -867,7 +847,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797435860.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f LATEST: OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.\n\nNews | Markets | YouTube",
 "title": "OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.",
@@ -895,19 +875,19 @@
 },
 "333626655c35": {
 "coin": "",
-"src": "Kriptofoni",
+"src": "PrimeXBT",
 "srcs": [
 "Crypto Briefing",
 "Cryptopolitan",
 "ForkLog",
 "Kriptofoni",
-"Traders Union"
+"PrimeXBT"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797431643.0,
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
-"title": "Initia (INIT) Network Halts Following Security Breach as Upbit and Bithumb Suspend Withdrawals",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUHdXYnB3YWhTalMzUjNoNFVMSW5kekVaWEgyOWNBVDhPcl9LTFZ1ZVdjQ2pob1Q3OVhvNnVBWmhBb1FuXzcycjVRdXhPNk92bWpMaUtleXU5d0pGOUtXNUk3MVpFQjRjT29ZSlpkR0xSeXYyVkN6dWZzRktFZGNoNUFhMXhKeGgwTk5N?oc=5",
+"title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFR3NjlSVlRCNjd5NFBRWVBLT25VLTJQM1ZXZS1lUGNBZ19ibEtBSXByRFA2QWFjai04WGNZU2JaazZ2WUp2ejVkU0cyUDRGdi1WWGRNbk1WR0tzQnAtdklNUndkV0FEQk0xZVNGbDJkS1JGVTBCTDhfR3NVa3FyakpySHpTcTI1Unc1dC13TkUzOFVLNVBJVzlVZXo4MGNlbzZZLWFWT01VRHc?oc=5",
 "urls": []
 },
 "33affa821bf4": {
@@ -990,7 +970,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797440530.6184099,
+"t": 1797442060.1844406,
 "t0": 1797438695.0,
 "tgtext": "JUST IN: Elon Musk is now worth more than all of Bitcoin.\n\n$BTC Market Cap: $860 billion\nElon Musk Net Worth: $925 billion\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk is now worth more than all of Bitcoin.",
@@ -1086,7 +1066,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797426949.0,
 "tgtext": "Trader 0xcf90, who made $15.76M in profit from two $BTC shorts, is now shorting $BTC for the third time.\n\nHe opened a short on 572.2 $BTC ($25.17M) 1 hour ago at an entry price of $43,770.\n\nhttps://hyperbot.network/trader/0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
 "title": "Trader 0xcf90, who made $15.76M in profit from two BTC shorts, is now shorting BTC for the third time.",
@@ -1163,19 +1143,6 @@
 "tgtext": "JUST IN: Solana developers successfully test quantum-resistant prototype network capable of processing 18,000 transactions per second.\n\n@WatcherGuru",
 "title": "Solana developers successfully test quantum-resistant prototype network capable of processing 18,000 transactions per second.",
 "url": "https://t.me/WatcherGuru/16768",
-"urls": []
-},
-"40f09a6ba10a": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797269345.8260295,
-"t0": 1797268612.0,
-"tgtext": "JUST IN: \ud83c\udde7\ud83c\uddf7 Brazilian President Lula warns a new AI bubble may be forming, comparing it to the 2008 financial crisis.\n\n@WatcherGuru",
-"title": "\ud83c\udde7\ud83c\uddf7 Brazilian President Lula warns a new AI bubble may be forming, comparing it to the 2008 financial crisis.",
-"url": "https://t.me/WatcherGuru/16761",
 "urls": []
 },
 "40fe12b0333f": {
@@ -1282,7 +1249,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797436861.0,
 "tgtext": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).\n\nIn December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!\n\nHe still has 43,411 $ETH ($57.27M) on Aave.\n\nNew liquidation price: $1,283.21.\n\nhttps://debank.com/profile/0xc70ad21c69cbf3631637f2796a42e94c42013810",
 "title": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 ETH ($37.24M).",
@@ -1709,7 +1676,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797440530.6184099,
+"t": 1797442060.1844406,
 "t0": 1797439654.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Federal investigation finds evidence Bank of America and Wells Fargo debanked Christian groups over their religious beliefs.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Federal investigation finds evidence Bank of America and Wells Fargo debanked Christian groups over their religious beliefs.",
@@ -2291,25 +2258,6 @@
 "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
 ]
 },
-"8c9c33ae4a3e": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"CCN.com",
-"Crypto Briefing",
-"Cryptonews.net",
-"Cryptopolitan",
-"FinanceFeeds"
-],
-"t": 1797269345.8260295,
-"t0": 1797247936.0,
-"tgtext": "JUST IN: Tether says it froze over $3.7 billion in illicit $USDT in 2026.\n\n@WatcherGuru\nTether Says It Froze More Than $3.7B in Illicit Assets in 2026, Including $1.7B Tied to Binance Hack\n\nTether said it froze more than $3.7 billion in illicit assets during 2026, including about $1.7 billion linked to the North Korea-attributed Binance hack and nearly $550 million in Iran-linked USDT. Over the past year, the company also blocked more than 3,800 wallets and said its cumulative secondary-market freezes now exceed $7.2 billion, with about $1.2 billion returned to rightful owners and law enforcement through reissuance. \u2014 link\nTrezor Shipping Partner Breach Exposes Data of 114,000 Customers, Phishing Texts Already Reported\n\nHardware wallet maker Trezor said a data breach at logistics partner Skladon affected 114,133 customers, exposing names, phone numbers, delivery addresses, emails and order details. Most affected records were older orders from 2021 that had not been anonymized as required. Some customers have already received targeted phishing texts. Trezor said wallet recovery seeds and private keys were not affected. \u2014 link",
-"title": "Trezor Shipping Partner Breach Exposes Data of 114,000 Customers, Phishing Texts Already Reported",
-"url": "https://t.me/wublockchainenglish/27164",
-"urls": [
-"https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151"
-]
-},
 "8ffb025e2d35": {
 "coin": "",
 "src": "The Block",
@@ -2317,7 +2265,7 @@
 "Protos | Informed crypto news",
 "The Block"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797437220.0,
 "tgtext": "",
 "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -2446,7 +2394,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797437435.0,
 "tgtext": "JUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $43,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $43,000",
@@ -2503,7 +2451,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797440788.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
 "title": "The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
@@ -2620,23 +2568,6 @@
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEZiUXQ4NGdFMlRUaE8xT1VoNE9wT0hCYW9OVzhtZTZYbWtVRXl6ckJUQU1WMlN0SlBSckQxQVQ1YTdYWHQ0akRWUVkzZ0puZHIwenVIaDJaQkFHU2d1czZrNWp2TDdESUFKTld3U0dkenBoSnZEbVVoSnBHdFdld2xQa2tIQzRPcUNCeDQ5Yzhsd2NreTl6bmJrUDhtaG03VVZCVG9YcUxzYTVjUDNhZTlIZ1NOdlI2VXJLdnJ6Q1ZlT2JxeVVpSmZPRXJXWE3SAdQBQVVfeXFMTW1SVVVfZDM3aGF0cHNRRDZWR3JEU3ctaEVROGtwbFpVLTZGbndObGxER3B5YjlJRDZnMzRHOGt2UkpxSng1Zkd6bFNKam1WRWpBMDNjR0lSdm1kTGJuRmlSRkxOcXZha19WQnhPR2RKb0dPclVqY0ZMQ1dGZWFXOURWNVlPQ1lreEg4bi1jaUhGOWp4eDAxdlFGckVlUzVkWmxvaFJwdFplNUNlM3ZRZml0WmczZUFNVkd0SkVwUFc3ZXl0MGFTa1JSWTlSc2hyM1FJdVI?oc=5",
 "urls": [
 "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
-"a04c0da0f019": {
-"coin": "",
-"src": "Bitcoin Magazine",
-"srcs": [
-"Bitcoin Magazine",
-"The Block"
-],
-"t": 1797269037.7641215,
-"t0": 1797265852.0,
-"tgtext": "",
-"title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has \u2018No Actual Use Case\u2019",
-"url": "https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes",
-"urls": [
-"https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes",
-"https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323"
 ]
 },
 "a05fa247c198": {
@@ -2770,9 +2701,10 @@
 "src": "Watcher.Guru",
 "srcs": [
 "Crypto Briefing",
+"PrimeXBT",
 "Watcher.Guru"
 ],
-"t": 1797440838.33437,
+"t": 1797442363.8074133,
 "t0": 1797423861.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -2785,7 +2717,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797441752.7178285,
+"t": 1797442363.8074133,
 "t0": 1797421159.0,
 "tgtext": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value\n\nAccording to CNBC\u2019s analysis, as of December 8, the combined paper value of the Trump family\u2019s holdings in WLFI tokens, Trump Media and Bitcoin miner American Bitcoin had fallen 88% this year, from approximately $4.5 billion to $540 million, with its WLFI holdings declining from nearly $3 billion to around $145 million. Four Trump-linked crypto-related assets, including the TRUMP token, have fallen between 75% and 95% this year, compared with Bitcoin\u2019s 46% decline.\n\nMeanwhile, USD1\u2019s circulating supply has more than halved since late September to $2.1 billion, reducing potential annual reserve interest income to approximately $83 million. Trump Media\u2019s $450 million in Bitcoin-backed loans are expected to generate approximately $30 million in annualized interest expenses. Trump himself reported approximately $1.4 billion in crypto-related income in 2025. \u2014 link",
 "title": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value",
@@ -3226,7 +3158,7 @@
 "Vienna.at",
 "Watcher.Guru"
 ],
-"t": 1797441752.7178285,
+"t": 1797442060.1844406,
 "t0": 1797426182.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -3957,46 +3889,46 @@
 "rain": 1797246174.5271788
 },
 "probs": {
-"02ee181f4280": 0.065,
 "113c3a86d4eb": 0.811,
 "1399d059184d": 0.019,
+"20a5a51c858d": 0.082,
 "2409ea460f59": 0.124,
 "26f89485387d": 0.115,
-"2716de4b4e5c": 0.353,
-"27a52c13dfd0": 0.018,
-"2baff278952c": 0.084,
+"2716de4b4e5c": 0.247,
+"27a52c13dfd0": 0.125,
+"2baff278952c": 0.041,
 "30a102abc88d": 0.343,
 "30c7bfd90fc3": 0.687,
-"333626655c35": 0.778,
+"333626655c35": 0.517,
+"38ad285537f4": 0.145,
 "39c1c233cadc": 0.329,
 "3bc2d2001794": 0.018,
-"3d0e08dee4cb": 0.161,
+"3da5d89e6118": 0.042,
 "3e4ef28c7496": 0.134,
 "47451fd55b78": 0.85,
+"475c8c2002d4": 0.026,
 "48c348fa3b10": 0.329,
 "4b2159bda944": 0.175,
 "59b1059b5e5f": 0.032,
-"6a06008fea62": 0.061,
 "706436314a97": 0.092,
 "7452690969ee": 0.511,
-"7a595197611c": 0.089,
-"874c06ae49fc": 0.112,
+"7a595197611c": 0.024,
+"7feeee068c9d": 0.038,
 "8cfb460aa4a2": 0.06,
 "8ffb025e2d35": 0.512,
-"936c19c06931": 0.015,
 "93f0c3412aae": 0.104,
 "94ff6fa592d4": 0.387,
-"96928dd5d730": 0.805,
+"96928dd5d730": 0.846,
 "96fde6dd151f": 0.092,
-"9c682153e540": 0.948,
-"a2d4142d7b3d": 0.091,
-"a4b44d5b4b38": 0.09,
+"9c682153e540": 0.975,
+"a4b44d5b4b38": 0.406,
+"a726d1569ef9": 0.97,
 "a842ca9b5491": 0.962,
-"afa748581181": 0.273,
+"afa748581181": 0.342,
 "c81ac40c2a5d": 0.042,
-"d45e13b19af0": 0.975,
-"e6acacc6ee01": 0.026,
-"ff56ee0bd664": 0.042
+"d45e13b19af0": 0.307,
+"e6acacc6ee01": 0.074,
+"f6d5b3863142": 0.076
 },
 "sent": [
 {
@@ -5571,65 +5503,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"d45e13b19af0",
-75,
-260,
-4
-],
-[
-"a842ca9b5491",
-22,
-343,
-1
-],
-[
 "9c682153e540",
 28,
-16,
+26,
 2
 ],
 [
+"a726d1569ef9",
+58,
+308,
+3
+],
+[
+"a842ca9b5491",
+20,
+353,
+1
+],
+[
 "3e1499f34a26",
-8,
-247,
+6,
+257,
 1
 ],
 [
 "47451fd55b78",
 39,
+92,
+1
+],
+[
+"96928dd5d730",
+20,
 82,
 1
 ],
 [
 "113c3a86d4eb",
-22,
-279,
+21,
+289,
 2
 ],
 [
-"96928dd5d730",
-20,
-72,
+"30c7bfd90fc3",
+25,
+108,
 1
 ],
 [
 "333626655c35",
 85,
-168,
-7
-],
-[
-"30c7bfd90fc3",
-25,
-98,
-1
+179,
+8
 ],
 [
 "8ffb025e2d35",
 51,
-76,
+86,
 2
 ]
 ],
-"top_at": 1797441752.7178285
+"top_at": 1797442363.8074133
 }
