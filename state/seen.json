@@ -2,7 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1797329349.922903,
 1797335488.9215946,
 1797335793.660926,
 1797338567.4005113,
@@ -15,7 +14,8 @@
 1797406988.1008294,
 1797408837.3276596,
 1797411603.0750668,
-1797413759.6678987
+1797413759.6678987,
+1797421475.386882
 ],
 "menu": {
 "0088c8b96a57": {
@@ -275,7 +275,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797404345.0,
 "tgtext": "One of Genesis Trading's largest creditors deposited 9,950 $ETH ($14M) into #CoinbasePrime today after over a year of inactivity.\n\nThe creditor has received a total of 136,705 $ETH ($428.7M) in repayments at an average price of $3,136, with an estimated 37,131 $ETH ($51.6M) yet to be repaid.\n\nhttps://arkm.com/explorer/address/0x999E77c988C4C1451d3B1c104a6cca7813A9946E",
 "title": "One of Genesis Trading's largest creditors deposited 9,950 ETH ($14M) into CoinbasePrime today after over a year of inactivity.",
@@ -549,7 +549,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797401680.0,
 "tgtext": "\ud83d\udea8 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363.\n\nNews | Markets | YouTube",
 "title": "Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363.",
@@ -1410,7 +1410,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797403831.0,
 "tgtext": "Bitcoin Spot ETFs See $251 Million in Total Net Outflows, Marking Four Consecutive Days of Outflows\n\nAccording to SoSoValue data, on December 15 (ET), Bitcoin spot ETFs recorded a total net outflow of $251 million, marking the fourth consecutive day of net outflows. Meanwhile, Ethereum spot ETFs posted a total net inflow of $13.9909 million yesterday, with BlackRock\u2019s ETHA accounting for the entire $13.9909 million net inflow. \u2014 link\nBitcoin Exchanges See 46,601 BTC in Seven-Day Net Outflows as Futures Open Interest Hits One-Year Low\n\nAccording to CryptoQuant analyst CoinNiel, Bitcoin exchanges recorded net outflows of 46,601 BTC from December 9 to 15, the largest seven-day net outflow in the past year, with December 15 alone accounting for 21,909 BTC, or approximately 47% of the total. Funding rates remained positive for six consecutive days starting December 10, while futures open interest fell 12.13% from December 9, hitting a one-year low. Preliminary data for December 16 showed another 2,339 BTC in net outflows, with open interest declining a further 3.26% from the previous day. CoinNiel noted that there is still no clear evidence of aggressive selling by long-term holders or a significant buildup of new futures positions. \u2014 link",
 "title": "Bitcoin Exchanges See 46,601 BTC in Seven-Day Net Outflows as Futures Open Interest Hits One-Year Low",
@@ -1540,7 +1540,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797400419.0,
 "tgtext": "In the $100K bet between Arthur Hayes ($HYPE) and Kyle Samani ($SOL), Arthur Hayes is currently in the lead.\n\n@CryptoHayes has bought 75,061 $HYPE ($4.52M) at ~$60.22 since Dec 8, while @KyleSamani has deposited 1.17M $SOL ($74.5M) to #FalconX and #Wintermute since Nov 18.",
 "title": "In the $100K bet between Arthur Hayes (HYPE) and Kyle Samani (SOL), Arthur Hayes is currently in the lead.",
@@ -2036,7 +2036,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797409205.0,
 "tgtext": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.\n\nHe's now up $91.6K, with a 137.15% return!\n\nhttps://www.asterdex.com/en/explorer/address/0xaa48741832f7c8B967578109E9756783B6695a8E",
 "title": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.",
@@ -2465,26 +2465,13 @@
 "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"a0105214546a": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797248652.0424116,
-"t0": 1797247158.0,
-"tgtext": "Wintermute: Bitcoin back at $48K accumulation zone as ETF inflows turn positive\n\nWintermute said Bitcoin closed the week around $47,600, ending nine straight weekly declines, while U.S. spot Bitcoin ETFs recorded $571 million in net inflows, their first positive week since October 23 after six weeks of roughly $7.8 billion in outflows. The firm continues to view the $48,000 area as an accumulation zone and expects BTC to trade between $45,600 and $51,600; a weekly close below $45,000 could reopen downside below $40,000. \u2014 link",
-"title": "Wintermute: Bitcoin back at $48K accumulation zone as ETF inflows turn positive",
-"url": "https://t.me/wublockchainenglish/27159",
-"urls": []
-},
 "a01e3df9d640": {
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797418376.5193324,
+"t": 1797421170.5820856,
 "t0": 1797401181.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Bank of America warns of potential recession in China.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Bank of America warns of potential recession in China.",
@@ -2624,7 +2611,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797406669.0,
 "tgtext": "The number of new accounts on #TRON surged 29.92% to 265,941 yesterday.\n\nhttps://tronscan.org/data/charts/accounts/new-accounts",
 "title": "The number of new accounts on TRON surged 29.92% to 265,941 yesterday.",
@@ -2662,6 +2649,19 @@
 "urls": [
 "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government"
 ]
+},
+"a842ca9b5491": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797421475.386882,
+"t0": 1797421159.0,
+"tgtext": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value\n\nAccording to CNBC\u2019s analysis, as of December 8, the combined paper value of the Trump family\u2019s holdings in WLFI tokens, Trump Media and Bitcoin miner American Bitcoin had fallen 88% this year, from approximately $4.5 billion to $540 million, with its WLFI holdings declining from nearly $3 billion to around $145 million. Four Trump-linked crypto-related assets, including the TRUMP token, have fallen between 75% and 95% this year, compared with Bitcoin\u2019s 46% decline.\n\nMeanwhile, USD1\u2019s circulating supply has more than halved since late September to $2.1 billion, reducing potential annual reserve interest income to approximately $83 million. Trump Media\u2019s $450 million in Bitcoin-backed loans are expected to generate approximately $30 million in annualized interest expenses. Trump himself reported approximately $1.4 billion in crypto-related income in 2025. \u2014 link",
+"title": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value",
+"url": "https://t.me/wublockchainenglish/27181",
+"urls": []
 },
 "aac51c535e17": {
 "coin": "",
@@ -2830,7 +2830,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797407893.0,
 "tgtext": "General Gordon James (@General6316) is buying $SOL!\n\nHe deposited 10.37M $USDC into Hyperliquid 10 hours ago to buy $SOL.\n\nSo far, he has bought 63,588 $SOL ($3.49M) at $54.86 and has 6.88M $USDC left.\n\nhttps://hypurrscan.io/address/0xda3bb6f56e35ae6c62835a659867d6a370f02e0b#txs",
 "title": "General Gordon James (@General6316) is buying SOL!",
@@ -3062,7 +3062,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797402798.0,
 "tgtext": "Highlight Clip: The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nThe Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nInvestor Steve Eisman, one of the real-life figures portrayed in The Big Short, said in a November 23 interview with The Diary Of A CEO that he had hedged most of his technology stock holdings by establishing short positions about four months earlier to reduce risk. Using Nvidia as an example, he explained that selling shares held for years could trigger capital gains taxes of around 30%\u201335%, so temporarily shorting part of the position can reduce market exposure without selling the shares. Eisman said he still holds a long position in Nvidia but has shorted roughly half of it. His portfolio also includes Microsoft, Eli Lilly, Moody's, and Visa. \u2014 link",
 "title": "Highlight Clip: The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk",
@@ -3587,7 +3587,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1797420861.438483,
+"t": 1797421475.386882,
 "t0": 1797418444.0,
 "tgtext": "",
 "title": "An Ethereum lending whale was liquidated for 11,878 ETH, bringing 11-day liquidations to about $300 million.",
@@ -3746,71 +3746,47 @@
 },
 "probs": {
 "0305c6c3d94a": 0.008,
-"0fad14245f1e": 0.432,
-"106260a2bbe9": 0.859,
+"0a1c7e6ef78e": 0.268,
+"0fad14245f1e": 0.183,
 "185ebb1618de": 0.019,
 "1e1c7449ffc1": 0.116,
-"1fe6d07821d9": 0.059,
+"26f89485387d": 0.077,
 "296de6dc7416": 0.089,
 "2e6d93f1a4ac": 0.088,
-"3195031b0bba": 0.033,
-"36d456149159": 0.064,
 "3728034be456": 0.046,
-"3f8f9ec29f98": 0.086,
-"4665fc21ec9b": 0.025,
-"48d5c90c2e56": 0.029,
-"4c710ce9b6f6": 0.027,
-"56df9b981028": 0.472,
+"467eeff45ab9": 0.103,
 "6278f9f1744c": 0.029,
 "6469aebefac4": 0.102,
-"684bf7490e4e": 0.216,
 "6ac90bab6683": 0.039,
 "6d3a37b25534": 0.062,
 "6f03251b5a7b": 0.037,
-"8138bc57e0d6": 0.577,
-"93e9eb88fc95": 0.048,
-"943207522256": 0.034,
-"96552e7d04ac": 0.025,
+"866144c374d2": 0.089,
 "9b9e7f1abb82": 0.02,
 "9c8c0129d2b1": 0.118,
+"a01eee886318": 0.096,
 "a5a15cbe824f": 0.876,
+"a842ca9b5491": 0.999,
 "acf156ec0730": 0.014,
-"b186bc79c6a9": 0.099,
-"b4b5c1a79120": 0.042,
-"b836901bf4c8": 0.642,
+"b4b5c1a79120": 0.2,
+"b69e1a05f5fe": 0.047,
+"bc710342cdf2": 0.085,
+"c5a6ca8607c2": 0.062,
+"c905af27faf4": 0.058,
+"dc86ff7f9ff3": 0.053,
 "ddbabdc3918c": 0.022,
+"de15fac5db4d": 0.068,
 "e5e1043c3fab": 0.262,
 "e8b2aae2bf8b": 0.085,
 "ee6a083fda89": 0.079,
 "f1b85ecd544a": 0.113,
+"f2eb94e2cd04": 0.039,
 "f500eeafd922": 0.596,
-"f834b2e40a4b": 0.086
+"f834b2e40a4b": 0.086,
+"fb63b369d7a2": 0.135,
+"ff8a9b40070a": 0.08,
+"ffb1cb1a15b1": 0.057
 },
 "sent": [
-{
-"e": [
-"wintermute"
-],
-"k": [
-"etf"
-],
-"t": 1797248343.8530564,
-"u": [
-"https://t.me/wublockchainenglish/27159"
-],
-"w": [
-"$48k",
-"accumulation",
-"back",
-"bitcoin",
-"etf",
-"inflows",
-"positive",
-"turn",
-"wintermute",
-"zone"
-]
-},
 {
 "e": [
 "hotd0g"
@@ -5199,71 +5175,113 @@
 "signal",
 "weekly"
 ]
+},
+{
+"e": [
+"assets",
+"billion",
+"cnbc",
+"core",
+"family",
+"holdings",
+"linked",
+"lose",
+"nearly",
+"paper",
+"plunge",
+"three",
+"trump",
+"value"
+],
+"k": [
+"crash"
+],
+"t": 1797421475.386882,
+"u": [
+"https://t.me/wublockchainenglish/27181"
+],
+"w": [
+"2026",
+"assets",
+"billion",
+"cnbc",
+"core",
+"family",
+"holdings",
+"linked",
+"lose",
+"nearly",
+"paper",
+"plunge",
+"three",
+"trump",
+"value"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"a842ca9b5491",
+43,
+5,
+1
+],
+[
 "d7daab5cdd3b",
 0,
-301,
+311,
 1
 ],
 [
 "a5a15cbe824f",
-13,
-237,
+12,
+247,
 1
 ],
 [
 "106260a2bbe9",
-4,
-275,
+2,
+286,
 1
 ],
 [
 "b836901bf4c8",
-6,
-216,
+4,
+226,
 1
 ],
 [
 "f500eeafd922",
 47,
-40,
+51,
 1
 ],
 [
 "8138bc57e0d6",
-9,
-194,
+7,
+205,
 1
 ],
 [
 "56df9b981028",
-3,
-284,
+1,
+294,
 1
-],
-[
-"0fad14245f1e",
-23,
-234,
-3
 ],
 [
 "5efc2f2b76a5",
 0,
-341,
+351,
 1
 ],
 [
 "1f9f9fc9b6c1",
 0,
-320,
+330,
 1
 ]
 ],
-"top_at": 1797420861.438483
+"top_at": 1797421475.386882
 }
