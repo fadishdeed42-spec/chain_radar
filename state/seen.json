@@ -13,7 +13,8 @@
 1797411603.0750668,
 1797413759.6678987,
 1797421475.386882,
-1797425243.2672462
+1797425243.2672462,
+1797427075.6544094
 ],
 "menu": {
 "0088c8b96a57": {
@@ -146,7 +147,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1797426464.7695942,
+"t": 1797426772.1192145,
 "t0": 1797416428.0,
 "tgtext": "",
 "title": "Chainflip unveils recovery fund covering $8.5M in claims after $12.3M exploit",
@@ -231,7 +232,7 @@
 "CryptoRank",
 "StreetInsider"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797406804.0,
 "tgtext": "",
 "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
@@ -284,11 +285,12 @@
 "coin": "bitcoin",
 "src": "Lookonchain",
 "srcs": [
+"Crypto Headlines",
 "Lookonchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797425035.0,
-"tgtext": "Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago.\n\nhttps://arkm.com/explorer/entity/microstrategy",
+"tgtext": "Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago.\n\nhttps://arkm.com/explorer/entity/microstrategy\n\ud83e\udd14 \u0421 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 Strategy \u041c\u0430\u0439\u043a\u043b\u0430 \u0421\u044d\u0439\u043b\u043e\u0440\u0430 \u043f\u0435\u0440\u0435\u0432\u0435\u043b\u0438 29,967 BTC ($1,18b) \u043d\u0430 \u043d\u043e\u0432\u044b\u0435 \u0430\u0434\u0440\u0435\u0441\u0430 \u2013 \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c\n\n\u0420\u0430\u043d\u0435\u0435: \n- \u043e\u0448\u0438\u0431\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \n- \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 \u043d\u0430 Coinbase\n\nCrypto Headlines",
 "title": "Strategy's wallets moved 26,967 BTC ($1.18B) 3 hours ago.",
 "url": "https://t.me/lookonchainchannel/11636",
 "urls": []
@@ -1004,19 +1006,6 @@
 "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693"
 ]
 },
-"3a643158a5bf": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797253922.390419,
-"t0": 1797232462.0,
-"tgtext": "Highlight Clip: Fields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies\n\nFields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies\n\nIn a December 10, 2026 appearance on The Daily Show, Fields Medalist Terence Tao said breaking encryption used in cryptocurrencies or on the internet amounts to solving complex mathematical puzzles. Companies have invested hundreds of millions of dollars in improving AI\u2019s ability to solve math problems, raising concerns that these tools could also solve some cryptographic puzzles. He said no major breach had occurred so far, but the risks warranted attention. Some cryptocurrencies could be compromised, he added, though the issues might still be fixed. \u2014 link",
-"title": "Highlight Clip: Fields Medalist Terence Tao: AI Could Eventually Compromise Some Cryptocurrencies",
-"url": "https://t.me/wublockchainenglish/27158",
-"urls": []
-},
 "3ab519401f41": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1083,6 +1072,19 @@
 "tgtext": "JUST IN: \ud83c\uddea\ud83c\uddf8 Spain's largest payment processor 'Redsys' confirms cyberattack potentially exposing details of 500,000 bank cards.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddea\ud83c\uddf8 Spain's largest payment processor 'Redsys' confirms cyberattack potentially exposing details of 500,000 bank cards.",
 "url": "https://t.me/WatcherGuru/16773",
+"urls": []
+},
+"3e1499f34a26": {
+"coin": "bitcoin",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797427075.6544094,
+"t0": 1797426949.0,
+"tgtext": "Trader 0xcf90, who made $15.76M in profit from two $BTC shorts, is now shorting $BTC for the third time.\n\nHe opened a short on 572.2 $BTC ($25.17M) 1 hour ago at an entry price of $43,770.\n\nhttps://hyperbot.network/trader/0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
+"title": "Trader 0xcf90, who made $15.76M in profit from two BTC shorts, is now shorting BTC for the third time.",
+"url": "https://t.me/lookonchainchannel/11638",
 "urls": []
 },
 "3e17bdcbb4d0": {
@@ -1812,9 +1814,10 @@
 "srcs": [
 "CoinDesk",
 "Decrypt",
-"The Block"
+"The Block",
+"Traders Union"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797426000.0,
 "tgtext": "",
 "title": "Coinbase launches tokens tracking BlackRock\u2019s IBIT and 10 other iShares ETFs on Base",
@@ -2040,7 +2043,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797409205.0,
 "tgtext": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.\n\nHe's now up $91.6K, with a 137.15% return!\n\nhttps://www.asterdex.com/en/explorer/address/0xaa48741832f7c8B967578109E9756783B6695a8E",
 "title": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.",
@@ -2615,7 +2618,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797406669.0,
 "tgtext": "The number of new accounts on #TRON surged 29.92% to 265,941 yesterday.\n\nhttps://tronscan.org/data/charts/accounts/new-accounts",
 "title": "The number of new accounts on TRON surged 29.92% to 265,941 yesterday.",
@@ -2673,7 +2676,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797421159.0,
 "tgtext": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value\n\nAccording to CNBC\u2019s analysis, as of December 8, the combined paper value of the Trump family\u2019s holdings in WLFI tokens, Trump Media and Bitcoin miner American Bitcoin had fallen 88% this year, from approximately $4.5 billion to $540 million, with its WLFI holdings declining from nearly $3 billion to around $145 million. Four Trump-linked crypto-related assets, including the TRUMP token, have fallen between 75% and 95% this year, compared with Bitcoin\u2019s 46% decline.\n\nMeanwhile, USD1\u2019s circulating supply has more than halved since late September to $2.1 billion, reducing potential annual reserve interest income to approximately $83 million. Trump Media\u2019s $450 million in Bitcoin-backed loans are expected to generate approximately $30 million in annualized interest expenses. Trump himself reported approximately $1.4 billion in crypto-related income in 2025. \u2014 link",
 "title": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value",
@@ -2864,7 +2867,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797407893.0,
 "tgtext": "General Gordon James (@General6316) is buying $SOL!\n\nHe deposited 10.37M $USDC into Hyperliquid 10 hours ago to buy $SOL.\n\nSo far, he has bought 63,588 $SOL ($3.49M) at $54.86 and has 6.88M $USDC left.\n\nhttps://hypurrscan.io/address/0xda3bb6f56e35ae6c62835a659867d6a370f02e0b#txs",
 "title": "General Gordon James (@General6316) is buying SOL!",
@@ -2961,6 +2964,19 @@
 "url": "https://t.me/cointelegraph/73938",
 "urls": []
 },
+"c3253fd231a0": {
+"coin": "bitcoin",
+"src": "International Business Times UK",
+"srcs": [
+"International Business Times UK"
+],
+"t": 1797427075.6544094,
+"t0": 1797425206.0,
+"tgtext": "",
+"title": "Peter Schiff Expected BTC to Rise as 'Fools Rushed to Buy,' but Now Sees a Price Crash to $3K in The Near-Term",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OT2NzTHloejkwbmtEcDJaUUgyczUwYWN3U21oU1BfZFVubVA5eFpReDFkSFJsYm1jTkpYczZtLWdsX1JEbUVfMkpMSm5ZNnpEMHlHTlBESnQ0T1pMQmZIcWRjV1NEd3Y0aTF4bmxtZGIxU3RRdG85RjlfclBpUEE?oc=5",
+"urls": []
+},
 "c702cfa166ac": {
 "coin": "bitcoin",
 "src": "The Block",
@@ -3028,7 +3044,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797426464.7695942,
+"t": 1797426772.1192145,
 "t0": 1797417565.0,
 "tgtext": "Bitcoin Exchanges See 46,601 BTC in Seven-Day Net Outflows as Futures Open Interest Hits One-Year Low\n\nAccording to CryptoQuant analyst CoinNiel, Bitcoin exchanges recorded net outflows of 46,601 BTC from December 9 to 15, the largest seven-day net outflow in the past year, with December 15 alone accounting for 21,909 BTC, or approximately 47% of the total. Funding rates remained positive for six consecutive days starting December 10, while futures open interest fell 12.13% from December 9, hitting a one-year low. Preliminary data for December 16 showed another 2,339 BTC in net outflows, with open interest declining a further 3.26% from the previous day. CoinNiel noted that there is still no clear evidence of aggressive selling by long-term holders or a significant buildup of new futures positions. \u2014 link",
 "title": "Bitcoin Exchanges See 46,601 BTC in Seven-Day Net Outflows as Futures Open Interest Hits One-Year Low",
@@ -3297,7 +3313,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797426464.7695942,
+"t": 1797427075.6544094,
 "t0": 1797424820.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Billionaire Ray Dalio says the US will devalue the dollar instead of defaulting on its debt.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Billionaire Ray Dalio says the US will devalue the dollar instead of defaulting on its debt.",
@@ -3779,9 +3795,8 @@
 },
 "probs": {
 "0032a062170f": 0.129,
-"0a1c7e6ef78e": 0.381,
 "0fad14245f1e": 0.646,
-"113c3a86d4eb": 0.963,
+"113c3a86d4eb": 0.986,
 "1803569bcb73": 0.071,
 "185ebb1618de": 0.032,
 "1e1c7449ffc1": 0.055,
@@ -3790,78 +3805,37 @@
 "36d456149159": 0.103,
 "3705ed296123": 0.221,
 "3728034be456": 0.179,
+"3e1499f34a26": 0.966,
+"3f8f9ec29f98": 0.345,
+"4b4f05b19a53": 0.055,
+"4c710ce9b6f6": 0.044,
+"595eb0724a7a": 0.115,
 "5df952da286c": 0.126,
 "6d3a37b25534": 0.099,
-"6f03251b5a7b": 0.06,
 "72a757692224": 0.053,
-"7452690969ee": 0.62,
+"7452690969ee": 0.492,
 "7feeee068c9d": 0.101,
 "82530f1f6a72": 0.196,
-"866144c374d2": 0.08,
 "9944b7820642": 0.149,
 "9c8c0129d2b1": 0.183,
 "a01eee886318": 0.152,
-"a510d3afb51f": 0.102,
+"a726d1569ef9": 0.461,
 "a842ca9b5491": 0.985,
-"b4b5c1a79120": 0.094,
 "b5949742ddce": 0.097,
-"bc710342cdf2": 0.07,
-"c5a6ca8607c2": 0.101,
-"cd24be421607": 0.415,
+"b6761f5f36e8": 0.07,
+"c3253fd231a0": 0.831,
+"c5a6ca8607c2": 0.04,
 "d45e13b19af0": 0.099,
 "dc86ff7f9ff3": 0.2,
-"ddbabdc3918c": 0.037,
+"e4b32e1545e1": 0.45,
 "e5e1043c3fab": 0.373,
 "e8b2aae2bf8b": 0.135,
-"f1b85ecd544a": 0.176,
 "f2eb94e2cd04": 0.064,
 "f500eeafd922": 0.351,
 "f834b2e40a4b": 0.274,
 "fb63b369d7a2": 0.208
 },
 "sent": [
-{
-"e": [
-"michael",
-"saylor",
-"strategy"
-],
-"k": [],
-"t": 1797253302.1242213,
-"u": [
-"https://t.me/WatcherGuru/16755",
-"https://t.me/cointelegraph/73915"
-],
-"w": [
-"$23",
-"500",
-"bitcoin",
-"buys",
-"michael",
-"million",
-"saylor",
-"strategy",
-"worth"
-]
-},
-{
-"e": [
-"tether"
-],
-"k": [],
-"t": 1797254231.7724955,
-"u": [
-"https://t.me/WatcherGuru/16756"
-],
-"w": [
-"2026",
-"billion",
-"froze",
-"illicit",
-"tether",
-"usdt"
-]
-},
 {
 "e": [
 "announces",
@@ -5214,71 +5188,101 @@
 "strategy",
 "wallets"
 ]
+},
+{
+"e": [
+"base",
+"blackrock",
+"coinbase",
+"ibit"
+],
+"k": [
+"etf"
+],
+"t": 1797427075.6544094,
+"u": [
+"https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+"https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzQ4TENyal9McW9VSGxhUDVhekE3U3J4WG9WZDRKQ1h1Zkc1enN1S29URXZVNGhZOVJiemNhRzN6M3FibmFURU9HQUc0RmtFQm0zMnd6bXNlZktNdjQ5X0RENXBzT0VqcUpQR2txdXFQd0N0NDU5T21zNS05aEpKX2FIUXdQWkRnal9jeU9NTlgxWGN5RHFKa2ZPd2c?oc=5",
+"https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
+"https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+],
+"w": [
+"base",
+"blackrock",
+"coinbase",
+"etfs",
+"ibit",
+"ishares",
+"launches",
+"other",
+"tokens",
+"tracking"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"113c3a86d4eb",
+43,
+34,
+2
+],
+[
 "a842ca9b5491",
 43,
-88,
+99,
 1
 ],
 [
-"113c3a86d4eb",
-25,
-24,
+"3e1499f34a26",
+16,
+2,
 1
 ],
 [
 "a5a15cbe824f",
-1,
-330,
+0,
+340,
+1
+],
+[
+"c3253fd231a0",
+20,
+31,
 1
 ],
 [
 "b836901bf4c8",
 0,
-310,
+320,
 1
 ],
 [
 "e1f17a5389ba",
 10,
-27,
+38,
 1
 ],
 [
 "8138bc57e0d6",
 0,
-288,
+298,
 1
 ],
 [
 "0fad14245f1e",
-25,
-328,
+23,
+338,
 3
 ],
 [
 "7452690969ee",
-46,
-8,
-3
-],
-[
-"cd24be421607",
-10,
-148,
-1
-],
-[
-"0a1c7e6ef78e",
-41,
-167,
-1
+56,
+18,
+4
 ]
 ],
-"top_at": 1797426464.7695942
+"top_at": 1797427075.6544094
 }
