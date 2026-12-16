@@ -512,6 +512,24 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5",
 "urls": []
 },
+"23bce877f5c4": {
+"coin": "bitcoin",
+"src": "The Crypto Times",
+"srcs": [
+"Bitcoin News",
+"Cointelegraph",
+"The Crypto Times",
+"www.tokenpost.com"
+],
+"t": 1797451817.3773344,
+"t0": 1797437860.0,
+"tgtext": "",
+"title": "Bitcoin Price Falls Below $43K as ETFs Shed $251M and Liquidations Top $202M",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcmt0TUlORmoxZXc2UmRPWlRNUG4tYURRUGpFc2tXcmhjc2lhM1l1OHgzSlNtWUFhTHFoQUs1ZTZEQlhPNThqM3RQODYxSmQ0YzNEWlc1eC1zMnpQZjBoLVp5aVRFUkk1cFFIRWRURzY4WVEwc2ZmTFZqOTROc1E1ek1RLURqR1Z3VmtibGVpcGVkRHhLSDh6U045QVJJWElCRkZ3cHNkMkl0TExDc08wbDJn?oc=5",
+"urls": [
+"https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "23ee2c4c2de2": {
 "coin": "",
 "src": "FinanceFeeds",
@@ -729,7 +747,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797451202.1173933,
+"t": 1797451512.879101,
 "t0": 1797435860.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f LATEST: OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.\n\nNews | Markets | YouTube",
 "title": "OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.",
@@ -765,7 +783,7 @@
 "Kriptofoni",
 "PrimeXBT"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797431643.0,
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
 "title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
@@ -1158,7 +1176,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797436861.0,
 "tgtext": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).\n\nIn December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!\n\nHe still has 43,411 $ETH ($57.27M) on Aave.\n\nNew liquidation price: $1,283.21.\n\nhttps://debank.com/profile/0xc70ad21c69cbf3631637f2796a42e94c42013810",
 "title": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 ETH ($37.24M).",
@@ -1250,7 +1268,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797437477.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Robinhood seeks a national trust bank charter to offer crypto custody services.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udd25 NEW: Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.\n\nNews | Markets | YouTube",
 "title": "Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.",
@@ -1981,11 +1999,13 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"Bitcoin Sistemi",
+"Cryptonews.net",
 "Hamro Patro",
 "Ratopati",
 "Watcher.Guru"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797434268.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -2079,7 +2099,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797442501.0,
 "tgtext": "\ud83d\udea8 JUST IN: Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.\n\nNews | Markets | YouTube",
 "title": "Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.",
@@ -2185,9 +2205,10 @@
 "src": "The Block",
 "srcs": [
 "Protos | Informed crypto news",
-"The Block"
+"The Block",
+"The Cryptonomist"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797437220.0,
 "tgtext": "",
 "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -2249,7 +2270,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797446887.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.",
@@ -2303,7 +2324,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797437435.0,
 "tgtext": "JUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $43,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $43,000",
@@ -2357,17 +2378,19 @@
 "coin": "",
 "src": "bloomingbit",
 "srcs": [
+"Bitcoin Magazine",
 "Cointelegraph",
 "Decrypt",
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1797451202.1173933,
+"t": 1797451817.3773344,
 "t0": 1797440788.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
 "title": "Signs Emerge of Hack on US Justice Department Emergency Alert System; AI Tools Raise Risk of Staff Data Exposure",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwYmtkZS1iTjVWYjRab1BEM3BDNnFOYmo0YWw3eEdLNU5CZVBFNktDTFp3dTdDeUtDYUNQbThJeC1fZmMtNDhBekNrQWhrNWkwck5IQg?oc=5",
 "urls": [
+"https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
 "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
 ]
 },
@@ -3740,42 +3763,42 @@
 "rain": 1797246174.5271788
 },
 "probs": {
+"0242db849a11": 0.136,
 "03407984c79c": 0.023,
 "042b75c3ae21": 0.01,
-"1399d059184d": 0.017,
-"2409ea460f59": 0.01,
+"1399d059184d": 0.009,
+"23bce877f5c4": 0.504,
+"2409ea460f59": 0.031,
 "26f89485387d": 0.104,
-"2716de4b4e5c": 0.107,
 "30c7bfd90fc3": 0.281,
+"30cacd89ec2e": 0.007,
 "333626655c35": 0.72,
 "39c1c233cadc": 0.11,
-"3d0e08dee4cb": 0.014,
+"3d0e08dee4cb": 0.036,
 "3da5d89e6118": 0.008,
 "40a872382d50": 0.165,
 "47451fd55b78": 0.579,
+"479b5dd348da": 0.023,
 "48c348fa3b10": 0.189,
-"50e228351dc2": 0.948,
-"640bc8c1e3d7": 0.011,
+"50e228351dc2": 0.933,
+"640bc8c1e3d7": 0.033,
 "6733deac6eb2": 0.166,
 "684c6a939639": 0.013,
+"6caca055fd3f": 0.028,
 "71997e7cc98e": 0.023,
 "76dc0eef20b2": 0.025,
-"81f491921378": 0.948,
+"81f491921378": 0.958,
+"849c7ff24804": 0.148,
 "87592f9826dc": 0.283,
-"8cfb460aa4a2": 0.021,
-"8ffb025e2d35": 0.349,
-"93f0c3412aae": 0.037,
-"94ff6fa592d4": 0.155,
-"96928dd5d730": 0.348,
+"8ffb025e2d35": 0.358,
+"94ff6fa592d4": 0.167,
+"96928dd5d730": 0.424,
 "96fde6dd151f": 0.033,
-"9c682153e540": 0.753,
-"a2d4142d7b3d": 0.032,
-"a4b44d5b4b38": 0.183,
+"9c682153e540": 0.792,
+"a2d4142d7b3d": 0.018,
 "bca652e59174": 0.018,
-"c58feac06d5a": 0.018,
 "c59b3b8196c7": 0.142,
-"d27f044463ae": 0.015,
-"d49d364c15fb": 0.012,
+"e8703f91d69b": 0.033,
 "ef2880b2da73": 0.022,
 "f58ec165d7c7": 0.087,
 "f6542faa050b": 0.011,
@@ -5320,64 +5343,64 @@
 "top": [
 [
 "81f491921378",
-62,
-282,
-3
+71,
+292,
+5
 ],
 [
 "50e228351dc2",
-24,
-229,
+23,
+239,
 3
 ],
 [
 "9c682153e540",
 65,
-174,
-4
+184,
+5
 ],
 [
 "333626655c35",
-66,
-326,
-8
+65,
+336,
+10
 ],
 [
 "47451fd55b78",
-32,
-239,
+30,
+249,
 1
 ],
 [
 "93481521e1ac",
 10,
-72,
+82,
+1
+],
+[
+"23bce877f5c4",
+54,
+233,
+4
+],
+[
+"96928dd5d730",
+13,
+240,
 1
 ],
 [
 "8ffb025e2d35",
-44,
-233,
-2
-],
-[
-"96928dd5d730",
-14,
-229,
-1
+53,
+243,
+3
 ],
 [
 "87592f9826dc",
 10,
-145,
-1
-],
-[
-"30c7bfd90fc3",
-15,
-256,
+155,
 1
 ]
 ],
-"top_at": 1797451202.1173933
+"top_at": 1797451817.3773344
 }
