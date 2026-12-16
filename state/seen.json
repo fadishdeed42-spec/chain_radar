@@ -747,7 +747,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797451512.879101,
+"t": 1797452430.158841,
 "t0": 1797435860.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f LATEST: OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.\n\nNews | Markets | YouTube",
 "title": "OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.",
@@ -783,7 +783,7 @@
 "Kriptofoni",
 "PrimeXBT"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797431643.0,
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
 "title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
@@ -1176,7 +1176,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797436861.0,
 "tgtext": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).\n\nIn December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!\n\nHe still has 43,411 $ETH ($57.27M) on Aave.\n\nNew liquidation price: $1,283.21.\n\nhttps://debank.com/profile/0xc70ad21c69cbf3631637f2796a42e94c42013810",
 "title": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 ETH ($37.24M).",
@@ -1187,10 +1187,11 @@
 "coin": "bitcoin",
 "src": "CryptoSlate",
 "srcs": [
+"CryptoRank",
 "CryptoSlate",
 "The Block"
 ],
-"t": 1797436862.5110986,
+"t": 1797452125.6608021,
 "t0": 1797434100.0,
 "tgtext": "",
 "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
@@ -1268,7 +1269,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797437477.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Robinhood seeks a national trust bank charter to offer crypto custody services.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udd25 NEW: Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.\n\nNews | Markets | YouTube",
 "title": "Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.",
@@ -1839,19 +1840,6 @@
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1lmMGFFSFc5a0pYNUktZnA1cDZwZ0gwTmV0NlVwNVQ5Y3pMa3UyMjB0VHFLOExGOGNEeTU2MXRsaXdCRWRRbDdqd3k0eVZwOWN2SFRyVGt0Wi1VWmZnTEZGOGxWNFRaWjJwRzhieS1pRGxCaVFreUdNMXp1T3NOWThyUHMxYWppUmVMbXREVl82TzNHNnc?oc=5",
 "urls": []
 },
-"75d3e051082b": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797279228.6951725,
-"t0": 1797257857.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX $SPCX shares.\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX SPCX shares.",
-"url": "https://t.me/WatcherGuru/16757",
-"urls": []
-},
 "7832bff355b5": {
 "coin": "",
 "src": "The Cryptonomist",
@@ -1999,13 +1987,11 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
-"Bitcoin Sistemi",
-"Cryptonews.net",
 "Hamro Patro",
 "Ratopati",
 "Watcher.Guru"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797434268.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -2099,7 +2085,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797442501.0,
 "tgtext": "\ud83d\udea8 JUST IN: Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.\n\nNews | Markets | YouTube",
 "title": "Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.",
@@ -2205,10 +2191,9 @@
 "src": "The Block",
 "srcs": [
 "Protos | Informed crypto news",
-"The Block",
-"The Cryptonomist"
+"The Block"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797437220.0,
 "tgtext": "",
 "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -2270,7 +2255,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797446887.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.",
@@ -2324,7 +2309,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797437435.0,
 "tgtext": "JUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $43,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $43,000",
@@ -2384,7 +2369,7 @@
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1797451817.3773344,
+"t": 1797452430.158841,
 "t0": 1797440788.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
 "title": "Signs Emerge of Hack on US Justice Department Emergency Alert System; AI Tools Raise Risk of Staff Data Exposure",
@@ -2570,21 +2555,6 @@
 "tgtext": "ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.\n\nNow that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.\n\nThe whale bought 23,548 $ETH ($76M) at an average price of $3,228 between Aug 6, 2024, and Jan 26, 2026.\n\nHe's now down $42M in total.\n\nhttps://arkm.com/explorer/address/0xd4f962494c3f70244bF3dD3a2C55132Da56dA880",
 "title": "ETH whale 0xd4f9 unstaked 8,147 ETH ($15.82M) a month ago when ETH was trading at $1,942, but held off on selling.",
 "url": "https://t.me/lookonchainchannel/11611",
-"urls": []
-},
-"a4d9ce06501a": {
-"coin": "",
-"src": "Investing.com",
-"srcs": [
-"Investing.com",
-"Investing.com India",
-"Quantisnow"
-],
-"t": 1797279535.4844885,
-"t0": 1797268108.0,
-"tgtext": "",
-"title": "Hashdex Nasdaq CME Crypto Index ETF enters staking agreement with Figment",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUdiNDZnOTVDVGFMSDFDVDVkTV9qemgzZ09JdFJha2lYNzhXZGZQM2FDZGJNR3B1S3ZraWQ0STNmX0REZHlBLXZYZ1dnUWstRENMQVR2WTF3TE84X2VEd0Rud0FIWlRxb3pTUTJxNEczU0JZdTV4Z3lBWmhTTXh5cFFIUjBIR3hLcjZxaEZuNFRyZ3BFZXltNVRPajBxOWRna2J0b3lLMzMyMm5XMUtUNUFXVFEwcUxuTkMtUi15b2p3RXhyZXJqYQ?oc=5",
 "urls": []
 },
 "a5a15cbe824f": {
@@ -3767,8 +3737,8 @@
 "03407984c79c": 0.023,
 "042b75c3ae21": 0.01,
 "1399d059184d": 0.009,
-"23bce877f5c4": 0.504,
-"2409ea460f59": 0.031,
+"1e379d6050b3": 0.026,
+"2409ea460f59": 0.01,
 "26f89485387d": 0.104,
 "30c7bfd90fc3": 0.281,
 "30cacd89ec2e": 0.007,
@@ -3777,32 +3747,32 @@
 "3d0e08dee4cb": 0.036,
 "3da5d89e6118": 0.008,
 "40a872382d50": 0.165,
-"47451fd55b78": 0.579,
-"479b5dd348da": 0.023,
+"47451fd55b78": 0.785,
+"479b5dd348da": 0.074,
 "48c348fa3b10": 0.189,
 "50e228351dc2": 0.933,
-"640bc8c1e3d7": 0.033,
+"640bc8c1e3d7": 0.011,
 "6733deac6eb2": 0.166,
 "684c6a939639": 0.013,
-"6caca055fd3f": 0.028,
 "71997e7cc98e": 0.023,
-"76dc0eef20b2": 0.025,
-"81f491921378": 0.958,
-"849c7ff24804": 0.148,
+"73e9982117ee": 0.018,
+"81f491921378": 0.928,
 "87592f9826dc": 0.283,
-"8ffb025e2d35": 0.358,
-"94ff6fa592d4": 0.167,
-"96928dd5d730": 0.424,
+"8cfb460aa4a2": 0.021,
+"8ffb025e2d35": 0.349,
+"94ff6fa592d4": 0.155,
+"96928dd5d730": 0.348,
 "96fde6dd151f": 0.033,
 "9c682153e540": 0.792,
 "a2d4142d7b3d": 0.018,
+"a4b44d5b4b38": 0.183,
 "bca652e59174": 0.018,
-"c59b3b8196c7": 0.142,
+"c58feac06d5a": 0.018,
+"c59b3b8196c7": 0.107,
 "e8703f91d69b": 0.033,
 "ef2880b2da73": 0.022,
 "f58ec165d7c7": 0.087,
-"f6542faa050b": 0.011,
-"fd6aa3f43e10": 0.049
+"f6542faa050b": 0.011
 },
 "sent": [
 {
@@ -5342,65 +5312,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"81f491921378",
-71,
-292,
-5
+"50e228351dc2",
+21,
+249,
+3
 ],
 [
-"50e228351dc2",
-23,
-239,
+"81f491921378",
+59,
+303,
 3
 ],
 [
 "9c682153e540",
-65,
-184,
+64,
+194,
 5
 ],
 [
-"333626655c35",
-65,
-336,
-10
+"47451fd55b78",
+29,
+259,
+1
 ],
 [
-"47451fd55b78",
-30,
-249,
-1
+"333626655c35",
+63,
+346,
+9
 ],
 [
 "93481521e1ac",
 10,
-82,
-1
-],
-[
-"23bce877f5c4",
-54,
-233,
-4
-],
-[
-"96928dd5d730",
-13,
-240,
+92,
 1
 ],
 [
 "8ffb025e2d35",
-53,
-243,
-3
+42,
+254,
+2
+],
+[
+"96928dd5d730",
+11,
+250,
+1
 ],
 [
 "87592f9826dc",
 10,
-155,
+165,
+1
+],
+[
+"30c7bfd90fc3",
+13,
+276,
 1
 ]
 ],
-"top_at": 1797451817.3773344
+"top_at": 1797452430.158841
 }
