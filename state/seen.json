@@ -729,7 +729,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797435860.0,
 "tgtext": "\ud83d\udea8\ufe0f\ufe0f LATEST: OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.\n\nNews | Markets | YouTube",
 "title": "OpenAI is facing resistance from banks as it seeks to expand its $5.2 billion credit facility ahead of a planned IPO, according to Reuters.",
@@ -765,7 +765,7 @@
 "Kriptofoni",
 "PrimeXBT"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797431643.0,
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
 "title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
@@ -1158,7 +1158,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797436861.0,
 "tgtext": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).\n\nIn December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!\n\nHe still has 43,411 $ETH ($57.27M) on Aave.\n\nNew liquidation price: $1,283.21.\n\nhttps://debank.com/profile/0xc70ad21c69cbf3631637f2796a42e94c42013810",
 "title": "As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 ETH ($37.24M).",
@@ -1244,16 +1244,20 @@
 },
 "50e228351dc2": {
 "coin": "",
-"src": "Watcher.Guru",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
+"The Block",
 "Watcher.Guru"
 ],
-"t": 1797438085.8965256,
+"t": 1797451202.1173933,
 "t0": 1797437477.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Robinhood seeks a national trust bank charter to offer crypto custody services.\n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 Robinhood seeks a national trust bank charter to offer crypto custody services.",
-"url": "https://t.me/WatcherGuru/16822",
-"urls": []
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Robinhood seeks a national trust bank charter to offer crypto custody services.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udd25 NEW: Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.\n\nNews | Markets | YouTube",
+"title": "Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.",
+"url": "https://t.me/cointelegraph/73968",
+"urls": [
+"https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+]
 },
 "53f2edc6a18a": {
 "coin": "",
@@ -1981,7 +1985,7 @@
 "Ratopati",
 "Watcher.Guru"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797434268.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia $NVDA chips.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf3 Two Indian nationals who illegally entered the US arrested in California with over $200,000,000 worth of stolen Nvidia NVDA chips.",
@@ -2075,7 +2079,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797442501.0,
 "tgtext": "\ud83d\udea8 JUST IN: Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.\n\nNews | Markets | YouTube",
 "title": "Peter Schiff says Strategy has entered a \u201cdeath spiral,\u201d with its shares down 74% since his prediction in November 2025.",
@@ -2183,7 +2187,7 @@
 "Protos | Informed crypto news",
 "The Block"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797437220.0,
 "tgtext": "",
 "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
@@ -2245,7 +2249,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797446887.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.",
@@ -2293,26 +2297,13 @@
 "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY21PQkxReHFUZ2U0ZGh4T093NFFXMmhpTWdPVnVVWVNRN0pfYlpxNVpPaEhxZnJJSGNEMTFlRDZqYlV4QUF6VFFzUWNsdWs0el9ITHpNRGRHMGNkZG5EZnV0WUpoc2Q2WkI3cHRzek1TUDh2ZGlWOUZQaWlXLXJUZ2w0VjgxR3c5X0hrek9saGZTTENRYUhsWU1QZExNb1lvUG1Ya0t2X3BWUUlMOWpmVm8zSnQ0WERlVXNhY2czVjlaLWdFaUNr?oc=5",
 "urls": []
 },
-"95d7a7306b92": {
-"coin": "bitcoin",
-"src": "CoinDesk",
-"srcs": [
-"CoinDesk"
-],
-"t": 1797278307.953554,
-"t0": 1797256720.0,
-"tgtext": "",
-"title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXRSa0JUWXRvallSVWRaR19GLXg5TkNabEYzaDdpbGk5UkI2c0kxQS12NEZDQmg3NzgxX0VJMlItaDZoYWd0c1diX0M3VUZYak5vSmw2azhvZ3dHRF9UZ2VJUjdnempNbExzNTh2OTVwMDJmWXlCejdwcEhIdTVpOXhGQ0JYU0RnLVNKNV90eExtMWQ4cEROWU1Pam9UTEdBTkUzT0VmMDNYOTJIUGRONTJjVlNIaG5vTlFZUC1PX0RpZEVx?oc=5",
-"urls": []
-},
 "96928dd5d730": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797437435.0,
 "tgtext": "JUST IN: Odds of Bitcoin falling below $40,000 surge as $BTC crashes under $43,000\n\n@WatcherGuru",
 "title": "Odds of Bitcoin falling below $40,000 surge as BTC crashes under $43,000",
@@ -2371,7 +2362,7 @@
 "Watcher.Guru",
 "bloomingbit"
 ],
-"t": 1797450587.4316716,
+"t": 1797451202.1173933,
 "t0": 1797440788.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
 "title": "Signs Emerge of Hack on US Justice Department Emergency Alert System; AI Tools Raise Risk of Staff Data Exposure",
@@ -3750,101 +3741,47 @@
 },
 "probs": {
 "03407984c79c": 0.023,
-"1ae811fa8fe1": 0.26,
+"042b75c3ae21": 0.01,
+"1399d059184d": 0.017,
 "2409ea460f59": 0.01,
-"26f89485387d": 0.042,
-"2716de4b4e5c": 0.094,
-"27a52c13dfd0": 0.01,
+"26f89485387d": 0.104,
+"2716de4b4e5c": 0.107,
 "30c7bfd90fc3": 0.281,
 "333626655c35": 0.72,
 "39c1c233cadc": 0.11,
-"3c76f1820274": 0.015,
+"3d0e08dee4cb": 0.014,
 "3da5d89e6118": 0.008,
 "40a872382d50": 0.165,
 "47451fd55b78": 0.579,
 "48c348fa3b10": 0.189,
-"50e228351dc2": 0.185,
-"6166f30ecbb2": 0.076,
+"50e228351dc2": 0.948,
+"640bc8c1e3d7": 0.011,
+"6733deac6eb2": 0.166,
 "684c6a939639": 0.013,
-"69aaad1f4b16": 0.15,
 "71997e7cc98e": 0.023,
 "76dc0eef20b2": 0.025,
 "81f491921378": 0.948,
+"87592f9826dc": 0.283,
 "8cfb460aa4a2": 0.021,
 "8ffb025e2d35": 0.349,
 "93f0c3412aae": 0.037,
+"94ff6fa592d4": 0.155,
 "96928dd5d730": 0.348,
 "96fde6dd151f": 0.033,
-"9c682153e540": 0.808,
+"9c682153e540": 0.753,
 "a2d4142d7b3d": 0.032,
 "a4b44d5b4b38": 0.183,
-"a54fb36e0c2f": 0.029,
 "bca652e59174": 0.018,
-"bd9291993c74": 0.028,
-"c59b3b8196c7": 0.694,
+"c58feac06d5a": 0.018,
+"c59b3b8196c7": 0.142,
 "d27f044463ae": 0.015,
 "d49d364c15fb": 0.012,
-"d8289e44ec65": 0.022,
-"ef2880b2da73": 0.048,
-"f15eaec6d0c2": 0.023,
+"ef2880b2da73": 0.022,
 "f58ec165d7c7": 0.087,
-"f6542faa050b": 0.011
+"f6542faa050b": 0.011,
+"fd6aa3f43e10": 0.049
 },
 "sent": [
-{
-"e": [
-"dec"
-],
-"k": [],
-"t": 1797276772.5391974,
-"u": [
-"https://t.me/WatcherGuru/16766",
-"https://t.me/cointelegraph/73923"
-],
-"w": [
-"cftc",
-"convene",
-"dec",
-"derivatives",
-"discuss",
-"experts",
-"including",
-"industry",
-"margin",
-"markets",
-"moving",
-"operational",
-"readiness",
-"requirements",
-"tokenization",
-"trading"
-]
-},
-{
-"e": [
-"fed"
-],
-"k": [],
-"t": 1797277386.3044364,
-"u": [
-"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHUwSWl6UVZZNUt4MEw3el9JbFY4VGZoWkxFTEFHaC1lZncyd01meENKZjkyTGZVTERYVEtPMFdqMV9jZGVVYWg3VFlkOWhmRXYyLW0zOHMxV1g4dzc4b1M4Vi1DVTZxQmtNZTc0SU5hOXZtNHB2YUxKQlNnWm9Ob29kd3ZEc2F6SmgyaVBJMGwtNTJ4aGhNNTBsdl9MaUlDN3dsWktYZWc2MmF4QlI1SWFibEIwUWZBaU0zVnQ0QU5KeEtnUFNmcHNJLTZVdHNfcEFr?oc=5",
-"https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSXVBWVlPdjF1NEh5amtybnk3eFU5emVWb2toYzdXUXNrSDlOR21lQV9XN2E2bmVoVEtIeUVWQ3lCczVGLWhiOWxuNmlzY0x0WThuNl9nUDYwbkF2U1pjV2RfUVg0amduVmRmSmhqQ1Rla29lNnY3eTg4UnRJbkYydUk0a2ZMcVJ1RThCZWpOTDhHNF9iRkJSQlhLTDFyZHpRejJ1QVdVbkVDQ3lfVVJXR244UnQ2NXp0NDRwS2RqSXNLN1BwWXZNdA?oc=5",
-"https://news.google.com/rss/articles/CBMimAFBVV95cUxPcU5Ca00zR240Mm11dHZZbTl5YnR1RkhrVmFKazloWUNOS2tjM0pKYmdpNWdhNlE1Mm1pNFJ6NU5WQkJ5MzkxaGVCVjh3UDVZTElYZlRkbW5ya2Q2U2ljY0o4NGhMUFI4T09jRVNwVl9ubGtMeE1WcXVJSXBkdmtSRGwwaDUwTkRHQjFmZEdpYnV6RWdZSFpLMA?oc=5"
-],
-"w": [
-"$47",
-"000",
-"below",
-"bitcoin",
-"falls",
-"fed",
-"hikes",
-"price",
-"rate",
-"traders"
-]
-},
 {
 "e": [
 "big",
@@ -5347,6 +5284,35 @@
 "initia",
 "million"
 ]
+},
+{
+"e": [
+"occ",
+"robinhood"
+],
+"k": [
+"ban"
+],
+"t": 1797450897.615525,
+"u": [
+"https://t.me/WatcherGuru/16822",
+"https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+"https://t.me/cointelegraph/73968"
+],
+"w": [
+"applied",
+"bank",
+"charter",
+"custody",
+"expand",
+"national",
+"occ",
+"related",
+"robinhood",
+"services",
+"transactional",
+"trust"
+]
 }
 ],
 "stories": {},
@@ -5354,64 +5320,64 @@
 "top": [
 [
 "81f491921378",
-63,
-272,
+62,
+282,
+3
+],
+[
+"50e228351dc2",
+24,
+229,
 3
 ],
 [
 "9c682153e540",
 65,
-163,
+174,
 4
 ],
 [
 "333626655c35",
-67,
-316,
+66,
+326,
 8
 ],
 [
-"c59b3b8196c7",
-35,
-5,
-1
-],
-[
 "47451fd55b78",
-33,
-229,
+32,
+239,
 1
 ],
 [
 "93481521e1ac",
 10,
-62,
+72,
 1
 ],
 [
 "8ffb025e2d35",
-46,
-223,
+44,
+233,
 2
 ],
 [
 "96928dd5d730",
-15,
-219,
+14,
+229,
 1
 ],
 [
 "87592f9826dc",
 10,
-135,
+145,
 1
 ],
 [
 "30c7bfd90fc3",
-17,
-245,
+15,
+256,
 1
 ]
 ],
-"top_at": 1797450587.4316716
+"top_at": 1797451202.1173933
 }
