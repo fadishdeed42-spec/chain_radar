@@ -157,7 +157,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -494,7 +494,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797501321.0,
 "tgtext": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.\n\nHe has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.\n\nhttps://hypurrscan.io/address/0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb#txs",
 "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 ETH ($42.25M), 1,000 XYZ100 ($26.7M), and 200 BTC ($9M), making $27.35M.",
@@ -746,18 +746,19 @@
 "urls": []
 },
 "2fe49033e620": {
-"coin": "usd-coin",
-"src": "CryptoRank",
+"coin": "",
+"src": "FinanceFeeds",
 "srcs": [
 "CryptoRank",
 "CryptoSlate",
+"FinanceFeeds",
 "Incrypted"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797494284.0,
 "tgtext": "",
-"title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHVwRDQ3eXY0dEZvREFyb0tZbWV6b0hRcTBDLU9CcVc0ZDBYVjZ6ZWlXNmlqcWU2emlvQ29xWmtkZjNuZWVCYUdCYWNDYm8wdHRhZXdDYXlNYlIydnBzd05OQUUwM3p0QVZ5SjdsSUdBZmlxM01HUlFxU0xiNUlRTGtYb0FxSG13a3ExT2lxUWhyMllNT3ZQMnNPdXJOZXNYMHJHSXM2ZlhLdw?oc=5",
+"title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
 "urls": [
 "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/"
 ]
@@ -846,7 +847,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797498308.0,
 "tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
 "title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
@@ -1941,9 +1942,10 @@
 "coin": "",
 "src": "Wu Blockchain",
 "srcs": [
+"Forbes",
 "Wu Blockchain"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797505410.0,
 "tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
 "title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
@@ -2319,7 +2321,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797508131.0,
 "tgtext": "",
 "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
@@ -2480,7 +2482,7 @@
 "Pluang",
 "shattered.io"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797501323.0,
 "tgtext": "",
 "title": "California Police Recover $200M in Stolen Nvidia Chips",
@@ -2657,7 +2659,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797509055.0,
 "tgtext": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction\n\nBinance is excited to announce that Binance now supports fiat-to-fiat exchange transactions. This service is offered by BPay Global B.S.C.(c) accessible through Binance Convert and the Buy/Sell pages. Eligible users can exchange one fiat currency directly for another, right inside their Binance account with no crypto in between.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
@@ -2741,7 +2743,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797512791.2192013,
+"t": 1797513710.0170686,
 "t0": 1797502681.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.\n\nNews | Markets | YouTube",
 "title": "China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
@@ -2881,7 +2883,7 @@
 "CoinGape",
 "Cointelegraph"
 ],
-"t": 1797513096.1485462,
+"t": 1797513710.0170686,
 "t0": 1797509667.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.",
@@ -3011,19 +3013,6 @@
 "url": "https://t.me/wublockchainenglish/27180",
 "urls": []
 },
-"cd8d2e16d760": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797340410.9155526,
-"t0": 1797339933.0,
-"tgtext": "JUST IN: \ud83c\uddea\ud83c\uddfa EU countries approve Tesla $TSLA Assisted Driving (Supervised Full Self-Driving).\n\n@WatcherGuru",
-"title": "\ud83c\uddea\ud83c\uddfa EU countries approve Tesla TSLA Assisted Driving (Supervised Full Self-Driving).",
-"url": "https://t.me/WatcherGuru/16779",
-"urls": []
-},
 "d161d48dea7f": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
@@ -3147,22 +3136,6 @@
 "title": "Highlight Clip: The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk",
 "url": "https://t.me/wublockchainenglish/27178",
 "urls": []
-},
-"d7f70656b8ba": {
-"coin": "usd-coin",
-"src": "The Block",
-"srcs": [
-"The Block",
-"Watcher.Guru"
-],
-"t": 1797340715.5528266,
-"t0": 1797329921.0,
-"tgtext": "JUST IN: Circle to make $USDC and its core product keys resistant to quantum computing attacks by March 2027.\n\n@WatcherGuru",
-"title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
-"url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-"urls": [
-"https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418"
-]
 },
 "d9ee97812971": {
 "coin": "bitcoin",
@@ -3694,17 +3667,17 @@
 "1a00bdb8fda3": 0.14,
 "1b3af1764355": 0.033,
 "241a518f9bef": 0.748,
-"2fe49033e620": 0.514,
+"2fe49033e620": 0.531,
 "35bd7bcab959": 0.126,
 "4e8c1f7ad0d6": 0.185,
 "50739010431d": 0.092,
 "5450a3e565a2": 0.05,
 "56fd0e2472c1": 0.227,
-"5f3b07308e2b": 0.075,
+"5f3b07308e2b": 0.179,
 "63d2e1dcad07": 0.11,
 "64f72738a339": 0.089,
 "662ce93ec8b8": 0.344,
-"81790e4c8863": 0.878,
+"81790e4c8863": 0.921,
 "83d0fe6b6fb6": 0.215,
 "89433185cfae": 0.222,
 "8b84be367fc5": 0.237,
@@ -3712,24 +3685,24 @@
 "9853ce30aec6": 0.077,
 "98ab77bfcc51": 0.504,
 "9b49215f31c1": 0.08,
+"a0f6e66a0cc3": 0.054,
 "a2854731d7cc": 0.553,
 "a406cf08d679": 0.147,
 "a8c3f4a42a20": 0.589,
 "aaaea420aa24": 0.04,
-"abc2a995d149": 0.17,
+"abc2a995d149": 0.051,
 "b1ad66bb364f": 0.119,
 "b2bd6f82e8de": 0.478,
 "b9b663fc4c5a": 0.157,
 "bab8f715fe83": 0.1,
-"bd5062cc60df": 0.705,
+"bd5062cc60df": 0.822,
 "ce4972b8a289": 0.14,
 "d42ad56f0247": 0.221,
 "d55df729c249": 0.062,
-"d9e9bab3034b": 0.287,
+"d9e9bab3034b": 0.43,
 "e116411ad788": 0.063,
 "e24710499ef4": 0.057,
-"e6561f767d20": 0.05,
-"e9aca21ebe8d": 0.023
+"e6561f767d20": 0.05
 },
 "sent": [
 {
@@ -5099,64 +5072,64 @@
 "top": [
 [
 "81790e4c8863",
-10,
-128,
-1
+20,
+138,
+2
 ],
 [
 "101f1b3df416",
-2,
-241,
-1
-],
-[
-"3375d89b0702",
-8,
-246,
-1
-],
-[
-"241a518f9bef",
-14,
-196,
+1,
+251,
 1
 ],
 [
 "bd5062cc60df",
-36,
-57,
+28,
+67,
 2
+],
+[
+"3375d89b0702",
+6,
+257,
+1
+],
+[
+"241a518f9bef",
+13,
+206,
+1
 ],
 [
 "a8c3f4a42a20",
 18,
-67,
+78,
 1
 ],
 [
 "a2854731d7cc",
-49,
-196,
+48,
+206,
 2
 ],
 [
-"ebfb7380d2cb",
-10,
-18,
-1
-],
-[
 "2fe49033e620",
-44,
-314,
-3
+66,
+324,
+4
 ],
 [
 "98ab77bfcc51",
 28,
-83,
+93,
+1
+],
+[
+"b2bd6f82e8de",
+10,
+184,
 1
 ]
 ],
-"top_at": 1797513096.1485462
+"top_at": 1797513710.0170686
 }
