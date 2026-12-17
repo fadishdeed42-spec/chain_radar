@@ -169,19 +169,6 @@
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51TXIycGh2dTBxV05nUWE4M2FtVnVESUp5U3BCYktSbS03MFJZOE5NZWRBYzlldDBKV3V4WWczYzRYM0dBTjhkVHhLQzJpZDF3NlRIV3NpQVpNekE2dkFOamgyM3FHUDJMeTVKQ002ZkhRSDVwSkNleG15ZjFyUQ?oc=5",
 "urls": []
 },
-"0d224fe85c3a": {
-"coin": "bitcoin",
-"src": "Cryptonews.net",
-"srcs": [
-"Cryptonews.net"
-],
-"t": 1797292205.4156098,
-"t0": 1797279197.0,
-"tgtext": "",
-"title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzb19KelE3a002S2lyanItRndOWVpYWVVnMzFCV3AwUWZLREo3Mk5obmpDRXZGb05pYlphVWUxd0doSHNCV2djOW85eHJRLWtjLTlab0plTmw?oc=5",
-"urls": []
-},
 "0fad14245f1e": {
 "coin": "bitcoin",
 "src": "CryptoRank",
@@ -251,6 +238,19 @@
 "tgtext": "Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago.\n\nhttps://arkm.com/explorer/entity/microstrategy\n\ud83e\udd14 \u0421 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 Strategy \u041c\u0430\u0439\u043a\u043b\u0430 \u0421\u044d\u0439\u043b\u043e\u0440\u0430 \u043f\u0435\u0440\u0435\u0432\u0435\u043b\u0438 29,967 BTC ($1,18b) \u043d\u0430 \u043d\u043e\u0432\u044b\u0435 \u0430\u0434\u0440\u0435\u0441\u0430 \u2013 \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c\n\n\u0420\u0430\u043d\u0435\u0435: \n- \u043e\u0448\u0438\u0431\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \n- \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u043a\u043e\u0448\u0435\u043b\u044c\u043a\u043e\u0432 \u043d\u0430 Coinbase\n\nCrypto Headlines",
 "title": "Strategy's wallets moved 26,967 BTC ($1.18B) 3 hours ago.",
 "url": "https://t.me/lookonchainchannel/11636",
+"urls": []
+},
+"120ec69d3df2": {
+"coin": "",
+"src": "Yahoo Finance UK",
+"srcs": [
+"Yahoo Finance UK"
+],
+"t": 1797465524.40039,
+"t0": 1797446780.0,
+"tgtext": "",
+"title": "Warren accuses regulator of corruption over Trump crypto bank",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGRlaHVQTFVVTkFVOUhJWlJJaXYxcDRlRUJ2ekE0WU9GRk1zS1BXcHpITmZLa2NiZDZ2U0FEblphdE9JbU9rZG51ckk0dWpkVDY5X0JjWFE1ZmIyVEFYQno2WC1pc1lidEROcTBDSVhiM3RoVmdOeEZuaE9LTG1yLVhKUVFkaEhlOHBNbERoclF6WmRu?oc=5",
 "urls": []
 },
 "12739b639cc1": {
@@ -556,7 +556,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797453301.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 INSIGHT: US Treasury Secretary Scott Bessent says a slowdown in AI infrastructure expansion could be healthy, pointing to the speculative tech bubble of the 1990s.\n\nNews | Markets | YouTube",
 "title": "INSIGHT: US Treasury Secretary Scott Bessent says a slowdown in AI infrastructure expansion could be healthy, pointing to the speculative tech bubble of the 1990s.",
@@ -1566,7 +1566,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797454549.0,
 "tgtext": "JUST IN: Elon Musk's SpaceX $SPCX is developing its own AI chip with Broadcom $AVGO, Reuters reports.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk's SpaceX SPCX is developing its own AI chip with Broadcom AVGO, Reuters reports.",
@@ -1991,7 +1991,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797448902.0,
 "tgtext": "\ud83d\udd25 NEW: Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.\n\nNews | Markets | YouTube",
 "title": "Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.",
@@ -2283,7 +2283,7 @@
 "Decrypt",
 "Watcher.Guru"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797446887.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 Chinese researcher uses OpenAI's new AI model to find theoretical way to attack elliptic curve cryptography that secures most of the internet.",
@@ -2395,7 +2395,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797456001.0,
 "tgtext": "\ud83d\udea8 NEW: Trump Media completes its all-stock merger with nuclear fusion company TAE Technologies following shareholder approval from both companies.\n\nNews | Markets | YouTube",
 "title": "Trump Media completes its all-stock merger with nuclear fusion company TAE Technologies following shareholder approval from both companies.",
@@ -2499,22 +2499,6 @@
 "url": "https://t.me/WatcherGuru/16805",
 "urls": []
 },
-"a03b09d06456": {
-"coin": "",
-"src": "The Daily Hodl",
-"srcs": [
-"Cointelegraph",
-"The Daily Hodl"
-],
-"t": 1797292508.8929927,
-"t0": 1797280466.0,
-"tgtext": "",
-"title": "Global Law Enforcement Disrupts Akira Ransomware Network Linked to More Than $400,000,000 in US Ransoms",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEZiUXQ4NGdFMlRUaE8xT1VoNE9wT0hCYW9OVzhtZTZYbWtVRXl6ckJUQU1WMlN0SlBSckQxQVQ1YTdYWHQ0akRWUVkzZ0puZHIwenVIaDJaQkFHU2d1czZrNWp2TDdESUFKTld3U0dkenBoSnZEbVVoSnBHdFdld2xQa2tIQzRPcUNCeDQ5Yzhsd2NreTl6bmJrUDhtaG03VVZCVG9YcUxzYTVjUDNhZTlIZ1NOdlI2VXJLdnJ6Q1ZlT2JxeVVpSmZPRXJXWE3SAdQBQVVfeXFMTW1SVVVfZDM3aGF0cHNRRDZWR3JEU3ctaEVROGtwbFpVLTZGbndObGxER3B5YjlJRDZnMzRHOGt2UkpxSng1Zkd6bFNKam1WRWpBMDNjR0lSdm1kTGJuRmlSRkxOcXZha19WQnhPR2RKb0dPclVqY0ZMQ1dGZWFXOURWNVlPQ1lreEg4bi1jaUhGOWp4eDAxdlFGckVlUzVkWmxvaFJwdFplNUNlM3ZRZml0WmczZUFNVkd0SkVwUFc3ZXl0MGFTa1JSWTlSc2hyM1FJdVI?oc=5",
-"urls": [
-"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "a05fa247c198": {
 "coin": "bitcoin",
 "src": "KuCoin",
@@ -2590,7 +2574,7 @@
 "Traders Union",
 "Wu Blockchain"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797458515.0,
 "tgtext": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings\n\nThe SEC\u2019s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided that the contracts are immutable or no party is authorized to take actions that materially affect returns. Such actions include changing interest rate parameters, eligible lending or collateral assets, and loan-to-value ratios. Technical upgrades, bug fixes, and oracle changes generally do not materially affect returns. Lending pools with broader administrative powers are not automatically deemed investment contracts and remain subject to a case-by-case assessment under the Howey test. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.\n\nThe view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.\n\nNews | Markets | YouTube",
 "title": "The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.",
@@ -2666,19 +2650,6 @@
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 80% chance the Fed hikes interest rates by 25 basis points again at next month's FOMC meeting.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 80% chance the Fed hikes interest rates by 25 basis points again at next month's FOMC meeting.",
 "url": "https://t.me/WatcherGuru/16788",
-"urls": []
-},
-"abf0f3ab33ee": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797292205.4156098,
-"t0": 1797270856.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Major US tech leaders set to attend G20 dinner tonight with President Trump and world leaders.\n\n\u2022 Tim Cook (Apple)\n\u2022 Sam Altman (OpenAI)\n\u2022 Sundar Pichai (Google)\n\u2022 Dario Amodei (Anthropic)\n\u2022 Elon Musk (SpaceX, Tesla)\n\nJensen Haung and Nvidia $NVDA representatives were not invited.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 Major US tech leaders set to attend G20 dinner tonight with President Trump and world leaders.",
-"url": "https://t.me/WatcherGuru/16764",
 "urls": []
 },
 "acbd4ea0c5f5": {
@@ -2845,7 +2816,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797457986.0,
 "tgtext": "JUST IN: Jim Cramer says the market is \"really oversold.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Jim Cramer says the market is \"really oversold.\"",
@@ -3120,7 +3091,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797462859.8527768,
+"t": 1797465524.40039,
 "t0": 1797448501.0,
 "tgtext": "JUST IN: Meta planned to destroy up to 20,000,000 books to train its AI.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Meta planned to destroy up to 20,000,000 books to train its AI.",
@@ -3678,7 +3649,7 @@
 "CryptoTicker.io",
 "The Cryptonomist"
 ],
-"t": 1797464909.063075,
+"t": 1797465524.40039,
 "t0": 1797445351.0,
 "tgtext": "",
 "title": "Initia Blockchain Hacks: $7 Million Loss and Latest MoveVM Exploit",
@@ -3791,6 +3762,7 @@
 "rain": 1797246174.5271788
 },
 "probs": {
+"03407984c79c": 0.031,
 "07e69635f315": 0.026,
 "15f6fa775b7a": 0.052,
 "1bd99bb2da9f": 0.026,
@@ -3798,7 +3770,7 @@
 "23b9edf783bc": 0.013,
 "24d89859935c": 0.289,
 "28f0fba933c5": 0.013,
-"2cacae5404af": 0.018,
+"2cacae5404af": 0.022,
 "33e5d58e4350": 0.008,
 "3da99cc28961": 0.021,
 "493227ec77d3": 0.006,
@@ -3806,31 +3778,30 @@
 "5a26dd4a37a2": 0.038,
 "6365fb26394a": 0.035,
 "63bb1d2901a6": 0.34,
-"64a71699eb76": 0.261,
 "6f03251b5a7b": 0.014,
 "76dc0eef20b2": 0.099,
 "78f7a83e386d": 0.036,
 "8109991f2158": 0.651,
 "825c7a091723": 0.02,
+"844c4f6d0365": 0.055,
 "911ffc2fcfd3": 0.017,
 "96fde6dd151f": 0.038,
-"9afc30bb5642": 0.403,
+"9afc30bb5642": 0.15,
 "9cf3bb90bf56": 0.011,
 "a16da369429d": 0.023,
 "a47b49d898b6": 0.65,
-"ae5d48d31a4d": 0.026,
 "b0f33aea75a6": 0.02,
 "b2403e8e08d3": 0.038,
 "b92987662cde": 0.214,
 "bca652e59174": 0.026,
 "c1ace0033f7a": 0.022,
 "c59b3b8196c7": 0.09,
-"d13722856cd7": 0.024,
+"d479daa11b87": 0.029,
 "f03e799ca772": 0.078,
 "f2684b68d091": 0.035,
 "f4c69aea89a3": 0.281,
 "f58ec165d7c7": 0.057,
-"f6542faa050b": 0.028
+"f6542faa050b": 0.015
 },
 "sent": [
 {
@@ -5337,64 +5308,64 @@
 "top": [
 [
 "8109991f2158",
-9,
-267,
+8,
+277,
 2
 ],
 [
 "a47b49d898b6",
 54,
-107,
+117,
 4
 ],
 [
 "93481521e1ac",
-4,
-300,
+3,
+311,
 2
-],
-[
-"9afc30bb5642",
-18,
-148,
-1
 ],
 [
 "63bb1d2901a6",
 18,
-173,
+183,
 1
 ],
 [
 "24d89859935c",
-9,
-193,
+7,
+204,
 1
 ],
 [
 "f4c69aea89a3",
-66,
-326,
+65,
+336,
 4
-],
-[
-"64a71699eb76",
-40,
-188,
-1
-],
-[
-"6733deac6eb2",
-0,
-359,
-1
 ],
 [
 "b92987662cde",
 10,
-115,
+126,
+1
+],
+[
+"d721d30ecc78",
+0,
+284,
+1
+],
+[
+"9afc30bb5642",
+18,
+159,
+1
+],
+[
+"120ec69d3df2",
+1,
+312,
 1
 ]
 ],
-"top_at": 1797464909.063075
+"top_at": 1797465524.40039
 }
