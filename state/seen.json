@@ -632,10 +632,11 @@
 "coin": "bitcoin",
 "src": "Moomoo",
 "srcs": [
+"CoinGape",
 "Moomoo",
 "Realtor.com"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797458834.0,
 "tgtext": "",
 "title": "$485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-End",
@@ -1171,7 +1172,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797475286.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.\n\nNews | Markets | YouTube",
 "title": "President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.",
@@ -1574,6 +1575,19 @@
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObm9sWFZZc0lGRGoxZFVZckxyTWpXLURKb2J4OEdLc25kQjVVN0tmaEZhZGNQbTlpeE1vU3hYMkw3MVA1MGdxbHlCNndnNUZaTy1VNVNQWkp1MDUtVFBGMEp3Q3BhOWtPRGJEU2tOU3lQMGNLZUVzV2lHalR5U2l2SjZGb1Npb3NvSjhnSUJNZE9nYzhEbXdXYVh2RWxZajU3QkszdW04TVI5eG1VRXlwMEtMQlAzd2ZQMTBWa2dUdFRGa25SRjI3NmdjWVctNUE?oc=5",
 "urls": []
 },
+"671b9dd3a8bc": {
+"coin": "tether",
+"src": "Cryptonews.net",
+"srcs": [
+"Cryptonews.net"
+],
+"t": 1797479049.3846824,
+"t0": 1797478096.0,
+"tgtext": "",
+"title": "Ukraine Sold 8.3 Million USDT Seized in a Hacking Case for Over \u20ac7.2 Million. The Sale Took 172 Days",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSVBLUnFLNUlHcEZxcW5ZaUtvZXd2b3Nqblp0Wm5qZnhpVDlOeF9YQldUNzBzUnF4elZpTXgtY3B3RnhxdzVaQ0JiOGxNZUVrUkZFSUR6Yjl3UQ?oc=5",
+"urls": []
+},
 "6733deac6eb2": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1674,7 +1688,7 @@
 "Khabarhub",
 "Nepalnews.com"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797474917.0,
 "tgtext": "",
 "title": "Two arrested over alleged cryptocurrency transactions worth Rs 145.99 million",
@@ -2018,7 +2032,7 @@
 "CryptoRank",
 "Wu Blockchain"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797465421.0,
 "tgtext": "Highlight Clip: Exclusive: How Hackers Stole 7,000 BTC From Binance in 2019\n\nExclusive: How Hackers Stole 7,000 BTC From Binance in 2019\n\nOn May 7, 2019, hackers stole 7,000 BTC, then worth about $40 million, from Binance\u2019s hot wallet. Seven years later, a former member of Binance\u2019s security team gave WuBlockchain an exclusive account of the internal investigation.\n\nAccording to the former employee, the security team spotted signs of an intrusion 24 days before the theft. Yet after two weeks of emergency cleanup, one malware-infected computer had not been reimaged, and an administrator password long shared in plain text remained unchanged. These two oversights gave the hackers a way back into Binance\u2019s internal systems.\n\nBinance confirmed the broad outlines of the account to WuBlockchain and acknowledged significant shortcomings in asset management, access controls and cross-team incident response a t the time. \u2014 link",
 "title": "Why Binance Hackers Couldn\u2019t Steal Cardano\u2019s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
@@ -2104,7 +2118,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797475152.0,
 "tgtext": "Optimism Targets 2027 for Post-Quantum Upgrade, 2029 for Wallet Migration\n\nOptimism, whose OP Stack powers more than 50 Ethereum Layer 2 networks, announced an accelerated roadmap targeting quantum-resistant protocol upgrades in 2027 and full wallet migration to post-quantum signatures in 2029. The plan includes adopting hash-based signatures for block signing and batch submissions, supporting Ethereum\u2019s leanSPHINCS signature scheme and using zero-knowledge proofs to limit transaction size. Optimism will also launch public developer networks for testing ahead of mainnet deployment. \u2014 link",
 "title": "Optimism Targets 2027 for Post-Quantum Upgrade, 2029 for Wallet Migration",
@@ -2537,7 +2551,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797458515.0,
 "tgtext": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings\n\nThe SEC\u2019s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided that the contracts are immutable or no party is authorized to take actions that materially affect returns. Such actions include changing interest rate parameters, eligible lending or collateral assets, and loan-to-value ratios. Technical upgrades, bug fixes, and oracle changes generally do not materially affect returns. Lending pools with broader administrative powers are not automatically deemed investment contracts and remain subject to a case-by-case assessment under the Howey test. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.\n\nThe view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.\n\nNews | Markets | YouTube",
 "title": "The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.",
@@ -2768,7 +2782,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797457986.0,
 "tgtext": "JUST IN: Jim Cramer says the market is \"really oversold.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Jim Cramer says the market is \"really oversold.\"",
@@ -2813,7 +2827,7 @@
 "srcs": [
 "Briefs Finance"
 ],
-"t": 1797478129.0202155,
+"t": 1797478743.8890548,
 "t0": 1797467160.0,
 "tgtext": "",
 "title": "Over $200M in Stolen Nvidia Chips Recovered",
@@ -3161,7 +3175,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797472090.0,
 "tgtext": "Whales appear to be dumping $BTC!\n\nFalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours.\n\nWhale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and Bullish.com over the past 24 hours.\n\nhttps://arkm.com/explorer/address/bc1qhpwg552rw2r5dravcwjjzkc40z5r0utwpg8ws6\nhttps://arkm.com/explorer/address/1LSWpnrfRJvGftnJNGnCryexti9fDCJLfn",
 "title": "Whales appear to be dumping BTC!",
@@ -3655,7 +3669,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797478434.8509703,
+"t": 1797479049.3846824,
 "t0": 1797475707.0,
 "tgtext": "The \"82K-longBTC\" trader is now down $22.33M on his 600 $BTC ($26.9M) long \u2014 and still hasn't cut it.\n\nHe won his previous two $BTC longs, making $9M+ in profit.\n\nBut on his third long at $82,098, #Bitcoin started crashing, leaving him stuck near the top.\n\nhttps://hypurrscan.io/address/0x93ab7dbdeb996806454de19c35c8247f4b2511f8#perps",
 "title": "The \"82K-longBTC\" trader is now down $22.33M on his 600 BTC ($26.9M) long \u2014 and still hasn't cut it.",
@@ -3711,28 +3725,27 @@
 "01386560f591": 0.036,
 "0f98c921ce7f": 0.039,
 "1a88c55d2a64": 0.035,
-"2897f4c2352e": 0.434,
-"299dfbc27dd4": 0.347,
+"2897f4c2352e": 0.144,
+"299dfbc27dd4": 0.877,
 "2bd584e56802": 0.084,
-"2c38952b1cef": 0.062,
 "35bd7bcab959": 0.067,
 "4815c902c749": 0.832,
+"539e1501d1d2": 0.022,
 "5484b2c269a8": 0.026,
 "5a26dd4a37a2": 0.097,
-"5e6808bc2707": 0.194,
+"5e6808bc2707": 0.149,
 "671b9dd3a8bc": 0.165,
-"6f03251b5a7b": 0.034,
-"6f6c2ef2c44b": 0.368,
+"6f6c2ef2c44b": 0.291,
+"78f7a83e386d": 0.083,
 "7f122661bbee": 0.04,
-"825c7a091723": 0.047,
-"8708a2c84d67": 0.588,
+"8708a2c84d67": 0.502,
 "8a805d50ca70": 0.088,
 "8c10c9da3ecc": 0.379,
 "909a237e38bc": 0.038,
 "911ffc2fcfd3": 0.04,
 "96fde6dd151f": 0.089,
 "9b828dfa4494": 0.02,
-"a4583dd9266a": 0.04,
+"a4583dd9266a": 0.099,
 "a47b49d898b6": 0.713,
 "a828742307f0": 0.137,
 "ac2c6a49eaf0": 0.049,
@@ -3740,14 +3753,15 @@
 "b2727b77c266": 0.035,
 "b92987662cde": 0.398,
 "bafc3da091e6": 0.135,
-"bb8d51b6b4ac": 0.23,
+"bb8d51b6b4ac": 0.061,
+"c1ace0033f7a": 0.052,
 "c9469de26177": 0.09,
 "dae48df084ae": 0.89,
 "e0e39b9a2dc7": 0.032,
 "edfffcbddf7d": 0.151,
-"f03e799ca772": 0.08,
+"f03e799ca772": 0.099,
 "f331201d473a": 0.079,
-"fa43ae44e29c": 0.662
+"fa43ae44e29c": 0.586
 },
 "sent": [
 {
@@ -5276,63 +5290,63 @@
 [
 "dae48df084ae",
 28,
-106,
+116,
 1
+],
+[
+"299dfbc27dd4",
+41,
+337,
+3
 ],
 [
 "4815c902c749",
 18,
-52,
+63,
 1
 ],
 [
 "a47b49d898b6",
-34,
-332,
+33,
+342,
 5
 ],
 [
 "fa43ae44e29c",
 16,
-45,
+56,
 1
 ],
 [
 "8708a2c84d67",
-61,
-217,
+59,
+227,
 2
-],
-[
-"2897f4c2352e",
-40,
-299,
-1
 ],
 [
 "b92987662cde",
 0,
-341,
+351,
 1
 ],
 [
 "8c10c9da3ecc",
 10,
-55,
+65,
 1
 ],
 [
 "6f6c2ef2c44b",
-62,
-59,
+54,
+69,
 3
 ],
 [
-"299dfbc27dd4",
-32,
-327,
-2
+"671b9dd3a8bc",
+16,
+16,
+1
 ]
 ],
-"top_at": 1797478434.8509703
+"top_at": 1797479049.3846824
 }
