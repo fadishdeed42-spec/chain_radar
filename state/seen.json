@@ -72,7 +72,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797505720.9613202,
+"t": 1797506030.1519938,
 "t0": 1797484457.0,
 "tgtext": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nVitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nOn December 9, 2026, Ethereum co-founder Vitalik Buterin discussed a proposed response to quantum threats on the Bitcoin Takeover podcast. The proposal would disable the original ECDSA-based account operations once quantum computers arrive or become imminent, while allowing eligible users to recover funds through zero-knowledge STARK proofs tied to their seed phrases. He explained that Satoshi's early Bitcoin used pay-to-public-key outputs and predated deterministic wallets, leaving no seed phrase to support the same recovery approach. He suggested that evidence related to the original computer's random number generator might offer another possibility, but doubted that this would happen. \u2014 link",
 "title": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase",
@@ -173,7 +173,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -331,23 +331,6 @@
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZGtpc0pKYURLSTdFN29BeDNFbnBGUkNoZVAxMVlmdGJTWkZFVW9hUWo3ZVhCM2l2NFp5NGxDeGh4ZGlyUXhVQlFNcWFvQzQ4a3FHRURPQU13VXdDSkxpNGt3TmZGZk1sc0tWdW9PdFFSZDU3eUc0S25OVEM2Um1sS2Q4ZXh5NU13bDZiM0ZxbW5MdXRxSVFnZDZFWnNpRmZ5NzF2cWlkaWtmYUNuS0djQUxqVjUwOTMyd3doa0NXWkptS2pqbUFoNjlMVFBYdkJpeVBRWlNTMDVtUnIwenc?oc=5",
 "urls": []
 },
-"1690f84f81a1": {
-"coin": "bitcoin",
-"src": "Pluang",
-"srcs": [
-"FinanceFeeds",
-"Incrypted",
-"MLQ.ai",
-"Pluang",
-"Watcher.Guru"
-],
-"t": 1797333340.254482,
-"t0": 1797311894.0,
-"tgtext": "JUST IN: Bitcoin falls under $44,000\n\n$745 million liquidated from the crypto market in the past 24 hours.\n\n@WatcherGuru",
-"title": "Bitcoin\u2019s drop below $45,000 triggered at least $151.2 million in long liquidations on Hyperliquid.",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT1FiVkN4WFMwNzBGQkQtWGRBS0QzQ2todGlZa3lFN1Vvb19nTlpyQVJ6WFd0Qmp2TkhkQ3BfT1VFa0VaRFZXWW1DdGpWWEw5N0xKYWtLWXk2SlZaemwtOTF5RHF0Vjh0Q1B6YzRreHVLLUpSenRGcngyRTdnUmZVR2ViblhJNTVPdW9uc3pzS1o?oc=5",
-"urls": []
-},
 "16ef7bb7904f": {
 "coin": "",
 "src": "Pluang",
@@ -390,19 +373,6 @@
 "tgtext": "JUST IN: \ud83c\udde6\ud83c\uddfa Australia's central bank sells nearly half its gold reserves for $4,600,000,000\n\n@WatcherGuru",
 "title": "Australia sold half its gold, and that makes bitcoin's future at central banks looks shakier: Crypto Daily",
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUUdfR1hGV0ZKNUtuOGpfa19ZYk5XblhNazNCN1dUNUZOUWU1ZUJSM0cwUkptc2xSZXAtSEdZdktTbExSc0t3R2hfOGhlMjRRWERYa2JXdGp6VTk0X0V5X2NHMnB5SGdQUVQ1SnZVTjlIY1VmaXZ0MmxUSkVmdXdKazRvV3BQdXdDWkt5VkxXMnl3YlRJWWpHZWpxTEtBX0RtZ2hJVnhVbzhWaGlwczRGbktpYzJpM19KemtSZjZKd1lPWFBSWGN2N1lFaHlwQlRtUEVv?oc=5",
-"urls": []
-},
-"196888b0ac74": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797333340.254482,
-"t0": 1797311869.0,
-"tgtext": "\ud83c\udde7\ud83c\uddf7 NEW: Circle applies for a Brazil crypto license to expand its stablecoin reach in Latin America's largest economy.\n\nNews | Markets | YouTube",
-"title": "Circle applies for a Brazil crypto license to expand its stablecoin reach in Latin America's largest economy.",
-"url": "https://t.me/cointelegraph/73934",
 "urls": []
 },
 "1c282053ed52": {
@@ -538,7 +508,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797501321.0,
 "tgtext": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.\n\nHe has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.\n\nhttps://hypurrscan.io/address/0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb#txs",
 "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 ETH ($42.25M), 1,000 XYZ100 ($26.7M), and 200 BTC ($9M), making $27.35M.",
@@ -841,7 +811,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1797505720.9613202,
+"t": 1797506030.1519938,
 "t0": 1797484469.0,
 "tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
 "title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
@@ -873,7 +843,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797498308.0,
 "tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
 "title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
@@ -951,19 +921,6 @@
 "urls": [
 "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"3cce249ed3c9": {
-"coin": "bitcoin",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1797333340.254482,
-"t0": 1797311837.0,
-"tgtext": "Gambler 0x0488 closed his long on 850 $BTC ($38.2M) 1 hour ago, losing $2.82M.\n\nHe then flipped short on 300 $BTC ($13.43M) with a liquidation price of $46,148.8.\n\nThis guy is a true gambler \u2014 loses on longs, flips short; loses on shorts, flips long again.\nhttps://x.com/lookonchain/status/2131216118782230967",
-"title": "Gambler 0x0488 closed his long on 850 BTC ($38.2M) 1 hour ago, losing $2.82M.",
-"url": "https://t.me/lookonchainchannel/11604",
-"urls": []
 },
 "3d216d1dda16": {
 "coin": "",
@@ -1204,6 +1161,19 @@
 "url": "https://t.me/lookonchainchannel/11641",
 "urls": []
 },
+"4752cf884def": {
+"coin": "",
+"src": "The Globe and Mail",
+"srcs": [
+"The Globe and Mail"
+],
+"t": 1797506335.2057846,
+"t0": 1797505774.0,
+"tgtext": "",
+"title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1RZdnBMUTRCTF9ma2ZwQ1lYa0ZmZHdGUFMyMUx3bW81TGFuS2tQay1JcU14VUpxd0FVZEtzeURPY3g0VXMzVTBURkFlQmdxNlZqUGdYb0ZvOVJ3Rmt2X20tNDY4d1ViREFlTUkxV3JkUzNzYW5aU1FQblhZR2hNd3UwbFRYdjYxREVqMkF6WFlNZEYwV3VIS3QtUHM0R1UxUjRzblBOQXlvcG41ZVNOZlNuek5mNVNLbG1TWg?oc=5",
+"urls": []
+},
 "479b5dd348da": {
 "coin": "bitcoin",
 "src": "CryptoSlate",
@@ -1306,7 +1276,7 @@
 "The Crypto Times",
 "grafa.com"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797486562.0,
 "tgtext": "",
 "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
@@ -1417,29 +1387,12 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797503484.0,
 "tgtext": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR\n\nBinance is launching an airdrop campaign for Ripple USD (RLUSD). Eligible users who hold RLUSD on Binance automatically qualify for weekly RLUSD rewards from a 250,000 RLUSD prize pool. Hold RLUSD in Simple Earn or grow your RLUSD holdings to earn up to 1.3x the base APR.\n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR",
 "url": "https://t.me/binance_announcements/9250",
 "urls": []
-},
-"573741acec61": {
-"coin": "bitcoin",
-"src": "Coinpedia",
-"srcs": [
-"Coinpedia",
-"Cointelegraph",
-"Cryptopolitan"
-],
-"t": 1797333340.254482,
-"t0": 1797320953.0,
-"tgtext": "",
-"title": "Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQkZ1QU1kV29Bb3hQVlVWRGtVYmRNNTFMQlJvNlJoTDQ1UkdDRTFSZE9aamcxYzVMXzJvbFhQbGVtZ3NubDNUWU5yVGN1WS1ZckNzek5yR2g2Sl9ZUnEwaHNuajJ6WktnVjduWGp0cmxSd2RnZjlLd090bS01c0x0YjFkSk5lLWphVFQyVWRlUW9XWVNuQkJtd245N3RKQURwamhKMnJlX2nSAagBQVVfeXFMUEJGdUFNZFdvQW94UFZVVkRrVWJkTTUxTEJSbzZSaEw0NVJHQ0UxUmRPWmpnMWM1TF8yb2xYUGxlbWdzbmwzVFlOclRjdVktWXJDc3pOckdoNkpfWVJxMGhzbmoyelpLZ1Y3blhqdHJsUndkZ2Y5S3dPdG0tNXNMdGIxZEpOZS1qYVRUMlVkZVFvV1lTbkJCbXduOTd0SkFEcGpoSjJyZV9p?oc=5",
-"urls": [
-"https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "59f6211c0d15": {
 "coin": "",
@@ -1582,14 +1535,18 @@
 "coin": "zcash",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"The Block"
 ],
-"t": 1797498122.6950064,
+"t": 1797506335.2057846,
 "t0": 1797485322.0,
 "tgtext": "\ud83d\udd25 NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post-quantum network.\n\nNews | Markets | YouTube",
 "title": "NOW: Zcash activates Network Upgrade 8 on mainnet, which adds quantum-resistant transparent addresses as a first step toward a fully post-quantum network.",
 "url": "https://t.me/cointelegraph/73977",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
+]
 },
 "63bb1d2901a6": {
 "coin": "",
@@ -1960,22 +1917,6 @@
 "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNOEcydUJQdWtZOXpQZWUwM19mS1JncVpKRXV4LTY0RnBUd0xvbjU3Rng5NGg2M29LUUJ0S0RneURHMTJjNlVXSWluYldjQTZKSkFtQWxfOFdiSDQ5LVlSc0h2N1E0cW9KMVhZSzRyQlZfMmNpaHllYWpNQU1fVXhGQTBEN2tGX0REV1FIYXM5TG4xZDAtNy1UTUlBcHpfclFWWGt3SFVlWFVJU1hNSzdPVmNOOTR4QXlEZWE1bkZFWjM3T0t3aFk0bXcwZ1RVLXBNLTBpZnhOMUlnc0hIVnEyaHYxenA1b09SSGlQNTN3eGlDc1hIVkJMSl9fNDZaRXNjOS1PeHNrSkdkVktHSEE?oc=5",
 "urls": []
 },
-"7f2444f74749": {
-"coin": "",
-"src": "Coinpedia",
-"srcs": [
-"Coinpedia",
-"Incrypted",
-"Watcher.Guru",
-"www.tokenpost.com"
-],
-"t": 1797333035.5649788,
-"t0": 1797311467.0,
-"tgtext": "JUST IN: Bitcoin falls under $44,000\n\n$745 million liquidated from the crypto market in the past 24 hours.\n\n@WatcherGuru",
-"title": "Crypto Market Sheds Billions as $541M in Liquidations Hit Traders \u2013 Is Another Sell-Off Approaching",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbnZISXJ5eGJOaXdHMmxnSkVRcHM2SG5FbEkxbFVPMTBkTUVWVGY0cTdBaDdUUVUtei1vcTY5dmZrTEwtcTU5dmlEa19oQ1ZEV2c3LWFMcTItekdkYlR0aUJScHpoZGpSOFJVQkNHdG8yd0FBU0tremhPTnNybUU2QjhVdERLbFB1N0pYc1FuQ2xGSXJUQjhxZUltc21HRkVCZl9XREZsUTIwaXpJRHdZa0R2eWFnOWxCS0ZfSnZoM1hzTmVmajJmcXNodGpXbXPSAdQBQVVfeXFMTkpDcnZvbkJFRW52WFFoTlpITkticTN0b1FGczViWEFYX1BtaDdhUDhDcnF0MG0tTTBQM1JCbW5wcWJVRGpHSG1pUHZ3N1VPSDdua25oYkh3NXVLVGtQLWlDQVdBV2UtRzRLSjV0dkdMTTZzLUloMU1nTzlHcWszQzdUSFNmUzJ4cF9fWFBIenVROF9YUzRoSjhvWV9ndFBWc1ZPR2VMTjJndDQtVGVOajJZZ3hMMmxrX1BTSUR4NnR5LVNqWlEwbDI5VkdNZXRldllKVmg?oc=5",
-"urls": []
-},
 "80e4bafffd12": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -2039,6 +1980,19 @@
 "tgtext": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.\n\nHe's now up $91.6K, with a 137.15% return!\n\nhttps://www.asterdex.com/en/explorer/address/0xaa48741832f7c8B967578109E9756783B6695a8E",
 "title": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.",
 "url": "https://t.me/lookonchainchannel/11635",
+"urls": []
+},
+"81790e4c8863": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797506335.2057846,
+"t0": 1797505410.0,
+"tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
+"title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
+"url": "https://t.me/wublockchainenglish/27193",
 "urls": []
 },
 "81f491921378": {
@@ -2556,7 +2510,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797501323.0,
 "tgtext": "",
 "title": "Police recovered over $200 million in stolen Nv...",
@@ -2802,7 +2756,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797505720.9613202,
+"t": 1797506030.1519938,
 "t0": 1797502681.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.\n\nNews | Markets | YouTube",
 "title": "China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
@@ -3512,7 +3466,7 @@
 "FinanceFeeds",
 "Incrypted"
 ],
-"t": 1797505720.9613202,
+"t": 1797506335.2057846,
 "t0": 1797498596.0,
 "tgtext": "",
 "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
@@ -3738,7 +3692,6 @@
 "bitway": 1797249889.0935707
 },
 "probs": {
-"04722a772d19": 0.011,
 "056ae6384916": 0.127,
 "0bac1c482d01": 0.039,
 "0f7637ad8f7e": 0.04,
@@ -3746,9 +3699,10 @@
 "1a00bdb8fda3": 0.157,
 "1b3af1764355": 0.02,
 "241a518f9bef": 0.639,
-"27a41544da14": 0.033,
+"27a41544da14": 0.018,
 "30704ba8d89f": 0.03,
 "3375d89b0702": 0.68,
+"4752cf884def": 0.369,
 "4f8bf95bbdfa": 0.678,
 "5450a3e565a2": 0.03,
 "56fd0e2472c1": 0.402,
@@ -3757,7 +3711,8 @@
 "6e22ed14f336": 0.03,
 "89433185cfae": 0.145,
 "9853ce30aec6": 0.034,
-"a0f6e66a0cc3": 0.062,
+"9edd8948ca0d": 0.022,
+"a0f6e66a0cc3": 0.023,
 "a2854731d7cc": 0.455,
 "a406cf08d679": 0.15,
 "a509206a8b12": 0.174,
@@ -3765,7 +3720,7 @@
 "abc2a995d149": 0.144,
 "af5c346e6aee": 0.03,
 "b0838fda6216": 0.04,
-"b2bd6f82e8de": 0.429,
+"b2bd6f82e8de": 0.353,
 "b9b663fc4c5a": 0.067,
 "ba98daae95f9": 0.045,
 "ccb22292784b": 0.097,
@@ -3776,8 +3731,7 @@
 "e24710499ef4": 0.141,
 "e7f02056e1d5": 0.101,
 "ebc954cd6af3": 0.169,
-"ed9f547019b5": 0.375,
-"f395fb8a40cc": 0.012
+"ed9f547019b5": 0.375
 },
 "sent": [
 {
@@ -5254,65 +5208,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"31037fc9e921",
-0,
-354,
-2
+"81790e4c8863",
+10,
+15,
+1
 ],
 [
 "101f1b3df416",
 10,
-118,
+128,
 1
 ],
 [
 "3375d89b0702",
 16,
-124,
+134,
 1
 ],
 [
 "4f8bf95bbdfa",
-67,
-319,
+66,
+330,
 5
 ],
 [
 "241a518f9bef",
 16,
-73,
+84,
 1
+],
+[
+"63814332f1bb",
+0,
+350,
+2
 ],
 [
 "a2854731d7cc",
 41,
-73,
-1
-],
-[
-"b2bd6f82e8de",
-10,
-51,
+84,
 1
 ],
 [
 "56fd0e2472c1",
 18,
-37,
-1
-],
-[
-"03ee51faefe7",
-0,
-354,
+48,
 1
 ],
 [
 "ed9f547019b5",
 65,
-119,
+129,
 2
+],
+[
+"4752cf884def",
+28,
+9,
+1
 ]
 ],
-"top_at": 1797505720.9613202
+"top_at": 1797506335.2057846
 }
