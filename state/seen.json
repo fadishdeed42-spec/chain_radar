@@ -43,7 +43,7 @@
 "srcs": [
 "1News.az"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797483049.0,
 "tgtext": "",
 "title": "Damage from crypto attacks reached a record $9 billion in 2026",
@@ -72,7 +72,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797484457.0,
 "tgtext": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nVitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nOn December 9, 2026, Ethereum co-founder Vitalik Buterin discussed a proposed response to quantum threats on the Bitcoin Takeover podcast. The proposal would disable the original ECDSA-based account operations once quantum computers arrive or become imminent, while allowing eligible users to recover funds through zero-knowledge STARK proofs tied to their seed phrases. He explained that Satoshi's early Bitcoin used pay-to-public-key outputs and predated deterministic wallets, leaving no seed phrase to support the same recovery approach. He suggested that evidence related to the original computer's random number generator might offer another possibility, but doubted that this would happen. \u2014 link",
 "title": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase",
@@ -173,7 +173,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -692,7 +692,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797483319.0,
 "tgtext": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027\n\nBinance plans to apply for a Ukrainian license and establish a local entity and trading platform under the country\u2019s new crypto law, set to take effect on July 1, 2027, regional head Kirill Khomyakov told Forbes Ukraine. Users will have the option to remain on Binance\u2019s global platform. Ukraine ranks among Binance\u2019s 10 largest markets, with its user base approaching 10 million. \u2014 link",
 "title": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027",
@@ -840,7 +840,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797484469.0,
 "tgtext": "",
 "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
@@ -872,7 +872,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797498308.0,
 "tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
 "title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
@@ -1305,7 +1305,7 @@
 "The Crypto Times",
 "grafa.com"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797486562.0,
 "tgtext": "",
 "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
@@ -3285,19 +3285,6 @@
 "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
 ]
 },
-"ddde2d3c5f0c": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797327815.5296865,
-"t0": 1797306389.0,
-"tgtext": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys\n\nSecurity researcher Juliano Rizzo highlighted a recent study in which researchers analyzed approximately 10.7 billion digital signatures across Bitcoin, Ethereum, Solana, Cardano and internet security protocols, recovering 410,566 private keys due to flaws in nonce generation and reuse. Most were one-off Cardano keys with zero balances. The recovered blockchain keys controlled approximately $6.6 million in assets as of the respective data cutoffs, with just 678 Bitcoin Taproot keys controlling nearly 103 BTC and accounting for 98% of the total exposed asset value.\n\nThe researchers reported vulnerabilities affecting two wallet addresses associated with a major crypto exchange, but both reports were closed as duplicates, and the affected funds remained in vulnerable wallets at the time of writing. Some vulnerable software implementations remain unidentified, and the amount of funds still at risk is unknown. Rizzo warned that fixing nonce generation does not restore the security of previously compromised private keys. \u2014 link",
-"title": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys",
-"url": "https://t.me/wublockchainenglish/27169",
-"urls": []
-},
 "dfaa6fb35449": {
 "coin": "",
 "src": "Crypto Economy",
@@ -3364,7 +3351,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797483346.0,
 "tgtext": "The Official Trump Meme Team transferred 62M $TRUMP($48.3M) to Bitgo Custody wallet in the past 3 weeks.\n\nhttps://arkm.com/explorer/entity/official-trump-meme",
 "title": "The Official Trump Meme Team transferred 62M TRUMP($48.3M) to Bitgo Custody wallet in the past 3 weeks.",
@@ -3571,7 +3558,7 @@
 "srcs": [
 "FinanceFeeds"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797498596.0,
 "tgtext": "",
 "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
@@ -3629,7 +3616,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797500569.1707191,
+"t": 1797501181.0791438,
 "t0": 1797482396.0,
 "tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand urges residents to stockpile cash, drinking water and essential supplies in case of a major cyberattack.\n\nThe country's National Emergency Management Agency published guidelines advising households to maintain at least three days' worth of essential supplies, keep power banks charged and consider opening a backup bank account in case digital services are disrupted.\n\nThe guidance is precautionary and does not indicate an imminent cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddf3\ud83c\uddff New Zealand urges residents to stockpile cash, drinking water and essential supplies in case of a major cyberattack.",
@@ -3832,6 +3819,7 @@
 "5aa3b378355d": 0.046,
 "5f3b07308e2b": 0.046,
 "63814332f1bb": 0.135,
+"64f72738a339": 0.098,
 "691f91298ae2": 0.033,
 "78f7a83e386d": 0.156,
 "9853ce30aec6": 0.034,
@@ -3840,18 +3828,17 @@
 "a0f6e66a0cc3": 0.062,
 "a406cf08d679": 0.15,
 "a509206a8b12": 0.2,
-"af5c346e6aee": 0.086,
+"af5c346e6aee": 0.125,
 "b9b663fc4c5a": 0.067,
 "ba98daae95f9": 0.081,
 "ccb22292784b": 0.097,
 "cd715820c039": 0.06,
-"d0347a1b0ab3": 0.016,
+"d0347a1b0ab3": 0.124,
 "d635c386ca79": 0.035,
 "dfa9038f9b1e": 0.024,
-"e12d4f584b59": 0.656,
+"e12d4f584b59": 0.707,
 "e1a7ab062eab": 0.064,
 "e24710499ef4": 0.141,
-"ea8099e49d8e": 0.046,
 "ebc954cd6af3": 0.169,
 "ed9f547019b5": 0.367,
 "f395fb8a40cc": 0.012
@@ -5344,63 +5331,63 @@
 [
 "101f1b3df416",
 10,
-32,
+42,
 1
 ],
 [
 "3375d89b0702",
 16,
-38,
+48,
 1
 ],
 [
 "e12d4f584b59",
-10,
-287,
+9,
+297,
 1
 ],
 [
 "4f8bf95bbdfa",
-78,
-233,
+77,
+244,
 5
 ],
 [
 "2a9d59e8c7bd",
-4,
-288,
+3,
+298,
 1
 ],
 [
 "03ee51faefe7",
-7,
-269,
+5,
+279,
 1
 ],
 [
 "ed9f547019b5",
 55,
-33,
+43,
 1
 ],
 [
 "31037fc9e921",
 0,
-268,
+279,
 1
 ],
 [
 "eefd77bec419",
 0,
-303,
+313,
 1
 ],
 [
 "02d39439eb34",
-23,
-292,
+21,
+302,
 1
 ]
 ],
-"top_at": 1797500569.1707191
+"top_at": 1797501181.0791438
 }
