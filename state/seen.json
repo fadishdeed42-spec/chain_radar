@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797421475.386882,
 1797425243.2672462,
 1797427075.6544094,
 1797431963.1071832,
@@ -17,7 +16,8 @@
 1797498430.512247,
 1797499042.429238,
 1797499042.429238,
-1797503015.8229141
+1797503015.8229141,
+1797509407.8651245
 ],
 "menu": {
 "028a3c200c1c": {
@@ -157,7 +157,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -509,7 +509,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797501321.0,
 "tgtext": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.\n\nHe has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.\n\nhttps://hypurrscan.io/address/0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb#txs",
 "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 ETH ($42.25M), 1,000 XYZ100 ($26.7M), and 200 BTC ($9M), making $27.35M.",
@@ -844,7 +844,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797498308.0,
 "tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
 "title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
@@ -1168,7 +1168,7 @@
 "srcs": [
 "The Globe and Mail"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797505774.0,
 "tgtext": "",
 "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
@@ -1388,7 +1388,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797503484.0,
 "tgtext": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR\n\nBinance is launching an airdrop campaign for Ripple USD (RLUSD). Eligible users who hold RLUSD on Binance automatically qualify for weekly RLUSD rewards from a 250,000 RLUSD prize pool. Hold RLUSD in Simple Earn or grow your RLUSD holdings to earn up to 1.3x the base APR.\n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR",
@@ -1673,19 +1673,6 @@
 "tgtext": "\ud83d\udea8 JUST IN: Nvidia CEO Jensen Huang told a closed-door congressional hearing he had affairs with more foreign women than he had previously disclosed, per NYT.\n\nNews | Markets | YouTube",
 "title": "Nvidia CEO Jensen Huang told a closed-door congressional hearing he had affairs with more foreign women than he had previously disclosed, per NYT.",
 "url": "https://t.me/cointelegraph/73954",
-"urls": []
-},
-"6bed3315994e": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797336102.1914563,
-"t0": 1797334202.0,
-"tgtext": "\ud83c\uddee\ud83c\uddf7 JUST IN: Iran\u2019s parliament approves a provision to confiscate crypto mined illegally using public electricity.\n\nNews | Markets | YouTube",
-"title": "Iran\u2019s parliament approves a provision to confiscate crypto mined illegally using public electricity.",
-"url": "https://t.me/cointelegraph/73936",
 "urls": []
 },
 "6d0c071b961b": {
@@ -1989,7 +1976,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797505410.0,
 "tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
 "title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
@@ -2351,7 +2338,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1797508178.4517605,
+"t": 1797509102.7017636,
 "t0": 1797506196.0,
 "tgtext": "",
 "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
@@ -2512,7 +2499,7 @@
 "Pluang",
 "shattered.io"
 ],
-"t": 1797508793.4415321,
+"t": 1797509102.7017636,
 "t0": 1797501323.0,
 "tgtext": "",
 "title": "California Police Recover $200M in Stolen Nvidia Chips",
@@ -2599,17 +2586,17 @@
 },
 "a509206a8b12": {
 "coin": "bitcoin",
-"src": "Wu Blockchain",
+"src": "CoinGabbar",
 "srcs": [
 "CoinGabbar",
 "Coinpaper",
 "Wu Blockchain"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797490776.0,
 "tgtext": "U.S. Bitcoin and Ether ETFs See $294 Million in Outflows, Led by Fidelity\u2019s FBTC\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded $282 million in net outflows on December 16, led by Fidelity\u2019s FBTC with $138 million. FBTC is the second-largest U.S. spot Bitcoin ETF by assets under management. Spot Ether ETFs saw $11.96 million in net outflows, with Grayscale\u2019s ETHE accounting for $10.8 million, or roughly 90% of the total. \u2014 link",
-"title": "U.S. Bitcoin and Ether ETFs See $294 Million in Outflows, Led by Fidelity\u2019s FBTC",
-"url": "https://t.me/wublockchainenglish/27191",
+"title": "Bitcoin Reclaims $45,000 as Whales Add 46K BTC Despite ETF Outflows",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0RPNzl1Q2JzY2dVSlZpajZmeXo4b0VCNmdRdko2N1V1aDV1amJhNFFFQU52TE9tWHlJdDZKX0E5SGlZWHo5dWtBMl9yR19sbDFvNEZoVmF4TExuZjgzbHNKT184dDFIMGE0NzhCNkVJaG5EajU4bWdUSnRYbHM4MDZGVW5TVUtuUjBYUzgwb21SN0tFVzJR?oc=5",
 "urls": []
 },
 "a5a15cbe824f": {
@@ -2681,6 +2668,19 @@
 "tgtext": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value\n\nAccording to CNBC\u2019s analysis, as of December 8, the combined paper value of the Trump family\u2019s holdings in WLFI tokens, Trump Media and Bitcoin miner American Bitcoin had fallen 88% this year, from approximately $4.5 billion to $540 million, with its WLFI holdings declining from nearly $3 billion to around $145 million. Four Trump-linked crypto-related assets, including the TRUMP token, have fallen between 75% and 95% this year, compared with Bitcoin\u2019s 46% decline.\n\nMeanwhile, USD1\u2019s circulating supply has more than halved since late September to $2.1 billion, reducing potential annual reserve interest income to approximately $83 million. Trump Media\u2019s $450 million in Bitcoin-backed loans are expected to generate approximately $30 million in annualized interest expenses. Trump himself reported approximately $1.4 billion in crypto-related income in 2025. \u2014 link",
 "title": "CNBC: Trump Family\u2019s Crypto-Linked Holdings Lose Nearly $4 Billion in 2026 as Three Core Assets Plunge 88% in Paper Value",
 "url": "https://t.me/wublockchainenglish/27181",
+"urls": []
+},
+"a8c3f4a42a20": {
+"coin": "",
+"src": "Binance",
+"srcs": [
+"Binance"
+],
+"t": 1797509407.8651245,
+"t0": 1797509055.0,
+"tgtext": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction\n\nBinance is excited to announce that Binance now supports fiat-to-fiat exchange transactions. This service is offered by BPay Global B.S.C.(c) accessible through Binance Convert and the Buy/Sell pages. Eligible users can exchange one fiat currency directly for another, right inside their Binance account with no crypto in between.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
+"title": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
+"url": "https://t.me/binance_announcements/9252",
 "urls": []
 },
 "aac51c535e17": {
@@ -2760,7 +2760,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797502681.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.\n\nNews | Markets | YouTube",
 "title": "China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
@@ -2820,7 +2820,7 @@
 "FinanceFeeds",
 "Incrypted"
 ],
-"t": 1797508793.4415321,
+"t": 1797509407.8651245,
 "t0": 1797490320.0,
 "tgtext": "",
 "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
@@ -3632,19 +3632,6 @@
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
 "urls": []
 },
-"f7a9159c7fc9": {
-"coin": "ethereum",
-"src": "Pluang",
-"srcs": [
-"Pluang"
-],
-"t": 1797336102.1914563,
-"t0": 1797321943.0,
-"tgtext": "",
-"title": "A crypto whale had 5,205.55 ETH liquidated as t...",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkhIbS1IQWFBMW1OR1RmNm9YanFUSWpEeEFjZTVoQnFlbU5tZG9ZaHpzRWNfNnA0ZG1NemF3WHpkLXgtaHRMOGdOVGhyQnluMEQtTVpMQjJRdkZna0JUSGZuZFpfMUhUM0dmWEZZcGlGSFFqU2pkb20tM1BEbmJyb2JUSXVQYWtDelQ2Vk9kbzlwNkE?oc=5",
-"urls": []
-},
 "fa43ae44e29c": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -3698,244 +3685,50 @@
 "urls": []
 }
 },
-"movers": {
-"bitway": 1797249889.0935707
-},
+"movers": {},
 "probs": {
-"0bac1c482d01": 0.039,
-"0f7637ad8f7e": 0.04,
-"101f1b3df416": 0.723,
-"1a00bdb8fda3": 0.154,
-"1b3af1764355": 0.02,
-"241a518f9bef": 0.639,
-"27a41544da14": 0.018,
-"30704ba8d89f": 0.03,
-"3375d89b0702": 0.68,
-"4752cf884def": 0.369,
-"520fa5dc8d17": 0.175,
-"5450a3e565a2": 0.03,
-"56fd0e2472c1": 0.402,
-"5f3b07308e2b": 0.046,
-"63d2e1dcad07": 0.068,
-"64f72738a339": 0.098,
-"662ce93ec8b8": 0.238,
-"6e22ed14f336": 0.03,
-"7258edde0b33": 0.026,
-"83d0fe6b6fb6": 0.042,
-"89433185cfae": 0.145,
-"8c7b8d0c70e9": 0.041,
-"9853ce30aec6": 0.085,
-"9edd8948ca0d": 0.022,
-"a0f6e66a0cc3": 0.059,
-"a2854731d7cc": 0.326,
-"a406cf08d679": 0.037,
-"a509206a8b12": 0.752,
-"aaaea420aa24": 0.024,
-"abc2a995d149": 0.109,
-"af5c346e6aee": 0.03,
-"b2bd6f82e8de": 0.353,
-"b97fb87f9977": 0.782,
-"b9b663fc4c5a": 0.1,
-"ba98daae95f9": 0.045,
-"d42ad56f0247": 0.145,
-"d55df729c249": 0.038,
-"d9e9bab3034b": 0.144,
-"e24710499ef4": 0.141,
-"ebc954cd6af3": 0.098
+"0bac1c482d01": 0.064,
+"101f1b3df416": 0.814,
+"1a00bdb8fda3": 0.234,
+"1b3af1764355": 0.033,
+"241a518f9bef": 0.748,
+"27a41544da14": 0.03,
+"306eafbd4deb": 0.064,
+"3375d89b0702": 0.781,
+"4752cf884def": 0.496,
+"5450a3e565a2": 0.05,
+"56fd0e2472c1": 0.53,
+"5f3b07308e2b": 0.075,
+"63d2e1dcad07": 0.11,
+"64f72738a339": 0.154,
+"662ce93ec8b8": 0.344,
+"6e22ed14f336": 0.049,
+"83d0fe6b6fb6": 0.069,
+"89433185cfae": 0.222,
+"8c7b8d0c70e9": 0.067,
+"9853ce30aec6": 0.136,
+"9edd8948ca0d": 0.037,
+"a0f6e66a0cc3": 0.096,
+"a2854731d7cc": 0.448,
+"a406cf08d679": 0.061,
+"a509206a8b12": 0.901,
+"a8c3f4a42a20": 0.831,
+"aaaea420aa24": 0.04,
+"abc2a995d149": 0.17,
+"af5c346e6aee": 0.05,
+"b2bd6f82e8de": 0.478,
+"b97fb87f9977": 0.857,
+"b9b663fc4c5a": 0.157,
+"bab8f715fe83": 0.1,
+"d42ad56f0247": 0.221,
+"d55df729c249": 0.062,
+"d9e9bab3034b": 0.221,
+"e116411ad788": 0.063,
+"e24710499ef4": 0.216,
+"ebc954cd6af3": 0.154,
+"f395fb8a40cc": 0.02
 },
 "sent": [
-{
-"e": [
-"hyperliquid",
-"spot",
-"trader"
-],
-"k": [],
-"t": 1797330268.1357098,
-"u": [
-"https://t.me/lookonchainchannel/11609"
-],
-"w": [
-"$26",
-"20x",
-"33m",
-"590",
-"63m",
-"btc",
-"hyperliquid",
-"long",
-"opened",
-"sold",
-"spot",
-"then",
-"trader"
-]
-},
-{
-"e": [
-"korea",
-"labs",
-"north",
-"trm"
-],
-"k": [
-"hack",
-"record"
-],
-"t": 1797332107.7598588,
-"u": [
-"https://news.google.com/rss/articles/CBMickFVX3lxTFBpeHdOTjJpZWRYN0RJMi1jOXpTNkVPR09UT3JCWHpqMGFraUo0c3BMdVQ5OTJjVVJnbVZnUlkwRmJkRWlwX0FWVGUxcE10NUpjTTZrMDh4Szc0Nzdsd2p6U0t0WXI2LUJQYWtaWmRMQ29Odw?oc=5",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2V6VWd4QVZ5SzJvUFJmcDlSUEZOcVpQR09LU2U0cnBCdHUwLWJ2VDRLeFFDNmVlSFp6RW9COFM4Nk5pbUtwaDczOGNGOGplQTJMX01HZHpZcVRIcjRPUmFIdTdVa0ZoVTBOdkJLQlhqUjQzb01Pb21ucUdLTXFqc1Zfa1lzVnhlYmZNTURlR3B2a2dFYzliNWI3UEtLYWJnSXNKZEVrbm5CYkk?oc=5",
-"https://news.google.com/rss/articles/CBMid0FVX3lxTE1sV0NFWkJpaFVuMUM1enVDUEhKTHdmSDg0d3ZvYnRRek5IeF90SHZoZzZYbFdyWWE4aFdXYW96QTBta3VqUkREamlkanF6eXplaHdIbXJwS18wUTBCTVplX3N6YzV4ZmRsUUc4LU9DVHpEZmtoSHJF?oc=5"
-],
-"w": [
-"2026",
-"accounts",
-"billion",
-"hack",
-"hit",
-"korea",
-"labs",
-"losses",
-"north",
-"record",
-"trm"
-]
-},
-{
-"e": [
-"circle",
-"march"
-],
-"k": [],
-"t": 1797333649.7822914,
-"u": [
-"https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGFvSnZFS0M2WHhXNXRSWE1sQTZjMFRHdHpvZWlkeFRRQmpTRHNkeGltWTVUQnoyLXctMU1oY3pwOXJ3UlIwNDRLRmZSRUExd3hpS2JEUHRFRXRseTJHdHRQLXBkU1N4eGpfeElEdTF1QjlfUGJKQ3RDN3U4R29NRWx4Sjk0cnBLY1RDd1pHcm0wTVp6aV80MHc4QQ?oc=5",
-"https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-"https://t.me/WatcherGuru/16778"
-],
-"w": [
-"2027",
-"circle",
-"core",
-"keys",
-"make",
-"march",
-"product",
-"quantum",
-"safe",
-"sets",
-"target",
-"usdc"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1797333954.321013,
-"u": [
-"https://t.me/lookonchainchannel/11611"
-],
-"w": [
-"$15",
-"0xd4f9",
-"147",
-"82m",
-"942",
-"ago",
-"but",
-"eth",
-"held",
-"month",
-"off",
-"selling",
-"trading",
-"unstaked",
-"was",
-"whale",
-"when"
-]
-},
-{
-"e": [
-"adx",
-"binance",
-"dcr",
-"delist",
-"loans",
-"margin",
-"mbl"
-],
-"k": [
-"list"
-],
-"t": 1797335488.9215946,
-"u": [
-"https://t.me/binance_announcements/9239",
-"https://t.me/binance_announcements/9240"
-],
-"w": [
-"2026",
-"adx",
-"binance",
-"dcr",
-"delist",
-"loans",
-"margin",
-"mbl"
-]
-},
-{
-"e": [
-"bloomberg",
-"could",
-"eroded",
-"excess",
-"gold",
-"reserves",
-"rout",
-"tether"
-],
-"k": [],
-"t": 1797335793.660926,
-"u": [
-"https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWxTSlpVYzZfYzZGbkY5a0VaTlJGNVR6c1gwc0xlR3JxZ1hRbkNSa29qYzRYQVh5X3JEVnVvUnBIdGliUDg3dnNna3RYYS1pNkFjeEIxVFI2YnRYWm5kendlOWtMVktWLW5GdDgtQkkzYXFOWTdMeVpwTEpVbzZjODFUeGNjdEtYRjdDTGptREMxM0xPalJ5RHBYdElyOVFJNVRQb3h5ZE5HSnIzZnZBT0ZuNUo2ZlU?oc=5",
-"https://t.me/wublockchainenglish/27171"
-],
-"w": [
-"bitcoin",
-"bloomberg",
-"could",
-"eroded",
-"excess",
-"gold",
-"reserves",
-"rout",
-"tether"
-]
-},
-{
-"e": [
-"james",
-"jameswynnreal",
-"wynn"
-],
-"k": [],
-"t": 1797336102.1914563,
-"u": [
-"https://t.me/lookonchainchannel/11606"
-],
-"w": [
-"james",
-"jameswynnreal",
-"living",
-"now",
-"off",
-"referral",
-"rewards",
-"wynn"
-]
-},
 {
 "e": [
 "whales"
@@ -5212,71 +5005,99 @@
 "trade",
 "truce"
 ]
+},
+{
+"e": [
+"binance",
+"buy",
+"convert",
+"fiat",
+"now",
+"sell",
+"support",
+"transaction"
+],
+"k": [],
+"t": 1797509407.8651245,
+"u": [
+"https://t.me/binance_announcements/9252",
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVqd1FFdDloclZ6RF92N2tGVDZFOUN3T29GeUhkSWZmVTZheU8zeGZNYWJUc0hXajJ4OVFubnlvY1hiNmxaeTVoTmZsNl9IcE13dXFMa3Y0bEdqU2RYUmZnc3RoNUtqejV5aUtNZkI1QzI0Y1NkbHk2MEpUcm1GSGhONWdDTnc?oc=5"
+],
+"w": [
+"binance",
+"buy",
+"convert",
+"fiat",
+"now",
+"sell",
+"support",
+"transaction"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"a509206a8b12",
+41,
+311,
+3
+],
+[
 "81790e4c8863",
 10,
-56,
+67,
 1
 ],
 [
 "b97fb87f9977",
-68,
-308,
+67,
+318,
 6
 ],
 [
-"a509206a8b12",
-42,
-300,
-3
+"a8c3f4a42a20",
+26,
+6,
+1
 ],
 [
 "101f1b3df416",
 10,
-169,
+179,
 1
 ],
 [
 "3375d89b0702",
 16,
-175,
+185,
 1
 ],
 [
 "241a518f9bef",
 16,
-125,
+135,
 1
 ],
 [
 "56fd0e2472c1",
 18,
-88,
+99,
 1
 ],
 [
 "4752cf884def",
 28,
-50,
+61,
 1
 ],
 [
 "b2bd6f82e8de",
 10,
-102,
+112,
 1
-],
-[
-"a2854731d7cc",
-51,
-125,
-2
 ]
 ],
-"top_at": 1797508793.4415321
+"top_at": 1797509407.8651245
 }
