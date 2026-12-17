@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1797425243.2672462,
-1797427075.6544094,
 1797431963.1071832,
 1797434105.6276834,
 1797434687.7927136,
@@ -17,7 +15,8 @@
 1797499042.429238,
 1797499042.429238,
 1797503015.8229141,
-1797509407.8651245
+1797509407.8651245,
+1797515248.0130706
 ],
 "menu": {
 "028a3c200c1c": {
@@ -157,7 +156,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -494,7 +493,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797501321.0,
 "tgtext": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.\n\nHe has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.\n\nhttps://hypurrscan.io/address/0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb#txs",
 "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 ETH ($42.25M), 1,000 XYZ100 ($26.7M), and 200 BTC ($9M), making $27.35M.",
@@ -608,6 +607,19 @@
 "tgtext": "",
 "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
+"urls": []
+},
+"28e99f62d2cf": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797515553.1413546,
+"t0": 1797515159.0,
+"tgtext": "Kraken Parent Payward Launches Private Equity Tokenization Platform xPO, With First Three Firms Targeting Over $1 Billion in January\n\nKraken parent Payward has launched xPO, an equity tokenization platform for private markets that allows unlisted companies to raise capital from crypto investors by issuing share-backed tokens without going public. Three firms have already lined up for the initial offerings, scheduled to launch in January 2027 with a combined fundraising target exceeding $1 billion. Payward stated that the tokens will initially launch on Solana, Ethereum, Kraken's Ink, and OKX's X Layer; they offer economic exposure to the underlying shares without direct ownership or voting rights and cannot be redeemed while the company remains private, requiring investors to rely on secondary markets to exit. If an issuer goes public or is acquired by a listed company, investors will be able to exchange their tokens for xStocks subject to lock-up periods and offering terms. \u2014 link",
+"title": "Kraken Parent Payward Launches Private Equity Tokenization Platform xPO, With First Three Firms Targeting Over $1 Billion in January",
+"url": "https://t.me/wublockchainenglish/27194",
 "urls": []
 },
 "299dfbc27dd4": {
@@ -847,7 +859,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797498308.0,
 "tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
 "title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
@@ -1897,7 +1909,7 @@
 "The Block",
 "Wu Blockchain"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797505410.0,
 "tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
 "title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
@@ -2436,7 +2448,7 @@
 "Pluang",
 "shattered.io"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797501323.0,
 "tgtext": "",
 "title": "California Police Recover $200M in Stolen Nvidia Chips",
@@ -2613,7 +2625,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797509055.0,
 "tgtext": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction\n\nBinance is excited to announce that Binance now supports fiat-to-fiat exchange transactions. This service is offered by BPay Global B.S.C.(c) accessible through Binance Convert and the Buy/Sell pages. Eligible users can exchange one fiat currency directly for another, right inside their Binance account with no crypto in between.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
@@ -2697,7 +2709,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797502681.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.\n\nNews | Markets | YouTube",
 "title": "China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
@@ -2837,7 +2849,7 @@
 "Cointelegraph",
 "Cryptonews.net"
 ],
-"t": 1797514938.6872463,
+"t": 1797515553.1413546,
 "t0": 1797509667.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.",
@@ -3562,6 +3574,19 @@
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
 "urls": []
 },
+"f9daa78db4d8": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1797515553.1413546,
+"t0": 1797515058.0,
+"tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.\n\nNews | Markets | YouTube",
+"title": "The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.",
+"url": "https://t.me/cointelegraph/73982",
+"urls": []
+},
 "fa43ae44e29c": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -3617,27 +3642,26 @@
 },
 "movers": {},
 "probs": {
-"1a00bdb8fda3": 0.14,
 "21c3c8657aa0": 0.107,
-"241a518f9bef": 0.748,
+"28e99f62d2cf": 0.993,
 "2df7e633346e": 0.159,
 "2fe49033e620": 0.531,
 "35bd7bcab959": 0.071,
-"3c2b86190288": 0.033,
 "4e8c1f7ad0d6": 0.117,
 "50739010431d": 0.092,
-"520fa5dc8d17": 0.262,
 "5450a3e565a2": 0.123,
 "56fd0e2472c1": 0.227,
 "5f3b07308e2b": 0.179,
+"6253e8c844e9": 0.064,
 "63d2e1dcad07": 0.11,
-"662ce93ec8b8": 0.344,
+"662ce93ec8b8": 0.444,
 "81790e4c8863": 0.905,
-"83d0fe6b6fb6": 0.215,
+"83d0fe6b6fb6": 0.057,
 "89433185cfae": 0.222,
 "8b84be367fc5": 0.237,
 "8cfa05512b80": 0.2,
 "9853ce30aec6": 0.077,
+"986bc14d2aa0": 0.073,
 "98ab77bfcc51": 0.504,
 "9b49215f31c1": 0.08,
 "a0f6e66a0cc3": 0.054,
@@ -3647,6 +3671,7 @@
 "abc2a995d149": 0.051,
 "b1ad66bb364f": 0.119,
 "b9b663fc4c5a": 0.09,
+"bab8f715fe83": 0.427,
 "bb0cb9ffca9b": 0.114,
 "bd5062cc60df": 0.833,
 "c50c18792d71": 0.073,
@@ -3659,34 +3684,6 @@
 "e9aca21ebe8d": 0.023
 },
 "sent": [
-{
-"e": [
-"bnb",
-"chain",
-"zama"
-],
-"k": [],
-"t": 1797338567.4005113,
-"u": [
-"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVVRlMFFaa0ljWGF4QUJNLUM4QTdhZmZlOVcwQ1VIMU5rWEFYYkFXTTh6VlgzaU5tNXVYX1dua05ObXZxVEM0X1BvaUtYZmFWUUJseF9KbHlvWWlYc1lUblVCclBBNXEtOHpxdFBxSUpmMXFXLVg0QUdOeWVOR1hpWC0tLXJxa0gwODVuSmtHVTVTQlBLTFFNLUVTTGlWeDljenF6ZzhoRUxicFd3eGtLS1FtWUZzVUh4UmxmeVhWZjJxYU5yN19Tb3hKM190eFVfTEF2R3dZQUx4NGI0QkF4NC1LQQ?oc=5",
-"https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-"https://t.me/wublockchainenglish/27172"
-],
-"w": [
-"2027",
-"beyond",
-"bnb",
-"chain",
-"confidential",
-"ethereum",
-"expands",
-"launch",
-"mainnet",
-"targets",
-"tokens",
-"zama"
-]
-},
 {
 "e": [
 "affecting",
@@ -5019,71 +5016,111 @@
 "vitalik",
 "within"
 ]
+},
+{
+"e": [
+"billion",
+"equity",
+"firms",
+"first",
+"january",
+"kraken",
+"launches",
+"parent",
+"payward",
+"platform",
+"private",
+"targeting",
+"three",
+"tokenization"
+],
+"k": [],
+"t": 1797515248.0130706,
+"u": [
+"https://t.me/wublockchainenglish/27194"
+],
+"w": [
+"billion",
+"equity",
+"firms",
+"first",
+"january",
+"kraken",
+"launches",
+"parent",
+"payward",
+"platform",
+"private",
+"targeting",
+"three",
+"tokenization",
+"xpo"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"28e99f62d2cf",
+25,
+7,
+1
+],
+[
+"f9daa78db4d8",
+10,
+8,
+1
+],
+[
 "81790e4c8863",
 30,
-159,
+169,
 3
 ],
 [
 "101f1b3df416",
 0,
-271,
+282,
 1
 ],
 [
 "bd5062cc60df",
 28,
-88,
+98,
 2
 ],
 [
 "3375d89b0702",
-4,
-277,
+2,
+287,
 1
 ],
 [
 "241a518f9bef",
-10,
-227,
+9,
+237,
 1
 ],
 [
 "a8c3f4a42a20",
 18,
-98,
+108,
 1
 ],
 [
 "a2854731d7cc",
-45,
-227,
+44,
+237,
 2
 ],
 [
 "b2bd6f82e8de",
-7,
-204,
-1
-],
-[
-"2fe49033e620",
-64,
-344,
-4
-],
-[
-"98ab77bfcc51",
-28,
-113,
+6,
+215,
 1
 ]
 ],
-"top_at": 1797514938.6872463
+"top_at": 1797515553.1413546
 }
