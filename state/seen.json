@@ -16,7 +16,8 @@
 1797503015.8229141,
 1797509407.8651245,
 1797515248.0130706,
-1797517396.8067183
+1797517396.8067183,
+1797520164.461586
 ],
 "menu": {
 "028a3c200c1c": {
@@ -143,7 +144,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797519854.8927152,
+"t": 1797520164.461586,
 "t0": 1797498649.0,
 "tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
 "title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
@@ -236,6 +237,19 @@
 "tgtext": "",
 "title": "CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft",
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5",
+"urls": []
+},
+"12e03baefda4": {
+"coin": "",
+"src": "The Crypto Times",
+"srcs": [
+"The Crypto Times"
+],
+"t": 1797520469.611039,
+"t0": 1797518113.0,
+"tgtext": "",
+"title": "Initia\u2019s INIT Price Gains 23% Despite $3.5M Exploit and $673K Liquidations",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGV4N0FQREZHUlVKRlJJMDNLMXd4Q1lKeEljdjVoNFFxWFhEdU5FZVRwLWpvNENUTzRybU9mMnpvNGxGcWFEbFVHcUlEaVgzOW1kUlJNdU1yX3JyOGtEU2hkcWkxcllndnBPRFNuT241MzZFb1NPMG1DNlBRWVR4RVNuT3dLVEtnV0hYS3dXeUFSOHBiUWgwaVFJc0VDMEpfLUZpTUREa2ZhemVXYUE?oc=5",
 "urls": []
 },
 "14a281d2d893": {
@@ -465,7 +479,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797501321.0,
 "tgtext": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.\n\nHe has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.\n\nhttps://hypurrscan.io/address/0x15a4f009bb324a3fb9e36137136b201e3fe0dfdb#txs",
 "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 ETH ($42.25M), 1,000 XYZ100 ($26.7M), and 200 BTC ($9M), making $27.35M.",
@@ -501,25 +515,6 @@
 "title": "Bitcoin falls below $45,000 as ETF outflows extend to a fourth session | The Moon Show",
 "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qQ3dfSk1kdHpsY3lYXzE5aFVKSUg0T1QzUjNhbTg1T2JmRk1saHFiYjk1bERwVHh1VGhF?oc=5",
 "urls": []
-},
-"2676adb2b9d7": {
-"coin": "",
-"src": "FinanceFeeds",
-"srcs": [
-"CoinMarketCap",
-"Crypto Briefing",
-"Decrypt",
-"FinanceFeeds",
-"The Defiant"
-],
-"t": 1797347329.0348213,
-"t0": 1797325965.0,
-"tgtext": "",
-"title": "CertiK: Web3 Hack Losses Hit Record $9.6 Billion in 2026 as Binance Theft Makes Up Two-Thirds",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51TXIycGh2dTBxV05nUWE4M2FtVnVESUp5U3BCYktSbS03MFJZOE5NZWRBYzlldDBKV3V4WWczYzRYM0dBTjhkVHhLQzJpZDF3NlRIV3NpQVpNekE2dkFOamgyM3FHUDJMeTVKQ002ZkhRSDVwSkNleG15ZjFyUQ?oc=5",
-"urls": [
-"https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
-]
 },
 "26f89485387d": {
 "coin": "",
@@ -585,14 +580,17 @@
 "coin": "",
 "src": "Wu Blockchain",
 "srcs": [
+"The Block",
 "Wu Blockchain"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797515159.0,
 "tgtext": "Kraken Parent Payward Launches Private Equity Tokenization Platform xPO, With First Three Firms Targeting Over $1 Billion in January\n\nKraken parent Payward has launched xPO, an equity tokenization platform for private markets that allows unlisted companies to raise capital from crypto investors by issuing share-backed tokens without going public. Three firms have already lined up for the initial offerings, scheduled to launch in January 2027 with a combined fundraising target exceeding $1 billion. Payward stated that the tokens will initially launch on Solana, Ethereum, Kraken's Ink, and OKX's X Layer; they offer economic exposure to the underlying shares without direct ownership or voting rights and cannot be redeemed while the company remains private, requiring investors to rely on secondary markets to exit. If an issuer goes public or is acquired by a listed company, investors will be able to exchange their tokens for xStocks subject to lock-up periods and offering terms. \u2014 link",
 "title": "Kraken Parent Payward Launches Private Equity Tokenization Platform xPO, With First Three Firms Targeting Over $1 Billion in January",
 "url": "https://t.me/wublockchainenglish/27194",
-"urls": []
+"urls": [
+"https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+]
 },
 "299dfbc27dd4": {
 "coin": "bitcoin",
@@ -651,25 +649,6 @@
 "title": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027",
 "url": "https://t.me/wublockchainenglish/27189",
 "urls": []
-},
-"2b1932a68b67": {
-"coin": "bitcoin",
-"src": "TradingView",
-"srcs": [
-"BeInCrypto",
-"BigGo Finance",
-"CryptoSlate",
-"Incrypted",
-"Pluang"
-],
-"t": 1797347329.0348213,
-"t0": 1797325988.0,
-"tgtext": "",
-"title": "Bitcoin back above $45,000 after dip below $44,000, with $450 million in longs liquidated",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWjRZMGYyNUNiMjMwVDU3RnBVLUp3QVU2NGJNaG5GWUc3NzZIQWs2aWxsRjBaZ0dxVF9pMzRtY0ZJM09CUzdnZkFyNUU3NHdhUXFzVW1Femw1a01PZDd1OVZPYlJ0QTc0U1pTNEdLRUVCbFdvMlVRQkRjZk91R3NIQ3pMVEhjejJOUzZKc2xHdFJxY1U0c2w0ZVZnazJNOXJiME96WS11LVVjSDFnRXU3VHpETFY4ZGFxN3F3ZGxUdTMwckJSVGFUc1hITU94bUhJWlpndkNNbzZfQnNXMG5zYXpldUU?oc=5",
-"urls": [
-"https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/"
-]
 },
 "2bb3e63e66e0": {
 "coin": "bitcoin",
@@ -1280,7 +1259,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797514260.0,
 "tgtext": "JUST IN: Ethereum Foundation researchers discover a potentially \"much more devastating attack\" on cryptography used by Bitcoin and Ethereum.\n\nAn earlier breakthrough still requires too much computing power to pose a near-term threat, researcher Justin Drake says.\n\n@WatcherGuru",
 "title": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says",
@@ -1336,7 +1315,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797518913.0,
 "tgtext": "JUST IN: Nvidia $NVDA adds over $250,000,000,000 in market value as the stock surges 9% in the first 15 minutes of trading today.\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Over $1,600,000,000,000 added to the US stock market in the first 30 minutes of trading today.\n\n@WatcherGuru",
 "title": "Nvidia NVDA adds over $250,000,000,000 in market value as the stock surges 9% in the first 15 minutes of trading today.",
@@ -1408,7 +1387,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797519549.8190305,
+"t": 1797520469.611039,
 "t0": 1797503484.0,
 "tgtext": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR\n\nBinance is launching an airdrop campaign for Ripple USD (RLUSD). Eligible users who hold RLUSD on Binance automatically qualify for weekly RLUSD rewards from a 250,000 RLUSD prize pool. Hold RLUSD in Simple Earn or grow your RLUSD holdings to earn up to 1.3x the base APR.\n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR",
@@ -1842,7 +1821,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797519854.8927152,
+"t": 1797520164.461586,
 "t0": 1797519567.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.\n\nNews | Markets | YouTube",
 "title": "SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.",
@@ -1908,7 +1887,7 @@
 "Forbes",
 "Wu Blockchain"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797505410.0,
 "tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
 "title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
@@ -2847,7 +2826,7 @@
 "Cointelegraph",
 "Cryptonews.net"
 ],
-"t": 1797519854.8927152,
+"t": 1797520469.611039,
 "t0": 1797509667.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin eyes quantum and AI-safe \u201cEthereum 3.0,\u201d with privacy improvements within six months.",
@@ -3403,7 +3382,7 @@
 "Incrypted",
 "The Crypto Times"
 ],
-"t": 1797519854.8927152,
+"t": 1797520164.461586,
 "t0": 1797498596.0,
 "tgtext": "",
 "title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
@@ -3548,7 +3527,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797519549.8190305,
+"t": 1797520469.611039,
 "t0": 1797515058.0,
 "tgtext": "\ud83c\uddea\ud83c\uddfa JUST IN: The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.\n\nNews | Markets | YouTube",
 "title": "The European Central Bank raises interest rates by 25 basis points, lifting its benchmark deposit rate to 2.75%.",
@@ -3606,112 +3585,67 @@
 "title": "How $1.5 billion in stolen crypto from Binance hack was laundered across 16 chains, Henri Arslanian asks",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMTg2VUNGRlZ0WWNNR3NIWHotUjBXaVZoc1Z2d0JhT0ppX1FiOTVPcHdzcW12M1E1VnpZN25nUmhuRi1PUjNBc05UUkVqNFpybU1WMFM5Rlc0dGs4TkN6SU02UTd4OUxwQ2ZMRnZBTW5Rc3lCbXIxUWVmaFhIS0llQmZjNGlPd0N0V2tiX3dib2RhUQ?oc=5",
 "urls": []
+},
+"ffb1bccc2cdf": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797520469.611039,
+"t0": 1797520340.0,
+"tgtext": "JUST IN: Bitcoin reclaims $46,000 and $ETH reclaims $1,475.\n\n$100,000,000 worth of shorts liquidated from the crypto market in the past 15 minutes.\n\n@WatcherGuru",
+"title": "Bitcoin reclaims $46,000 and ETH reclaims $1,475.",
+"url": "https://t.me/WatcherGuru/16839",
+"urls": []
 }
 },
 "movers": {
 "ethereum": 1797519854.8927152
 },
 "probs": {
-"101f1b3df416": 0.769,
-"13b59be15fd0": 0.167,
+"12e03baefda4": 0.622,
 "140a3b83ea62": 0.037,
 "1797fbe5ac0d": 0.299,
 "183f81f14b8d": 0.032,
 "21c3c8657aa0": 0.073,
-"28e99f62d2cf": 0.879,
+"2361ad55e648": 0.029,
+"239eeb12cbf7": 0.059,
+"28e99f62d2cf": 0.791,
 "2df7e633346e": 0.11,
 "2ec9ed44e61d": 0.033,
+"3c75fb255719": 0.015,
+"444bb06723d1": 0.027,
 "4e8c1f7ad0d6": 0.129,
-"50739010431d": 0.062,
+"50739010431d": 0.425,
 "51fb177e7ae7": 0.71,
 "520fa5dc8d17": 0.189,
 "5450a3e565a2": 0.047,
-"54d98ee56d14": 0.987,
+"54d98ee56d14": 0.991,
 "56c6ec5c54eb": 0.093,
-"5f3b07308e2b": 0.071,
 "64f72738a339": 0.107,
 "78d5c9a57b75": 0.071,
-"7ed9ae9529d5": 0.656,
+"7ed9ae9529d5": 0.443,
+"884767fe34fd": 0.128,
 "8cfa05512b80": 0.08,
 "98ab77bfcc51": 0.399,
 "9b49215f31c1": 0.054,
+"9b4cc2781886": 0.031,
 "a8c3f4a42a20": 0.196,
-"b0838fda6216": 0.046,
 "b10c7b197474": 0.039,
-"b1ad66bb364f": 0.081,
+"b1ad66bb364f": 0.033,
 "b2344a061567": 0.273,
 "b3bf5b10aa34": 0.051,
 "bbf809479844": 0.02,
 "bd5062cc60df": 0.766,
 "bfcc1aa68fba": 0.066,
-"c22f231de110": 0.055,
 "ce4972b8a289": 0.096,
-"d42ad56f0247": 0.09,
+"d42ad56f0247": 0.235,
 "d9e9bab3034b": 0.234,
 "e24710499ef4": 0.095,
-"e2eae592fe2d": 0.144,
-"e7f02056e1d5": 0.247,
-"ed9f547019b5": 0.674
+"e2eae592fe2d": 0.09
 },
 "sent": [
-{
-"e": [
-"bitcoinog"
-],
-"k": [],
-"t": 1797345183.3449483,
-"u": [
-"https://t.me/lookonchainchannel/11615"
-],
-"w": [
-"$45",
-"000",
-"1kvyyv",
-"67m",
-"all",
-"bitcoinog",
-"btc",
-"dormancy",
-"moved",
-"wallet",
-"years"
-]
-},
-{
-"e": [
-"big",
-"hack",
-"link",
-"next",
-"people",
-"stop",
-"was",
-"weakest"
-],
-"k": [
-"hack"
-],
-"t": 1797345795.9729173,
-"u": [
-"https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkN3aG1GMFFIVGNtbGJSejAzQ2ttTi1reno0dGlsMjBrNjhvdTBsVXlXbjhNLXdkTmVDc3lXX2pWMUItQUFFZExsTUwwSXUwZmIwVTVmVkhTX3prQmstcVdMX24zaXZRVGZoMlJja3V3dDRJTS1ORndfbTNEbGZtS2xiRHJZQ2t0UUZZbTNPenRWVnBxSW91YTBn?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PaTBmQmZoLXp6SzRYQzA4Z0RDSEpib24ySU1IUDlkMVdycElGRkhvUDRKbWJ1R08yekxNdnE2cGhPNS1XSFZiZEtQQ0kycDBoZVJ2NA?oc=5",
-"https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFBWQkE2YjlMeV9SaGV0bmJTUnc0UGJtalVqamEyb1Z0VkZzZVdmRDNRdmV1S1RqRXoxSzk2dHNHQkliRXJVVGlCWXktUGZGcW5VV2RnNGNpaDZIRVROa1pCcHVySFhidE4zLW9pOHFlUm1LM1hEXzNmcUI2R29zTmRRcFJXekgzMU9lbTlmVmNlVk9tTV9kbG5UbDI4X0Z1?oc=5",
-"https://news.google.com/rss/articles/CBMie0FVX3lxTFBIOG5BRnFzblo3enkxRGJlX3J4cHo0YVB4bjNkdUNWdFBYQUhjYXdSOXUzdUZ3YllFQWQxWmxnTEhXLXp2OWxFVTl5OU1RbDJlTHVMY2NPTnBiNk9IQk5QalI5SkxNUUFiV1lrRzh5RmtYN3BaT09FTlBkSQ?oc=5",
-"https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUlISGNXTmFTOFVSbkJDbzM3ZjRhOGY0M0VDaEpoZHZzMExlZkozcmVna2NPbU1GdXVyVmo3c1VvbFNYOU9HalZwZlFRcU5EbEc4aGhxVC1vYXk3MzJhMi1yQ3gxRGttZ243VXQ4dm43bHlXci1aSmNodXBRSzRzdE84QjE3X0JpMkFnbVdpRElUQQ?oc=5"
-],
-"w": [
-"2026",
-"big",
-"hack",
-"link",
-"next",
-"people",
-"stop",
-"was",
-"weakest",
-"what"
-]
-},
 {
 "e": [
 "fed",
@@ -5008,6 +4942,31 @@
 "say",
 "thefts"
 ]
+},
+{
+"e": [
+"gaap"
+],
+"k": [],
+"t": 1797520164.461586,
+"u": [
+"https://t.me/cointelegraph/73984"
+],
+"w": [
+"asset",
+"changes",
+"covering",
+"digital",
+"feedback",
+"gaap",
+"invites",
+"lending",
+"proposed",
+"public",
+"sec",
+"taxonomy",
+"transfers"
+]
 }
 ],
 "stories": {},
@@ -5016,63 +4975,63 @@
 [
 "54d98ee56d14",
 28,
-16,
-1
-],
-[
-"28e99f62d2cf",
-25,
-78,
+26,
 1
 ],
 [
 "81790e4c8863",
-12,
-241,
+11,
+251,
 2
 ],
 [
-"101f1b3df416",
-12,
-353,
-1
+"28e99f62d2cf",
+35,
+89,
+2
 ],
 [
 "bd5062cc60df",
 28,
-170,
+180,
 2
-],
-[
-"3375d89b0702",
-0,
-359,
-1
 ],
 [
 "241a518f9bef",
 0,
-309,
+319,
 1
 ],
 [
 "51fb177e7ae7",
 45,
-93,
+103,
 2
 ],
 [
-"ed9f547019b5",
-52,
-354,
-3
+"12e03baefda4",
+63,
+39,
+1
 ],
 [
-"7ed9ae9529d5",
-24,
+"ffb1bccc2cdf",
+10,
+2,
+1
+],
+[
+"f9daa78db4d8",
+10,
+90,
+1
+],
+[
+"56fd0e2472c1",
 5,
+283,
 1
 ]
 ],
-"top_at": 1797519854.8927152
+"top_at": 1797520469.611039
 }
