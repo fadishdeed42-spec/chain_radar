@@ -4,9 +4,6 @@
 },
 "init": true,
 "log": [
-1797406988.1008294,
-1797408837.3276596,
-1797411603.0750668,
 1797413759.6678987,
 1797421475.386882,
 1797425243.2672462,
@@ -17,7 +14,8 @@
 1797435947.1259418,
 1797447516.0173326,
 1797472286.1303952,
-1797475668.6143234
+1797475668.6143234,
+1797498430.512247
 ],
 "menu": {
 "028a3c200c1c": {
@@ -43,7 +41,7 @@
 "srcs": [
 "1News.az"
 ],
-"t": 1797497818.7488785,
+"t": 1797498734.5715733,
 "t0": 1797483049.0,
 "tgtext": "",
 "title": "Damage from crypto attacks reached a record $9 billion in 2026",
@@ -72,7 +70,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797484457.0,
 "tgtext": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nVitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nOn December 9, 2026, Ethereum co-founder Vitalik Buterin discussed a proposed response to quantum threats on the Bitcoin Takeover podcast. The proposal would disable the original ECDSA-based account operations once quantum computers arrive or become imminent, while allowing eligible users to recover funds through zero-knowledge STARK proofs tied to their seed phrases. He explained that Satoshi's early Bitcoin used pay-to-public-key outputs and predated deterministic wallets, leaving no seed phrase to support the same recovery approach. He suggested that evidence related to the original computer's random number generator might offer another possibility, but doubted that this would happen. \u2014 link",
 "title": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase",
@@ -165,6 +163,19 @@
 "tgtext": "",
 "title": "Bitcoin Falls Below $45,000 as Hyperliquid Sees $70.64M Liquidated in Two Minutes",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzBmZFdIMXp1Rl93UF9tb0tZY3c1RGNZVVlNN0VlRldjLWZhS3VIWTEtTDlCR3E2WkhDa3V5QWV0N29STjU1UVZjajdLX21CWHJUUkt2RzA3UEJ4bjFJY3NiSzBOVlFFeFViTHdyVFJteHFDWlJWc0FUSG1XWHo4Y0pLTEZMdEpWX01OMnJBeEk1dVUyM3dMZ2N6Sklqb0FtNy1iRVpfV2tnczJsY3drQURzSQ?oc=5",
+"urls": []
+},
+"101f1b3df416": {
+"coin": "ethereum",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797498734.5715733,
+"t0": 1797498649.0,
+"tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
+"title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
+"url": "https://t.me/wublockchainenglish/27192",
 "urls": []
 },
 "106260a2bbe9": {
@@ -612,19 +623,20 @@
 "urls": []
 },
 "2897f4c2352e": {
-"coin": "usd-coin",
-"src": "CryptoPotato",
+"coin": "",
+"src": "FinanceFeeds",
 "srcs": [
 "Bitcoin News",
 "CoinGabbar",
 "CryptoPotato",
-"grafa.com"
+"CryptoRank",
+"FinanceFeeds"
 ],
-"t": 1797497818.7488785,
+"t": 1797498734.5715733,
 "t0": 1797477300.0,
 "tgtext": "",
-"title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWprOTFKaVlTcV9SV2poX3R4cS1pdDZxMHlRX0l1UGljb1NqZWdwejE1NDNlRFpIS3ZwTkM1YWxFZXM5Z3BpaGR5dXd0VlZadjV1MWJLYUVyQUVITXE4NDNMdldtX1dESl9YeWhwRmlIdHd2b1JtUElHRE5aSHlpTFpGbndpNklXWXJWSUhLdlVTZmtzYmhSM1h3?oc=5",
+"title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
 "urls": []
 },
 "299dfbc27dd4": {
@@ -678,7 +690,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797483319.0,
 "tgtext": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027\n\nBinance plans to apply for a Ukrainian license and establish a local entity and trading platform under the country\u2019s new crypto law, set to take effect on July 1, 2027, regional head Kirill Khomyakov told Forbes Ukraine. Users will have the option to remain on Binance\u2019s global platform. Ukraine ranks among Binance\u2019s 10 largest markets, with its user base approaching 10 million. \u2014 link",
 "title": "Binance to Seek Ukrainian Crypto License and Launch Local Exchange in 2027",
@@ -826,7 +838,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797484469.0,
 "tgtext": "",
 "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
@@ -850,6 +862,19 @@
 "tgtext": "Initia Network Halts Block Production, Upbit and Bithumb Suspend INIT Withdrawals\n\nAccording to the Initia block explorer, the network\u2019s latest block remains at height 24,692,814, produced at 12:56 UTC on December 16, with no new blocks produced since. South Korea\u2019s two largest crypto exchanges, Upbit and Bithumb, have both announced the suspension of INIT withdrawals. Bithumb said it suspended INIT withdrawals at 13:52 UTC due to Initia\u2019s halt in block production and will resume withdrawals once the network stabilizes. INIT trading remains unaffected.\n\nInitia said on X that its L1 network halted at 12:56:45 UTC on December 16, followed by the suspension of several rollups. A preliminary investigation indicates that an attacker exploited a vulnerability in Initia\u2019s MoveVM that allowed them to impersonate any onchain address, stealing approximately 3.5 million USDC. The attacker impersonated the governance address to lift outbound rate limits on the affected USDC route, transferred the funds to Ethereum, and converted them into DAI. \u2014 link",
 "title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFR3NjlSVlRCNjd5NFBRWVBLT25VLTJQM1ZXZS1lUGNBZ19ibEtBSXByRFA2QWFjai04WGNZU2JaazZ2WUp2ejVkU0cyUDRGdi1WWGRNbk1WR0tzQnAtdklNUndkV0FEQk0xZVNGbDJkS1JGVTBCTDhfR3NVa3FyakpySHpTcTI1Unc1dC13TkUzOFVLNVBJVzlVZXo4MGNlbzZZLWFWT01VRHc?oc=5",
+"urls": []
+},
+"3375d89b0702": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797498734.5715733,
+"t0": 1797498308.0,
+"tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
+"title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
+"url": "https://t.me/lookonchainchannel/11647",
 "urls": []
 },
 "353bbe0f932d": {
@@ -1431,7 +1456,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1797498122.6950064,
+"t": 1797498430.512247,
 "t0": 1797477064.0,
 "tgtext": "\ud83d\udea8 TODAY: Solana co-founder Anatoly Yakovenko says Solana should have post-quantum finality and safety by Q1.\n\nNews | Markets | YouTube",
 "title": "TODAY: Solana co-founder Anatoly Yakovenko says Solana should have post-quantum finality and safety by Q1.",
@@ -1640,7 +1665,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797478665.0,
 "tgtext": "",
 "title": "Ukraine Sold 8.3 Million USDT Seized in a Hacking Case for Over \u20ac7.2 Million. The Sale Took 172 Days",
@@ -1903,7 +1928,7 @@
 "Coin Edition",
 "Cointelegraph"
 ],
-"t": 1797498122.6950064,
+"t": 1797498430.512247,
 "t0": 1797487200.0,
 "tgtext": "",
 "title": "24 Hour Crypto Recap: Here\u2019s What Happened in the Market",
@@ -3360,7 +3385,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797483346.0,
 "tgtext": "The Official Trump Meme Team transferred 62M $TRUMP($48.3M) to Bitgo Custody wallet in the past 3 weeks.\n\nhttps://arkm.com/explorer/entity/official-trump-meme",
 "title": "The Official Trump Meme Team transferred 62M TRUMP($48.3M) to Bitgo Custody wallet in the past 3 weeks.",
@@ -3612,7 +3637,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797498122.6950064,
+"t": 1797498734.5715733,
 "t0": 1797482396.0,
 "tgtext": "JUST IN: \ud83c\uddf3\ud83c\uddff New Zealand urges residents to stockpile cash, drinking water and essential supplies in case of a major cyberattack.\n\nThe country's National Emergency Management Agency published guidelines advising households to maintain at least three days' worth of essential supplies, keep power banks charged and consider opening a backup bank account in case digital services are disrupted.\n\nThe guidance is precautionary and does not indicate an imminent cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddf3\ud83c\uddff New Zealand urges residents to stockpile cash, drinking water and essential supplies in case of a major cyberattack.",
@@ -3798,38 +3823,38 @@
 "rain": 1797246174.5271788
 },
 "probs": {
+"02d39439eb34": 0.259,
 "03ee51faefe7": 0.334,
 "056ae6384916": 0.127,
+"0cb7f3c8f59e": 0.035,
+"0f7637ad8f7e": 0.181,
+"101f1b3df416": 0.723,
 "125ef343ec23": 0.037,
 "1886434606c0": 0.035,
 "26520f3c859b": 0.038,
 "27a41544da14": 0.033,
-"2a9d59e8c7bd": 0.38,
-"2bd584e56802": 0.069,
+"2897f4c2352e": 0.794,
 "30704ba8d89f": 0.03,
-"31037fc9e921": 0.315,
+"330231fe35c8": 0.034,
+"3375d89b0702": 0.95,
 "38cf96d36c8d": 0.053,
+"4134413dcec6": 0.062,
 "4c98c391535e": 0.185,
-"4f8bf95bbdfa": 0.267,
-"512438dc3247": 0.07,
-"5484b2c269a8": 0.043,
+"4f8bf95bbdfa": 0.042,
+"512438dc3247": 0.087,
 "5aa3b378355d": 0.046,
-"5e6808bc2707": 0.421,
-"6256eecd0ce0": 0.104,
-"63814332f1bb": 0.186,
-"671b9dd3a8bc": 0.23,
-"78f7a83e386d": 0.257,
-"846a37c52efa": 0.052,
-"8b7bc705aa94": 0.035,
+"64f72738a339": 0.098,
+"691f91298ae2": 0.033,
+"78f7a83e386d": 0.156,
 "9853ce30aec6": 0.034,
 "9e30182d6312": 0.05,
+"a0f6e66a0cc3": 0.062,
 "a509206a8b12": 0.14,
-"a7efafb1cdeb": 0.175,
 "af5c346e6aee": 0.086,
-"b332d43a8721": 0.138,
-"b8c67e5ceed3": 0.04,
 "ccb22292784b": 0.097,
+"cd715820c039": 0.06,
 "d0347a1b0ab3": 0.016,
+"d635c386ca79": 0.035,
 "dfa9038f9b1e": 0.024,
 "e12d4f584b59": 0.656,
 "e1a7ab062eab": 0.064,
@@ -3840,70 +3865,6 @@
 "fa8a1fd6d2a4": 0.038
 },
 "sent": [
-{
-"e": [
-"aster",
-"doge",
-"sol",
-"whale",
-"xrp"
-],
-"k": [],
-"t": 1797311591.214613,
-"u": [
-"https://t.me/lookonchainchannel/11602"
-],
-"w": [
-"0xdd6a",
-"20x",
-"22m",
-"68m",
-"all",
-"aster",
-"btc",
-"doge",
-"eth",
-"leverage",
-"profit",
-"shorting",
-"sol",
-"staked",
-"whale",
-"who",
-"xrp"
-]
-},
-{
-"e": [
-"hyperliquid"
-],
-"k": [
-"crash"
-],
-"t": 1797315296.1848025,
-"u": [
-"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdi0xckZZYTZMUVdBTEhodE00TVhOQlc0SXhlUm1mazdxV0RCOEVENEpCMDNRalRJcWxOOHJ1VURvakg0cnZPMmwxOHdvaWs5ZWNRRVJKdVFaaTVldzFyYzVZc0pQQTFMcDlXX180U3RjdWRqbDVxVHlHY2VMNEFJX0VVR2FVRGo4OEMwcU4tZlptRDJuTV9lWldVMk5ncGpfdFlzZmNpWThIQk1LVmE4bEE3TXoyS0Q2WkstUTdVaG1vU0dVcmVZOXN4Q3BnWk9GeHU2a0Zn?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYQlZlOXZna3h1RWNTVnZwZW8tVXdsTE9iUTR3eXQyamp6N0VxWlczOVduS1RkMEZXaXNLVk1fa3ZWOVdrMWxaWmVhbHpUenRqeG1FQUdDMVRkUQ?oc=5",
-"https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnJCX2t1T093VUJNUlJBU25mc1JPTmFPbnIxclpzV0ZsSF9tYmFpUDFueUg0aG9ueVN1SDM5NXBqNEIybU1pZ1NWR1dlR0JwczIyd01LZFozdzdOVFRHcjl2dVhHNG1vNHZNSXgzMTJzcmFMZ3BXekJ4SmtmMHV5bTBfSWhkUnc1UGRkUjNpUHpwUFUwQ0NMbVVFazB6WFBWekd4T2ppcEJyNExmU3B4aDZITHlHeVQzTVN5UkJ30gH6AUFVX3lxTE53V1hBdWZ3NVEzeFhyVUpYdEVXaVFVa1F2cFo0MzVBOUMzekhTaFhLTGFXSDlDTlZLMU5kR3RIRmxEYV96NkVMSlhsNnBvZWFCTDhPUWh1bUYwSDhYcXRvZ0h4dDJPUm8tSVNkUl8tdVFhTjBHcDdGb093QjlPLW11MUh4bVBUb09KNVR0M0MtSVhOY0dJUWtUTEZXQ3g1S0JNemp5Q1lsWUU1R1ppaHc5U2NLa0dLTm9KeDVkYWVMTmhrUTlwR3F5Nk5FR1c1TUJreG9OQnQxTjFFQ05wWWlWNmQ5N1J5SVdVZE9GeXVtbk82X3pVRFMyWmc?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUMUlFZDM2ZElTQjVhcll2QjltWFJoRGV3cmNjeTYybUZZbHNkQzNSNEhvZXNxbzd6VlBndVJ5SlcwQ0Y3Q0IzY3BNUGRlUVdpVDBfNEMtRWZ4QQ?oc=5",
-"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRFZra2pHYVIwSUNrdGxDM2w2Y2Ezci1lVjYxeF96SUt1ZEF0RkxQRWVLWFBrOVB1X2psbmNyWHJDdFNSOHF0MnZocUJ1dElZYzYzYnFNVnIycmRvajlQcnF3TXZNS0hfZnNhb1VKSks?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BRUJzbnRzdFNnM1B5NnY4WmZrZDBSV3pJZzRxR05qdGhXR1RqUnlRVzZpRE9UNXpDQ3ZxM3hHTzc4bGxnd2ozUkJmbWhsTjQ5TE9MdHh5TUZGdw?oc=5"
-],
-"w": [
-"$151",
-"$45",
-"000",
-"below",
-"bitcoin",
-"drop",
-"hyperliquid",
-"least",
-"liquidations",
-"long",
-"million",
-"triggered"
-]
-},
 {
 "e": [
 "back",
@@ -5287,71 +5248,96 @@
 "wallet",
 "weeks"
 ]
+},
+{
+"e": [
+"nvda"
+],
+"k": [],
+"t": 1797498430.512247,
+"u": [
+"https://t.me/lookonchainchannel/11647"
+],
+"w": [
+"0xc8b5",
+"8th",
+"long",
+"longs",
+"loss",
+"nvda",
+"rate",
+"time",
+"today",
+"total",
+"trader",
+"went",
+"win"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"e12d4f584b59",
+"3375d89b0702",
 16,
-246,
+7,
 1
 ],
 [
-"5e6808bc2707",
-0,
-351,
-2
+"2897f4c2352e",
+62,
+357,
+6
+],
+[
+"101f1b3df416",
+10,
+1,
+1
+],
+[
+"e12d4f584b59",
+14,
+256,
+1
 ],
 [
 "2a9d59e8c7bd",
-10,
-247,
+8,
+257,
 1
 ],
 [
 "03ee51faefe7",
-12,
-228,
+11,
+238,
 1
 ],
 [
 "31037fc9e921",
-4,
-228,
+3,
+238,
 1
 ],
 [
 "eefd77bec419",
 0,
-262,
+272,
 1
 ],
 [
-"4f8bf95bbdfa",
-64,
-193,
-2
-],
-[
-"78f7a83e386d",
-20,
-182,
-2
+"02d39439eb34",
+27,
+261,
+1
 ],
 [
 "671b9dd3a8bc",
 0,
-324,
-1
-],
-[
-"63814332f1bb",
-6,
-213,
+334,
 1
 ]
 ],
-"top_at": 1797498122.6950064
+"top_at": 1797498734.5715733
 }
