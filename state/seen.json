@@ -35,23 +35,6 @@
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0lrZFl4VDB0RGNRMlVFd2p2clZnTU5GLUVhZW5yV2VNYXBwV0R0N1BXUzkwRnBWMFJKbVRFSUYta1ZQSEpJbWVOQnVNLW4ydHBGUkVFRjFEUms3ZEVBZmZQVVBiTlBpRW5DdjdfclMwOTBfbG9yOVJmNEp6S0p2N3B3Rkt6NHBubm1ma2hDVHpONHcxTHdKREVhUnlobXZyOGVlQUhPTzFacjAyY215SnlTaEdJcXFTZEpwemdGQ1k1SHFiZVNBUVQxQS1zX2dWXzEtaVVkRGZMdlAzcGc?oc=5",
 "urls": []
 },
-"028a3c200c1c": {
-"coin": "",
-"src": "PrimeXBT",
-"srcs": [
-"Coinpedia",
-"Crypto Briefing",
-"Kriptofoni",
-"PrimeXBT",
-"Traders Union"
-],
-"t": 1797453658.3641093,
-"t0": 1797432194.0,
-"tgtext": "",
-"title": "Initia halts layer 1 chain after reported MoveVM exploit lets attacker mint unbacked assets",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFR3NjlSVlRCNjd5NFBRWVBLT25VLTJQM1ZXZS1lUGNBZ19ibEtBSXByRFA2QWFjai04WGNZU2JaazZ2WUp2ejVkU0cyUDRGdi1WWGRNbk1WR0tzQnAtdklNUndkV0FEQk0xZVNGbDJkS1JGVTBCTDhfR3NVa3FyakpySHpTcTI1Unc1dC13TkUzOFVLNVBJVzlVZXo4MGNlbzZZLWFWT01VRHc?oc=5",
-"urls": []
-},
 "02aa364fc109": {
 "coin": "bitcoin",
 "src": "24/7 Wall St.",
@@ -576,12 +559,12 @@
 "coin": "",
 "src": "internationalfinance.com",
 "srcs": [
-"Bloomberg",
+"Bloomberg.com",
 "NewsGhana",
 "The Defiant",
 "internationalfinance.com"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797607198.0,
 "tgtext": "",
 "title": "Crypto theft hits record USD 10 Billion in 2026 as Binance hack fuels losses",
@@ -713,15 +696,18 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"Decrypt",
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797611056.0,
 "tgtext": "JUST IN: Coinbase confirms a security incident involving customer data at one of its third-party identity verification providers.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nCoinbase: Third-Party Identity Verification Provider Security Incident Affects Some Customers\n\nCoinbase disclosed a security incident at its third-party identity verification provider AU10TIX involving data from a small group of Coinbase customers and other AU10TIX clients. All potentially affected Coinbase customers have been notified directly. Coinbase said its systems and customer funds remain secure, and no Social Security numbers, payment or banking information, or login credentials were accessed. Coinbase has stopped sharing data with AU10TIX, switched to another identity verification provider, and taken additional measures to protect customer data held by AU10TIX. \u2014 link",
 "title": "Coinbase confirms a security incident involving customer data at one of its third-party identity verification providers.",
 "url": "https://t.me/WatcherGuru/16867",
-"urls": []
+"urls": [
+"https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+]
 },
 "39b79aa040b2": {
 "coin": "bitcoin",
@@ -955,7 +941,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797606601.0,
 "tgtext": "\ud83d\udea8 INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025 all-time high.\n\nNews | Markets | YouTube",
 "title": "INSIGHT: Peter Schiff says a drop in Bitcoin to $16,500 would represent a 63% decline from current levels and an 87% crash from its 2025 all-time high.",
@@ -1259,7 +1245,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797611937.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.2 trillion added to the US stock market in the first 2 hours of trading today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 BIG: The U.S. stock market has added $1.2 trillion in market capitalization since the opening bell.\n\nNews | Markets | YouTube",
 "title": "BIG: The U.S. stock market has added $1.2 trillion in market capitalization since the opening bell.",
@@ -1478,7 +1464,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797618025.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.\n\nNews | Markets | YouTube",
 "title": "Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.",
@@ -1878,7 +1864,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797622594.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 IRS grants foreign crypto investors relief from 30% US withholding tax on staking rewards.\n\n@WatcherGuru\n\ud83d\udea8 NEW: The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.\n\nNews | Markets | YouTube",
 "title": "The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.",
@@ -1975,7 +1961,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797609361.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 INSIGHT: Grant Cardone predicts U.S. housing prices will surge once interest rates fall, citing declining construction and limited housing supply.\n\nNews | Markets | YouTube",
 "title": "INSIGHT: Grant Cardone predicts U.S. housing prices will surge once interest rates fall, citing declining construction and limited housing supply.",
@@ -2341,7 +2327,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797613801.0,
 "tgtext": "\ud83d\udd25 NEW: Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end of 2027 following an NSA warning about AI threats to cryptography, per Reuters.\n\nNews | Markets | YouTube",
 "title": "Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end of 2027 following an NSA warning about AI threats to cryptography, per Reuters.",
@@ -2640,7 +2626,7 @@
 "Crypto Briefing",
 "Crypto News"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797621352.0,
 "tgtext": "",
 "title": "GALA price plunges 22% as suspected bridge exploit mints 1.4 billion tokens",
@@ -2724,7 +2710,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797625951.9396167,
+"t": 1797626735.9685369,
 "t0": 1797606894.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\udde6 Canadian Prime Minister Carney urges citizens to prepare for AI cyberattacks that could cut off entire cities.\n\n\"There are possibilities of urban centers and others being shut off for a period of time because of cyberattacks.\"\n\nEarlier this week, Canada's federal government released an emergency preparedness checklist urging residents to prepare for potential disruptions to banking, internet, phone and utility services.\n\nThe government advised Canadians to keep emergency cash on hand, store printed copies of important documents and have backup communication plans in place.\n\nThe guidance is a precautionary measure and does not indicate an imminent cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\udde6 Canadian Prime Minister Carney urges citizens to prepare for AI cyberattacks that could cut off entire cities.",
@@ -3230,19 +3216,18 @@
 "probs": {
 "07d34046e292": 0.028,
 "17799c5e4e60": 0.059,
+"1ca94952a6cc": 0.183,
 "1e6db95b8993": 0.199,
 "26334770d323": 0.164,
-"2becac061294": 0.276,
+"2becac061294": 0.272,
 "2c184f0a56c6": 0.035,
-"33dc520b4155": 0.051,
+"33dc520b4155": 0.028,
 "35a056df1e80": 0.032,
 "3754df270ba2": 0.012,
-"383aa6df0c6b": 0.776,
-"45a33a0eb671": 0.138,
+"383aa6df0c6b": 0.947,
 "4bce5abd11e0": 0.016,
 "4f16a127db79": 0.257,
 "4f4e64a1f845": 0.204,
-"5db90f24b1f0": 0.017,
 "63279c26bb5e": 0.689,
 "649555131f8d": 0.009,
 "701498b78227": 0.61,
@@ -3257,17 +3242,18 @@
 "ae7d3db169b5": 0.029,
 "b1827627ce84": 0.727,
 "b6c904d1c701": 0.032,
+"bce21c961076": 0.015,
 "cb68ad3c4d8f": 0.251,
-"d20bb25ae2b4": 0.031,
+"d20bb25ae2b4": 0.017,
 "d3d97c62c8f7": 0.019,
 "d449f625f0bf": 0.045,
 "d51a4e37ff3d": 0.024,
 "da96802ad895": 0.012,
 "dc95757bc472": 0.009,
+"e37a15f66625": 0.058,
 "e41d8ec7ef95": 0.006,
 "ea21f5c7d64a": 0.048,
-"eb82db0688c6": 0.06,
-"f05f7ee2cf43": 0.016
+"eb82db0688c6": 0.06
 },
 "sent": [
 {
@@ -4708,64 +4694,64 @@
 "top": [
 [
 "383aa6df0c6b",
-19,
-248,
-2
+53,
+261,
+3
 ],
 [
 "b1827627ce84",
-15,
-203,
+14,
+216,
 1
 ],
 [
 "63279c26bb5e",
-13,
-234,
+12,
+247,
 2
 ],
 [
 "701498b78227",
 18,
-132,
+145,
 1
 ],
 [
 "922187641653",
-28,
-56,
+20,
+69,
 2
 ],
 [
 "d60e89c04fb0",
 0,
-318,
+331,
 1
 ],
 [
 "2becac061294",
-68,
-313,
+66,
+326,
 4
 ],
 [
 "4f16a127db79",
-13,
-323,
+12,
+336,
 1
 ],
 [
 "cb68ad3c4d8f",
 65,
-77,
+90,
 2
 ],
 [
 "98fc12cd6a81",
-8,
-277,
+6,
+290,
 1
 ]
 ],
-"top_at": 1797625951.9396167
+"top_at": 1797626735.9685369
 }
