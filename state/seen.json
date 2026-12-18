@@ -444,7 +444,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797618301.0,
 "tgtext": "\ud83d\udd25 NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.\n\nNews | Markets | YouTube",
 "title": "Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.",
@@ -687,7 +687,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797628191.0,
 "tgtext": "JUST IN: Anthropic $ANT closes above $2 trillion market cap after surging over 12.5% today.\n\n@WatcherGuru",
 "title": "Anthropic ANT closes above $2 trillion market cap after surging over 12.5% today.",
@@ -1123,24 +1123,6 @@
 "url": "https://t.me/cointelegraph/73985",
 "urls": []
 },
-"628721eb082e": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Bitcoin Magazine",
-"Cointelegraph",
-"Decrypt"
-],
-"t": 1797462859.8527768,
-"t0": 1797441319.0,
-"tgtext": "\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
-"title": "The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
-"url": "https://t.me/cointelegraph/73964",
-"urls": [
-"https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-"https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-]
-},
 "62f0d174e4c4": {
 "coin": "ethereum",
 "src": "Cointelegraph",
@@ -1400,7 +1382,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797618025.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.\n\nNews | Markets | YouTube",
 "title": "Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.",
@@ -1629,7 +1611,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797628521.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.1 trillion added to the US stock market today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1.1 trillion added to the US stock market today.",
@@ -1778,7 +1760,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797622594.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 IRS grants foreign crypto investors relief from 30% US withholding tax on staking rewards.\n\n@WatcherGuru\n\ud83d\udea8 NEW: The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.\n\nNews | Markets | YouTube",
 "title": "The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.",
@@ -2107,7 +2089,7 @@
 "Cointelegraph",
 "bloomingbit"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797631548.0,
 "tgtext": "",
 "title": "Binance Halts All Transactions With KuCoin After EU\u2019s 22nd Russia Sanctions Package",
@@ -2487,9 +2469,10 @@
 "src": "Crypto News",
 "srcs": [
 "Crypto Briefing",
-"Crypto News"
+"Crypto News",
+"TradingView"
 ],
-"t": 1797634712.9035907,
+"t": 1797636246.6982558,
 "t0": 1797621352.0,
 "tgtext": "",
 "title": "GALA price plunges 22% as suspected bridge exploit mints 1.4 billion tokens",
@@ -2773,7 +2756,7 @@
 "The Block",
 "TradingView"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797623404.0,
 "tgtext": "",
 "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -2873,7 +2856,7 @@
 "NewsGhana",
 "The Defiant"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797615420.0,
 "tgtext": "",
 "title": "Binance\u2019s $6.3 billion hack puts a fake blockchain startup in the spotlight",
@@ -2969,6 +2952,21 @@
 "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england"
 ]
 },
+"f9fbb687e74f": {
+"coin": "bitcoin",
+"src": "Bitcoin News",
+"srcs": [
+"Bitcoin News",
+"FinanceFeeds",
+"www.tokenpost.com"
+],
+"t": 1797635942.2425485,
+"t0": 1797615126.0,
+"tgtext": "",
+"title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzhTb3VkYkVIUTdMb3ZIQWxOS01XaWR5MmZ2VDBtbG13dDYySmN1LUpfWHZEVG80OUZTSFViNXVSR182aW01T1JUaDczLXoyZklBRm80bWExQmNaYmVmUFJCX2RvYkItcVgtMGdUVE9LamU3bWJrbnpEVW9uVmRXZ0VLUXktdlZ2dHlIeDJuZ01KcXVRVDhBZXZBTkMxTDg1ZnRrUFRGZnVYaWRPZGozaGhJdw?oc=5",
+"urls": []
+},
 "fa0e79f4e24f": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -3001,9 +2999,10 @@
 "coin": "ethereum",
 "src": "CryptoSlate",
 "srcs": [
+"Bitcoin News",
 "CryptoSlate"
 ],
-"t": 1797635634.1316133,
+"t": 1797636246.6982558,
 "t0": 1797628216.0,
 "tgtext": "",
 "title": "Aave\u2019s 6,000 ETH windfall from December\u2019s crash could help erase debt from an April exploit",
@@ -3081,14 +3080,16 @@
 "1ca94952a6cc": 0.211,
 "249bddbd60ad": 0.22,
 "26d5586af07f": 0.02,
-"35a056df1e80": 0.038,
+"35a056df1e80": 0.095,
 "39607f140bba": 0.363,
 "3a31463faf5b": 0.008,
+"4367bf2fc8ae": 0.027,
 "4b7a36a16569": 0.034,
 "4bce5abd11e0": 0.017,
 "4ce6bbd2b0b5": 0.016,
 "4f4e64a1f845": 0.063,
 "5accd7800875": 0.038,
+"6f9aa11f921b": 0.178,
 "709aa66074da": 0.021,
 "79e3f9391ad3": 0.033,
 "8634e742c8ff": 0.487,
@@ -3101,19 +3102,17 @@
 "beea33dc377b": 0.097,
 "c0e89dadd211": 0.025,
 "cb448d776dd8": 0.206,
-"cb68ad3c4d8f": 0.22,
+"cb68ad3c4d8f": 0.503,
 "cf08e3c5f9e4": 0.058,
-"d51a4e37ff3d": 0.028,
+"d51a4e37ff3d": 0.015,
 "d66e39e546e8": 0.034,
 "da96802ad895": 0.021,
 "e3638e1a4eb4": 0.027,
-"ea21f5c7d64a": 0.057,
-"ea4165eb1c93": 0.064,
+"ea4165eb1c93": 0.035,
 "ebf9354b2d80": 0.459,
 "efbaaec30c1d": 0.348,
 "f0ab5c1b62d4": 0.017,
-"f9fbb687e74f": 0.095,
-"fbd45ae90291": 0.399
+"fbd45ae90291": 0.613
 },
 "sent": [
 {
@@ -4554,64 +4553,64 @@
 "top": [
 [
 "701498b78227",
-3,
-293,
+2,
+304,
 1
+],
+[
+"fbd45ae90291",
+61,
+134,
+2
+],
+[
+"cb68ad3c4d8f",
+66,
+248,
+3
 ],
 [
 "8634e742c8ff",
 10,
-119,
+129,
 1
 ],
 [
 "922187641653",
-16,
-217,
+14,
+228,
 2
 ],
 [
 "ebf9354b2d80",
-51,
-204,
+50,
+214,
 4
-],
-[
-"fbd45ae90291",
-45,
-124,
-1
 ],
 [
 "39607f140bba",
 10,
-124,
+134,
 1
 ],
 [
 "efbaaec30c1d",
-55,
-337,
+53,
+347,
 3
 ],
 [
 "ac0696969623",
 50,
-68,
+78,
 2
 ],
 [
 "26334770d323",
 0,
-289,
+299,
 1
-],
-[
-"249bddbd60ad",
-66,
-254,
-3
 ]
 ],
-"top_at": 1797635634.1316133
+"top_at": 1797636246.6982558
 }
