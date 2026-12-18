@@ -298,7 +298,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797622169.0,
 "tgtext": "13 years ago today, Michael Saylor said Bitcoin's days are \"numbered\" and will suffer the \"same fate as online gambling.\"\n\nToday his company, Strategy, is the largest corporate $BTC holder in the world.\n\n@WatcherGuru",
 "title": "13 years ago today, Michael Saylor said Bitcoin's days are \"numbered\" and will suffer the \"same fate as online gambling.\"",
@@ -383,11 +383,11 @@
 "coin": "",
 "src": "Decrypt",
 "srcs": [
-"Bloomberg.com",
+"Bloomberg",
 "Decrypt",
 "Yahoo Finance"
 ],
-"t": 1797635634.1316133,
+"t": 1797638089.347948,
 "t0": 1797620409.0,
 "tgtext": "",
 "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
@@ -444,7 +444,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797618301.0,
 "tgtext": "\ud83d\udd25 NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.\n\nNews | Markets | YouTube",
 "title": "Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.",
@@ -1227,19 +1227,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSVBLUnFLNUlHcEZxcW5ZaUtvZXd2b3Nqblp0Wm5qZnhpVDlOeF9YQldUNzBzUnF4elZpTXgtY3B3RnhxdzVaQ0JiOGxNZUVrUkZFSUR6Yjl3UQ?oc=5",
 "urls": []
 },
-"6733deac6eb2": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797464909.063075,
-"t0": 1797443373.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US banking sector enters bear market.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "\ud83c\uddfa\ud83c\uddf8 US banking sector enters bear market.",
-"url": "https://t.me/WatcherGuru/16828",
-"urls": []
-},
 "696a95bfd53c": {
 "coin": "bitcoin",
 "src": "Bitcoin News",
@@ -1382,7 +1369,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797618025.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.\n\nNews | Markets | YouTube",
 "title": "Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.",
@@ -1733,7 +1720,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797622594.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 IRS grants foreign crypto investors relief from 30% US withholding tax on staking rewards.\n\n@WatcherGuru\n\ud83d\udea8 NEW: The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.\n\nNews | Markets | YouTube",
 "title": "The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.",
@@ -2062,7 +2049,7 @@
 "Cointelegraph",
 "bloomingbit"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797631548.0,
 "tgtext": "",
 "title": "Binance Halts All Transactions With KuCoin After EU\u2019s 22nd Russia Sanctions Package",
@@ -2124,7 +2111,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797636723.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 SEC rescinds 21-year-old rule requiring stock trades to honor better prices available on other exchanges.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 SEC rescinds 21-year-old rule requiring stock trades to honor better prices available on other exchanges.",
@@ -2459,7 +2446,7 @@
 "TradingView",
 "U.Today"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797621352.0,
 "tgtext": "",
 "title": "GALA price plunges 22% as suspected bridge exploit mints 1.4 billion tokens",
@@ -2743,7 +2730,7 @@
 "The Block",
 "TradingView"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797623404.0,
 "tgtext": "",
 "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -2989,7 +2976,7 @@
 "Bitcoin News",
 "CryptoSlate"
 ],
-"t": 1797637476.5176902,
+"t": 1797638089.347948,
 "t0": 1797628216.0,
 "tgtext": "",
 "title": "Aave\u2019s 6,000 ETH windfall from December\u2019s crash could help erase debt from an April exploit",
@@ -3061,14 +3048,12 @@
 },
 "probs": {
 "0e56605c2fe4": 0.016,
-"10399d654c82": 0.116,
 "17799c5e4e60": 0.024,
 "1bee31213b37": 0.032,
 "249bddbd60ad": 0.224,
 "26d5586af07f": 0.02,
 "35a056df1e80": 0.095,
-"39607f140bba": 0.363,
-"3a31463faf5b": 0.008,
+"39607f140bba": 0.129,
 "4b7a36a16569": 0.034,
 "4bce5abd11e0": 0.209,
 "4ce6bbd2b0b5": 0.009,
@@ -3080,8 +3065,9 @@
 "8634e742c8ff": 0.198,
 "922187641653": 0.475,
 "93de1b327eb0": 0.02,
+"a7a74a3adccd": 0.03,
 "ac0696969623": 0.292,
-"af4e9889532f": 0.518,
+"af4e9889532f": 0.438,
 "b1f2f6164999": 0.111,
 "b8bb6ff00af2": 0.047,
 "bb32bd41d9d8": 0.012,
@@ -3093,10 +3079,11 @@
 "cf08e3c5f9e4": 0.058,
 "d51a4e37ff3d": 0.015,
 "d66e39e546e8": 0.034,
-"da96802ad895": 0.038,
+"da96802ad895": 0.021,
 "e26302931cef": 0.148,
 "e3638e1a4eb4": 0.027,
 "ea21f5c7d64a": 0.057,
+"ea4165eb1c93": 0.034,
 "ebf9354b2d80": 0.564,
 "f0ab5c1b62d4": 0.017,
 "fbd45ae90291": 0.613
@@ -4508,63 +4495,63 @@
 [
 "701498b78227",
 0,
-324,
+334,
 1
 ],
 [
 "fbd45ae90291",
 61,
-154,
+165,
 2
 ],
 [
 "ebf9354b2d80",
-47,
-235,
+46,
+245,
 4
+],
+[
+"922187641653",
+10,
+258,
+2
 ],
 [
 "af4e9889532f",
 24,
-13,
+23,
 1
-],
-[
-"922187641653",
-11,
-248,
-2
 ],
 [
 "cb68ad3c4d8f",
-74,
-269,
+72,
+279,
 4
-],
-[
-"39607f140bba",
-10,
-155,
-1
 ],
 [
 "ac0696969623",
 50,
-99,
+109,
 2
 ],
 [
 "1ca94952a6cc",
-8,
-255,
+7,
+265,
 1
 ],
 [
 "26334770d323",
 0,
-320,
+330,
 1
+],
+[
+"249bddbd60ad",
+60,
+295,
+3
 ]
 ],
-"top_at": 1797637476.5176902
+"top_at": 1797638089.347948
 }
