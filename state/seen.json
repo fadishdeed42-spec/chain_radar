@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797503015.8229141,
 1797509407.8651245,
 1797515248.0130706,
 1797517396.8067183,
@@ -15,7 +14,8 @@
 1797538563.5821154,
 1797570673.5733128,
 1797582349.4553542,
-1797589218.1117575
+1797589218.1117575,
+1797590751.0698128
 ],
 "menu": {
 "028a3c200c1c": {
@@ -485,7 +485,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797588116.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-19\n\n\nHK Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders on HK stocks. \n- System Upgrade Window: 2026-12-19 11:50 (UTC) - 2026-12-19 16:30 (UTC)\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-19",
@@ -1375,21 +1375,6 @@
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSU82eFlfUFN3VzhXWTRSUmVPX005Qlg0QkRnNmo3S1F0aU5pZURxZ1ZIbnRrMGZrSjB4Z2FnYTZfa2ktMU05VG9zXzNpMzVRbmdSM293VW82REFMRDNURU1JaUxUVzlwNE9kcHFqdmtHVDB4N1NFdGUwWjQ2SF9hdWVXM3pFM3hjSlp4bmtMc1VXWDRkSEl5NWswSUx4TzhZ?oc=5",
 "urls": []
 },
-"66fd296f3ec4": {
-"coin": "bitcoin",
-"src": "TradingView",
-"srcs": [
-"Bitcoin Foundation",
-"CryptoRank",
-"TradingView"
-],
-"t": 1797417754.1477952,
-"t0": 1797397920.0,
-"tgtext": "",
-"title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObm9sWFZZc0lGRGoxZFVZckxyTWpXLURKb2J4OEdLc25kQjVVN0tmaEZhZGNQbTlpeE1vU3hYMkw3MVA1MGdxbHlCNndnNUZaTy1VNVNQWkp1MDUtVFBGMEp3Q3BhOWtPRGJEU2tOU3lQMGNLZUVzV2lHalR5U2l2SjZGb1Npb3NvSjhnSUJNZE9nYzhEbXdXYVh2RWxZajU3QkszdW04TVI5eG1VRXlwMEtMQlAzd2ZQMTBWa2dUdFRGa25SRjI3NmdjWVctNUE?oc=5",
-"urls": []
-},
 "671b9dd3a8bc": {
 "coin": "tether",
 "src": "Cryptonews.net",
@@ -1563,7 +1548,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797570195.0,
 "tgtext": "\ud83d\udea8 TODAY: Sui co-founder Adeniyi Abiodun says he plans to launch a post-quantum bank account for AI agents, with FDIC-like insurance, in Q1.\n\nNews | Markets | YouTube",
 "title": "TODAY: Sui co-founder Adeniyi Abiodun says he plans to launch a post-quantum bank account for AI agents, with FDIC-like insurance, in Q1.",
@@ -1632,7 +1617,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797588812.0,
 "tgtext": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026\n\nForward Industries (NASDAQ: FWDI), the world\u2019s largest Solana treasury firm, reported a preliminary net loss of $548 million for fiscal 2026. Its SOL and SOL equivalent holdings fell 2.9% from November 9 to 8.48 million as of December 11, representing approximately 1.4% of SOL\u2019s circulating supply. The company also refinanced its $177.5 million margin loan from Galaxy Digital to reduce the risk of forced SOL sales. Total institutional debt stood at $201.4 million. \u2014 link",
 "title": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026",
@@ -2065,7 +2050,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797570342.0,
 "tgtext": "A mystery $ETH buyer has spent $32M across 10 wallets to buy 22,661 $ETH at an average price of $1,412 over the past 3 days.\n\nhttps://arkm.com/explorer/entity/323e1d89-ebb0-4d8a-a602-0f30c17095dc",
 "title": "A mystery ETH buyer has spent $32M across 10 wallets to buy 22,661 ETH at an average price of $1,412 over the past 3 days.",
@@ -2179,6 +2164,21 @@
 "title": "Bitcoin Reclaims $45,000 as Whales Add 46K BTC Despite ETF Outflows",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0RPNzl1Q2JzY2dVSlZpajZmeXo4b0VCNmdRdko2N1V1aDV1amJhNFFFQU52TE9tWHlJdDZKX0E5SGlZWHo5dWtBMl9yR19sbDFvNEZoVmF4TExuZjgzbHNKT184dDFIMGE0NzhCNkVJaG5EajU4bWdUSnRYbHM4MDZGVW5TVUtuUjBYUzgwb21SN0tFVzJR?oc=5",
 "urls": []
+},
+"a57b07e8aa9b": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"The Block"
+],
+"t": 1797591054.9637513,
+"t0": 1797590520.0,
+"tgtext": "",
+"title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnEycllkMS1mSEZQMHlFRkxJeW9HUFYxS09CWXp0SDd3NlpCZy1YejhHWTQtWlRReXBjR3p5TmwtTmFEUU9WMWdJYjFiVjViUl9JRFdlMHZjcC1XZ1lGWjdaMTFkdTBELXUzV2k2QmVrd2V6OU8tNm9ibXhKbWF1cmNOSFFpOTE5T2FTaG5UNGVnTUJpTEU2d0hvTG5XRlpoX3VscEhkMVVqUzhpTXo3Y3R2dnpEdi0tbDVRc1Zja2ZrWVpReDJBdzV0UFU1TDh0bmxuN0NGNzNKQ3JIWXhCNEFZek1JZw?oc=5",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+]
 },
 "a5a15cbe824f": {
 "coin": "",
@@ -2667,7 +2667,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797572496.0,
 "tgtext": "This whale made $13M shorting $ANT(Anthropic) on Hyperliquid \u2014 and has now given almost all of it back.\n\nWhen $ANT dropped to ~$80 after the IPO, the whale's profit peaked at $13.01M.\n\nSince Dec 9, the whale has shorted another 160,407 $ANT($19.8M) at $120\u2013$127.\n\nBut $ANT kept rising to $137.85, and the 295,404 $ANT($40.7M) short is now down $7.39M.\n\nTotal profit has shrunk to $1.44M.\n\nhttps://hypurrscan.io/address/0xecc846a664e910103c179827dd23fea82cfcd8ce",
 "title": "This whale made $13M shorting ANT(Anthropic) on Hyperliquid \u2014 and has now given almost all of it back.",
@@ -2741,7 +2741,7 @@
 "Cryptonews.net",
 "TechBullion"
 ],
-"t": 1797590139.9529452,
+"t": 1797591054.9637513,
 "t0": 1797572268.0,
 "tgtext": "",
 "title": "Ether Climbs 10% as SEC Staff Eases DeFi Lending Rules; Bitcoin Reclaims $45,000",
@@ -2817,7 +2817,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797583709.0,
 "tgtext": "\ud83c\udde6\ud83c\uddea JUST IN: Bitget secures a full VASP license from Dubai\u2019s VARA.\n\nThe exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals.\n\nNews | Markets | YouTube",
 "title": "Bitget secures a full VASP license from Dubai\u2019s VARA.",
@@ -3219,7 +3219,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797582066.0,
 "tgtext": "South Korean Court Upholds 4-Year Sentence for KOL in Landmark Pump fun DEX Rug Pull Case\n\nAccording to Digital Asset, the Seoul High Court on December 18 upheld a four-year prison sentence and a $166,700 forfeiture order against crypto influencer EtherFather. He and two accomplices launched the Solana-based memecoin CATFI via Pump fun in early 2025, misled investors through false promotional claims, and dumped holdings representing 54% of the token supply. The scheme generated over $299,000 in illicit profits and caused approximately $673,000 in losses to around 200 investors. It marks South Korea\u2019s first fraudulent trading prosecution under the Virtual Asset User Protection Act and its first criminal prosecution involving a DEX rug pull. \u2014 link",
 "title": "South Korean Court Upholds 4-Year Sentence for KOL in Landmark Pump fun DEX Rug Pull Case",
@@ -3245,7 +3245,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797590443.6609876,
+"t": 1797591054.9637513,
 "t0": 1797587621.0,
 "tgtext": "This guy bought 2,444 $ETH ($2.81M) near the bottom at $1,149 in June and December 2022.\n\nAt the peak, he was up nearly $9M.\n\nBut he didn't sell.\n\nNow that $ETH has dropped to $1,400, he finally lost patience and deposited all 2,443 $ETH ($3.55M) into #CoinbasePrime.\n\nHe's now up only $740K.\n\nhttps://arkm.com/explorer/address/0x7414c62dE8A06Af170F6055480FD54DC01053062",
 "title": "This guy bought 2,444 ETH ($2.81M) near the bottom at $1,149 in June and December 2022.",
@@ -3289,38 +3289,38 @@
 "1735cfe3e3df": 0.071,
 "1be8a21751fe": 0.081,
 "2994037cc99c": 0.529,
+"2de378ee3d41": 0.017,
+"3aa307510e53": 0.038,
 "418416f4ab68": 0.025,
-"51d7c46b877d": 0.037,
+"593a3d1aa4f7": 0.04,
 "598296b4dff0": 0.081,
+"59f96909c940": 0.047,
 "69b8784d7ef1": 0.26,
-"73a5002b9b03": 0.038,
 "78f7a83e386d": 0.189,
-"7a45719de22d": 0.483,
+"7a45719de22d": 0.414,
 "83776372e407": 0.054,
 "84518ac5ed19": 0.04,
+"8a6bc9516c12": 0.11,
 "8ba92b230037": 0.033,
 "92aee05a991e": 0.044,
 "9a2f109ed1dc": 0.214,
-"9a8f856aaa3f": 0.077,
 "9e9c62209e2b": 0.054,
-"a08ac0940789": 0.081,
+"a57b07e8aa9b": 0.777,
 "b10430a3de2a": 0.13,
 "b122c608d879": 0.039,
 "b4292ded22ae": 0.08,
+"c059c84d7da4": 0.053,
 "c37f6cf76f6b": 0.038,
-"c4ed15f74e71": 0.036,
+"c4ed15f74e71": 0.02,
 "c9a4822fe41a": 0.102,
 "cc656fbf6194": 0.078,
 "cdb13b6b135e": 0.739,
-"d056f3acbba8": 0.258,
-"d34d078379b6": 0.121,
+"d34d078379b6": 0.348,
 "d899e069a60c": 0.379,
 "dc09e7c83ef1": 0.124,
 "de1628af9d50": 0.097,
 "e484b28f13df": 0.038,
 "f11387df212b": 0.198,
-"f1c280a7534a": 0.106,
-"f4eb4200c04f": 0.044,
 "f8b3d1309a86": 0.26,
 "fa0e79f4e24f": 0.326,
 "fd2d2ca9d87e": 0.737
@@ -4728,6 +4728,31 @@
 "solana",
 "treasury"
 ]
+},
+{
+"e": [
+"four"
+],
+"k": [],
+"t": 1797590751.0698128,
+"u": [
+"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnEycllkMS1mSEZQMHlFRkxJeW9HUFYxS09CWXp0SDd3NlpCZy1YejhHWTQtWlRReXBjR3p5TmwtTmFEUU9WMWdJYjFiVjViUl9JRFdlMHZjcC1XZ1lGWjdaMTFkdTBELXUzV2k2QmVrd2V6OU8tNm9ibXhKbWF1cmNOSFFpOTE5T2FTaG5UNGVnTUJpTEU2d0hvTG5XRlpoX3VscEhkMVVqUzhpTXo3Y3R2dnpEdi0tbDVRc1Zja2ZrWVpReDJBdzV0UFU1TDh0bmxuN0NGNzNKQ3JIWXhCNEFZek1JZw?oc=5",
+"https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+],
+"w": [
+"$92",
+"addresses",
+"bitcoin",
+"btc",
+"decade",
+"dormant",
+"first",
+"four",
+"million",
+"move",
+"nearly",
+"time"
+]
 }
 ],
 "stories": {},
@@ -4736,63 +4761,63 @@
 [
 "9f4cc2960f72",
 0,
-335,
+345,
+1
+],
+[
+"a57b07e8aa9b",
+24,
+9,
 1
 ],
 [
 "769ca10daf31",
 0,
-337,
+348,
 1
 ],
 [
 "cdb13b6b135e",
-9,
-299,
+7,
+309,
 1
 ],
 [
 "fd2d2ca9d87e",
 16,
-47,
+57,
 1
 ],
 [
 "2994037cc99c",
 18,
-39,
+49,
 1
 ],
 [
 "7a45719de22d",
 16,
-27,
+37,
 1
 ],
 [
 "d899e069a60c",
 10,
-112,
+122,
 1
+],
+[
+"d34d078379b6",
+27,
+313,
+3
 ],
 [
 "fa0e79f4e24f",
 10,
-140,
-1
-],
-[
-"f8b3d1309a86",
-36,
-302,
-2
-],
-[
-"69b8784d7ef1",
-13,
-219,
+150,
 1
 ]
 ],
-"top_at": 1797590443.6609876
+"top_at": 1797591054.9637513
 }
