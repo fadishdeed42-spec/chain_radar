@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797517396.8067183,
 1797520164.461586,
 1797520779.2174842,
 1797523544.2848995,
@@ -15,7 +14,8 @@
 1797589218.1117575,
 1797590751.0698128,
 1797597837.3175106,
-1797601883.6255097
+1797601883.6255097,
+1797604038.196969
 ],
 "menu": {
 "028a3c200c1c": {
@@ -657,7 +657,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797601665.0,
 "tgtext": "Abraxas Capital deposited 22,590 $ETH ($32.5M) into #Binance an hour ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
 "title": "Abraxas Capital deposited 22,590 ETH ($32.5M) into Binance an hour ago.",
@@ -670,7 +670,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797602145.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China-based researcher says OpenAI's GPT-6.3 Astra helped him discover a theoretical way to crack the cryptography securing Bitcoin.\n\n\"I don't expect my work to have any immediate practical impact on the elliptic curve cryptography in use today.\"\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China-based researcher says OpenAI's GPT-6.3 Astra helped him discover a theoretical way to crack the cryptography securing Bitcoin.",
@@ -1587,19 +1587,6 @@
 "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"8138bc57e0d6": {
-"coin": "",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1797430741.2209575,
-"t0": 1797409205.0,
-"tgtext": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.\n\nHe's now up $91.6K, with a 137.15% return!\n\nhttps://www.asterdex.com/en/explorer/address/0xaa48741832f7c8B967578109E9756783B6695a8E",
-"title": "This \"$88 ANT bottom buyer\" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.",
-"url": "https://t.me/lookonchainchannel/11635",
-"urls": []
-},
 "81790e4c8863": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -1651,22 +1638,6 @@
 "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
 "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"825f58d43f6e": {
-"coin": "",
-"src": "WEEX",
-"srcs": [
-"CCN.com",
-"Crypto News",
-"Securities.io",
-"WEEX"
-],
-"t": 1797431048.4644613,
-"t0": 1797414668.0,
-"tgtext": "",
-"title": "SEC Issues No-Action Letter to WisdomTree, Approving On-Chain Trading of Tokenized ETFs",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckhTRFpCZzVWcVVhNXJvQllHcHhRNHBCYjlNcUNlcU9RczFpZzNWcWwwMU5tSC13Q2UxTlM1NXY1RXlSeFktTE9STGNfTEJBYjlPMlJIVDhvT053S2pWTTJtTmtLVXpVVjNERC1zQ0JDZTlHelJHSUp3blVPMElsMTc1T1VzdUM2NkVtQmlvRnFQaHB1cktkY25qLV8weldNN0JsQTF5Qjc1NjRrZm9jT0QzakRzSGpfbUpjeEdZQ1k4WUhpMzZyTjRoMi10UmE1RDRsUUxpNXFnMkNR?oc=5",
-"urls": []
 },
 "83e2429563ef": {
 "coin": "ethereum",
@@ -1759,6 +1730,19 @@
 "tgtext": "Highlight Clip: Nic Carter: We Are Leaving the Golden Age of Cryptography Behind\n\nNic Carter: We Are Leaving the Golden Age of Cryptography Behind\n\nCastle Island Ventures founding partner Nic Carter told threadguy on December 7 that elliptic curve cryptography, used for 25 years, is among cryptography's greatest inventions, offering compact signatures and signature aggregation. He lamented the end of cryptography's \"golden age.\" Carter explained that quantum computers can exploit mathematical structures in elliptic curves, while hashes lack similar structures, making hash-based signatures a promising quantum-resistant alternative. However, these signatures are much larger and lack useful features. Some schemes also require tracking signing states and may expose key material if used incorrectly. \u2014 link",
 "title": "Highlight Clip: Nic Carter: We Are Leaving the Golden Age of Cryptography Behind",
 "url": "https://t.me/wublockchainenglish/27198",
+"urls": []
+},
+"8d3bf6185288": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797604038.196969,
+"t0": 1797603311.0,
+"tgtext": "JUST IN: \ud83c\uddf2\ud83c\udde8 Monaco passes bill allowing approved banks and investment firms to offer Bitcoin and crypto investment advice to wealthy clients.\n\n@WatcherGuru",
+"title": "\ud83c\uddf2\ud83c\udde8 Monaco passes bill allowing approved banks and investment firms to offer Bitcoin and crypto investment advice to wealthy clients.",
+"url": "https://t.me/WatcherGuru/16863",
 "urls": []
 },
 "8d4de5e267a2": {
@@ -2091,7 +2075,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797590520.0,
 "tgtext": "",
 "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
@@ -2199,6 +2183,19 @@
 "url": "https://t.me/binance_announcements/9252",
 "urls": []
 },
+"ab16fb47406a": {
+"coin": "usd1-wlfi",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797604038.196969,
+"t0": 1797603489.0,
+"tgtext": "CZ Calls Bloomberg\u2019s $2 Billion USD1 Report Misleading, Says Conversion Happened Long Ago\n\nBinance founder CZ said he converted the USD1 he received into other assets long ago, responding to a report that he exchanged $2 billion in USD1 for Bitcoin and other assets. He said he does not hold stablecoins or fiat long term, described the report\u2019s framing as misleading, and reaffirmed his support for major stablecoins, tokenized assets and crypto. Bloomberg previously reported, citing CZ\u2019s spokesperson, that he converted $2 billion in USD1 received from Abu Dhabi investment firm MGX into Bitcoin and other assets. \u2014 link",
+"title": "CZ Calls Bloomberg\u2019s $2 Billion USD1 Report Misleading, Says Conversion Happened Long Ago",
+"url": "https://t.me/wublockchainenglish/27205",
+"urls": []
+},
 "ac8642983ff7": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -2232,6 +2229,20 @@
 "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966"
 ]
 },
+"ae72a3b15bb5": {
+"coin": "",
+"src": "bloomingbit",
+"srcs": [
+"BeInCrypto",
+"bloomingbit"
+],
+"t": 1797604038.196969,
+"t0": 1797588000.0,
+"tgtext": "",
+"title": "Aave Weighs Up to $53 Million to Help Cover Losses From KelpDAO Hack",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XTWxYUDE3a254bUJRS1hmN2NzZHFuS0Q1NG11dGpEcVBlSEt4a0ZPZVAyTGh6ZUJ4YTY2UnZvTDVpa1d0X1FacW90dTNOd3A4c2hJLQ?oc=5",
+"urls": []
+},
 "afa748581181": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2264,7 +2275,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797595485.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\udde6\ud83c\uddee\ud83c\uddf3 Canada to invest $250,000,000,000 in India over the next 15 years.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\udde6\ud83c\uddee\ud83c\uddf3 Canada to invest $250,000,000,000 in India over the next 15 years.",
@@ -2719,7 +2730,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797583709.0,
 "tgtext": "\ud83c\udde6\ud83c\uddea JUST IN: Bitget secures a full VASP license from Dubai\u2019s VARA.\n\nThe exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals.\n\nNews | Markets | YouTube",
 "title": "Bitget secures a full VASP license from Dubai\u2019s VARA.",
@@ -2869,19 +2880,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qYkJ4Z0RBdWdZeE1aOTV0R2REcV94OWtxSkdBdjVjMFpuYnhrMkdnbF9KN29pdG4ydVNGOE9IRVo1VUc1U1hKVnRiREFlMHlHdkdfVGFoRkwydw?oc=5",
 "urls": []
 },
-"e5e1043c3fab": {
-"coin": "",
-"src": "Incrypted",
-"srcs": [
-"Incrypted"
-],
-"t": 1797430741.2209575,
-"t0": 1797415552.0,
-"tgtext": "",
-"title": "The US Treasury has imposed sanctions on a provider that supplied internet access to crypto scammers",
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNHZOSEE3eUNHR0Jma19ZbmZUTFVsSHgxVnROVzhHQTJXdkU1QUpjbzBKb1NZU3pLaDdnbkJPd0Y2bGN3MHZFM05XZkhWanpraDVxRTlIT1Jpd1k0cUZUQlBoMnZCcmx2SnVBSWpmQTJUTzZsMVM0U0tvQkRwc0N5M1hBSlJfU3MtWmIwRkFtUXRqRDBSVmN4T1dacjhoSld4V005TUEzNjJ6eFFFRWkydGJ3Vk5selB0Y1U5ZVVoN0lRUzVFanc?oc=5",
-"urls": []
-},
 "e63039e346fc": {
 "coin": "",
 "src": "Crypto Briefing",
@@ -2978,7 +2976,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797597479.0,
 "tgtext": "\ud83d\udd25 HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d\n\nNews | Markets | YouTube",
 "title": "HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d",
@@ -3177,7 +3175,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797603423.3879669,
+"t": 1797604038.196969,
 "t0": 1797587621.0,
 "tgtext": "This guy bought 2,444 $ETH ($2.81M) near the bottom at $1,149 in June and December 2022.\n\nAt the peak, he was up nearly $9M.\n\nBut he didn't sell.\n\nNow that $ETH has dropped to $1,400, he finally lost patience and deposited all 2,443 $ETH ($3.55M) into #CoinbasePrime.\n\nHe's now up only $740K.\n\nhttps://arkm.com/explorer/address/0x7414c62dE8A06Af170F6055480FD54DC01053062",
 "title": "This guy bought 2,444 ETH ($2.81M) near the bottom at $1,149 in June and December 2022.",
@@ -3217,44 +3215,44 @@
 },
 "probs": {
 "0037534bd8d2": 0.324,
+"05abf9e36a3e": 0.127,
 "087e13189c92": 0.202,
-"1be8a21751fe": 0.284,
-"219ee67e22e2": 0.088,
+"110c02c51066": 0.168,
+"12d80d03aac3": 0.057,
+"1be8a21751fe": 0.175,
+"1e4aad4da7c2": 0.173,
 "22c4f40ae37a": 0.044,
 "258285d20e6a": 0.305,
 "2e4fe823aff1": 0.094,
-"320eb17f58a2": 0.097,
-"355457e9a6bf": 0.979,
+"355457e9a6bf": 0.99,
+"393b02185f02": 0.26,
+"3ca54e168e72": 0.155,
 "4baa971d9dfb": 0.144,
 "690153644b23": 0.089,
-"71373b5a693c": 0.224,
-"7b5a9fa37145": 0.148,
 "7e29d5571e48": 0.342,
 "84518ac5ed19": 0.158,
 "848bcaba0b49": 0.07,
 "8700309bf4f4": 0.029,
 "97d1c0242cc8": 0.024,
 "9e9c62209e2b": 0.049,
-"a1d624aa6c5a": 0.04,
-"a22aae3ad75b": 0.048,
 "a3d0ecccc170": 0.228,
 "a57b07e8aa9b": 0.757,
+"ab16fb47406a": 0.842,
 "acb8869f77f0": 0.025,
 "acf19e27f6db": 0.132,
-"aec9e86c01ee": 0.039,
-"b0ed0faed8bb": 0.645,
-"b4a4c1b54b71": 0.112,
-"b7ab3ee9350b": 0.442,
+"ae72a3b15bb5": 0.679,
+"b7ab3ee9350b": 0.445,
+"c059c84d7da4": 0.214,
 "c8238654f2a9": 0.144,
-"ce1e65d148b7": 0.03,
 "d1b3d4bfcdd2": 0.066,
+"d332913890ca": 0.099,
 "d774f0c79203": 0.047,
-"d7e0308b2644": 0.077,
 "d9108380335a": 0.09,
-"de1628af9d50": 0.067,
-"ebe028cb7284": 0.158,
+"de1628af9d50": 0.037,
+"de7dd4043691": 0.163,
+"df8cef32abf3": 0.48,
 "ec1a5490cfe8": 0.641,
-"fa0e79f4e24f": 0.765,
+"eccae7c2f2ba": 0.086,
 "fe725d432904": 0.217
 },
 "sent": [
@@ -4643,6 +4641,36 @@
 "eth",
 "hour"
 ]
+},
+{
+"e": [
+"ago",
+"billion",
+"bloomberg",
+"calls",
+"conversion",
+"happened",
+"long",
+"misleading",
+"usd1"
+],
+"k": [],
+"t": 1797604038.196969,
+"u": [
+"https://t.me/wublockchainenglish/27205"
+],
+"w": [
+"ago",
+"billion",
+"bloomberg",
+"calls",
+"conversion",
+"happened",
+"long",
+"misleading",
+"report",
+"usd1"
+]
 }
 ],
 "stories": {},
@@ -4651,63 +4679,63 @@
 [
 "355457e9a6bf",
 24,
-29,
+40,
+1
+],
+[
+"8d3bf6185288",
+10,
+12,
+1
+],
+[
+"ab16fb47406a",
+33,
+9,
 1
 ],
 [
 "39b79aa040b2",
 10,
-21,
+32,
 1
 ],
 [
 "fd2d2ca9d87e",
-5,
-263,
+4,
+274,
 1
-],
-[
-"fa0e79f4e24f",
-25,
-356,
-3
 ],
 [
 "a57b07e8aa9b",
-12,
-215,
+10,
+225,
 1
+],
+[
+"ae72a3b15bb5",
+40,
+267,
+2
 ],
 [
 "b0ed0faed8bb",
 10,
-132,
+143,
 1
 ],
 [
 "ec1a5490cfe8",
 20,
-99,
+109,
 1
 ],
 [
 "d899e069a60c",
 0,
-329,
+339,
 1
-],
-[
-"7a45719de22d",
-8,
-244,
-1
-],
-[
-"b7ab3ee9350b",
-27,
-239,
-2
 ]
 ],
-"top_at": 1797603423.3879669
+"top_at": 1797604038.196969
 }
