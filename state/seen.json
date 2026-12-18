@@ -56,7 +56,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797541484.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $2.2 trillion added to the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $2.2 trillion added to the US stock market today.",
@@ -96,7 +96,7 @@
 "srcs": [
 "scanx.trade"
 ],
-"t": 1797552052.049761,
+"t": 1797552359.0904794,
 "t0": 1797535515.0,
 "tgtext": "",
 "title": "Robinhood stock falls on insider trading charges, stalled crypto bill",
@@ -776,7 +776,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797549044.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3\ud83c\uddfa\ud83c\uddf8 Chinese AI hacking weapon 'ARTEX' breaches 81 US government servers in cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3\ud83c\uddfa\ud83c\uddf8 Chinese AI hacking weapon 'ARTEX' breaches 81 US government servers in cyberattack.",
@@ -988,10 +988,9 @@
 "coin": "bitcoin",
 "src": "The Crypto Times",
 "srcs": [
-"Investing.com UK",
 "The Crypto Times"
 ],
-"t": 1797547773.4646535,
+"t": 1797552662.719276,
 "t0": 1797534235.0,
 "tgtext": "",
 "title": "Bitcoin Price Jumps 8.5% to $46,296 as Short Liquidations Top $193M",
@@ -1203,7 +1202,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797544575.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 New York City becomes first US city to regulate Amazon $AMZN delivery operations.\n\nEarlier this week, Amazon threatened to move its delivery operations outside New York City and charge customers up to $5 extra per order if the Mamdani-backed bill passed.\n\nAmazon also warned the legislation could cost the city 5,000 jobs.\n\nToday, the NYC Council passed the bill in a 41\u20138 vote. Mayor Zohran Mamdani is expected to sign it into law.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 New York City becomes first US city to regulate Amazon AMZN delivery operations.",
@@ -1307,6 +1306,22 @@
 "urls": [
 "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
 "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+]
+},
+"62f0d174e4c4": {
+"coin": "ethereum",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"NewsCord"
+],
+"t": 1797552662.719276,
+"t0": 1797537906.0,
+"tgtext": "",
+"title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+"url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"urls": [
+"https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "63814332f1bb": {
@@ -1609,6 +1624,19 @@
 "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"7948ad92d688": {
+"coin": "ethereum",
+"src": "Cryptopolitan",
+"srcs": [
+"Cryptopolitan"
+],
+"t": 1797552662.719276,
+"t0": 1797541831.0,
+"tgtext": "",
+"title": "Aave DAO to spend nearly all its ETH to clear debt from April rsETH hack",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYk9YbjdEOGIxYkpFWFlMRVlTSEFSMFRPTlktTWFOYS12eWRFNnNqU2d1MVh4c08wNEJVZG93Z2lrVnVyd1VaT0thS1RfSzNSSEg0azZKR2NMRUZDeGtUWWhWeGxKVVV6N0pqWWNPS2NYaHZScUNENTVlRHFEeUVMUw?oc=5",
+"urls": []
+},
 "7ed9ae9529d5": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1865,7 +1893,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797538777.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 UK Prime Minister Andy Burnham urges citizens to keep cash at home in case AI cyberattacks prevent them from accessing their bank accounts.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 UK Prime Minister Andy Burnham urges citizens to keep cash at home in case AI cyberattacks prevent them from accessing their bank accounts.",
@@ -2061,26 +2089,6 @@
 "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
 ]
 },
-"9e413abc848c": {
-"coin": "",
-"src": "bloomingbit",
-"srcs": [
-"BigGo Finance",
-"Bitcoin News",
-"CNBC",
-"Cointelegraph",
-"Crypto News"
-],
-"t": 1797379855.0392702,
-"t0": 1797358463.0,
-"tgtext": "",
-"title": "WisdomTree Opens Door to ETF Tokenization With SEC No-Action Letter, Targeting $16.17 Trillion US Market",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5YTVmUkVpRkpvWEJaOGVBSl8teldIeXRfU3JjWmZKUTRxWmI4VG9lZks3M0w1b1VxLTNCZ3ZKcXpjX1VuZ3drM3lrMDN0a2N0TE41Rg?oc=5",
-"urls": [
-"https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
-]
-},
 "9e6092afad06": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -2256,7 +2264,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797552052.049761,
+"t": 1797552359.0904794,
 "t0": 1797534528.0,
 "tgtext": "",
 "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
@@ -2431,7 +2439,7 @@
 "srcs": [
 "Blockchain News"
 ],
-"t": 1797551441.233489,
+"t": 1797552662.719276,
 "t0": 1797540540.0,
 "tgtext": "",
 "title": "Crypto Theft Reaches Record $10 Billion in 2026, Led by Binance Hack",
@@ -2602,17 +2610,18 @@
 },
 "be3b9c9685ab": {
 "coin": "",
-"src": "Decrypt",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "Decrypt",
 "Seeking Alpha",
 "bloomingbit"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797541611.0,
-"tgtext": "",
-"title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-"url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: Jack Dorsey's Block Inc. agrees to pay $964M to settle DOJ charges over Cash App's anti-money laundering failures.\n\nNews | Markets | YouTube",
+"title": "Jack Dorsey's Block Inc. agrees to pay $964M to settle DOJ charges over Cash App's anti-money laundering failures.",
+"url": "https://t.me/cointelegraph/73994",
 "urls": [
 "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
 ]
@@ -2890,19 +2899,6 @@
 "url": "https://t.me/lookonchainchannel/11646",
 "urls": []
 },
-"e169ae39b523": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797379855.0392702,
-"t0": 1797358501.0,
-"tgtext": "\u26a1\ufe0f LATEST: OpenAI CEO Sam Altman says federal AI safety regulations should target models during development, not just deployment, per POLITICO. \n\nAltman is calling for common limits on AI capabilities and standardized testing across all companies.\n\nNews | Markets | YouTube",
-"title": "OpenAI CEO Sam Altman says federal AI safety regulations should target models during development, not just deployment, per POLITICO.",
-"url": "https://t.me/cointelegraph/73946",
-"urls": []
-},
 "e1f17a5389ba": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -3058,7 +3054,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797552052.049761,
+"t": 1797552662.719276,
 "t0": 1797538201.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump says he is disappointed so far with Kevin Warsh\u2019s performance as Fed chair.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says he's disappointed with Fed Chair Kevin Warsh so far.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "President Trump says he is disappointed so far with Kevin Warsh\u2019s performance as Fed chair.",
@@ -3279,112 +3275,47 @@
 },
 "probs": {
 "008dfec7c13e": 0.055,
-"02e93aaf354f": 0.655,
 "02f4a9cdb362": 0.039,
-"17c5029ea298": 0.097,
-"186c507e620a": 0.033,
-"24891aa6a617": 0.066,
-"326f8d3f8688": 0.017,
-"3b075ef17e17": 0.02,
-"3be768735a8e": 0.062,
+"0b2c47aa19d8": 0.032,
+"1755f9925074": 0.029,
+"24891aa6a617": 0.075,
+"326f8d3f8688": 0.036,
+"34c3d437110d": 0.166,
+"3b075ef17e17": 0.043,
 "3c3da2013b99": 0.056,
-"3f88f674a892": 0.085,
-"4675f3d12425": 0.041,
+"3e4a45951cc7": 0.091,
+"3f88f674a892": 0.039,
 "4e0fe23edf73": 0.061,
-"4f366d9cb635": 0.118,
+"4f366d9cb635": 0.225,
 "511a041d2848": 0.052,
 "58357b5ce7b8": 0.062,
-"589f6e939f10": 0.145,
-"595a6826c51e": 0.053,
+"589f6e939f10": 0.036,
+"595a6826c51e": 0.024,
 "5a8c08fbb5bf": 0.193,
-"5ac3aed67b2c": 0.414,
-"62f0d174e4c4": 0.111,
-"78f7a83e386d": 0.07,
-"7948ad92d688": 0.061,
-"8855718ea035": 0.024,
+"625ed494f248": 0.037,
+"62f0d174e4c4": 0.213,
+"7948ad92d688": 0.257,
+"82ebf5f9a2ac": 0.091,
+"86121e3e56a7": 0.036,
+"9195e4934a04": 0.076,
 "94e4fef8798a": 0.067,
-"a1a60a13e394": 0.076,
-"a5bdd7484b64": 0.155,
-"b1ef41838013": 0.19,
-"be3b9c9685ab": 0.57,
-"ccb08a2f9c03": 0.008,
-"d01cc660c145": 0.039,
+"b1568d93d6d7": 0.08,
+"b1ef41838013": 0.078,
+"b254fce0f0be": 0.308,
+"be3b9c9685ab": 0.812,
+"d01cc660c145": 0.081,
+"d05d583852d3": 0.086,
+"d409ff85c6ff": 0.029,
+"d6207dd7212a": 0.127,
 "da233cd2d888": 0.026,
-"dc3e5fadbf62": 0.032,
-"ddcb637f5eb8": 0.051,
+"dc3e5fadbf62": 0.057,
 "e72176348095": 0.079,
 "ea04cc032163": 0.101,
 "ecb45974b360": 0.706,
-"f488dfea94d2": 0.111,
-"fb17483d19d2": 0.033,
-"fcbbdb3a4717": 0.041
+"f488dfea94d2": 0.087,
+"fcbbdb3a4717": 0.018
 },
 "sent": [
-{
-"e": [
-"buyers",
-"crash",
-"glassnode",
-"low",
-"near",
-"orders",
-"real",
-"retest",
-"risk",
-"stack",
-"warns"
-],
-"k": [
-"crash"
-],
-"t": 1797374915.7393157,
-"u": [
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDYVh0ZDBlYy1QTk0yM09teEgzbmY2YWdjaWV5b09JajNoM0N4QUphQklkaWttNm8wRE43NTVVbmREYzRnWGRVelE3eUVMcURpRHVlVFVkOU13dw?oc=5",
-"https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWDA0ZTl0OVREM2tQRUR2Vl9RLTRBN1RIYzFNMUxNWHlHUGhkVy1IS0prSTFqUjd6Q3lGVHhVazllS3I5VVB0MWlQalJDQW5QbUNKSzZmWm9EdW1TZW1VcmMzQXhfRndVTWVPM21MRUtvRVY2Y1JkWGVESWoteU56NXFlUkdOdng5Z3RZTkNVWWQwWXRQWnUzSThsX0RtOUoxdE1PejV5dG1OdXJ0WFlleEs3azJuWFdBTVpFQ3pvcHVTVEJPX2NHTHc3QVhtQUVFaG0zTkJPeGdhTU9UdG9YdEROSWhnekJoRnRZRng3alRVZmRVVGh2RFc4RkN2cUU?oc=5",
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5",
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVo2Zjh0YnJwY2NBS0pmQUs0R2ZmbWFON0ZsS2xqRXdQRktDR09OSXYyVkNxMnNLd19zVGNtWnhocmVwd1B6OTVkVFlJNFNXanVvNlY1YnpMZ0VpUlVPZTQ5RnFaOE9pS01JbkNOc3FDNEdfbEt1QUludDV1bWpjOFRhYVRFNzgyR2tjZjQzME8tc0ZNV1RZaE14VElROEgtNVNWZEFEMVpQTW9LYjBvMlBuZw?oc=5"
-],
-"w": [
-"$250m",
-"$40k",
-"bitcoin",
-"buyers",
-"crash",
-"glassnode",
-"low",
-"near",
-"orders",
-"real",
-"retest",
-"risk",
-"stack",
-"warns"
-]
-},
-{
-"e": [
-"peter",
-"schiff"
-],
-"k": [
-"crash"
-],
-"t": 1797378619.472266,
-"u": [
-"https://t.me/WatcherGuru/16799"
-],
-"w": [
-"$25",
-"000",
-"bitcoin",
-"crash",
-"end",
-"peter",
-"predicts",
-"schiff",
-"year"
-]
-},
 {
 "e": [
 "huang",
@@ -4731,71 +4662,109 @@
 "weeks",
 "withdrawals"
 ]
+},
+{
+"e": [
+"app",
+"block",
+"cash",
+"dorsey",
+"inc",
+"jack"
+],
+"k": [
+"legal"
+],
+"t": 1797552662.719276,
+"u": [
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXJfei10WUxhRTlVdUdVTGZGTGt0dHM1ZWlhTGVuQTVqeFN2T3RKYk5yazNTWDE4MVFuV09mc1F2RU03Q0RoaTQzZ0tJdExfelc4RkJOaE1BanZfOUFEVjEzVXNmMEFzb2xzT0hGZGhuRkF4TzR0cnVjTXFhNzZvelZGcmF0UFZjbWFYNGlMZm1RVEpqVGZYcUJvM2x6NmJuVGdDVmRqdw?oc=5",
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsWkE1RVVZUDBkamJKNjFubXJzVHVYaWxPU3lfeTg0eXVMTGpqOHdnMVhVWjRWakNsVGprQ3NsTm05WVFLU0REbEZ4SkUzNFFjVS1sMA?oc=5",
+"https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+"https://t.me/cointelegraph/73994"
+],
+"w": [
+"$964m",
+"agrees",
+"anti",
+"app",
+"block",
+"cash",
+"charges",
+"doj",
+"dorsey",
+"failures",
+"inc",
+"jack",
+"laundering",
+"money",
+"pay",
+"settle"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"be3b9c9685ab",
+79,
+184,
+4
+],
+[
 "ecb45974b360",
-36,
-231,
+34,
+241,
 2
 ],
 [
 "02e93aaf354f",
 10,
-176,
+186,
 1
-],
-[
-"be3b9c9685ab",
-69,
-174,
-3
 ],
 [
 "5ac3aed67b2c",
 10,
-125,
+135,
 1
 ],
 [
 "90e21c25a6a7",
-5,
-221,
+4,
+231,
 1
 ],
 [
 "428e2e3bfe20",
 10,
-50,
+60,
 1
 ],
 [
-"084cc5cbdfcc",
-0,
-276,
+"b254fce0f0be",
+53,
+202,
 1
 ],
 [
-"5a8c08fbb5bf",
-58,
-235,
-5
+"7948ad92d688",
+45,
+181,
+1
 ],
 [
-"b1ef41838013",
+"4f366d9cb635",
+25,
+307,
+1
+],
+[
+"62f0d174e4c4",
 22,
-323,
+246,
 2
-],
-[
-"a5bdd7484b64",
-10,
-292,
-1
 ]
 ],
-"top_at": 1797552052.049761
+"top_at": 1797552662.719276
 }
