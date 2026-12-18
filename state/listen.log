@@ -547,3 +547,4 @@ market 100 news 98 reddit 0 hacks 2
 alerts sent 0
 poll fail ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 poll fail ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+git_sync slow/failed: TimeoutExpired('git pull --rebase -q -X theirs && git push -q', 150)
