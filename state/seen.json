@@ -379,6 +379,23 @@
 "url": "https://t.me/lookonchainchannel/11649",
 "urls": []
 },
+"249bddbd60ad": {
+"coin": "",
+"src": "Decrypt",
+"srcs": [
+"Bloomberg.com",
+"Decrypt",
+"Yahoo Finance"
+],
+"t": 1797635634.1316133,
+"t0": 1797620409.0,
+"tgtext": "",
+"title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+"url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+"urls": [
+"https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+]
+},
 "24d89859935c": {
 "coin": "",
 "src": "Cointelegraph",
@@ -427,7 +444,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797618301.0,
 "tgtext": "\ud83d\udd25 NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.\n\nNews | Markets | YouTube",
 "title": "Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.",
@@ -670,7 +687,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797628191.0,
 "tgtext": "JUST IN: Anthropic $ANT closes above $2 trillion market cap after surging over 12.5% today.\n\n@WatcherGuru",
 "title": "Anthropic ANT closes above $2 trillion market cap after surging over 12.5% today.",
@@ -1383,7 +1400,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797618025.0,
 "tgtext": "\u26a1\ufe0f JUST IN: Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.\n\nNews | Markets | YouTube",
 "title": "Nvidia\u2019s board told Congress it had to bring Jensen Huang back, detailing its interactions with Trump administration officials, per The New York Times.",
@@ -1612,7 +1629,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797628521.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $1.1 trillion added to the US stock market today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $1.1 trillion added to the US stock market today.",
@@ -1761,7 +1778,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797622594.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 IRS grants foreign crypto investors relief from 30% US withholding tax on staking rewards.\n\n@WatcherGuru\n\ud83d\udea8 NEW: The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.\n\nNews | Markets | YouTube",
 "title": "The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.",
@@ -1865,25 +1882,6 @@
 "url": "https://t.me/cointelegraph/73970",
 "urls": []
 },
-"9c682153e540": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Bitcoin Magazine",
-"Cointelegraph",
-"Decrypt",
-"Watcher.Guru"
-],
-"t": 1797462247.1659043,
-"t0": 1797440788.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Justice Department hit by AI cyberattack, exposing federal personnel data.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru\n\ud83d\udea8 ALERT: The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
-"title": "The US Department of Justice has been hit by a wave of AI-powered cyberattacks, according to Forbes.",
-"url": "https://t.me/cointelegraph/73964",
-"urls": [
-"https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-"https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-]
-},
 "9f29a351535e": {
 "coin": "",
 "src": "Altcoin Buzz",
@@ -1986,22 +1984,6 @@
 "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
 "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"a4b44d5b4b38": {
-"coin": "bitcoin",
-"src": "BBN Times",
-"srcs": [
-"BBN Times",
-"Pluang",
-"Realtor.com",
-"www.tokenpost.com"
-],
-"t": 1797462247.1659043,
-"t0": 1797440765.0,
-"tgtext": "",
-"title": "Bitcoin Price Today: BTC Slides Toward $42,500 as ETF Outflows Near $780 Million and Liquidations Top $480 Million",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZGtpc0pKYURLSTdFN29BeDNFbnBGUkNoZVAxMVlmdGJTWkZFVW9hUWo3ZVhCM2l2NFp5NGxDeGh4ZGlyUXhVQlFNcWFvQzQ4a3FHRURPQU13VXdDSkxpNGt3TmZGZk1sc0tWdW9PdFFSZDU3eUc0S25OVEM2Um1sS2Q4ZXh5NU13bDZiM0ZxbW5MdXRxSVFnZDZFWnNpRmZ5NzF2cWlkaWtmYUNuS0djQUxqVjUwOTMyd3doa0NXWkptS2pqbUFoNjlMVFBYdkJpeVBRWlNTMDVtUnIwenc?oc=5",
-"urls": []
 },
 "a509206a8b12": {
 "coin": "bitcoin",
@@ -2125,7 +2107,7 @@
 "Cointelegraph",
 "bloomingbit"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797631548.0,
 "tgtext": "",
 "title": "Binance Halts All Transactions With KuCoin After EU\u2019s 22nd Russia Sanctions Package",
@@ -2227,7 +2209,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797635017.392118,
+"t": 1797635329.5249333,
 "t0": 1797613801.0,
 "tgtext": "\ud83d\udd25 NEW: Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end of 2027 following an NSA warning about AI threats to cryptography, per Reuters.\n\nNews | Markets | YouTube",
 "title": "Microsoft has moved up its deadline to adopt quantum-resistant encryption across critical products and services from 2029 to the end of 2027 following an NSA warning about AI threats to cryptography, per Reuters.",
@@ -2791,7 +2773,7 @@
 "The Block",
 "TradingView"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797623404.0,
 "tgtext": "",
 "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
@@ -2891,7 +2873,7 @@
 "NewsGhana",
 "The Defiant"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797615420.0,
 "tgtext": "",
 "title": "Binance\u2019s $6.3 billion hack puts a fake blockchain startup in the spotlight",
@@ -3021,7 +3003,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797635017.392118,
+"t": 1797635634.1316133,
 "t0": 1797628216.0,
 "tgtext": "",
 "title": "Aave\u2019s 6,000 ETH windfall from December\u2019s crash could help erase debt from an April exploit",
@@ -3093,13 +3075,14 @@
 },
 "probs": {
 "0e56605c2fe4": 0.016,
+"10399d654c82": 0.116,
 "17799c5e4e60": 0.101,
 "1bee31213b37": 0.032,
 "1ca94952a6cc": 0.211,
-"2200c5a754db": 0.012,
 "249bddbd60ad": 0.22,
 "26d5586af07f": 0.02,
 "35a056df1e80": 0.038,
+"39607f140bba": 0.363,
 "3a31463faf5b": 0.008,
 "4b7a36a16569": 0.034,
 "4bce5abd11e0": 0.017,
@@ -3108,9 +3091,9 @@
 "5accd7800875": 0.038,
 "709aa66074da": 0.021,
 "79e3f9391ad3": 0.033,
+"8634e742c8ff": 0.487,
 "922187641653": 0.475,
 "93de1b327eb0": 0.02,
-"a55d2fc76a1d": 0.128,
 "ac0696969623": 0.292,
 "b1f2f6164999": 0.111,
 "b8bb6ff00af2": 0.047,
@@ -3129,7 +3112,6 @@
 "ebf9354b2d80": 0.459,
 "efbaaec30c1d": 0.348,
 "f0ab5c1b62d4": 0.017,
-"f51c5ef327d9": 0.029,
 "f9fbb687e74f": 0.095,
 "fbd45ae90291": 0.399
 },
@@ -4571,65 +4553,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"b1827627ce84",
-0,
-354,
-1
-],
-[
 "701498b78227",
-5,
-283,
+3,
+293,
 1
 ],
 [
 "8634e742c8ff",
 10,
-108,
+119,
 1
 ],
 [
 "922187641653",
-17,
-207,
+16,
+217,
 2
 ],
 [
 "ebf9354b2d80",
-53,
-194,
+51,
+204,
 4
 ],
 [
 "fbd45ae90291",
 45,
-113,
+124,
 1
 ],
 [
 "39607f140bba",
 10,
-114,
+124,
 1
 ],
 [
 "efbaaec30c1d",
-56,
-327,
+55,
+337,
 3
 ],
 [
 "ac0696969623",
-58,
-58,
+50,
+68,
 2
 ],
 [
 "26334770d323",
 0,
-279,
+289,
 1
+],
+[
+"249bddbd60ad",
+66,
+254,
+3
 ]
 ],
-"top_at": 1797635017.392118
+"top_at": 1797635634.1316133
 }
