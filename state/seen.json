@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797515248.0130706,
 1797517396.8067183,
 1797520164.461586,
 1797520779.2174842,
@@ -15,7 +14,8 @@
 1797582349.4553542,
 1797589218.1117575,
 1797590751.0698128,
-1797597837.3175106
+1797597837.3175106,
+1797601883.6255097
 ],
 "menu": {
 "028a3c200c1c": {
@@ -651,6 +651,19 @@
 "url": "https://t.me/lookonchainchannel/11647",
 "urls": []
 },
+"355457e9a6bf": {
+"coin": "ethereum",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797602187.609902,
+"t0": 1797601665.0,
+"tgtext": "Abraxas Capital deposited 22,590 $ETH ($32.5M) into #Binance an hour ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
+"title": "Abraxas Capital deposited 22,590 ETH ($32.5M) into Binance an hour ago.",
+"url": "https://t.me/lookonchainchannel/11669",
+"urls": []
+},
 "39c1c233cadc": {
 "coin": "bitcoin",
 "src": "Watcher.Guru",
@@ -688,21 +701,6 @@
 "tgtext": "Trader 0xcf90, who made $15.76M in profit from two $BTC shorts, is now shorting $BTC for the third time.\n\nHe opened a short on 572.2 $BTC ($25.17M) 1 hour ago at an entry price of $43,770.\n\nhttps://hyperbot.network/trader/0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
 "title": "Trader 0xcf90, who made $15.76M in profit from two BTC shorts, is now shorting BTC for the third time.",
 "url": "https://t.me/lookonchainchannel/11638",
-"urls": []
-},
-"3f8f9ec29f98": {
-"coin": "bitcoin",
-"src": "Cointribune",
-"srcs": [
-"Cointribune",
-"Demokratis.co.id",
-"cwibc.co.id"
-],
-"t": 1797429215.340499,
-"t0": 1797408300.0,
-"tgtext": "",
-"title": "Bitcoin Struggles To Hold $45K As Bulls Face Massive Liquidations",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTRoWGt4Sm1FX1I5TzRsczYxUENScDZBOHowX0hxc3VXM2RaRFBVUHp3NEZ1TjFyYVpHclV6LVpSdC1pQkJ1VnFnRmVFbVFZREE0aUxjT21oekdFWTgxVm5vZjNxWEpwWmZNUzdTMkdqR2tKTkxJYlFnampsZElaSnhJSElDaVVXckJnQV93S1BWYkxuakE0d1E0UWM?oc=5",
 "urls": []
 },
 "428e2e3bfe20": {
@@ -1256,20 +1254,6 @@
 "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"6469aebefac4": {
-"coin": "bitcoin",
-"src": "Pluang",
-"srcs": [
-"Howl.Link",
-"Pluang"
-],
-"t": 1797428908.361767,
-"t0": 1797407670.0,
-"tgtext": "",
-"title": "Bitcoin fell below $56,000 to its lowest level since September 2024 amid stock losses, fund outflows and liquidations.",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb01fMnF5Skc1WkVsbXh2Q1l1WEdPY1BhYW92MmFPclYzbXlScDN3MVc2LXZKeVI5anRGanVxUDRDYk5uWGM1T2ZwQ2ZUQVlfbl93b1drWS1rcUVoVVNlTkQyd3pHQTFPWV9YTWVOYTRRN2JNaVF2TWx4aXpFdUtWQkRGLWhRZw?oc=5",
-"urls": []
-},
 "64a71699eb76": {
 "coin": "",
 "src": "Cryptopolitan",
@@ -1526,7 +1510,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797588812.0,
 "tgtext": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026\n\nForward Industries (NASDAQ: FWDI), the world\u2019s largest Solana treasury firm, reported a preliminary net loss of $548 million for fiscal 2026. Its SOL and SOL equivalent holdings fell 2.9% from November 9 to 8.48 million as of December 11, representing approximately 1.4% of SOL\u2019s circulating supply. The company also refinanced its $177.5 million margin loan from Galaxy Digital to reduce the risk of forced SOL sales. Total institutional debt stood at $201.4 million. \u2014 link",
 "title": "Largest Solana Treasury Firm Forward Industries Reports $548M Net Loss for Fiscal 2026",
@@ -1539,7 +1523,7 @@
 "srcs": [
 "bloomingbit"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797596398.0,
 "tgtext": "",
 "title": "Aave Weighs Up to $53 Million to Help Cover Losses From KelpDAO Hack",
@@ -1552,7 +1536,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797591797.0,
 "tgtext": "",
 "title": "OKX credits regulated derivatives for its European volume surge",
@@ -2096,7 +2080,7 @@
 "The Block",
 "TradingView"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797590520.0,
 "tgtext": "",
 "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
@@ -2269,7 +2253,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797595485.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\udde6\ud83c\uddee\ud83c\uddf3 Canada to invest $250,000,000,000 in India over the next 15 years.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\udde6\ud83c\uddee\ud83c\uddf3 Canada to invest $250,000,000,000 in India over the next 15 years.",
@@ -2383,19 +2367,6 @@
 "tgtext": "\u26a1\ufe0f CZ: \u201cDon't fall for narratives. They want your crypto.\u201d\n\nNews | Markets | YouTube",
 "title": "CZ: \u201cDon't fall for narratives. They want your crypto.\u201d",
 "url": "https://t.me/cointelegraph/73997",
-"urls": []
-},
-"b836901bf4c8": {
-"coin": "",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1797429215.340499,
-"t0": 1797407893.0,
-"tgtext": "General Gordon James (@General6316) is buying $SOL!\n\nHe deposited 10.37M $USDC into Hyperliquid 10 hours ago to buy $SOL.\n\nSo far, he has bought 63,588 $SOL ($3.49M) at $54.86 and has 6.88M $USDC left.\n\nhttps://hypurrscan.io/address/0xda3bb6f56e35ae6c62835a659867d6a370f02e0b#txs",
-"title": "General Gordon James (@General6316) is buying SOL!",
-"url": "https://t.me/lookonchainchannel/11632",
 "urls": []
 },
 "b92987662cde": {
@@ -2739,7 +2710,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797583709.0,
 "tgtext": "\ud83c\udde6\ud83c\uddea JUST IN: Bitget secures a full VASP license from Dubai\u2019s VARA.\n\nThe exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals.\n\nNews | Markets | YouTube",
 "title": "Bitget secures a full VASP license from Dubai\u2019s VARA.",
@@ -2998,7 +2969,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797597479.0,
 "tgtext": "\ud83d\udd25 HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d\n\nNews | Markets | YouTube",
 "title": "HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d",
@@ -3171,7 +3142,7 @@
 "Wu Blockchain",
 "Yahoo Finance"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797582066.0,
 "tgtext": "South Korean Court Upholds 4-Year Sentence for KOL in Landmark Pump fun DEX Rug Pull Case\n\nAccording to Digital Asset, the Seoul High Court on December 18 upheld a four-year prison sentence and a $166,700 forfeiture order against crypto influencer EtherFather. He and two accomplices launched the Solana-based memecoin CATFI via Pump fun in early 2025, misled investors through false promotional claims, and dumped holdings representing 54% of the token supply. The scheme generated over $299,000 in illicit profits and caused approximately $673,000 in losses to around 200 investors. It marks South Korea\u2019s first fraudulent trading prosecution under the Virtual Asset User Protection Act and its first criminal prosecution involving a DEX rug pull. \u2014 link",
 "title": "South Korean Court Upholds 4-Year Sentence for KOL in Landmark Pump fun DEX Rug Pull Case",
@@ -3197,7 +3168,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797601575.3083966,
+"t": 1797602187.609902,
 "t0": 1797587621.0,
 "tgtext": "This guy bought 2,444 $ETH ($2.81M) near the bottom at $1,149 in June and December 2022.\n\nAt the peak, he was up nearly $9M.\n\nBut he didn't sell.\n\nNow that $ETH has dropped to $1,400, he finally lost patience and deposited all 2,443 $ETH ($3.55M) into #CoinbasePrime.\n\nHe's now up only $740K.\n\nhttps://arkm.com/explorer/address/0x7414c62dE8A06Af170F6055480FD54DC01053062",
 "title": "This guy bought 2,444 ETH ($2.81M) near the bottom at $1,149 in June and December 2022.",
@@ -3241,15 +3212,18 @@
 "087e13189c92": 0.202,
 "110c02c51066": 0.168,
 "1be8a21751fe": 0.284,
+"22c4f40ae37a": 0.044,
 "2994037cc99c": 0.33,
+"2e4fe823aff1": 0.094,
 "320eb17f58a2": 0.097,
+"355457e9a6bf": 0.943,
 "393b02185f02": 0.188,
 "3aa307510e53": 0.062,
 "3ad85f076fee": 0.09,
 "3ca54e168e72": 0.155,
-"58000e5ea18a": 0.086,
+"4baa971d9dfb": 0.144,
+"58dbc674c131": 0.333,
 "598296b4dff0": 0.384,
-"68364cec484c": 0.105,
 "690153644b23": 0.089,
 "71373b5a693c": 0.224,
 "7a45719de22d": 0.462,
@@ -3260,74 +3234,21 @@
 "8a6bc9516c12": 0.126,
 "9a2f109ed1dc": 0.33,
 "9e9c62209e2b": 0.049,
-"a1d624aa6c5a": 0.04,
 "a3d0ecccc170": 0.228,
 "a57b07e8aa9b": 0.789,
 "acb8869f77f0": 0.025,
-"b4a4c1b54b71": 0.112,
-"b7ab3ee9350b": 0.231,
+"b7ab3ee9350b": 0.445,
 "c059c84d7da4": 0.06,
 "c8238654f2a9": 0.144,
-"d774f0c79203": 0.047,
 "d9108380335a": 0.09,
 "de1628af9d50": 0.067,
 "de7dd4043691": 0.163,
+"ebe028cb7284": 0.158,
 "ec1a5490cfe8": 0.641,
-"f10f74670c10": 0.231,
 "fa0e79f4e24f": 0.765,
 "fe725d432904": 0.069
 },
 "sent": [
-{
-"e": [
-"strategy"
-],
-"k": [],
-"t": 1797425243.2672462,
-"u": [
-"https://t.me/lookonchainchannel/11636"
-],
-"w": [
-"18b",
-"967",
-"ago",
-"btc",
-"hours",
-"moved",
-"strategy",
-"wallets"
-]
-},
-{
-"e": [
-"base",
-"blackrock",
-"coinbase",
-"ibit"
-],
-"k": [
-"etf"
-],
-"t": 1797427075.6544094,
-"u": [
-"https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-"https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzQ4TENyal9McW9VSGxhUDVhekE3U3J4WG9WZDRKQ1h1Zkc1enN1S29URXZVNGhZOVJiemNhRzN6M3FibmFURU9HQUc0RmtFQm0zMnd6bXNlZktNdjQ5X0RENXBzT0VqcUpQR2txdXFQd0N0NDU5T21zNS05aEpKX2FIUXdQWkRnal9jeU9NTlgxWGN5RHFKa2ZPd2c?oc=5",
-"https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
-"https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
-],
-"w": [
-"base",
-"blackrock",
-"coinbase",
-"etfs",
-"ibit",
-"ishares",
-"launches",
-"other",
-"tokens",
-"tracking"
-]
-},
 {
 "e": [
 "bithumb",
@@ -4690,71 +4611,94 @@
 "whiskey",
 "years"
 ]
+},
+{
+"e": [
+"abraxas",
+"binance",
+"capital"
+],
+"k": [],
+"t": 1797601883.6255097,
+"u": [
+"https://t.me/lookonchainchannel/11669"
+],
+"w": [
+"$32",
+"590",
+"abraxas",
+"ago",
+"binance",
+"capital",
+"deposited",
+"eth",
+"hour"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"355457e9a6bf",
+24,
+9,
+1
+],
+[
+"fd2d2ca9d87e",
+8,
+243,
+1
+],
+[
 "a57b07e8aa9b",
-34,
-184,
+33,
+194,
 2
 ],
 [
 "fa0e79f4e24f",
-29,
-325,
+28,
+335,
 3
-],
-[
-"fd2d2ca9d87e",
-9,
-233,
-1
 ],
 [
 "b0ed0faed8bb",
 10,
-102,
+112,
 1
 ],
 [
 "ec1a5490cfe8",
 20,
-68,
+78,
 1
 ],
 [
 "7a827836b076",
 41,
-86,
+96,
 1
 ],
 [
 "d899e069a60c",
 0,
-298,
+308,
 1
 ],
 [
 "7e29d5571e48",
 20,
-163,
+173,
 1
 ],
 [
 "7a45719de22d",
-12,
-213,
+11,
+223,
 1
-],
-[
-"598296b4dff0",
-33,
-344,
-2
 ]
 ],
-"top_at": 1797601575.3083966
+"top_at": 1797602187.609902
 }
