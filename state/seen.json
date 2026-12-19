@@ -62,10 +62,9 @@
 "src": "The Block",
 "srcs": [
 "MLQ.ai",
-"The Block",
-"Traders Union"
+"The Block"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797705120.0,
 "tgtext": "",
 "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
@@ -209,9 +208,11 @@
 "src": "BBN Times",
 "srcs": [
 "BBN Times",
-"The Economic Times"
+"Coinpaper",
+"The Economic Times",
+"Traders Union"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797702084.0,
 "tgtext": "",
 "title": "Bitcoin Price Today: BTC Slides Toward $42,500 as ETF Outflows Near $780 Million and Liquidations Top $480 Million",
@@ -270,7 +271,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797706903.0,
 "tgtext": "\ud83d\udd25 UPDATE: USDC added $1.1B over the past 30 days, per Token Terminal.\n\nNews | Markets | YouTube",
 "title": "USDC added $1.1B over the past 30 days, per Token Terminal.",
@@ -509,7 +510,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797714050.0,
 "tgtext": "\ud83d\udcc8 MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.\n\nEvery major S&P 500 target lands above Friday's 7,301 close, and even Bank of America, one of the most cautious, sees 7,800.\n\nNews | Markets | YouTube",
 "title": "MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.",
@@ -801,7 +802,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797703604.0,
 "tgtext": "No Memecoin Launched in 2026 Has Reached a $1 Billion Market Cap; 79% of PumpFun Tokens Never Trade Again After Launch Day\n\nAccording to DWF Labs, as of November 24, 2026, no memecoin launched this year had reached a $1 billion market cap, with the largest, Artificial Inu (AI), peaking at approximately $300\u2013400 million. By comparison, four memecoins launched in 2025, ten in 2024, and six in 2023 have surpassed the $1 billion mark at some point. DWF Labs attributed the decline to weakening demand rather than insufficient supply. Solana launchpads continue to mint approximately 1 million new tokens per month, but 79% of tokens launched on PumpFun never trade again after their launch day. \u2014 link\n\ud83d\udd25 REKT: Zero memecoins launched in 2026 have hit a $1B market cap, per DWF Labs.\n\n2024 had ten.\n\nNews | Markets | YouTube",
 "title": "No Memecoin Launched in 2026 Has Reached a $1 Billion Market Cap; 79% of PumpFun Tokens Never Trade Again After Launch Day",
@@ -868,7 +869,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1797718819.9741776,
+"t": 1797723406.448823,
 "t0": 1797707595.0,
 "tgtext": "",
 "title": "Coinbase Maintenance Today Could Halt Trading for 4 Hours From 7 AM PT",
@@ -1031,6 +1032,19 @@
 "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/"
 ]
 },
+"5f9ca65dff71": {
+"coin": "",
+"src": "Coinpaper",
+"srcs": [
+"Coinpaper"
+],
+"t": 1797723406.448823,
+"t0": 1797722995.0,
+"tgtext": "",
+"title": "WisdomTree Opens the Door to Tokenized ETFs Following SEC Staff Relief",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3gtc1g4RnBWcFpYanBrWUFoX0llN1lCWS1EandvcUVBbjBMU0VpWTllSVpoOGZ4NDVGWHNfbFkyZkRkLUVTWkpFaEgxOG1iVGZha21zV25mdGN0aGZIZ1R3aG83WlJLb2FOX3hhS0lrdW9HOU01VmpMWWNmdTE0dnM2S3Q5ZHRUSjhPWTJlcGdyNEFSbWptZ2lORWtvSDZXS0E?oc=5",
+"urls": []
+},
 "5fad3b108aea": {
 "coin": "",
 "src": "The Cryptonomist",
@@ -1068,19 +1082,6 @@
 "tgtext": "",
 "title": "Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWhpeEpMSURfYlA2T0o0SWd2RGU5TjhRWDRJMkItRDJqem1jT2NscERnVEZybXR6N3gxQ0hRTENhNk1PX3NPQnkxblVEX2J1Y0RYVTNVYlJGSE9fcFJDQjg2aVEzeFdHeVgyUml1MVN2Q05rVElfSXJkYzR6dVlPTEJYUlhURTNJZlktakZWSEJjcFlkelhuWl9QZw?oc=5",
-"urls": []
-},
-"61865225408e": {
-"coin": "xdce-crowd-sale",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797550219.1362395,
-"t0": 1797528847.0,
-"tgtext": "\ud83d\udd25 LATEST: XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedicated devnets for wallet security and validator consensus.\n\nXDC Network\u2019s Rust-based execution client, xOne, recorded 1,100 out of 1,102 blocks finalized on Ethereum\u2019s post-quantum devnet.\n\nXDC has also developed a Falcon signature prototype at the consensus layer, recognized by CertiK\u2019s Post-Quantum Tracker.\n\nExplore the live devnets: https://skynet.xdc.network/\n\n[Brough to you by XDC]\n\nNews | Markets | YouTube",
-"title": "XDC Network is advancing its post-quantum security research, exploring seven cryptographic signature approaches across eight dedicated devnets for wallet security and validator consensus.",
-"url": "https://t.me/cointelegraph/73991",
 "urls": []
 },
 "62f0d174e4c4": {
@@ -1260,7 +1261,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797716854.0,
 "tgtext": "",
 "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -1613,7 +1614,7 @@
 "srcs": [
 "Facebook"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797721204.0,
 "tgtext": "",
 "title": "Former Maryland resident faces significant prison time after defrauding a client of $1.5 million. How did the cryptocurrency scheme unravel?\n\nRead More at https://radiofreehubcity.com/2026/12/18/south-african-national-admits-to-defrauding-client-out-of-1-5-million-for-personal-cryptocurrency-speculation/",
@@ -1655,7 +1656,7 @@
 "srcs": [
 "The New York Times"
 ],
-"t": 1797722795.164427,
+"t": 1797723102.4770267,
 "t0": 1797704273.0,
 "tgtext": "",
 "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
@@ -1843,7 +1844,7 @@
 "srcs": [
 "Bitcoin News"
 ],
-"t": 1797722795.164427,
+"t": 1797723406.448823,
 "t0": 1797701932.0,
 "tgtext": "",
 "title": "SEC Kills 21-Year-Old Stock Rule, Opening Door for Tokenized Shares",
@@ -3159,11 +3160,12 @@
 "ethereum": 1797519854.8927152
 },
 "probs": {
-"03dc5ec75a41": 0.377,
+"03dc5ec75a41": 0.144,
 "04e45bc5fb07": 0.011,
 "0867635207a9": 0.019,
+"0abd34ea74f6": 0.045,
 "12c65a9e6233": 0.031,
-"15f054e77b97": 0.166,
+"15f054e77b97": 0.284,
 "172f570ce5ab": 0.028,
 "184ccdb55c7b": 0.025,
 "1b8cfe9c8933": 0.495,
@@ -3172,19 +3174,18 @@
 "2650e74b5ec4": 0.015,
 "2eaa5e322ae3": 0.075,
 "3d18b4c29dd8": 0.016,
-"3e8d62071cb7": 0.005,
+"3e8d62071cb7": 0.006,
 "4a5dba4b90aa": 0.614,
-"4de70342bc1e": 0.013,
-"4e32d3aa6aac": 0.064,
+"4e32d3aa6aac": 0.155,
 "52a6b99fd9c4": 0.009,
+"59f36d624da3": 0.004,
+"5f9ca65dff71": 0.099,
 "60f6063e925b": 0.073,
-"628587c73a26": 0.019,
-"6aadc519e5e3": 0.016,
+"628587c73a26": 0.024,
 "6e9d04e43cfe": 0.1,
 "7498e7a6f09f": 0.03,
 "8dacca163f27": 0.092,
 "8e955420e38b": 0.028,
-"8ee463515dad": 0.075,
 "a30b60b1ac91": 0.086,
 "a61e5890cc6a": 0.07,
 "b0e49ffe98af": 0.051,
@@ -3193,11 +3194,11 @@
 "c013e7ca63ae": 0.008,
 "c3b2ea3ff9ae": 0.026,
 "c40d8e7c3313": 0.018,
+"cdca8629bd36": 0.045,
 "d4fb83a5bc47": 0.041,
 "db54bbc2e07f": 0.065,
 "dc8e517e7a78": 0.069,
 "dff9da16ebbb": 0.009,
-"ecb1482cc531": 0.064,
 "f0a89c23e755": 0.005
 },
 "sent": [
@@ -4235,64 +4236,64 @@
 "top": [
 [
 "4a5dba4b90aa",
-17,
-320,
+15,
+330,
 2
 ],
 [
 "1b8cfe9c8933",
-14,
-265,
+13,
+275,
+1
+],
+[
+"15f054e77b97",
+62,
+355,
+4
+],
+[
+"4e32d3aa6aac",
+29,
+264,
 1
 ],
 [
 "03dc5ec75a41",
-46,
-295,
-3
-],
-[
-"15f054e77b97",
-43,
-345,
+35,
+305,
 2
 ],
 [
 "6e9d04e43cfe",
 16,
-99,
+109,
+1
+],
+[
+"5f9ca65dff71",
+24,
+7,
 1
 ],
 [
 "8dacca163f27",
 16,
-27,
+37,
 1
 ],
 [
 "a30b60b1ac91",
-2,
-348,
+1,
+358,
 1
 ],
 [
 "2eaa5e322ae3",
 10,
-146,
-1
-],
-[
-"8ee463515dad",
-0,
-309,
-1
-],
-[
-"60f6063e925b",
-20,
-10,
+156,
 1
 ]
 ],
-"top_at": 1797722795.164427
+"top_at": 1797723406.448823
 }
