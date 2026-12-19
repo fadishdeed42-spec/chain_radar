@@ -607,7 +607,7 @@
 "srcs": [
 "CoinGape"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797684720.0,
 "tgtext": "",
 "title": "Coinbase Dismisses Hack Claims, Confirms User Funds are Safe After Vendor Breach",
@@ -633,7 +633,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797672209.0,
 "tgtext": "",
 "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
@@ -672,7 +672,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797682887.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.",
@@ -715,7 +715,7 @@
 "Traders Union",
 "bloomingbit"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797673052.0,
 "tgtext": "",
 "title": "Gala Games Ethereum bridge exploit: Can GALA price recover from recent losses?",
@@ -1108,7 +1108,7 @@
 "srcs": [
 "Altcoin Buzz"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797681006.0,
 "tgtext": "",
 "title": "Binance Accounts in Four EU Countries Close on 31 December",
@@ -1809,7 +1809,7 @@
 "Hokanews",
 "www.tokenpost.com"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797684706.0,
 "tgtext": "",
 "title": "Bitcoin News | Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts",
@@ -2285,7 +2285,7 @@
 "srcs": [
 "Coin Edition"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797681900.0,
 "tgtext": "",
 "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
@@ -2457,7 +2457,7 @@
 "FinanceFeeds",
 "Forbes"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797674120.0,
 "tgtext": "",
 "title": "Bitcoin Braced For \u2018Devastating\u2019 Crypto Attack As \u2018Extreme Fear\u2019 Fuels Price Panic",
@@ -2481,10 +2481,9 @@
 "coin": "bitcoin",
 "src": "The Motley Fool",
 "srcs": [
-"The Motley Fool",
-"Yahoo Finance"
+"The Motley Fool"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797685202.0,
 "tgtext": "",
 "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -2595,7 +2594,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797690759.4350033,
+"t": 1797691372.2465973,
 "t0": 1797680287.0,
 "tgtext": "\ud83d\udd25 THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"\n\nDo you think he still wants $ETH?\n\nNews | Markets | YouTube",
 "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
@@ -3063,21 +3062,23 @@
 "ethereum": 1797519854.8927152
 },
 "probs": {
-"004b6caa193b": 0.072,
-"06d188dc0f56": 0.062,
+"004b6caa193b": 0.09,
+"03e64690d623": 0.047,
+"06d188dc0f56": 0.034,
 "0a407a3cb89c": 0.049,
 "1321e8e60114": 0.056,
 "144ac91fb3b8": 0.075,
 "2655680ead05": 0.06,
+"2b8013072c01": 0.025,
 "3570111e27df": 0.097,
 "37ca06700c6e": 0.014,
 "3961a0935389": 0.286,
 "39b6a18b7d17": 0.062,
-"3b6cbe50f59c": 0.065,
+"3b6cbe50f59c": 0.088,
+"3c937e4c39d8": 0.282,
 "403e71b9fba7": 0.034,
 "42a22edadc43": 0.424,
 "465eb8ae58eb": 0.34,
-"49c017c0a9a7": 0.096,
 "4f0c19d62bd5": 0.14,
 "64d9e7e7d706": 0.211,
 "76b225b4a669": 0.117,
@@ -3088,21 +3089,19 @@
 "9aeb55c7227b": 0.019,
 "9fcc5da30358": 0.01,
 "a41589c0e0dc": 0.604,
-"ab8c875fe2a0": 0.072,
+"a8ccbc48978c": 0.064,
+"ab8c875fe2a0": 0.089,
 "c1ad0bc5c11d": 0.051,
-"c1fead239e90": 0.07,
+"c1fead239e90": 0.038,
 "c85cc5a8d53a": 0.244,
 "d304a02de88f": 0.148,
 "d46d4a44d99b": 0.205,
 "d6bfb0444d75": 0.078,
-"d7a788fb764c": 0.25,
+"d7a788fb764c": 0.214,
 "d8d400a91270": 0.092,
-"e07162d7c1c1": 0.206,
-"e45dd7b8c6af": 0.099,
-"eec80b572933": 0.117,
+"e07162d7c1c1": 0.499,
 "f594c343f91b": 0.075,
-"f773f3414dc8": 0.043,
-"fcdb0adfe263": 0.059
+"f773f3414dc8": 0.043
 },
 "sent": [
 {
@@ -4313,63 +4312,63 @@
 [
 "a41589c0e0dc",
 71,
-101,
+111,
 5
+],
+[
+"e07162d7c1c1",
+51,
+185,
+1
 ],
 [
 "42a22edadc43",
 10,
-131,
+141,
 1
 ],
 [
 "465eb8ae58eb",
-65,
-295,
+64,
+305,
 2
 ],
 [
 "3961a0935389",
 43,
-101,
+111,
 1
 ],
 [
 "3c937e4c39d8",
 0,
-309,
+319,
 1
-],
-[
-"d7a788fb764c",
-20,
-93,
-2
 ],
 [
 "c85cc5a8d53a",
 55,
-148,
+158,
+1
+],
+[
+"d7a788fb764c",
+10,
+103,
 1
 ],
 [
 "64d9e7e7d706",
 18,
-163,
-1
-],
-[
-"e07162d7c1c1",
-51,
-175,
+173,
 1
 ],
 [
 "d46d4a44d99b",
-18,
-277,
+16,
+288,
 3
 ]
 ],
-"top_at": 1797690759.4350033
+"top_at": 1797691372.2465973
 }
