@@ -607,7 +607,7 @@
 "srcs": [
 "CoinGape"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797684720.0,
 "tgtext": "",
 "title": "Coinbase Dismisses Hack Claims, Confirms User Funds are Safe After Vendor Breach",
@@ -633,7 +633,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797672209.0,
 "tgtext": "",
 "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
@@ -672,7 +672,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797682887.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.",
@@ -715,7 +715,7 @@
 "Traders Union",
 "bloomingbit"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797673052.0,
 "tgtext": "",
 "title": "Gala Games Ethereum bridge exploit: Can GALA price recover from recent losses?",
@@ -747,6 +747,19 @@
 "tgtext": "JUST IN: \ud83c\uddf7\ud83c\uddfa Russian President Putin welcomes the growth of cryptocurrency but says the government must oversee how transactions are taxed.\n\n@WatcherGuru",
 "title": "\ud83c\uddf7\ud83c\uddfa Russian President Putin welcomes the growth of cryptocurrency but says the government must oversee how transactions are taxed.",
 "url": "https://t.me/WatcherGuru/16864",
+"urls": []
+},
+"49c017c0a9a7": {
+"coin": "bitcoin",
+"src": "The Globe and Mail",
+"srcs": [
+"The Globe and Mail"
+],
+"t": 1797690150.999364,
+"t0": 1797683419.0,
+"tgtext": "",
+"title": "Will Bitcoin Crash in 2027? What the Data Says.",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbF9feEF5bGhiTUZ6cU1JcnVJUWZ4VW0tLU55eXJxcFJiTnl1RzhRRUdUT2dOQzN2b181N1E2YTVrRGRTTjNIQV9OYUc4cHVjUEhaVFl4YnRETmdudTdIc29nM3dFTzdaY1VaTWVYWnRNeWc2YVR5ZVR4WEJVdG9yY2FubGdkRjdJQzNDa0gzT0VUcllFcGs3UlQybGJVQUYyTVdDam44M2g0SnMzRktoTjNLZ1U5THh0T1dKeWItQ1JDRVJaSDhWXzRR?oc=5",
 "urls": []
 },
 "49fc8c5ceebd": {
@@ -1818,13 +1831,12 @@
 "coin": "bitcoin",
 "src": "Binance",
 "srcs": [
-"Altcoin Buzz",
 "Binance",
 "Cryptonews.net",
 "Hokanews",
 "www.tokenpost.com"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797684706.0,
 "tgtext": "",
 "title": "Bitcoin News | Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts",
@@ -2253,7 +2265,7 @@
 "Crypto News",
 "PrimeXBT"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797669126.0,
 "tgtext": "",
 "title": "Panoptic Halts V2 Markets After Security Incident With Suspected Tornado Cash Link",
@@ -2314,7 +2326,7 @@
 "srcs": [
 "Coin Edition"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797681900.0,
 "tgtext": "",
 "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
@@ -2486,7 +2498,7 @@
 "FinanceFeeds",
 "Forbes"
 ],
-"t": 1797689521.975465,
+"t": 1797689834.2095726,
 "t0": 1797674120.0,
 "tgtext": "",
 "title": "Bitcoin Braced For \u2018Devastating\u2019 Crypto Attack As \u2018Extreme Fear\u2019 Fuels Price Panic",
@@ -2510,9 +2522,10 @@
 "coin": "bitcoin",
 "src": "The Motley Fool",
 "srcs": [
-"The Motley Fool"
+"The Motley Fool",
+"Yahoo Finance"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797685202.0,
 "tgtext": "",
 "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -2623,7 +2636,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797689521.975465,
+"t": 1797690150.999364,
 "t0": 1797680287.0,
 "tgtext": "\ud83d\udd25 THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"\n\nDo you think he still wants $ETH?\n\nNews | Markets | YouTube",
 "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
@@ -3091,38 +3104,43 @@
 "ethereum": 1797519854.8927152
 },
 "probs": {
-"03e64690d623": 0.047,
+"004b6caa193b": 0.072,
 "06d188dc0f56": 0.062,
+"0a407a3cb89c": 0.049,
 "1321e8e60114": 0.056,
-"144ac91fb3b8": 0.075,
+"1d0df38510ed": 0.07,
 "2655680ead05": 0.06,
 "3570111e27df": 0.097,
+"37ca06700c6e": 0.014,
 "3961a0935389": 0.286,
 "39b6a18b7d17": 0.062,
-"3c937e4c39d8": 0.282,
 "403e71b9fba7": 0.034,
 "42a22edadc43": 0.424,
 "465eb8ae58eb": 0.34,
+"49c017c0a9a7": 0.213,
 "4b3d0aadf5d4": 0.032,
 "4f0c19d62bd5": 0.14,
+"64d9e7e7d706": 0.211,
+"76b225b4a669": 0.117,
+"7f1d568bbe42": 0.088,
 "8018ac1fc0b8": 0.121,
 "868d0dc77c99": 0.062,
-"996febd30c7b": 0.028,
+"996febd30c7b": 0.072,
 "9a2dc99abd75": 0.033,
-"9e22181b2550": 0.031,
 "9fcc5da30358": 0.01,
-"a41589c0e0dc": 0.604,
-"a8ccbc48978c": 0.148,
+"a41589c0e0dc": 0.51,
 "ab8c875fe2a0": 0.072,
 "c0c6331158f3": 0.412,
 "c1ad0bc5c11d": 0.051,
 "c1fead239e90": 0.07,
 "c85cc5a8d53a": 0.244,
-"d46d4a44d99b": 0.326,
+"d46d4a44d99b": 0.205,
 "d6bfb0444d75": 0.078,
-"d7a788fb764c": 0.214,
+"d7a788fb764c": 0.25,
 "d8d400a91270": 0.092,
 "e07162d7c1c1": 0.499,
+"e45dd7b8c6af": 0.099,
+"eec80b572933": 0.117,
 "f594c343f91b": 0.075,
 "f773f3414dc8": 0.043,
 "fcdb0adfe263": 0.059
@@ -4335,64 +4353,64 @@
 "top": [
 [
 "a41589c0e0dc",
-71,
-80,
-5
+61,
+91,
+4
 ],
 [
 "e07162d7c1c1",
 51,
-154,
+164,
 1
 ],
 [
 "42a22edadc43",
 10,
-111,
+121,
 1
 ],
 [
 "c0c6331158f3",
-44,
-340,
+43,
+350,
 2
 ],
 [
 "465eb8ae58eb",
-68,
-274,
+67,
+285,
 2
-],
-[
-"d46d4a44d99b",
-20,
-257,
-3
 ],
 [
 "3961a0935389",
 43,
-80,
+91,
 1
 ],
 [
 "3c937e4c39d8",
 0,
-289,
-1
-],
-[
-"c85cc5a8d53a",
-55,
-127,
+299,
 1
 ],
 [
 "d7a788fb764c",
-10,
-72,
+20,
+82,
+2
+],
+[
+"c85cc5a8d53a",
+55,
+138,
+1
+],
+[
+"49c017c0a9a7",
+20,
+112,
 1
 ]
 ],
-"top_at": 1797689521.975465
+"top_at": 1797690150.999364
 }
