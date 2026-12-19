@@ -4,10 +4,6 @@
 },
 "init": true,
 "log": [
-1797582349.4553542,
-1797589218.1117575,
-1797590751.0698128,
-1797597837.3175106,
 1797601883.6255097,
 1797604038.196969,
 1797606805.208402,
@@ -17,7 +13,8 @@
 1797612846.8286011,
 1797614048.3335876,
 1797652058.117302,
-1797659424.1195693
+1797659424.1195693,
+1797687731.8715038
 ],
 "menu": {
 "0037534bd8d2": {
@@ -506,24 +503,6 @@
 "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
 ]
 },
-"2fe49033e620": {
-"coin": "",
-"src": "FinanceFeeds",
-"srcs": [
-"CryptoRank",
-"CryptoSlate",
-"FinanceFeeds",
-"Incrypted"
-],
-"t": 1797514938.6872463,
-"t0": 1797494284.0,
-"tgtext": "",
-"title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
-"urls": [
-"https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/"
-]
-},
 "32e5745590dc": {
 "coin": "",
 "src": "TOKENPOST",
@@ -628,7 +607,7 @@
 "srcs": [
 "CoinGape"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797684720.0,
 "tgtext": "",
 "title": "Coinbase Dismisses Hack Claims, Confirms User Funds are Safe After Vendor Breach",
@@ -654,7 +633,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797672209.0,
 "tgtext": "",
 "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
@@ -693,7 +672,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797682887.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.",
@@ -1513,7 +1492,7 @@
 "Traders Union",
 "bloomingbit"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797667500.0,
 "tgtext": "",
 "title": "Gala Games Bridge Suspected Exploit: 3.5B GALA Minted, $4.6M ETH Sent to Tornado Cash",
@@ -1833,6 +1812,21 @@
 "tgtext": "",
 "title": "California Police Recover $200M in Stolen Nvidia Chips",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHZOR2dpOVhGSjY1R2gyS3FtZTFDVlJtOVpPaWNqakNjRi0zVFNVZ0FjMHFXRVdvc3JWQ3Z6ZURYMHY3cjEwM3liYUt2dmM5VGk2V0FSVnhuY0FQRV85TkZOcGFlUTY2RHZIZ3dtZmVLTEFkMlhBVWFwMnB6Y1J4dXM2d0phaUJzOXRTbGpZV2VnMDR3eUxFT2liTFA0V1JuUzUyTGhB?oc=5",
+"urls": []
+},
+"a41589c0e0dc": {
+"coin": "bitcoin",
+"src": "Binance",
+"srcs": [
+"Binance",
+"Cryptonews.net",
+"www.tokenpost.com"
+],
+"t": 1797688035.4043603,
+"t0": 1797684706.0,
+"tgtext": "",
+"title": "Bitcoin News | Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdW5WdXAzTS1xNEMwcklLT0lITlYtUEU5VTI2WUVMei1NR29jMkpNM250VF9nbHdBeXl0NkJmaHdMTl9Pa2gtZGRhTk5VaWRTWjNTS2pLYm9TWUVONVBnUGhZSVg?oc=5",
 "urls": []
 },
 "a57b07e8aa9b": {
@@ -2270,7 +2264,7 @@
 "Crypto News",
 "PrimeXBT"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797669126.0,
 "tgtext": "",
 "title": "Panoptic Halts V2 Markets After Security Incident With Suspected Tornado Cash Link",
@@ -2331,7 +2325,7 @@
 "srcs": [
 "Coin Edition"
 ],
-"t": 1797684063.7135756,
+"t": 1797688035.4043603,
 "t0": 1797681900.0,
 "tgtext": "",
 "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
@@ -2503,7 +2497,7 @@
 "FinanceFeeds",
 "Forbes"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797674120.0,
 "tgtext": "",
 "title": "Bitcoin Braced For \u2018Devastating\u2019 Crypto Attack As \u2018Extreme Fear\u2019 Fuels Price Panic",
@@ -2527,9 +2521,10 @@
 "coin": "bitcoin",
 "src": "The Motley Fool",
 "srcs": [
-"The Motley Fool"
+"The Motley Fool",
+"Yahoo Finance"
 ],
-"t": 1797687424.9316435,
+"t": 1797687731.8715038,
 "t0": 1797685202.0,
 "tgtext": "",
 "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -2640,7 +2635,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797680287.0,
 "tgtext": "\ud83d\udd25 THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"\n\nDo you think he still wants $ETH?\n\nNews | Markets | YouTube",
 "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
@@ -2653,7 +2648,7 @@
 "srcs": [
 "CoinCodex"
 ],
-"t": 1797687424.9316435,
+"t": 1797688035.4043603,
 "t0": 1797673320.0,
 "tgtext": "",
 "title": "Kraken's xStocks Takes Pre-IPO Investing Onchain With New Token Offering",
@@ -3119,27 +3114,29 @@
 "3c937e4c39d8": 0.282,
 "403e71b9fba7": 0.034,
 "42a22edadc43": 0.424,
-"49c017c0a9a7": 0.213,
 "4b3d0aadf5d4": 0.032,
 "4f0c19d62bd5": 0.099,
 "64d9e7e7d706": 0.211,
+"76b225b4a669": 0.117,
 "7f1d568bbe42": 0.088,
 "8018ac1fc0b8": 0.121,
-"831ffc2a19b6": 0.359,
+"831ffc2a19b6": 0.46,
 "868d0dc77c99": 0.11,
 "99113f7a0d59": 0.222,
 "996febd30c7b": 0.028,
 "9a2dc99abd75": 0.033,
-"9e22181b2550": 0.031,
 "9fcc5da30358": 0.019,
-"a41589c0e0dc": 0.067,
+"a41589c0e0dc": 0.482,
+"a8ccbc48978c": 0.148,
+"ab8c875fe2a0": 0.072,
 "c0c6331158f3": 0.412,
+"c1ad0bc5c11d": 0.051,
 "c1fead239e90": 0.07,
+"c85cc5a8d53a": 0.244,
 "d46d4a44d99b": 0.326,
 "d6bfb0444d75": 0.078,
 "d7a788fb764c": 0.214,
 "d8d400a91270": 0.092,
-"de08cd913aa1": 0.149,
 "e07162d7c1c1": 0.499,
 "e16a4725dc3a": 0.231,
 "e45dd7b8c6af": 0.099,
@@ -3148,226 +3145,6 @@
 "fcdb0adfe263": 0.059
 },
 "sent": [
-{
-"e": [
-"nvda"
-],
-"k": [],
-"t": 1797498430.512247,
-"u": [
-"https://t.me/lookonchainchannel/11647"
-],
-"w": [
-"0xc8b5",
-"8th",
-"long",
-"longs",
-"loss",
-"nvda",
-"rate",
-"time",
-"today",
-"total",
-"trader",
-"went",
-"win"
-]
-},
-{
-"e": [
-"apps",
-"ending",
-"focused",
-"layer",
-"network",
-"permissioned",
-"private",
-"proposes",
-"scroll",
-"support",
-"transition"
-],
-"k": [],
-"t": 1797499042.429238,
-"u": [
-"https://t.me/wublockchainenglish/27192"
-],
-"w": [
-"apps",
-"defi",
-"ending",
-"ethereum",
-"focused",
-"layer",
-"network",
-"permissioned",
-"private",
-"proposes",
-"scroll",
-"support",
-"transition"
-]
-},
-{
-"e": [
-"about",
-"days",
-"hack",
-"init",
-"initia",
-"jumps",
-"loses",
-"third"
-],
-"k": [
-"hack"
-],
-"t": 1797499042.429238,
-"u": [
-"https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUFxZGl0b2dtM3Q5YVVEOW5TUUZkb2FzcUd3WG1fVnBfN1NwUEJzenlwOUdmOXZQQTZZWkJVOXZFUlM2OHN4R0tieENqZ3ZEVXlUYjBKQ1JkREdFb1daajA2M1lCbHlBZHlMeGI0aVpDaXFycEMyMkRtMXJQZ2pkWm9CQUJ0VFpYQnFnNWRkVkM0aEdocmVUaFJVTS1XMUtJYWNz?oc=5",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHZ5YWtvZ1dQZW0zcC1wSF8yM1E1QzkxRDBka3FmcTF2WWJnclJoNlhZS2NBS3piaTRMbHR0dEpDRkdIc2JLR3NObDFsOVFMd2JLX3NkeXNaejZIU0VSX2NYWWxEYUVPbmx2Umg3VUwyT0NJVnBnaW5EVEJ3VURKd2NmWDB0Zw?oc=5",
-"https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHZ5YWtvZ1dQZW0zcC1wSF8yM1E1QzkxRDBka3FmcTF2WWJnclJoNlhZS2NBS3piaTRMbHR0dEpDRkdIc2JLR3NObDFsOVFMd2JLX3NkeXNaejZIU0VSX2NYWWxEYUVPbmx2Umg3VUwyT0NJVnBnaW5EVEJ3VURKd2NmWDB0Zw?oc=5",
-"https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjhJa3VKbUtuaUhMM3k1WGVKMTBUSURwOFNTR0VuaDlVZkh0SHlmaVVvN0xhdGVleWlQVlVJUU1QajBNemtzeEVKTFhWSXM2M045bDlxdnFsa1E1cmNsM3RoYk9WMFA2cXRYQ0FULW95Z1pJM202M0hIY1VGWHJ4OVMwZlJXTjJwM1J5TkVpS1lYXzg?oc=5",
-"https://news.google.com/rss/articles/CBMimgFBVV95cUxPNWprOTFKaVlTcV9SV2poX3R4cS1pdDZxMHlRX0l1UGljb1NqZWdwejE1NDNlRFpIS3ZwTkM1YWxFZXM5Z3BpaGR5dXd0VlZadjV1MWJLYUVyQUVITXE4NDNMdldtX1dESl9YeWhwRmlIdHd2b1JtUElHRE5aSHlpTFpGbndpNklXWXJWSUhLdlVTZmtzYmhSM1h3?oc=5",
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHVwRDQ3eXY0dEZvREFyb0tZbWV6b0hRcTBDLU9CcVc0ZDBYVjZ6ZWlXNmlqcWU2emlvQ29xWmtkZjNuZWVCYUdCYWNDYm8wdHRhZXdDYXlNYlIydnBzd05OQUUwM3p0QVZ5SjdsSUdBZmlxM01HUlFxU0xiNUlRTGtYb0FxSG13a3ExT2lxUWhyMllNT3ZQMnNPdXJOZXNYMHJHSXM2ZlhLdw?oc=5"
-],
-"w": [
-"about",
-"but",
-"days",
-"hack",
-"init",
-"initia",
-"jumps",
-"loses",
-"third",
-"usdc"
-]
-},
-{
-"e": [
-"beijing",
-"china"
-],
-"k": [],
-"t": 1797503015.8229141,
-"u": [
-"https://t.me/cointelegraph/73978"
-],
-"w": [
-"again",
-"beijing",
-"business",
-"china",
-"conditions",
-"extend",
-"move",
-"seeking",
-"stable",
-"their",
-"trade",
-"truce"
-]
-},
-{
-"e": [
-"binance",
-"buy",
-"convert",
-"fiat",
-"now",
-"sell",
-"support",
-"transaction"
-],
-"k": [],
-"t": 1797509407.8651245,
-"u": [
-"https://t.me/binance_announcements/9252",
-"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDVqd1FFdDloclZ6RF92N2tGVDZFOUN3T29GeUhkSWZmVTZheU8zeGZNYWJUc0hXajJ4OVFubnlvY1hiNmxaeTVoTmZsNl9IcE13dXFMa3Y0bEdqU2RYUmZnc3RoNUtqejV5aUtNZkI1QzI0Y1NkbHk2MEpUcm1GSGhONWdDTnc?oc=5"
-],
-"w": [
-"binance",
-"buy",
-"convert",
-"fiat",
-"now",
-"sell",
-"support",
-"transaction"
-]
-},
-{
-"e": [
-"against",
-"attack",
-"cash",
-"cryptography",
-"curve",
-"days",
-"devastating",
-"discovering",
-"drake",
-"elliptic",
-"funds",
-"justin",
-"tornado",
-"urges",
-"users",
-"withdraw",
-"within"
-],
-"k": [
-"hack"
-],
-"t": 1797509717.20794,
-"u": [
-"https://t.me/wublockchainenglish/27193"
-],
-"w": [
-"against",
-"attack",
-"cash",
-"cryptography",
-"curve",
-"days",
-"devastating",
-"discovering",
-"drake",
-"elliptic",
-"funds",
-"justin",
-"tornado",
-"urges",
-"users",
-"withdraw",
-"within"
-]
-},
-{
-"e": [
-"buterin",
-"vitalik"
-],
-"k": [],
-"t": 1797510022.3289363,
-"u": [
-"https://t.me/cointelegraph/73980"
-],
-"w": [
-"buterin",
-"ethereum",
-"eyes",
-"improvements",
-"months",
-"privacy",
-"quantum",
-"safe",
-"six",
-"vitalik",
-"within"
-]
-},
 {
 "e": [
 "billion",
@@ -4532,6 +4309,42 @@
 "wallets",
 "years"
 ]
+},
+{
+"e": [
+"jump",
+"million",
+"news",
+"out",
+"rally",
+"shorts",
+"tops",
+"wipes"
+],
+"k": [],
+"t": 1797687731.8715038,
+"u": [
+"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pdzQ4bjBjbGpWNUxGWU15Zk0zU2JkamYtQVg2amRkYTdkczVFblF0QmwtOWVlckVGaUtYOHJDODhhV0RaWF9kQVBTS0Rjc1FmU2NTQlhBM0lXUQ?oc=5",
+"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LMHVYeW05bjRsdXFKZ0lwQVlfeUtwdU5hTjVEd2VxVGNVSjZaWFhaWVNxNVExSmFrUGFVRTFQdFVVSV9uWWd0cUpfMmpfR1RWWFEzbEloY0Q?oc=5",
+"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LMHVYeW05bjRsdXFKZ0lwQVlfeUtwdU5hTjVEd2VxVGNVSjZaWFhaWVNxNVExSmFrUGFVRTFQdFVVSV9uWWd0cUpfMmpfR1RWWFEzbEloY0Q?oc=5",
+"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdW5WdXAzTS1xNEMwcklLT0lITlYtUEU5VTI2WUVMei1NR29jMkpNM250VF9nbHdBeXl0NkJmaHdMTl9Pa2gtZGRhTk5VaWRTWjNTS2pLYm9TWUVONVBnUGhZSVg?oc=5"
+],
+"w": [
+"$313",
+"$47",
+"000",
+"bitcoin",
+"btc",
+"eth",
+"jump",
+"million",
+"news",
+"out",
+"rally",
+"shorts",
+"tops",
+"wipes"
+]
 }
 ],
 "stories": {},
@@ -4540,63 +4353,63 @@
 [
 "e07162d7c1c1",
 51,
-119,
+129,
 1
+],
+[
+"a41589c0e0dc",
+59,
+55,
+3
+],
+[
+"831ffc2a19b6",
+79,
+342,
+4
 ],
 [
 "42a22edadc43",
 10,
-76,
+86,
 1
 ],
 [
 "c0c6331158f3",
-49,
-305,
+47,
+315,
 2
 ],
 [
-"831ffc2a19b6",
-80,
-332,
-4
-],
-[
 "d46d4a44d99b",
-25,
-222,
+24,
+232,
 3
 ],
 [
 "3961a0935389",
 43,
-45,
+55,
 1
 ],
 [
 "3c937e4c39d8",
-1,
-254,
+0,
+264,
+1
+],
+[
+"c85cc5a8d53a",
+55,
+102,
 1
 ],
 [
 "e16a4725dc3a",
-3,
-235,
-1
-],
-[
-"99113f7a0d59",
-27,
-330,
-1
-],
-[
-"d7a788fb764c",
-10,
-37,
+2,
+245,
 1
 ]
 ],
-"top_at": 1797687424.9316435
+"top_at": 1797688035.4043603
 }
