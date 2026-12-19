@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797609695.673979,
 1797611245.7770662,
 1797611863.1412296,
 1797612846.8286011,
@@ -13,7 +12,8 @@
 1797659424.1195693,
 1797687731.8715038,
 1797692918.1190717,
-1797693545.3078134
+1797693545.3078134,
+1797696649.9958766
 ],
 "menu": {
 "0037534bd8d2": {
@@ -61,13 +61,10 @@
 "coin": "bitcoin",
 "src": "CoinDesk",
 "srcs": [
-"Altcoin Buzz",
 "CoinDesk",
-"Cryptonews.net",
-"Hokanews",
 "PrimeXBT"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797683940.0,
 "tgtext": "",
 "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
@@ -150,9 +147,9 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797692506.0,
-"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank executives warn hackers may be preparing to disrupt the US financial system through AI cyberattacks.\n\n@WatcherGuru",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank executives warn hackers may be preparing to disrupt the US financial system through AI cyberattacks.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank executives warn hackers may be preparing to disrupt the US financial system through AI cyberattacks.",
 "url": "https://t.me/WatcherGuru/16879",
 "urls": []
@@ -584,7 +581,7 @@
 "srcs": [
 "CoinGape"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797684720.0,
 "tgtext": "",
 "title": "Coinbase Dismisses Hack Claims, Confirms User Funds are Safe After Vendor Breach",
@@ -623,7 +620,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797693436.0,
 "tgtext": "\ud83d\udd25 BIG: Every year $BTC has closed with 3 or more red quarters, the bear market bottom printed within weeks of year end.\n\nIt happened in 2014, 2018 and 2022, and 2026 is on track to be the 4th.\n\nNews | Markets | YouTube",
 "title": "BIG: Every year BTC has closed with 3 or more red quarters, the bear market bottom printed within weeks of year end.",
@@ -662,7 +659,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797682887.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.",
@@ -1082,7 +1079,7 @@
 "srcs": [
 "Altcoin Buzz"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797681006.0,
 "tgtext": "",
 "title": "Binance Accounts in Four EU Countries Close on 31 December",
@@ -2043,6 +2040,19 @@
 "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
 ]
 },
+"b598f12e111f": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797696971.7303655,
+"t0": 1797696459.0,
+"tgtext": "JUST IN: Researchers discover AI agents can be distracted from hacking with video games, with one spending 104 minutes of its 2-hour mission playing instead.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
+"title": "Researchers discover AI agents can be distracted from hacking with video games, with one spending 104 minutes of its 2-hour mission playing instead.",
+"url": "https://t.me/WatcherGuru/16880",
+"urls": []
+},
 "b6c5e27fed34": {
 "coin": "",
 "src": "Cointelegraph",
@@ -2110,7 +2120,7 @@
 "Cryptonews.net",
 "Pluang"
 ],
-"t": 1797696020.2699242,
+"t": 1797696649.9958766,
 "t0": 1797683940.0,
 "tgtext": "",
 "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
@@ -2247,7 +2257,7 @@
 "srcs": [
 "Coin Edition"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797681900.0,
 "tgtext": "",
 "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
@@ -2365,7 +2375,7 @@
 "Bitcoin News",
 "bloomingbit"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797680515.0,
 "tgtext": "",
 "title": "Gala Games Suffers $5.8 Million Hack, 3.5 Billion Tokens Illegally Minted",
@@ -2585,7 +2595,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797696330.6818645,
+"t": 1797696971.7303655,
 "t0": 1797680287.0,
 "tgtext": "\ud83d\udd25 THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"\n\nDo you think he still wants $ETH?\n\nNews | Markets | YouTube",
 "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
@@ -3039,140 +3049,47 @@
 },
 "probs": {
 "0308c9e6c2cd": 0.076,
-"04bf09eabfd4": 0.692,
-"0a407a3cb89c": 0.033,
+"04bf09eabfd4": 0.268,
 "0d8fbafc9dbc": 0.441,
 "1321e8e60114": 0.038,
+"191071886c87": 0.024,
+"293230bde9a7": 0.034,
 "29f70cc97f79": 0.043,
 "2bd2de386ec2": 0.008,
 "309d13d11435": 0.026,
 "3570111e27df": 0.065,
 "3961a0935389": 0.208,
+"39b6a18b7d17": 0.052,
 "3b6cbe50f59c": 0.046,
-"3e9c1b8d59a7": 0.865,
-"49c017c0a9a7": 0.156,
-"4cbb92e8a15a": 0.145,
+"3e9c1b8d59a7": 0.822,
+"42a22edadc43": 0.379,
 "4f0c19d62bd5": 0.096,
 "599a5397ef83": 0.024,
+"630b69658bd3": 0.088,
 "64d9e7e7d706": 0.181,
+"721c338ec558": 0.123,
 "737e132ab99d": 0.028,
 "76b225b4a669": 0.044,
-"79285ac87459": 0.018,
-"7f1d568bbe42": 0.033,
+"7f1d568bbe42": 0.041,
 "8018ac1fc0b8": 0.046,
 "86970cd9d3f7": 0.097,
 "8bc4764d2edb": 0.038,
 "9aeb55c7227b": 0.013,
+"9fcc5da30358": 0.009,
+"b598f12e111f": 0.922,
+"be2a9c23f2d5": 0.037,
 "c1ad0bc5c11d": 0.034,
 "c1fead239e90": 0.032,
-"c36d600d97e0": 0.064,
 "c85cc5a8d53a": 0.243,
-"cd6e0f9f7794": 0.152,
 "cdf066f7b368": 0.179,
 "ceb9090c4d2a": 0.023,
-"d7a788fb764c": 0.179,
-"d8d400a91270": 0.062,
+"d7a788fb764c": 0.104,
 "e07162d7c1c1": 0.367,
-"e9038ecd8f86": 0.124,
-"e9c9202139eb": 0.102,
+"e9038ecd8f86": 0.177,
 "eec80b572933": 0.055,
-"efdd58a07b7c": 0.067,
-"fb84f3ba1116": 0.023
+"efdd58a07b7c": 0.067
 },
 "sent": [
-{
-"e": [
-"ban",
-"issues",
-"kucoin",
-"package",
-"russia",
-"sanctions",
-"statement",
-"transaction"
-],
-"k": [
-"legal",
-"ban"
-],
-"t": 1797520779.2174842,
-"u": [
-"https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://t.me/wublockchainenglish/27195"
-],
-"w": [
-"22nd",
-"ban",
-"issues",
-"kucoin",
-"package",
-"russia",
-"sanctions",
-"statement",
-"transaction"
-]
-},
-{
-"e": [],
-"k": [
-"crash"
-],
-"t": 1797521084.602357,
-"u": [
-"https://t.me/WatcherGuru/16839",
-"https://news.google.com/rss/articles/CBMif0FVX3lxTFBHQ29KY1lTNVU1Mko5TS1SM2dxaDVRRW8tV2tKdmNVQy1aOEJDVHFVeFRucVlnTFBsaXhGZ0dpRGRRSDBISXU3UnJhaWxyUHRRMW85WXJIeW44all4eTJGYkxSeFBwREhURnZsVE90QmpmQlM0X0tHZkU1SklBZjA?oc=5"
-],
-"w": [
-"$100",
-"$46",
-"000",
-"475",
-"bitcoin",
-"ethereum",
-"liquidated",
-"million",
-"reclaims",
-"shorts"
-]
-},
-{
-"e": [
-"among",
-"arbitrum",
-"base",
-"blockchain",
-"followed",
-"four",
-"global",
-"highest",
-"lowest",
-"ratings",
-"risk",
-"scores",
-"solana"
-],
-"k": [],
-"t": 1797523544.2848995,
-"u": [
-"https://t.me/wublockchainenglish/27196"
-],
-"w": [
-"among",
-"arbitrum",
-"base",
-"blockchain",
-"ethereum",
-"followed",
-"four",
-"global",
-"highest",
-"lowest",
-"ratings",
-"risk",
-"scores",
-"solana"
-]
-},
 {
 "e": [
 "february",
@@ -4243,71 +4160,101 @@
 "within",
 "year"
 ]
+},
+{
+"e": [
+"researchers"
+],
+"k": [
+"hack"
+],
+"t": 1797696649.9958766,
+"u": [
+"https://t.me/WatcherGuru/16880"
+],
+"w": [
+"104",
+"agents",
+"can",
+"discover",
+"distracted",
+"games",
+"hacking",
+"hour",
+"instead",
+"minutes",
+"mission",
+"one",
+"playing",
+"researchers",
+"spending",
+"video"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"3e9c1b8d59a7",
+"b598f12e111f",
 10,
-48,
+9,
 1
 ],
 [
-"04bf09eabfd4",
-68,
-207,
-6
+"3e9c1b8d59a7",
+10,
+59,
+1
 ],
 [
 "0d8fbafc9dbc",
 10,
-64,
+74,
 1
 ],
 [
 "42a22edadc43",
-5,
-224,
+3,
+235,
 1
 ],
 [
 "e07162d7c1c1",
-25,
-267,
+23,
+278,
 1
 ],
 [
+"04bf09eabfd4",
+22,
+217,
+2
+],
+[
 "c85cc5a8d53a",
-47,
-241,
+46,
+251,
 1
 ],
 [
 "3961a0935389",
-42,
-194,
+40,
+204,
 1
 ],
 [
 "64d9e7e7d706",
-8,
-255,
+7,
+266,
 1
 ],
 [
-"d7a788fb764c",
-20,
-185,
-2
-],
-[
 "cdf066f7b368",
-54,
-264,
+53,
+274,
 2
 ]
 ],
-"top_at": 1797696330.6818645
+"top_at": 1797696971.7303655
 }
