@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1797601883.6255097,
-1797604038.196969,
 1797606805.208402,
 1797609695.673979,
 1797611245.7770662,
@@ -14,7 +12,8 @@
 1797614048.3335876,
 1797652058.117302,
 1797659424.1195693,
-1797687731.8715038
+1797687731.8715038,
+1797692918.1190717
 ],
 "menu": {
 "0037534bd8d2": {
@@ -56,6 +55,23 @@
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 $2.2 trillion added to the US stock market today.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 $2.2 trillion added to the US stock market today.",
 "url": "https://t.me/WatcherGuru/16852",
+"urls": []
+},
+"04bf09eabfd4": {
+"coin": "bitcoin",
+"src": "Binance",
+"srcs": [
+"Altcoin Buzz",
+"Binance",
+"CoinDesk",
+"Cryptonews.net",
+"Pluang"
+],
+"t": 1797693237.2149458,
+"t0": 1797683940.0,
+"tgtext": "",
+"title": "Bitcoin News | Bitcoin Tops $47,000 in 6% Jump as Rally Wipes Out $313 Million in BTC and ETH Shorts",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VdW5WdXAzTS1xNEMwcklLT0lITlYtUEU5VTI2WUVMei1NR29jMkpNM250VF9nbHdBeXl0NkJmaHdMTl9Pa2gtZGRhTk5VaWRTWjNTS2pLYm9TWUVONVBnUGhZSVg?oc=5",
 "urls": []
 },
 "0695d8b2d3dd": {
@@ -134,7 +150,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797692506.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Bank executives warn hackers may be preparing to disrupt the US financial system through AI cyberattacks.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Bank executives warn hackers may be preparing to disrupt the US financial system through AI cyberattacks.",
@@ -170,19 +186,6 @@
 "urls": [
 "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"101f1b3df416": {
-"coin": "ethereum",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797520164.461586,
-"t0": 1797498649.0,
-"tgtext": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps\n\nEthereum Layer 2 network Scroll has released a revised governance proposal to transition from its current public network into an AI-focused, private permissioned application-specific network, supporting AI products such as Compass, Compass API, and CENO with private interactions, secure credentials, agent workflows, and compute coordination, while restricting access to network records strictly to authorized participants.\n\nThe proposal covers only the protocol upgrade, with plans for SCR migration and treasury fund usage to be announced separately. Voting on the proposal will run from December 17 to December 24, and the protocol upgrade is scheduled for implementation in early January 2027. Following the upgrade, Scroll will no longer support DeFi applications; users are advised to close their DeFi positions and transfer assets to Ethereum before January 1, 2027, though bridge support for assets including ETH, USDC, and USDT will remain available after the upgrade. \u2014 link",
-"title": "Ethereum Layer 2 Scroll Proposes Transition to AI-Focused Private Permissioned Network, Ending Support for DeFi Apps",
-"url": "https://t.me/wublockchainenglish/27192",
-"urls": []
 },
 "12e03baefda4": {
 "coin": "",
@@ -531,19 +534,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VX011c2tkUHlLbkc5YkhBb2E1Y3lLRVFFLWRnd2J6VnJXRldtRXpjVkt0QkZQeU5IOWthMEsyQWRabU1pOWc5REl6SWNlR01SYU50aEJfbG1pQQ?oc=5",
 "urls": []
 },
-"3375d89b0702": {
-"coin": "",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1797519854.8927152,
-"t0": 1797498308.0,
-"tgtext": "After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.\n\nHe opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.\n\nhttps://hyperbot.network/trader/0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
-"title": "After 7 NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on NVDA for the 8th time today.",
-"url": "https://t.me/lookonchainchannel/11647",
-"urls": []
-},
 "352c96b9312b": {
 "coin": "",
 "src": "Pluang",
@@ -620,7 +610,7 @@
 "srcs": [
 "CoinGape"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797684720.0,
 "tgtext": "",
 "title": "Coinbase Dismisses Hack Claims, Confirms User Funds are Safe After Vendor Breach",
@@ -646,7 +636,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797672209.0,
 "tgtext": "",
 "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
@@ -685,7 +675,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797682887.0,
 "tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddee\ud83c\uddf3 India's state-owned Bank of Maharashtra hit by cyberattack.",
@@ -728,7 +718,7 @@
 "Traders Union",
 "bloomingbit"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797673052.0,
 "tgtext": "",
 "title": "Gala Games Ethereum bridge exploit: Can GALA price recover from recent losses?",
@@ -1121,7 +1111,7 @@
 "srcs": [
 "Altcoin Buzz"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797681006.0,
 "tgtext": "",
 "title": "Binance Accounts in Four EU Countries Close on 31 December",
@@ -1412,19 +1402,6 @@
 "urls": [
 "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"7ed9ae9529d5": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797520164.461586,
-"t0": 1797519567.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.\n\nNews | Markets | YouTube",
-"title": "SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.",
-"url": "https://t.me/cointelegraph/73984",
-"urls": []
 },
 "815bf13e7d71": {
 "coin": "",
@@ -2300,7 +2277,7 @@
 "srcs": [
 "Coin Edition"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797681900.0,
 "tgtext": "",
 "title": "Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack",
@@ -2498,7 +2475,7 @@
 "srcs": [
 "The Motley Fool"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797685202.0,
 "tgtext": "",
 "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
@@ -2609,7 +2586,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797692609.8194466,
+"t": 1797693237.2149458,
 "t0": 1797680287.0,
 "tgtext": "\ud83d\udd25 THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"\n\nDo you think he still wants $ETH?\n\nNews | Markets | YouTube",
 "title": "THROWBACK: In August of 2018, Elon Musk said, \"At this point, I want ETH even if it is a scam\"",
@@ -2783,21 +2760,6 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: President Trump says he is disappointed so far with Kevin Warsh\u2019s performance as Fed chair.\n\nNews | Markets | YouTube\nJUST IN: \ud83c\uddfa\ud83c\uddf8 President Trump says he's disappointed with Fed Chair Kevin Warsh so far.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "President Trump says he is disappointed so far with Kevin Warsh\u2019s performance as Fed chair.",
 "url": "https://t.me/cointelegraph/73992",
-"urls": []
-},
-"ed9f547019b5": {
-"coin": "",
-"src": "FinanceFeeds",
-"srcs": [
-"FinanceFeeds",
-"Incrypted",
-"The Crypto Times"
-],
-"t": 1797520164.461586,
-"t0": 1797498596.0,
-"tgtext": "",
-"title": "Initia Network Halts Block Production After $3.5 Million Exploit, Upbit and Bithumb Suspend INIT Withdrawals",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzJHMVpSRXNqdUd4ZEw5bEpnYWktMm91RHFodWRNY1FPVW5HdGJNeEd3WmhiMlhDeF94Q2FhVXVteVpaWW9WV2dZQ2JIejdmbTRlR2htME5xOTFQSktkUXBrQWlWaW4yLVJKLXZaNkYtc0RGdDRNNWxORzNCZ0hCLXRweFdDSzhrb2N4VC1yaEo5VkxSa00yZGdrcHVENzhWOU1jSUs1ZjVXRDhicEdlYUY0dDNfNHU2eWtMWC1lMTFyWUZtSEU2UFdDYUc?oc=5",
 "urls": []
 },
 "efbaaec30c1d": {
@@ -3078,20 +3040,20 @@
 },
 "probs": {
 "004b6caa193b": 0.06,
-"06d188dc0f56": 0.028,
-"0d8fbafc9dbc": 0.522,
+"04bf09eabfd4": 0.667,
+"0a407a3cb89c": 0.033,
+"0d8fbafc9dbc": 0.591,
 "1321e8e60114": 0.038,
 "1ef1818bd878": 0.07,
-"2655680ead05": 0.04,
+"293230bde9a7": 0.034,
 "2b8013072c01": 0.017,
 "2bd2de386ec2": 0.008,
 "3570111e27df": 0.065,
 "37ca06700c6e": 0.009,
 "3961a0935389": 0.208,
-"39b6a18b7d17": 0.042,
+"39b6a18b7d17": 0.052,
 "3b6cbe50f59c": 0.059,
 "3c937e4c39d8": 0.205,
-"3e3c26fb37aa": 0.036,
 "42a22edadc43": 0.325,
 "465eb8ae58eb": 0.266,
 "4f0c19d62bd5": 0.096,
@@ -3105,7 +3067,6 @@
 "9fcc5da30358": 0.007,
 "a8ccbc48978c": 0.043,
 "ab8c875fe2a0": 0.06,
-"bd2e250961fc": 0.605,
 "c1ad0bc5c11d": 0.034,
 "c1fead239e90": 0.025,
 "c85cc5a8d53a": 0.174,
@@ -3114,76 +3075,12 @@
 "d8d400a91270": 0.062,
 "e07162d7c1c1": 0.179,
 "e860e7b90809": 0.028,
+"e9c9202139eb": 0.102,
 "eec80b572933": 0.044,
 "f594c343f91b": 0.05,
 "f773f3414dc8": 0.029
 },
 "sent": [
-{
-"e": [
-"billion",
-"equity",
-"firms",
-"first",
-"january",
-"kraken",
-"launches",
-"parent",
-"payward",
-"platform",
-"private",
-"targeting",
-"three",
-"tokenization"
-],
-"k": [],
-"t": 1797515248.0130706,
-"u": [
-"https://t.me/wublockchainenglish/27194"
-],
-"w": [
-"billion",
-"equity",
-"firms",
-"first",
-"january",
-"kraken",
-"launches",
-"parent",
-"payward",
-"platform",
-"private",
-"targeting",
-"three",
-"tokenization",
-"xpo"
-]
-},
-{
-"e": [
-"binance"
-],
-"k": [
-"record"
-],
-"t": 1797517396.8067183,
-"u": [
-"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzJqSHJtUEZyQWltU2FzbXJhcXJ4MkR2WkNXUzdWb251T3VIOGJwX2hRZlp4eE1XMjZxTkI0dkNpVzBwaXc0UUlOaXRpZGVfRlh0WDV1OXZEbDRmLVR0YzFsWldqRWpHS3B0ZmVvZjFlX0FyZWVPZ2dfdEdPOG8wNjBWTVVwaWp0MXRqRmFHOFF3aExhVWdHb0tMWGJDSUZhVnVPRmg3eHFfTTVmUDcxcGFCM3NuUjA1UVJOQkxNYjU2YzEtZHdxemR4WTN3MDQ2akpVYllPRHo?oc=5",
-"https://news.google.com/rss/articles/CBMizAFBVV95cUxQenpuWXExX2RVeWNHaXpPSmtHc0ZSZ01VX0VrZmdiajZFVUFHVnhOV3hTRkNuT1IxOS1yUzdhWHJOSTVBSWNKRmZLWmZMQzZYLXpPY0JpRnNwbWtYOW5qZl9aSmFWY2JwZ21Kb1h3VXQxVkM0eWpjWktkMVJKcUV4Y1lnWXJ6d19hWU9hX1VIajgtZmgyRWtaQWNUQWVBSGI2TFR3OUtuTDVDRU1vVHVTTjMxNkZ6SEV1WnRiVWlVMXlIWUl3ZWpFSTRJTVI?oc=5"
-],
-"w": [
-"$10",
-"2026",
-"billion",
-"binance",
-"double",
-"heist",
-"record",
-"researchers",
-"say",
-"thefts"
-]
-},
 {
 "e": [
 "gaap"
@@ -4319,71 +4216,97 @@
 "tops",
 "wipes"
 ]
+},
+{
+"e": [
+"bank"
+],
+"k": [
+"hack",
+"ban"
+],
+"t": 1797692918.1190717,
+"u": [
+"https://t.me/WatcherGuru/16879"
+],
+"w": [
+"bank",
+"cyberattacks",
+"disrupt",
+"executives",
+"financial",
+"hackers",
+"may",
+"preparing",
+"system",
+"through",
+"warn"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"bd2e250961fc",
+"04bf09eabfd4",
 61,
-144,
-5
+155,
+6
 ],
 [
 "0d8fbafc9dbc",
 10,
-2,
+12,
 1
 ],
 [
 "42a22edadc43",
 10,
-162,
+173,
 1
 ],
 [
 "465eb8ae58eb",
-46,
-326,
+45,
+336,
 2
 ],
 [
 "3961a0935389",
 43,
-131,
+142,
 1
 ],
 [
 "3c937e4c39d8",
 0,
-340,
+350,
 1
 ],
 [
 "e07162d7c1c1",
-33,
-205,
+32,
+216,
 1
 ],
 [
 "c85cc5a8d53a",
-55,
-178,
+54,
+189,
 1
 ],
 [
 "d7a788fb764c",
 10,
-123,
+134,
 1
 ],
 [
 "64d9e7e7d706",
-17,
-193,
+15,
+204,
 1
 ]
 ],
-"top_at": 1797692609.8194466
+"top_at": 1797693237.2149458
 }
