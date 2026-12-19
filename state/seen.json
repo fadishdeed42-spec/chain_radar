@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797538563.5821154,
 1797570673.5733128,
 1797582349.4553542,
 1797589218.1117575,
@@ -17,7 +16,8 @@
 1797611245.7770662,
 1797611863.1412296,
 1797612846.8286011,
-1797614048.3335876
+1797614048.3335876,
+1797652058.117302
 ],
 "menu": {
 "0037534bd8d2": {
@@ -145,6 +145,19 @@
 "urls": [
 "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"0da6e9ad47f2": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1797652363.297554,
+"t0": 1797651849.0,
+"tgtext": "AguilaTrades(@AguilaTrades) is the new liquidation king!\n\nHe's been liquidated 8 times in the past 24 hours alone, with a total of 591 $BTC ($26.46M) liquidated.\n\nHis account is now down to just $21.1K.\n\nhttps://hyperbot.network/trader/0x1f250df59a777d61cb8bd043c12970f3afe4f925",
+"title": "AguilaTrades(@AguilaTrades) is the new liquidation king!",
+"url": "https://t.me/lookonchainchannel/11675",
+"urls": []
 },
 "0e8bba5fa272": {
 "coin": "",
@@ -375,7 +388,7 @@
 "srcs": [
 "Bloomberg"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797639600.0,
 "tgtext": "",
 "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
@@ -541,6 +554,19 @@
 "tgtext": "",
 "title": "Crypto theft hits record USD 10 Billion in 2026 as Binance hack fuels losses",
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU25mZHlUSEFwekdzSFVTNnZlOFhrZHk3VTZ2TVhreWNaYTZKWTNLSHlaSHVHWVdkVWltOWRKVWlZTFNRNk12eGlMQUhtWVk2UEkwWEZNOFBLTGZtU3FBa3pGRE1WMzVXWTZHaUdXQXZyNTViR0lKUzFlVmk1TmhTOHZjNTA0ZDBTUkNaelNXNG9rVE5VbmhmTG1qZkd2SUpmdWwwMlpBcmlrZlh4YnB2a1J5RS1rRlRLdHJN?oc=5",
+"urls": []
+},
+"2cff17a2cbfd": {
+"coin": "",
+"src": "CoinGabbar",
+"srcs": [
+"CoinGabbar"
+],
+"t": 1797652363.297554,
+"t0": 1797651000.0,
+"tgtext": "",
+"title": "CITA Lab Binance: FBI Warning Raises New Questions on the $6.3B Hack",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUVydDVCU2hCNUx5T1hYdVYzNXhhUGs4VEoydkd3bFhsdzlYQUtoZ3dtaXZmMG9udlAtZHJvaXZ4YlRuZ0xBQlRROC1oTGV2SXkzeXNTUnRkVjZ3c25BVmZvcFJhNmhFdVdaN1E5UlpJSGxGOU9YUXRpelNWVG0zeTFHby04T1c1THc?oc=5",
 "urls": []
 },
 "2fdd93ec0603": {
@@ -1196,7 +1222,7 @@
 "Pluang",
 "www.tokenpost.com"
 ],
-"t": 1797651444.1680706,
+"t": 1797652058.117302,
 "t0": 1797630528.0,
 "tgtext": "",
 "title": "Ether short positions worth $15.39 million were liquidated as its price rose 2.04% in one hour on Dec. 19.",
@@ -1222,7 +1248,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797647078.0,
 "tgtext": "Gala Games(@GoGalaGames) has been exploited, with a large amount of assets stolen from the Gala Games Bridge wallet, including 187.88B $GALA. \ud83d\udea8\n\nThe hacker is selling the stolen assets for $ETH and depositing it into #TornadoCash, with 2,975 $ETH ($4.64M) deposited so far.\n\nhttps://arkm.com/explorer/entity/0697aff2-395a-4c5f-b151-857b6aa135ce",
 "title": "Gala Games(@GoGalaGames) has been exploited, with a large amount of assets stolen from the Gala Games Bridge wallet, including 187.88B GALA. \ud83d\udea8",
@@ -1819,6 +1845,19 @@
 "url": "https://t.me/lookonchainchannel/11664",
 "urls": []
 },
+"a064ddc58c00": {
+"coin": "ethereum",
+"src": "Pluang",
+"srcs": [
+"Pluang"
+],
+"t": 1797652363.297554,
+"t0": 1797650670.0,
+"tgtext": "",
+"title": "ETH short liquidations reached $17.71 million i...",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXU1TkZOMnFNZUQxaVRVNDNOTndyb1V0SkJKeVJLbEk1ME83eWdoRnJJU01OWnVXUEhITU1VblR6a09HblVWdG1RTl9WTzMwYTJ5QS1CYTNUNjBqOGViNEFVQjZURElhaFdQbnJjakNobDNibDhIMVI2Z045d3VGQUdhdjlsSC1DeXBhRE1YSUY?oc=5",
+"urls": []
+},
 "a14d7493fea0": {
 "coin": "",
 "src": "Crypto News",
@@ -2020,7 +2059,7 @@
 "Cointelegraph",
 "bloomingbit"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797631548.0,
 "tgtext": "",
 "title": "Binance Halts All Transactions With KuCoin After EU\u2019s 22nd Russia Sanctions Package",
@@ -2253,19 +2292,6 @@
 "url": "https://t.me/cointelegraph/74001",
 "urls": []
 },
-"b92987662cde": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1797479359.2903974,
-"t0": 1797457986.0,
-"tgtext": "JUST IN: Jim Cramer says the market is \"really oversold.\"\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
-"title": "Jim Cramer says the market is \"really oversold.\"",
-"url": "https://t.me/WatcherGuru/16833",
-"urls": []
-},
 "b97fb87f9977": {
 "coin": "",
 "src": "FinanceFeeds",
@@ -2465,7 +2491,7 @@
 "The Economic Times",
 "news.sbs.co.kr"
 ],
-"t": 1797651749.0480592,
+"t": 1797652058.117302,
 "t0": 1797630637.0,
 "tgtext": "",
 "title": "Stolen stablecoins now move in just 29 minutes: How North Korea-linked hackers are racing to beat crypto f",
@@ -2491,7 +2517,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797651424.0,
 "tgtext": "Smart trader altoshi, who made over $2M on papertrade.xyz, has now moved to Hyperliquid!\n\nHe just deposited 2.45M $USDC into #Hyperliquid and opened a 20x long on 12,354 $ETH ($19.23M).\n\nEntry price: $1,566.69\nLiquidation price: $1,396.87\n\nhttps://hypurrscan.io/address/0xeeade075ad49c18774e0aee2443633389226ec4d#perps\nhttps://exchange.papertrade.xyz/portfolio?view=0xeeade075ad49c18774e0aee2443633389226ec4d&range=all&mode=pnl&tab=history",
 "title": "Smart trader altoshi, who made over $2M on papertrade.xyz, has now moved to Hyperliquid!",
@@ -2608,6 +2634,20 @@
 "tgtext": "Whales appear to be dumping $BTC!\n\nFalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours.\n\nWhale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and Bullish.com over the past 24 hours.\n\nhttps://arkm.com/explorer/address/bc1qhpwg552rw2r5dravcwjjzkc40z5r0utwpg8ws6\nhttps://arkm.com/explorer/address/1LSWpnrfRJvGftnJNGnCryexti9fDCJLfn",
 "title": "Whales appear to be dumping BTC!",
 "url": "https://t.me/lookonchainchannel/11643",
+"urls": []
+},
+"db76d21034bc": {
+"coin": "",
+"src": "CEO Economy",
+"srcs": [
+"CEO Economy",
+"news.sbs.co.kr"
+],
+"t": 1797652363.297554,
+"t0": 1797636379.0,
+"tgtext": "",
+"title": "North Korean hackers stole record $7.4 billion in crypto in 2026, TRM Labs reports",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYl9lS0dmZEwyZFg3YU9DTmM4SGNyY0pmaTNSeC1acHlpSVp3NnJ2UkJJcjdBNlZnZ0R3ZEV4V3pZMmkxaFJlYm16RWg5R29DdWF4WlJ0WVNJM0xNV21ENmdYVXBudXd1VjhqNnNJOXBPNjB4c0VkUDRldmUzQnVoX3Y5YTJIdWc5RF9PTzdvd1I1dk91OUt4MFRsSjBReWN1ajhF?oc=5",
 "urls": []
 },
 "dc3e5fadbf62": {
@@ -2883,7 +2923,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797641766.0,
 "tgtext": "Highlight Clip: Star Xu: Bitcoin Is the Anchor of the Blockchain Economy and Is Very Unlikely to Fail\n\nStar Xu: Bitcoin Is the Anchor of the Blockchain Economy and Is Very Unlikely to Fail\n\nIn an interview published by BrainBro Crypto on December 8, OKX founder and CEO Star Xu said he does not believe Bitcoin will go to zero, explaining that his earlier reference to that scenario was a theoretical discussion of investment risk and reward. He described Bitcoin as the anchor of the blockchain economy and said its chances of failure are very small. Discussing potential threats from quantum computing and AI to Bitcoin's cryptographic system, Star Xu said the industry should avoid excessive anxiety while beginning work on solutions now. He believes stronger cryptography, quantum-resistant systems or improved standards can address these challenges before the threats materialize. He also cited the 2017 Bitcoin fork dispute as an example of the industry's resilience in navigating crises. \u2014 link",
 "title": "Highlight Clip: Star Xu: Bitcoin Is the Anchor of the Blockchain Economy and Is Very Unlikely to Fail",
@@ -2897,7 +2937,7 @@
 "Bitcoin News",
 "www.tokenpost.com"
 ],
-"t": 1797651749.0480592,
+"t": 1797652363.297554,
 "t0": 1797631233.0,
 "tgtext": "",
 "title": "Ether Records $15.39 Million in Short Liquidations Across Three Exchanges",
@@ -3085,12 +3125,15 @@
 },
 "probs": {
 "01b0bb283ea5": 0.061,
+"0da6e9ad47f2": 0.932,
 "0e56605c2fe4": 0.016,
 "22f54ba37f3a": 0.059,
 "249bddbd60ad": 0.257,
-"2d26de3edb48": 0.022,
+"2cff17a2cbfd": 0.219,
 "2d2730aa4d32": 0.017,
+"3eac487a2ccc": 0.19,
 "408e0255d9f5": 0.075,
+"461aab2af282": 0.027,
 "4a968f243f55": 0.026,
 "4ef9e0d8bb56": 0.057,
 "5dbedecd7665": 0.138,
@@ -3100,148 +3143,29 @@
 "73578238bd64": 0.02,
 "73f8877deac5": 0.041,
 "74d5501a21af": 0.094,
+"7b184d2b7d40": 0.047,
 "7b836c318778": 0.022,
 "815bf13e7d71": 0.1,
 "844a6afb8c39": 0.114,
-"84ab672dc721": 0.089,
 "8dcf79ea0dd7": 0.081,
-"8ebe75ce53ac": 0.019,
-"93afdef1ba60": 0.042,
-"9fc686dacc79": 0.054,
+"8ebe75ce53ac": 0.014,
+"a064ddc58c00": 0.374,
 "a7a74a3adccd": 0.056,
-"ac0696969623": 0.209,
+"ac0696969623": 0.413,
 "af4e9889532f": 0.172,
-"b1f2f6164999": 0.139,
-"bb32bd41d9d8": 0.012,
+"bb32bd41d9d8": 0.015,
 "bcf37293497c": 0.063,
 "bda7a1f2112d": 0.145,
-"cd0f0467de2c": 0.269,
-"cdc74d4d5410": 0.986,
+"cdc74d4d5410": 0.873,
 "cf08e3c5f9e4": 0.144,
 "d98f8ee58be6": 0.04,
+"db76d21034bc": 0.19,
 "f22cce7b525f": 0.196,
-"f2897eb7c4f4": 0.019,
-"f6eb5f246d53": 0.02,
-"f8933aa22e6c": 0.469,
+"f6eb5f246d53": 0.026,
+"f8933aa22e6c": 0.32,
 "fcec98d4c529": 0.095
 },
 "sent": [
-{
-"e": [
-"breach",
-"bybit",
-"card",
-"cardholders",
-"data",
-"exposing",
-"information",
-"party",
-"payment",
-"personal",
-"processor",
-"some",
-"suffers",
-"third"
-],
-"k": [
-"hack"
-],
-"t": 1797470751.435484,
-"u": [
-"https://t.me/wublockchainenglish/27185",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbXZrVklEV3JCMWRodFE4bm9IR3IzbDNEVUVaN1YxdzMxZEdqRzlfdWphanIyeDVNWHVfQmM1NW1yUGlFTzhSQkFUeTRrZWZXbF9YRFl0SmFSTVpTZVRUV0NPRW5vS2xOUVNxVExCOVJ1Z0RIdVd3WmwwNFhUT0YxUWVLNlU1RGRmVUp5WFFTQW10UXdoWG5JVXFCZkhKZGd5OEhudEpBeTNYalU?oc=5",
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbXZrVklEV3JCMWRodFE4bm9IR3IzbDNEVUVaN1YxdzMxZEdqRzlfdWphanIyeDVNWHVfQmM1NW1yUGlFTzhSQkFUeTRrZWZXbF9YRFl0SmFSTVpTZVRUV0NPRW5vS2xOUVNxVExCOVJ1Z0RIdVd3WmwwNFhUT0YxUWVLNlU1RGRmVUp5WFFTQW10UXdoWG5JVXFCZkhKZGd5OEhudEpBeTNYalU?oc=5"
-],
-"w": [
-"breach",
-"bybit",
-"card",
-"cardholders",
-"data",
-"exposing",
-"information",
-"party",
-"payment",
-"personal",
-"processor",
-"some",
-"suffers",
-"third"
-]
-},
-{
-"e": [
-"whales"
-],
-"k": [
-"crash"
-],
-"t": 1797472286.1303952,
-"u": [
-"https://t.me/lookonchainchannel/11643"
-],
-"w": [
-"appear",
-"btc",
-"dumping",
-"whales"
-]
-},
-{
-"e": [
-"accord",
-"amazon",
-"house",
-"intelligence",
-"microsoft",
-"president",
-"super",
-"trump",
-"white"
-],
-"k": [],
-"t": 1797475668.6143234,
-"u": [
-"https://t.me/cointelegraph/73972"
-],
-"w": [
-"accord",
-"amazon",
-"approved",
-"house",
-"intelligence",
-"microsoft",
-"president",
-"signatories",
-"super",
-"trump",
-"white"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1797475974.0605896,
-"u": [
-"https://t.me/lookonchainchannel/11645"
-],
-"w": [
-"$22",
-"$26",
-"33m",
-"600",
-"82k",
-"btc",
-"cut",
-"hasn",
-"his",
-"long",
-"longbtc",
-"now",
-"still",
-"trader"
-]
-},
 {
 "e": [
 "bitgo",
@@ -4587,71 +4511,88 @@
 "million",
 "reach"
 ]
+},
+{
+"e": [
+"aguilatrades"
+],
+"k": [
+"crash"
+],
+"t": 1797652058.117302,
+"u": [
+"https://t.me/lookonchainchannel/11675"
+],
+"w": [
+"aguilatrades",
+"king",
+"liquidation"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"0da6e9ad47f2",
+25,
+9,
+1
+],
+[
 "cdc74d4d5410",
 16,
-5,
+16,
 1
 ],
 [
 "684e1bcf2dc4",
 35,
-78,
-1
-],
-[
-"f8933aa22e6c",
-20,
-342,
-2
-],
-[
-"cd0f0467de2c",
-53,
-352,
-3
-],
-[
-"249bddbd60ad",
-53,
-202,
+88,
 1
 ],
 [
 "ac0696969623",
-30,
-337,
+28,
+347,
 2
+],
+[
+"a064ddc58c00",
+46,
+28,
+1
+],
+[
+"f8933aa22e6c",
+19,
+352,
+2
+],
+[
+"249bddbd60ad",
+51,
+213,
+1
+],
+[
+"2cff17a2cbfd",
+55,
+23,
+1
 ],
 [
 "f22cce7b525f",
 10,
-166,
+177,
 1
 ],
 [
-"5f186d9e6711",
-47,
-12,
-1
-],
-[
-"af4e9889532f",
-15,
-250,
-1
-],
-[
-"61317ec94a5a",
-31,
-256,
-1
+"db76d21034bc",
+54,
+266,
+2
 ]
 ],
-"top_at": 1797651749.0480592
+"top_at": 1797652363.297554
 }
