@@ -61,19 +61,6 @@
 "url": "https://t.me/WatcherGuru/16852",
 "urls": []
 },
-"03ee51faefe7": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797506030.1519938,
-"t0": 1797484457.0,
-"tgtext": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nVitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase\n\nOn December 9, 2026, Ethereum co-founder Vitalik Buterin discussed a proposed response to quantum threats on the Bitcoin Takeover podcast. The proposal would disable the original ECDSA-based account operations once quantum computers arrive or become imminent, while allowing eligible users to recover funds through zero-knowledge STARK proofs tied to their seed phrases. He explained that Satoshi's early Bitcoin used pay-to-public-key outputs and predated deterministic wallets, leaving no seed phrase to support the same recovery approach. He suggested that evidence related to the original computer's random number generator might offer another possibility, but doubted that this would happen. \u2014 link",
-"title": "Highlight Clip: Vitalik: Satoshi's Bitcoin May Not Be Recoverable Using a Seed Phrase",
-"url": "https://t.me/wublockchainenglish/27190",
-"urls": []
-},
 "0695d8b2d3dd": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -94,7 +81,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797659109.0,
 "tgtext": "2 #BitcoinOG wallets moved all 4,341 $BTC ($198.2M) today after over 10 years of dormancy!\n\nhttps://arkm.com/explorer/address/14aHSA3xnNpBYyqqZvLbTvrBYELbJhn7NL\nhttps://arkm.com/explorer/address/1L9ipUywwErf9EaKCgLqrkoSM5ab3wrjvh",
 "title": "2 BitcoinOG wallets moved all 4,341 BTC ($198.2M) today after over 10 years of dormancy!",
@@ -280,7 +267,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797678249.2956195,
+"t": 1797678560.602558,
 "t0": 1797657065.0,
 "tgtext": "Pantera: Crypto Prices May Fall Further Before Recovering as Market Fear Nears Its Peak\n\nPantera Capital said in its December investor letter that AI-driven advances in mathematics have raised concerns about the security of blockchain cryptography. Public research has yet to demonstrate a practical attack on the digital signatures used by networks such as Bitcoin, Ethereum, and Solana. Pantera believes fear in the crypto market is nearing its peak, though prices may fall further before recovering.\n\nOver the long term, Pantera is focusing its investments on where blockchain intersects with money, markets, and machines. This includes stablecoins, asset tokenization, prediction markets, and onchain financial infrastructure for AI agents. \u2014 link",
 "title": "Pantera: Crypto Prices May Fall Further Before Recovering as Market Fear Nears Its Peak",
@@ -554,22 +541,6 @@
 "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks/"
 ]
 },
-"31037fc9e921": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Cointelegraph",
-"Wu Blockchain"
-],
-"t": 1797506030.1519938,
-"t0": 1797484469.0,
-"tgtext": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography\n\nEthereum Foundation researcher Justin Drake urged Tornado Cash users on December 16 to withdraw their funds within days, accelerating the foundation's guidance from just 10 days earlier, which recommended doing so within weeks. Drake stated that with advances in AI-assisted cryptanalysis, the cost of breaking the BN254 cryptographic algorithm underpinning Tornado Cash could be far lower than the more than $362 million in assets remaining in the protocol. He also revealed that a seven-expert team at the Ethereum Foundation has discovered a \"more devastating attack\" targeting elliptic curve cryptography and is currently assessing its impact, with specific details yet to be made public. \u2014 link",
-"title": "Justin Drake: Urges Tornado Cash Users to Withdraw Funds Within Days After Discovering \"More Devastating Attack\" Against Elliptic Curve Cryptography",
-"url": "https://t.me/wublockchainenglish/27193",
-"urls": [
-"https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "32e5745590dc": {
 "coin": "",
 "src": "TOKENPOST",
@@ -632,7 +603,7 @@
 "Pluang",
 "PrimeXBT"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797663000.0,
 "tgtext": "",
 "title": "U.S. spot crypto ETFs saw $842.6 million in net outflows for the week ended Dec. 18, led by Bitcoin funds.",
@@ -688,7 +659,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797672209.0,
 "tgtext": "",
 "title": "Bitcoin trades at $47K after rallying over 5% in a day as US stock gains fuel crypto recovery and short li",
@@ -1501,7 +1472,7 @@
 "Coinpedia",
 "Traders Union"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797661883.0,
 "tgtext": "",
 "title": "Gala Games Bridge Suspected Exploit: 3.5B GALA Minted, $4.6M ETH Sent to Tornado Cash",
@@ -1732,7 +1703,7 @@
 "TechBullion",
 "Wu Blockchain"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797663274.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: Bitcoin spot ETFs just broke out of a six-day outflow streak, while Ether spot ETFs saw a second consecutive day of inflows.\n\nDaily net flows for December 18th:\nBTC: +$12.55M\nETH: +$43.00M\n\nNews | Markets | YouTube\nSpot Bitcoin ETFs Record $12.55M in Net Inflows on December 18, Ending Six-Day Outflow Streak\n\nOn December 18 (ET), spot Bitcoin ETFs recorded total net inflows of $12.55 million, ending six consecutive days of outflows. Spot Ethereum ETFs recorded total net inflows of $43.00 million, led by BlackRock's ETHA with $37.90 million. \u2014 link",
 "title": "ETF FLOWS: Bitcoin spot ETFs just broke out of a six-day outflow streak, while Ether spot ETFs saw a second consecutive day of inflows.",
@@ -2292,7 +2263,7 @@
 "Crypto News",
 "PrimeXBT"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797669126.0,
 "tgtext": "",
 "title": "Panoptic Halts V2 Markets After Security Incident With Suspected Tornado Cash Link",
@@ -2511,7 +2482,7 @@
 "Crypto Briefing",
 "Forbes"
 ],
-"t": 1797677331.5223281,
+"t": 1797678865.5745335,
 "t0": 1797674120.0,
 "tgtext": "",
 "title": "Bitcoin Braced For \u2018Devastating\u2019 Crypto Attack As \u2018Extreme Fear\u2019 Fuels Price Panic",
@@ -2661,7 +2632,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797677942.3750613,
+"t": 1797678865.5745335,
 "t0": 1797658200.0,
 "tgtext": "",
 "title": "Bitcoin\u2019s \u2018Waystone\u2019 quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -2706,7 +2677,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797658598.0,
 "tgtext": "Trader 0xfC27, who has made over $14.4M on @Aster_DEX, is now long 31,240 $ANT ($4.84M) and is already up $612K.\n\nhttps://www.asterdex.com/en/explorer/address/0xfC27136e42Af1732DDC9ce2605Ea9bfF1B959d9d",
 "title": "Trader 0xfC27, who has made over $14.4M on @Aster_DEX, is now long 31,240 ANT ($4.84M) and is already up $612K.",
@@ -2821,7 +2792,7 @@
 "srcs": [
 "Traders Union"
 ],
-"t": 1797678249.2956195,
+"t": 1797678865.5745335,
 "t0": 1797663647.0,
 "tgtext": "",
 "title": "The price of a hack: Five crypto projects that failed to survive cyberattacks",
@@ -3068,41 +3039,41 @@
 "01ec9516be08": 0.03,
 "03e64690d623": 0.023,
 "06d188dc0f56": 0.038,
-"0b888a283eb2": 0.029,
+"082d4da7b673": 0.893,
 "173e9e0e1dd7": 0.045,
 "1978a4208979": 0.028,
 "19800ad3eefc": 0.062,
-"1d1ca89ea2ff": 0.42,
 "2655680ead05": 0.029,
 "36812474b84e": 0.288,
 "3c937e4c39d8": 0.156,
+"49fc8c5ceebd": 0.118,
 "4b3d0aadf5d4": 0.015,
 "4f0c19d62bd5": 0.088,
 "76b225b4a669": 0.073,
 "7f1d568bbe42": 0.054,
 "82345d3d5a8c": 0.237,
 "868d0dc77c99": 0.027,
-"8b8e7cbbfa96": 0.049,
-"99113f7a0d59": 0.226,
+"8b8e7cbbfa96": 0.061,
 "996febd30c7b": 0.017,
 "9a2dc99abd75": 0.016,
 "9ea210331925": 0.472,
 "a113a4f24256": 0.039,
 "a4d88917383c": 0.011,
-"a66892f568ca": 0.071,
 "a851b9c43d04": 0.059,
 "c0c6331158f3": 0.279,
+"c1fead239e90": 0.043,
 "c24ce1c1fb26": 0.054,
 "c4da20d2585f": 0.065,
 "d46d4a44d99b": 0.132,
 "d6bfb0444d75": 0.038,
-"de08cd913aa1": 0.076,
+"de08cd913aa1": 0.094,
 "e16a4725dc3a": 0.124,
 "e4437b867419": 0.148,
 "e45dd7b8c6af": 0.049,
 "e8e0e1570cc3": 0.661,
 "e9da8d629964": 0.049,
 "f00fc59e6355": 0.195,
+"f8218695f637": 0.047,
 "fcdb0adfe263": 0.029
 },
 "sent": [
@@ -4498,63 +4469,63 @@
 [
 "082d4da7b673",
 0,
-319,
+329,
 1
 ],
 [
 "e8e0e1570cc3",
 0,
-328,
+338,
 1
 ],
 [
 "9ea210331925",
-53,
-250,
+52,
+260,
 3
 ],
 [
-"1d1ca89ea2ff",
-0,
-353,
-1
-],
-[
 "36812474b84e",
-27,
-254,
+25,
+264,
 3
 ],
 [
 "c0c6331158f3",
 65,
-152,
+162,
 2
 ],
 [
 "82345d3d5a8c",
-64,
-273,
+63,
+283,
 3
 ],
 [
-"99113f7a0d59",
-47,
-177,
-1
-],
-[
 "f00fc59e6355",
-27,
-243,
+26,
+254,
 1
 ],
 [
 "3c937e4c39d8",
 10,
-101,
+111,
 1
+],
+[
+"e4437b867419",
+0,
+344,
+1
+],
+[
+"d46d4a44d99b",
+20,
+79,
+2
 ]
 ],
-"top_at": 1797678249.2956195
+"top_at": 1797678865.5745335
 }
