@@ -472,7 +472,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797714050.0,
 "tgtext": "\ud83d\udcc8 MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.\n\nEvery major S&P 500 target lands above Friday's 7,301 close, and even Bank of America, one of the most cautious, sees 7,800.\n\nNews | Markets | YouTube",
 "title": "MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.",
@@ -657,7 +657,7 @@
 "MLQ.ai",
 "Pluang"
 ],
-"t": 1797730681.86181,
+"t": 1797731598.7379205,
 "t0": 1797710026.0,
 "tgtext": "",
 "title": "Gala Games\u2019 bridge exploit involved 3.5 billion unauthorized GALA tokens and about $1.82 million in other assets.",
@@ -955,7 +955,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797722995.0,
 "tgtext": "",
 "title": "WisdomTree Opens the Door to Tokenized ETFs Following SEC Staff Relief",
@@ -1161,7 +1161,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797716854.0,
 "tgtext": "",
 "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -1246,7 +1246,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797714240.0,
 "tgtext": "",
 "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
@@ -1513,7 +1513,7 @@
 "srcs": [
 "Facebook"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797721204.0,
 "tgtext": "",
 "title": "Former Maryland resident faces significant prison time after defrauding a client of $1.5 million. How did the cryptocurrency scheme unravel?\n\nRead More at https://radiofreehubcity.com/2026/12/18/south-african-national-admits-to-defrauding-client-out-of-1-5-million-for-personal-cryptocurrency-speculation/",
@@ -1743,7 +1743,7 @@
 "srcs": [
 "Bitcoin News"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797719400.0,
 "tgtext": "",
 "title": "SEC Kills 21-Year-Old Stock Rule, Opening Door for Tokenized Shares",
@@ -2076,7 +2076,7 @@
 "srcs": [
 "TOKENPOST"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797725400.0,
 "tgtext": "",
 "title": "Binance, Bybit and OKX Record $159.6 Million in Crypto Liquidations",
@@ -2464,7 +2464,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797717896.0,
 "tgtext": "",
 "title": "Tokenized Stocks in 2027: Are Traditional Stock Markets About to Change?",
@@ -2999,7 +2999,7 @@
 "Bitcoin News",
 "The Economic Times"
 ],
-"t": 1797730986.2877245,
+"t": 1797731598.7379205,
 "t0": 1797712444.0,
 "tgtext": "",
 "title": "Bitcoin price prediction 2027: Why Mike McGlone sees BTC USD crashing to $10,000 despite today's rebound t",
@@ -3043,19 +3043,19 @@
 "probs": {
 "04e45bc5fb07": 0.022,
 "052b326ef1cf": 0.073,
-"0867635207a9": 0.046,
 "094d2655edb7": 0.014,
 "12c65a9e6233": 0.06,
 "172f570ce5ab": 0.068,
+"184ccdb55c7b": 0.061,
 "1d4bab764cde": 0.023,
 "1f11108eb0ce": 0.086,
 "2eaa5e322ae3": 0.442,
 "3e8d62071cb7": 0.012,
+"413588694487": 0.707,
 "5f9ca65dff71": 0.18,
 "6e9d04e43cfe": 0.219,
 "7498e7a6f09f": 0.143,
 "842d2ab955e9": 0.077,
-"8bcfe932783d": 0.441,
 "8dacca163f27": 0.169,
 "8e955420e38b": 0.054,
 "a30b60b1ac91": 0.219,
@@ -4106,65 +4106,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"2eaa5e322ae3",
-0,
-282,
-1
+"413588694487",
+62,
+360,
+4
 ],
 [
-"8bcfe932783d",
-61,
-128,
-2
+"2eaa5e322ae3",
+0,
+292,
+1
 ],
 [
 "bc8a561651fb",
 51,
-93,
+103,
 1
 ],
 [
 "fdef9d8b7a99",
-13,
-309,
+12,
+319,
 2
 ],
 [
 "a30b60b1ac91",
-23,
-193,
+21,
+203,
 1
 ],
 [
 "6e9d04e43cfe",
-9,
-236,
+8,
+246,
 1
 ],
 [
 "5f9ca65dff71",
 24,
-133,
+143,
 1
 ],
 [
 "8dacca163f27",
 16,
-163,
+173,
 1
 ],
 [
 "db54bbc2e07f",
-5,
-218,
+4,
+228,
 1
 ],
 [
 "7498e7a6f09f",
-24,
-279,
+23,
+289,
 1
 ]
 ],
-"top_at": 1797730986.2877245
+"top_at": 1797731598.7379205
 }
