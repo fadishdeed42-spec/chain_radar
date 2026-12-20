@@ -84,7 +84,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797789254.0,
 "tgtext": "",
 "title": "A bridge exploit drained about $4.5 million fro...",
@@ -366,7 +366,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797789695.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: The Senate confirmed two new SEC and two new CFTC commissioners in a 103-nominee package.\n\nBoth regulators get a Democrat back, and the CFTC goes from one commissioner to three as prediction market and crypto rules take shape.\n\nNews | Markets | YouTube",
 "title": "REGULATION: The Senate confirmed two new SEC and two new CFTC commissioners in a 103-nominee package.",
@@ -506,7 +506,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797786730.0,
 "tgtext": "Hyperliquid\u2019s HyperCore Enables SLH-DSA Post-Quantum Signatures on Testnet\n\nHyperliquid Labs co-founder and CEO Jeff Yan said on Discord that HyperCore has enabled SLH-DSA-SHA2-128s post-quantum signatures on testnet only to gather feedback from users and developers. HyperEVM, agents and other signers will receive similar support in future testnet upgrades. Yan also called for timely feedback from wallet developers, as the migration to post-quantum signatures will require wallets to display human-readable signing payloads. \u2014 link",
 "title": "Hyperliquid\u2019s HyperCore Enables SLH-DSA Post-Quantum Signatures on Testnet",
@@ -585,7 +585,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797775200.0,
 "tgtext": "",
 "title": "How the fight against financial crime is helping criminals",
@@ -709,7 +709,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797780899.0,
 "tgtext": "\ud83e\udd16 AI: 6.1% of US households now pay for AI, double the start of the year, per a16z.\n\nOver two-thirds of them choose ChatGPT.\n\nNews | Markets | YouTube",
 "title": "AI: 6.1% of US households now pay for AI, double the start of the year, per a16z.",
@@ -1006,7 +1006,7 @@
 "srcs": [
 "Bitcoin News"
 ],
-"t": 1797789583.1079204,
+"t": 1797790511.4375203,
 "t0": 1797784575.0,
 "tgtext": "",
 "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
@@ -1401,7 +1401,7 @@
 "TradingView",
 "www.tokenpost.com"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797778098.0,
 "tgtext": "",
 "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
@@ -1416,7 +1416,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797786242.0,
 "tgtext": "\ud83d\udea8 HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial government.\n\nThe hackers got in through a testing system that had real data in it, and Premier Danielle Smith defended using it: \"You have to use real-world data.\"\n\nNews | Markets | YouTube",
 "title": "HACKED: Up to 350,000 Albertans may have had their SINs, health care numbers and addresses leaked in a cyberattack on the provincial government.",
@@ -1482,7 +1482,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797779806.0,
 "tgtext": "JUST IN: Michael Saylor says \"Bitcoin is secure, and we can all sleep peacefully at night.\"\n\n\"If we pointed the entire energy output of civilization at one of Satoshi's keys, the Sun would burn out long before the key gave way.\"\n\n@WatcherGuru",
 "title": "Michael Saylor says \"Bitcoin is secure, and we can all sleep peacefully at night.\"",
@@ -2332,7 +2332,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797789888.973169,
+"t": 1797790511.4375203,
 "t0": 1797772563.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 One of America's largest energy companies 'NRG Energy' hit by cyberattack.\n\nNRG says the breach exposed personal information of current and prospective customers.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 One of America's largest energy companies 'NRG Energy' hit by cyberattack.",
@@ -2841,19 +2841,6 @@
 "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
 ]
 },
-"ec1a5490cfe8": {
-"coin": "bitcoin",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1797617200.3498688,
-"t0": 1797597479.0,
-"tgtext": "\ud83d\udd25 HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d\n\nNews | Markets | YouTube",
-"title": "HISTORY: 13 years ago today, a Bitcoin crash, some whiskey and a typo gave birth to \u201cHODL.\u201d",
-"url": "https://t.me/cointelegraph/74002",
-"urls": []
-},
 "ecb1482cc531": {
 "coin": "usd1-wlfi",
 "src": "CryptoSlate",
@@ -3114,20 +3101,21 @@
 "probs": {
 "03ded1d480e5": 0.171,
 "095d0dea19b7": 0.043,
-"0a8820edec62": 0.067,
 "0fd3c20a354c": 0.021,
-"15fcdbb1042c": 0.042,
-"1ed2a490b2f7": 0.475,
+"1ed2a490b2f7": 0.406,
+"1eeba6975528": 0.016,
 "2e07d77409d4": 0.099,
 "33562634d0a4": 0.005,
 "3db787711955": 0.064,
 "3e1597a1c928": 0.005,
 "3fa987944f41": 0.417,
 "4200ab5fcc9f": 0.017,
+"458c2a678a0b": 0.011,
 "497e574b4e4f": 0.077,
 "4a1c3d48bcfe": 0.05,
 "4cb291641dbf": 0.013,
 "4ce8ab3f2e7d": 0.058,
+"59000821bf7c": 0.011,
 "5bc6213c62c4": 0.096,
 "5fda0a9afaf1": 0.008,
 "69d297bcbbe8": 0.027,
@@ -3137,7 +3125,6 @@
 "756e3e46e54c": 0.14,
 "8209a3359aba": 0.105,
 "849545fe4ea2": 0.021,
-"980bc9c8f69b": 0.014,
 "a00ac8844be7": 0.023,
 "aac03b5a3b62": 0.009,
 "ae5c15312aec": 0.012,
@@ -3148,7 +3135,7 @@
 "cbd07e107bdf": 0.01,
 "dd819b8e2311": 0.055,
 "e25c3e322c6d": 0.051,
-"e9326b5b361a": 0.015,
+"e9326b5b361a": 0.008,
 "e9b8ce275514": 0.005,
 "ec72b9b6851b": 0.017,
 "fb27617abd42": 0.07
@@ -3879,65 +3866,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"1ed2a490b2f7",
-24,
-3,
+"3fa987944f41",
+10,
+160,
 1
 ],
 [
-"3fa987944f41",
-10,
-150,
+"1ed2a490b2f7",
+24,
+14,
 1
 ],
 [
 "755e8f71ca80",
-42,
-197,
+41,
+207,
 3
 ],
 [
 "03ded1d480e5",
 41,
-11,
+21,
 1
 ],
 [
 "756e3e46e54c",
 35,
-61,
+71,
 1
 ],
 [
 "c359230746b6",
 0,
-289,
+299,
 1
 ],
 [
 "8209a3359aba",
 18,
-168,
+178,
 1
 ],
 [
 "3627a975a259",
-2,
-245,
-1
-],
-[
-"5881a93f22e1",
 0,
-358,
+255,
 1
 ],
 [
 "2e07d77409d4",
 10,
-53,
+63,
+1
+],
+[
+"5bc6213c62c4",
+20,
+99,
 1
 ]
 ],
-"top_at": 1797789888.973169
+"top_at": 1797790511.4375203
 }
