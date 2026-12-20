@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1797652058.117302,
-1797659424.1195693,
 1797687731.8715038,
 1797692918.1190717,
 1797693545.3078134,
@@ -102,7 +100,7 @@
 "Kriptofoni",
 "Wu Blockchain"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797736023.0,
 "tgtext": "Hyperliquid Restricts Frontend Access for Wallets Linked to KuCoin Following EU Sanctions\n\nHyperliquid announced on December 19 that wallet addresses that had sent funds to or received funds from KuCoin as of December 17 will no longer be able to access its official frontend under its Terms of Use. The EU adopted its 22nd sanctions package against Russia on December 17, imposing a transaction ban on KuCoin effective December 18. KuCoin previously said it would seek a review of the EU's decision and pursue a legal challenge. \u2014 link",
 "title": "Hyperliquid Restricts Frontend Access for Wallets Linked to KuCoin Following EU Sanctions",
@@ -1026,7 +1024,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797748200.0,
 "tgtext": "",
 "title": "Kraken plans 24/7 trading for private stock tokens. What if nobody bids?",
@@ -1554,7 +1552,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797735229.0,
 "tgtext": "Legendary trader pension-usdt.eth, who once won 23 straight trades but later had 50,000 $ETH ($106M) liquidated, is now shorting $BTC and $XYZ100!\n\nCurrent positions:\n500 $BTC ($23.35M)\n400 $XYZ100 ($11.14M)\n\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "Legendary trader pension-usdt.eth, who once won 23 straight trades but later had 50,000 ETH ($106M) liquidated, is now shorting BTC and XYZ100!",
@@ -1688,7 +1686,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797748581.0,
 "tgtext": "\u23f3 MARKETS: CryptoQuant CEO Ki Young Ju says Bitcoin may have to wait for stocks to bottom first.\n\nHe suggests building long-term positions slowly before February.\n\nNews | Markets | YouTube",
 "title": "MARKETS: CryptoQuant CEO Ki Young Ju says Bitcoin may have to wait for stocks to bottom first.",
@@ -1813,7 +1811,7 @@
 "srcs": [
 "Newsfirst"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797746580.0,
 "tgtext": "",
 "title": "Army Lieutenant Colonel Arrested Over Alleged Links To Easter Sunday Attacks",
@@ -1869,7 +1867,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797728632.0,
 "tgtext": "\ud83d\ude80 NEW: Nickolas Moran wants to mine Bitcoin from solar-powered satellites in orbit, per his US patent application filed in May 2025.\n\nHis own filing estimates one block every 2 to 3 years.\n\nNews | Markets | YouTube",
 "title": "Nickolas Moran wants to mine Bitcoin from solar-powered satellites in orbit, per his US patent application filed in May 2025.",
@@ -2074,7 +2072,7 @@
 "srcs": [
 "CryptoRank"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797735509.0,
 "tgtext": "",
 "title": "Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027?",
@@ -2173,7 +2171,7 @@
 "srcs": [
 "Hokanews"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797733980.0,
 "tgtext": "",
 "title": "Coinbase Denies Exchange Hack After AU10TIX Breach, Says Customer Funds Remain Safe",
@@ -2200,7 +2198,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797734678.0,
 "tgtext": "This guy bought 648,485 $UNI ($3.86M) at $5.95 three months ago.\n\nJust 10 days later, he was up $2.76M, but he didn't sell.\n\nNow, he's finally capitulated, selling all 648,485 $UNI at $4.49 over the past 16 hours at a loss of $950K.\n\nhttps://arkm.com/explorer/address/0x2e763e8808a9337D570B504DAa4eFf151f8d70C4\nhttps://arkm.com/explorer/address/0x25769ebDd2F5033AF009EE949219F554A7a856D7",
 "title": "This guy bought 648,485 UNI ($3.86M) at $5.95 three months ago.",
@@ -3019,7 +3017,7 @@
 "srcs": [
 "Business Insider"
 ],
-"t": 1797749681.6488502,
+"t": 1797750153.6310298,
 "t0": 1797737863.0,
 "tgtext": "",
 "title": "SILVERGATE CAPITAL CORP A (SICP) Stock Price and Data",
@@ -3041,18 +3039,19 @@
 }
 },
 "movers": {
+"bitway": 1797750153.6310298,
 "ethereum": 1797519854.8927152
 },
 "probs": {
 "02f4a9cdb362": 0.035,
 "06b1810e97f2": 0.309,
+"081decd1aab1": 0.025,
 "0d768390fa77": 0.044,
 "10f6ac70f095": 0.077,
 "1b4c2715e3aa": 0.056,
 "1e30d9d68bae": 0.038,
 "1e3ead362e4d": 0.051,
 "1f11108eb0ce": 0.03,
-"1fd8094520ff": 0.026,
 "250bf8ab0c4c": 0.07,
 "4ff6fa3d5b3d": 0.03,
 "56515f51b1a0": 0.009,
@@ -3072,12 +3071,12 @@
 "aa31e4cf8d18": 0.036,
 "ae4fe7bcb577": 0.224,
 "ba1520096431": 0.136,
-"beb401f7dcdd": 0.033,
 "bf76b0613cff": 0.12,
 "c40c34182b2e": 0.375,
 "d681f1fb98ab": 0.047,
 "dd328d4ba1c1": 0.054,
 "e5fb97640ecd": 0.041,
+"f68b6efe2a38": 0.02,
 "ff09b4c4f005": 0.088
 },
 "sent": [
@@ -4102,64 +4101,64 @@
 "top": [
 [
 "933fa549c7ba",
-23,
-241,
+22,
+249,
 1
 ],
 [
 "c40c34182b2e",
-7,
-250,
+6,
+258,
 1
 ],
 [
 "06b1810e97f2",
-14,
-228,
+13,
+236,
 2
 ],
 [
 "ae4fe7bcb577",
 0,
-351,
+359,
 1
 ],
 [
 "a0038f0bf2b9",
 10,
-18,
+26,
 1
 ],
 [
 "65d025752249",
 10,
-25,
+33,
 1
 ],
 [
 "ba1520096431",
-3,
-236,
+2,
+244,
 1
 ],
 [
 "bf76b0613cff",
-33,
-262,
+32,
+270,
 1
 ],
 [
 "a8cdfbbaea3a",
 28,
-52,
+60,
 1
 ],
 [
 "ff09b4c4f005",
-8,
-197,
+7,
+205,
 1
 ]
 ],
-"top_at": 1797749681.6488502
+"top_at": 1797750153.6310298
 }
