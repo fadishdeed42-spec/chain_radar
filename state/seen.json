@@ -121,7 +121,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797863340.0799618,
+"t": 1797863647.4343183,
 "t0": 1797850551.0,
 "tgtext": "\ud83c\uddef\ud83c\uddf5 NEW: JPMorgan to open its Kinexys blockchain platform to Japanese banks for near-instant cross-border payments, per Nikkei.\n\nNews | Markets | YouTube",
 "title": "JPMorgan to open its Kinexys blockchain platform to Japanese banks for near-instant cross-border payments, per Nikkei.",
@@ -218,7 +218,7 @@
 "Cointelegraph",
 "Lookonchain"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797858364.0,
 "tgtext": "\ud83d\udd25 JUST IN: Strategy acquires 1,500 $BTC for $68.3 million, raising its total holdings to 855,000 $BTC.\n\nNews | Markets | YouTube\nMichael Saylor (@saylor)'s @Strategy bought another 1,500 $BTC ($68.33M) at $45,551 last week.\n\nStrategy now holds 855,000 $BTC ($38.45B) at an average price of $75,340 and is currently down $25.96B (-40.3%).",
 "title": "Michael Saylor (@saylor)'s @Strategy bought another 1,500 BTC ($68.33M) at $45,551 last week.",
@@ -465,7 +465,7 @@
 "SecNews.gr",
 "Wu Blockchain"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797851598.0,
 "tgtext": "Binance Recovers $7.9M in ARB Frozen Following October Hack\n\nAccording to on-chain analyst @ai_9684xtpa, approximately 74.56 million ARB ($7.9 million) frozen by the Arbitrum Security Council following Binance\u2019s October 29 hot wallet exploit has been transferred to Binance\u2019s hot wallet. Binance submitted a governance proposal on November 5 seeking the return of 8,425.997 ETH and 74.56 million ARB, which passed an on-chain vote in early December. The recovered assets are intended to cover losses and costs arising from the exploit, including replenishing the SAFU Fund or treasury reserves used to compensate affected users. \u2014 link",
 "title": "TraderTraitor - CITA Lab: FBI Reveals More Details About Binance Hack",
@@ -634,10 +634,11 @@
 "src": "Decrypt",
 "srcs": [
 "Cointelegraph",
+"Crypto Economy",
 "Decrypt",
 "TechBullion"
 ],
-"t": 1797862117.9888692,
+"t": 1797863955.342203,
 "t0": 1797849131.0,
 "tgtext": "",
 "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
@@ -1053,7 +1054,7 @@
 "The Cryptonomist",
 "bloomingbit"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797846272.0,
 "tgtext": "",
 "title": "Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults",
@@ -1549,6 +1550,20 @@
 "url": "https://t.me/cointelegraph/74027",
 "urls": []
 },
+"7c646e0bcaad": {
+"coin": "bitcoin",
+"src": "Fortune",
+"srcs": [
+"Fortune",
+"Lookonchain"
+],
+"t": 1797863955.342203,
+"t0": 1797856411.0,
+"tgtext": "Dec 14\u2013Dec 20, 2026 #LookonchainWeeklyReport\nhttps://x.com/lookonchain/status/2135021561283551574",
+"title": "Current price of Bitcoin for Dec. 21, 2026",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wWDNybnk5SlJxVHUySWhfNTNfQWUzTGZOc3lvT1B0SXJMQzhVd29RcXk0X2owWU81R3JhTTRvMTZiZzBPdDh2OTN3Z0ZaYzBHNWdsaDlUSTU2M196bHZfSnE1SEVmTDA?oc=5",
+"urls": []
+},
 "7d8654b5322b": {
 "coin": "ethereum",
 "src": "PrimeXBT",
@@ -1556,7 +1571,7 @@
 "CoinDesk",
 "PrimeXBT"
 ],
-"t": 1797863340.0799618,
+"t": 1797863647.4343183,
 "t0": 1797857368.0,
 "tgtext": "",
 "title": "Ethereum developers plan to suspend a validator penalty over quantum attack risk",
@@ -1846,7 +1861,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797861561.0,
 "tgtext": "JUST IN: OpenAI to sell access to its powerful unreleased AI models for millions of dollars.\n\nAnthropic $ANT is also considering doing the same.\n\n@WatcherGuru\n\u26a1\ufe0f NEW: OpenAI is launching its Voyager initiative to give select companies and research organizations early access to unreleased AI models, including GPT-Ada, according to Bloomberg.\n\nNews | Markets | YouTube",
 "title": "OpenAI is launching its Voyager initiative to give select companies and research organizations early access to unreleased AI models, including GPT-Ada, according to Bloomberg.",
@@ -1873,10 +1888,10 @@
 "Cointelegraph",
 "Finance Magnates",
 "PrimeXBT",
-"TradingView",
-"Wu Blockchain"
+"The Cryptonomist",
+"TradingView"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797857635.0,
 "tgtext": "Hong Kong SFC Tells Crypto Brokers to Halt Withdrawals Unless They Meet Security Standards\n\nHong Kong\u2019s SFC has directed crypto brokers to cease withdrawal services in an orderly manner unless they can fully meet its cybersecurity standards, following multiple incidents involving client asset losses over the past 12 months. The regulator calls for real-time monitoring, automated intervention, independent transaction verification and stronger third-party oversight, warning that inadequate controls could lead to restrictions or suspension of virtual asset businesses. \u2014 link",
 "title": "Hong Kong SFC Tells Crypto Brokers to Halt Withdrawals Unless They Meet Security Standards",
@@ -2241,18 +2256,21 @@
 },
 "bde373613485": {
 "coin": "bitcoin",
-"src": "Watcher.Guru",
+"src": "Bitcoin Magazine",
 "srcs": [
+"Bitcoin Magazine",
 "Coinpedia",
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797858209.0,
 "tgtext": "JUST IN: Michael Saylor's 'Strategy' buys 1,500 Bitcoin worth $67 million.\n\n@WatcherGuru\nStrategy Raises $629.5M, Spends $328.3M on STRC Buybacks and $68.3M on Bitcoin\n\nStrategy acquired 1,500 BTC for $68.3 million at an average price of $45,551 between December 14 and 20, bringing its total holdings to 855,000 BTC at an average cost of $75,340. The company raised $629.5 million through MSTR share sales, allocating $328.3 million to STRC preferred stock repurchases, $232.9 million to USD cash and just 10.8% of the proceeds to Bitcoin purchases. Its USD reserve and USD cash balances totaled $4.74 billion. \u2014 link",
-"title": "Michael Saylor's 'Strategy' buys 1,500 Bitcoin worth $67 million.",
-"url": "https://t.me/WatcherGuru/16897",
-"urls": []
+"title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week\u2019s Purchase",
+"url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+"urls": [
+"https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551"
+]
 },
 "bed10155f3d7": {
 "coin": "",
@@ -2439,7 +2457,7 @@
 "PrimeXBT",
 "Yahoo Finance"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797859668.0,
 "tgtext": "",
 "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
@@ -2555,16 +2573,18 @@
 "srcs": [
 "Cointelegraph",
 "Crypto News",
+"Decrypt",
 "PrimeXBT",
-"Watcher.Guru",
-"Wu Blockchain"
+"Watcher.Guru"
 ],
-"t": 1797863340.0799618,
+"t": 1797863955.342203,
 "t0": 1797860090.0,
 "tgtext": "Bitmine Reaches 5% of Ethereum\u2019s Supply After 76 Consecutive Weeks of ETH Purchases\n\nBitmine announced that it acquired another 6,548 ETH over the past week, bringing its holdings to 6,115,953 ETH, or approximately 5% of Ethereum\u2019s total supply. The company achieved its accumulation target 17 months after launching its Ethereum treasury strategy. It has staked 5.23 million ETH, generating an estimated $206 million in annualized staking revenue. Its combined crypto, cash, marketable securities and other investments totaled $9.8 billion. \u2014 link\n\ud83d\udd25 JUST IN: Bitmine reaches 5% of Ethereum\u2019s supply with 6.12 million ETH after 76 consecutive weeks of buying.\n\nNews | Markets | YouTube\nJUST IN: Tom Lee's 'BitMine' now holds 5% of Ethereum's total supply.\n\n@WatcherGuru",
 "title": "Bitmine reaches 5% of Ethereum\u2019s supply with 6.12 million ETH after 76 consecutive weeks of buying.",
 "url": "https://t.me/cointelegraph/74043",
-"urls": []
+"urls": [
+"https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+]
 },
 "db4f1a1827eb": {
 "coin": "bitcoin",
@@ -3004,17 +3024,18 @@
 },
 "probs": {
 "00dc73eff4f0": 0.078,
-"02a5df7bfca5": 0.04,
+"02a5df7bfca5": 0.1,
 "082e5e11f27e": 0.131,
 "08dd97d3a003": 0.072,
 "0ef8e764cd10": 0.973,
 "0fc37ffd002d": 0.244,
 "1fde028d5eb6": 0.135,
-"270329642459": 0.793,
-"3236b9bfd8fc": 0.195,
-"39a55c07832c": 0.43,
-"3c5842bf1c72": 0.348,
-"54334e42d750": 0.7,
+"270329642459": 0.735,
+"36f94bce4f02": 0.318,
+"39a55c07832c": 0.781,
+"3c5842bf1c72": 0.448,
+"54334e42d750": 0.684,
+"5c6b31a3411e": 0.319,
 "5e7d65073d75": 0.223,
 "7570185e8b6d": 0.132,
 "77e1409fafc3": 0.177,
@@ -3022,24 +3043,23 @@
 "7d8654b5322b": 0.478,
 "7ef03ff96ed9": 0.211,
 "817aec55e9e8": 0.126,
-"92a3bfccd288": 0.143,
 "93f2e851b83b": 0.178,
 "9662443101f4": 0.085,
 "96821e84239d": 0.038,
-"9a434e6f9689": 0.767,
-"9c0634c993bd": 0.968,
-"a007d4a0b19a": 0.103,
+"9a434e6f9689": 0.713,
+"9c0634c993bd": 0.878,
+"a007d4a0b19a": 0.181,
 "a3142d1e3443": 0.124,
 "a3b473d47ecb": 0.195,
+"a461a7aa4684": 0.202,
 "a9531ee5ace6": 0.026,
 "bba829f1be3f": 0.477,
-"bde373613485": 0.982,
-"bec0e8340db9": 0.059,
+"bde373613485": 0.94,
 "c3537108d76c": 0.027,
 "cbcfddeef855": 0.056,
 "cc5a22c90d3f": 0.829,
 "d60b3f974ede": 0.056,
-"d7d67b4fc15d": 0.995,
+"d7d67b4fc15d": 0.987,
 "dc4598f666bb": 0.029,
 "e967f90d68a8": 0.107,
 "f5cef09bd03b": 0.205
@@ -4053,64 +4073,64 @@
 "top": [
 [
 "d7d67b4fc15d",
-54,
-54,
-5
-],
-[
-"bde373613485",
-44,
-86,
-3
+46,
+64,
+6
 ],
 [
 "0ef8e764cd10",
 34,
-83,
+93,
+2
+],
+[
+"bde373613485",
+54,
+96,
+4
+],
+[
+"7c646e0bcaad",
+20,
+126,
 2
 ],
 [
 "9c0634c993bd",
-62,
-95,
-5
+76,
+105,
+7
 ],
 [
 "cc5a22c90d3f",
 46,
-61,
+71,
+4
+],
+[
+"39a55c07832c",
+46,
+247,
 4
 ],
 [
 "270329642459",
-63,
-196,
+62,
+206,
 2
 ],
 [
 "9a434e6f9689",
 28,
-30,
+40,
 2
 ],
 [
 "54334e42d750",
-62,
-284,
+60,
+295,
 3
-],
-[
-"0759549abfae",
-6,
-213,
-1
-],
-[
-"7d8654b5322b",
-42,
-100,
-2
 ]
 ],
-"top_at": 1797863340.0799618
+"top_at": 1797863955.342203
 }
