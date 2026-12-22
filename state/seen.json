@@ -522,7 +522,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797955214.0,
 "tgtext": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%\n\nAccording to WuBlockchain Data Center, crypto exchanges recorded $1.1773 trillion in TradFi perpetual futures trading volume in November 2026, up 55.2% MoM. Stock, commodity and index contracts accounted for $915.7 billion (+68.9%), $224.1 billion (+10.7%) and $37.5 billion (+170.2%), respectively. Binance, OKX and Hyperliquid collectively accounted for 79.2% of total volume.\n\nSandisk led individual stock contracts with $103.2 billion, while Nvidia surged 697.8% MoM to $80.2 billion. ETFs and leveraged funds generated $362.7 billion (+101.8% MoM), led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion (+193.6% MoM), primarily comprising Anthropic and OpenAI. Trading between 9:00 a.m. and 4:00 p.m. ET accounted for 46.2% of total volume, while weekend trading rose 85.8% MoM to $83.4 billion, representing 7.1% of monthly volume. \u2014 link",
 "title": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%",
@@ -612,7 +612,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797972034.0,
 "tgtext": "\ud83d\udea8 TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d\n\nNews | Markets | YouTube\nJUST IN: Anthropic's new AI research says Zcash \"runs perhaps the most sophisticated cryptography ever deployed.\"\n\n$ZEC is up 20% to $729 today.\n\n@WatcherGuru",
 "title": "TODAY: Zcash (ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d",
@@ -949,7 +949,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797972571.0,
 "tgtext": "JUST IN: $100,000,000 worth of shorts liquidated from the crypto market in the past 30 minutes.\n\n@WatcherGuru",
 "title": "$100,000,000 worth of shorts liquidated from the crypto market in the past 30 minutes.",
@@ -1958,7 +1958,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797972617.2525847,
+"t": 1797973537.9926155,
 "t0": 1797952501.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.",
@@ -1971,7 +1971,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797970172.4782248,
+"t": 1797973537.9926155,
 "t0": 1797954294.0,
 "tgtext": "JUST IN: \"Big Short\" investor Michael Burry says the AI bubble has popped.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\"Big Short\" investor Michael Burry says the AI bubble has popped.",
@@ -2399,7 +2399,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797968862.0,
 "tgtext": "JUST IN: Elon Musk's SpaceX $SPCX successfully catches Starship rocket at launch tower.\n\n@WatcherGuru",
 "title": "Elon Musk's SpaceX SPCX successfully catches Starship rocket at launch tower.",
@@ -2544,7 +2544,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973228.2249882,
 "t0": 1797951698.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.",
@@ -2597,14 +2597,18 @@
 "coin": "bitcoin",
 "src": "Watcher.Guru",
 "srcs": [
-"Watcher.Guru"
+"Bitcoin Magazine",
+"Watcher.Guru",
+"Wu Blockchain"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797971822.0,
-"tgtext": "JUST IN: Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.\n\n@WatcherGuru",
+"tgtext": "JUST IN: Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.\n\n@WatcherGuru\nAnthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using \u201cperhaps the most sophisticated cryptography ever deployed.\u201d Using Zcash\u2019s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas. \u2014 link",
 "title": "Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.",
 "url": "https://t.me/WatcherGuru/16932",
-"urls": []
+"urls": [
+"https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
+]
 },
 "c435e13bc1a7": {
 "coin": "bitcoin",
@@ -3022,7 +3026,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797957085.0,
 "tgtext": "Circle Commits $300M to Derivatives Trading Partnership With Variational\n\nAccording to an SEC Form 8-K filing, stablecoin issuer Circle and derivatives protocol developer Variational Research formed a joint venture, Vela Cayman LLC, on December 21 to develop and operate an institutional trading platform. Circle agreed to purchase $100 million of Variational\u2019s Series B preferred stock in cash and contribute $200 million to the joint venture in cash or its own Class A common stock. Circle affiliate Arc Network Services also entered into commercial agreements with the operator of the Omni derivatives trading platform and other parties to bring Omni to Arc. The transactions remain subject to customary closing conditions. \u2014 link",
 "title": "Circle Commits $300M to Derivatives Trading Partnership With Variational",
@@ -3245,7 +3249,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797967055.0,
 "tgtext": "JUST IN: Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.",
@@ -3273,7 +3277,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797972920.421014,
+"t": 1797973537.9926155,
 "t0": 1797958066.0,
 "tgtext": "JUST IN: \ud83c\udde9\ud83c\uddf0 Danish researchers develop AI that can predict a patient's risk of dying within 30 days using a single photo of their face.\n\nThe study used 27,660 photos of emergency room patients and found the AI outperformed standard hospital risk assessments. Researchers say further testing is needed before the technology can be used in clinical settings.\n\n@WatcherGuru",
 "title": "\ud83c\udde9\ud83c\uddf0 Danish researchers develop AI that can predict a patient's risk of dying within 30 days using a single photo of their face.",
@@ -3406,51 +3410,52 @@
 }
 },
 "movers": {
+"bitcoin": 1797973537.9926155,
 "bitway": 1797854470.055354,
-"ethereum": 1797779058.7812598,
+"ethereum": 1797973537.9926155,
 "zcash": 1797969862.190898
 },
 "probs": {
-"03a4b2ab627b": 0.018,
-"0b370539209d": 0.034,
-"0d15150df0ed": 0.007,
-"0fcd805d8fa8": 0.018,
-"1673b41f4be9": 0.089,
-"1af099fd5ef9": 0.011,
-"1c2ff25793d8": 0.039,
-"2466cba0784b": 0.021,
-"2cbe557aa0e9": 0.016,
-"2eeba30d541c": 0.024,
-"2f6f4c2d971e": 0.06,
-"30b53863b4a6": 0.993,
-"43e1878c8ef6": 0.831,
-"4dac03656f1a": 0.012,
-"520062c95c15": 0.043,
-"5d61ea75a8d8": 0.11,
-"5dbdd4fd91d4": 0.022,
-"6226ff21bec3": 0.118,
-"6c37681fe03c": 0.037,
-"7006c8d22d03": 0.04,
-"71ac91b54089": 0.017,
-"71f9b1fb8f10": 0.029,
-"7a3038fae0a7": 0.012,
-"884a126ec488": 0.046,
-"8bfe6e17c4ea": 0.018,
-"8c52598a7d8b": 0.037,
-"8dba4a4b7b1c": 0.035,
-"a407aa0038d1": 0.021,
-"aae71ee0087d": 0.02,
-"b34f50cae56c": 0.015,
-"b71fc2736c01": 0.058,
-"b96971e94d7f": 0.265,
-"bae38a0236a5": 0.022,
-"bd0c50bc1ed4": 0.013,
-"c3566e5688f7": 0.022,
-"d2401d25d295": 0.057,
-"e096e1ecca64": 0.028,
-"eab8fd7fce20": 0.093,
-"edc7821123e2": 0.014,
-"f94cd4bd2d6d": 0.32
+"0b370539209d": 0.04,
+"0d15150df0ed": 0.045,
+"0e414d5905bc": 0.071,
+"155b17c82beb": 0.053,
+"1673b41f4be9": 0.081,
+"1af099fd5ef9": 0.006,
+"1b18af4373c9": 0.074,
+"1c2ff25793d8": 0.046,
+"2466cba0784b": 0.025,
+"2cbe557aa0e9": 0.04,
+"30b53863b4a6": 0.977,
+"43e1878c8ef6": 0.922,
+"4dac03656f1a": 0.031,
+"520062c95c15": 0.059,
+"5bd3acfefbae": 0.025,
+"5dbdd4fd91d4": 0.046,
+"6226ff21bec3": 0.138,
+"6889065a698b": 0.057,
+"6c37681fe03c": 0.05,
+"6e9e92357d9f": 0.009,
+"7006c8d22d03": 0.18,
+"71ac91b54089": 0.019,
+"721e34ed5170": 0.05,
+"7a3038fae0a7": 0.014,
+"83106da41184": 0.076,
+"884a126ec488": 0.234,
+"8bfe6e17c4ea": 0.045,
+"8dba4a4b7b1c": 0.102,
+"a1a204ab2b58": 0.014,
+"aae71ee0087d": 0.05,
+"b34f50cae56c": 0.038,
+"b71fc2736c01": 0.069,
+"bae38a0236a5": 0.012,
+"c2bbc2e10246": 0.979,
+"c3566e5688f7": 0.026,
+"c5cf947f19ab": 0.085,
+"d2401d25d295": 0.135,
+"eab8fd7fce20": 0.109,
+"edc7821123e2": 0.019,
+"ef02629cd212": 0.174
 },
 "sent": [
 {
@@ -4621,65 +4626,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"c2bbc2e10246",
+48,
+29,
+3
+],
+[
 "30b53863b4a6",
 43,
-15,
+25,
 2
 ],
 [
 "43e1878c8ef6",
 25,
-6,
-1
-],
-[
-"bf4d0d5d7d34",
-0,
-354,
-1
-],
-[
-"c2bbc2e10246",
-10,
-18,
+16,
 1
 ],
 [
 "2a47921b93c9",
-5,
-295,
+4,
+305,
 1
 ],
 [
 "fa34789a215a",
-1,
-248,
+0,
+258,
 1
 ],
 [
 "f94cd4bd2d6d",
 18,
-98,
+108,
+1
+],
+[
+"948b45d9405f",
+0,
+321,
+1
+],
+[
+"9310c2ab6aa4",
+6,
+351,
 1
 ],
 [
 "b96971e94d7f",
 18,
-68,
+78,
 1
 ],
 [
 "e43a2922c04c",
-5,
-264,
-1
-],
-[
-"42813d41f58f",
-0,
-286,
+4,
+274,
 1
 ]
 ],
-"top_at": 1797972920.421014
+"top_at": 1797973537.9926155
 }
