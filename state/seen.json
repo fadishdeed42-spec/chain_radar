@@ -12,7 +12,8 @@
 1797945275.7114055,
 1797946154.0433817,
 1797952690.4040887,
-1797955421.2914586
+1797955421.2914586,
+1797972310.6078632
 ],
 "menu": {
 "00b315c15e6c": {
@@ -520,7 +521,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797955214.0,
 "tgtext": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%\n\nAccording to WuBlockchain Data Center, crypto exchanges recorded $1.1773 trillion in TradFi perpetual futures trading volume in November 2026, up 55.2% MoM. Stock, commodity and index contracts accounted for $915.7 billion (+68.9%), $224.1 billion (+10.7%) and $37.5 billion (+170.2%), respectively. Binance, OKX and Hyperliquid collectively accounted for 79.2% of total volume.\n\nSandisk led individual stock contracts with $103.2 billion, while Nvidia surged 697.8% MoM to $80.2 billion. ETFs and leveraged funds generated $362.7 billion (+101.8% MoM), led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion (+193.6% MoM), primarily comprising Anthropic and OpenAI. Trading between 9:00 a.m. and 4:00 p.m. ET accounted for 46.2% of total volume, while weekend trading rose 85.8% MoM to $83.4 billion, representing 7.1% of monthly volume. \u2014 link",
 "title": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%",
@@ -601,6 +602,19 @@
 "tgtext": "Hyperliquid\u2019s HyperCore Enables SLH-DSA Post-Quantum Signatures on Testnet\n\nHyperliquid Labs co-founder and CEO Jeff Yan said on Discord that HyperCore has enabled SLH-DSA-SHA2-128s post-quantum signatures on testnet only to gather feedback from users and developers. HyperEVM, agents and other signers will receive similar support in future testnet upgrades. Yan also called for timely feedback from wallet developers, as the migration to post-quantum signatures will require wallets to display human-readable signing payloads. \u2014 link",
 "title": "Hyperliquid\u2019s HyperCore Enables SLH-DSA Post-Quantum Signatures on Testnet",
 "url": "https://t.me/wublockchainenglish/27219",
+"urls": []
+},
+"30b53863b4a6": {
+"coin": "zcash",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1797972310.6078632,
+"t0": 1797972034.0,
+"tgtext": "\ud83d\udea8 TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d\n\nNews | Markets | YouTube",
+"title": "TODAY: Zcash (ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d",
+"url": "https://t.me/cointelegraph/74073",
 "urls": []
 },
 "31667e9c044a": {
@@ -937,7 +951,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797955731.0,
 "tgtext": "JUST IN: \ud83c\uddec\ud83c\udde7 UK admits hackers could sell taxpayers' personal information on the dark web following cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\uddec\ud83c\udde7 UK admits hackers could sell taxpayers' personal information on the dark web following cyberattack.",
@@ -1581,23 +1595,6 @@
 "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment"
 ]
 },
-"755e8f71ca80": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"The Block",
-"TradingView",
-"www.tokenpost.com"
-],
-"t": 1797799427.20848,
-"t0": 1797778098.0,
-"tgtext": "",
-"title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ?oc=5",
-"urls": [
-"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
-]
-},
 "756e3e46e54c": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1963,7 +1960,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797952501.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.",
@@ -2404,7 +2401,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797968862.0,
 "tgtext": "JUST IN: Elon Musk's SpaceX $SPCX successfully catches Starship rocket at launch tower.\n\n@WatcherGuru",
 "title": "Elon Musk's SpaceX SPCX successfully catches Starship rocket at launch tower.",
@@ -2549,7 +2546,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797951698.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.",
@@ -2597,6 +2594,19 @@
 "urls": [
 "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
 ]
+},
+"c2bbc2e10246": {
+"coin": "bitcoin",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1797972310.6078632,
+"t0": 1797971822.0,
+"tgtext": "JUST IN: Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.\n\n@WatcherGuru",
+"title": "Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.",
+"url": "https://t.me/WatcherGuru/16932",
+"urls": []
 },
 "c435e13bc1a7": {
 "coin": "bitcoin",
@@ -2995,19 +3005,6 @@
 "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/"
 ]
 },
-"e25c3e322c6d": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1797799427.20848,
-"t0": 1797777937.0,
-"tgtext": "Galaxy: Five Months After Coldcard Thefts, 73% of 1,836.79 Stolen BTC Remains Untouched\n\nGalaxy Head of Research Alex Thorn reported that five months after the Coldcard thefts, 73% of the 1,836.79 stolen BTC, worth about $84M today and $118M when taken, remains unmoved. Across 9,218 compromised addresses and an estimated 1,560 victims, 1,347.75 BTC still sits unspent in thieves' wallets, while 332.63 BTC went to CoinJoins, 68.99 BTC was bridged to other chains, 49.36 BTC went to the Crypto Recovery Trust via a white hat, and 37.28 BTC moved to exchanges and other destinations. \u2014 link",
-"title": "Galaxy: Five Months After Coldcard Thefts, 73% of 1,836.79 Stolen BTC Remains Untouched",
-"url": "https://t.me/wublockchainenglish/27216",
-"urls": []
-},
 "e299b113e48e": {
 "coin": "tether",
 "src": "Lookonchain",
@@ -3027,7 +3024,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797957085.0,
 "tgtext": "Circle Commits $300M to Derivatives Trading Partnership With Variational\n\nAccording to an SEC Form 8-K filing, stablecoin issuer Circle and derivatives protocol developer Variational Research formed a joint venture, Vela Cayman LLC, on December 21 to develop and operate an institutional trading platform. Circle agreed to purchase $100 million of Variational\u2019s Series B preferred stock in cash and contribute $200 million to the joint venture in cash or its own Class A common stock. Circle affiliate Arc Network Services also entered into commercial agreements with the operator of the Omni derivatives trading platform and other parties to bring Omni to Arc. The transactions remain subject to customary closing conditions. \u2014 link",
 "title": "Circle Commits $300M to Derivatives Trading Partnership With Variational",
@@ -3100,7 +3097,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797971700.4762552,
+"t": 1797972007.1981857,
 "t0": 1797969992.0,
 "tgtext": "Cointelegraph: CoinDesk Discusses Potential Sale Amid Layoffs and Push for Paid Subscriptions\n\nAccording to Cointelegraph, citing people familiar with the matter, internal discussions at CoinDesk about a potential sale by its parent company Bullish date back to at least February 2026. Management cited attracting a prospective buyer as one reason for improving operational efficiency. CoinDesk has undergone multiple rounds of layoffs this year and is preparing to introduce paid subscriptions in 2027. One source claimed that CoinDesk generated a $7 million loss for Bullish in 2025.\n\nBullish acquired CoinDesk for $72.6 million in 2023 and is currently pursuing its $4.2 billion acquisition of Equiniti, which includes the assumption of approximately $1.85 billion in debt. It remains unclear whether Bullish has taken formal steps toward a sale, and neither CoinDesk nor Bullish had responded to requests for comment at the time of publication. In October, CoinDesk reported that Cointelegraph was seeking a buyer, a claim Cointelegraph subsequently denied. \u2014 link",
 "title": "Cointelegraph: CoinDesk Discusses Potential Sale Amid Layoffs and Push for Paid Subscriptions",
@@ -3250,7 +3247,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797967055.0,
 "tgtext": "JUST IN: Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.",
@@ -3278,7 +3275,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797971700.4762552,
+"t": 1797972310.6078632,
 "t0": 1797958066.0,
 "tgtext": "JUST IN: \ud83c\udde9\ud83c\uddf0 Danish researchers develop AI that can predict a patient's risk of dying within 30 days using a single photo of their face.\n\nThe study used 27,660 photos of emergency room patients and found the AI outperformed standard hospital risk assessments. Researchers say further testing is needed before the technology can be used in clinical settings.\n\n@WatcherGuru",
 "title": "\ud83c\udde9\ud83c\uddf0 Danish researchers develop AI that can predict a patient's risk of dying within 30 days using a single photo of their face.",
@@ -3418,107 +3415,46 @@
 "probs": {
 "03a4b2ab627b": 0.018,
 "0b370539209d": 0.137,
-"0fcd805d8fa8": 0.018,
 "142e8ee11401": 0.014,
-"155b17c82beb": 0.021,
 "1af099fd5ef9": 0.011,
-"1e10712326ea": 0.031,
-"234009210205": 0.037,
+"1c2ff25793d8": 0.039,
 "2466cba0784b": 0.021,
 "2cbe557aa0e9": 0.016,
 "2eeba30d541c": 0.009,
-"38f459ce753b": 0.014,
-"4c9f51e5769a": 0.117,
+"30b53863b4a6": 0.849,
 "4dac03656f1a": 0.012,
-"5150e5d908b7": 0.104,
 "520062c95c15": 0.043,
 "5d61ea75a8d8": 0.11,
-"5dbdd4fd91d4": 0.025,
+"5dbdd4fd91d4": 0.022,
 "6226ff21bec3": 0.118,
 "6c37681fe03c": 0.037,
 "71ac91b54089": 0.017,
 "71f9b1fb8f10": 0.029,
-"78703e4b919d": 0.045,
-"790b5c78a6b9": 0.038,
+"78703e4b919d": 0.112,
 "7a3038fae0a7": 0.012,
-"884a126ec488": 0.181,
-"8bfe6e17c4ea": 0.019,
+"83106da41184": 0.056,
+"884a126ec488": 0.046,
+"8c52598a7d8b": 0.037,
 "8dba4a4b7b1c": 0.035,
-"9d4d7f4002b9": 0.017,
+"960e9d015334": 0.034,
 "a407aa0038d1": 0.021,
-"ac984aed554e": 0.113,
+"aae71ee0087d": 0.02,
+"acff4bec9f0f": 0.016,
+"b0dd04e9dbd0": 0.013,
 "b34f50cae56c": 0.015,
 "b71fc2736c01": 0.058,
 "b96971e94d7f": 0.265,
+"bae38a0236a5": 0.022,
 "bd0c50bc1ed4": 0.013,
-"bedfe755d169": 0.026,
 "c3566e5688f7": 0.022,
 "d2401d25d295": 0.101,
+"e096e1ecca64": 0.028,
 "eab8fd7fce20": 0.093,
+"edc7821123e2": 0.014,
+"ef02629cd212": 0.032,
 "f94cd4bd2d6d": 0.32
 },
 "sent": [
-{
-"e": [
-"albertans",
-"hacked",
-"sins"
-],
-"k": [
-"hack"
-],
-"t": 1797786488.3489892,
-"u": [
-"https://t.me/cointelegraph/74024"
-],
-"w": [
-"000",
-"350",
-"addresses",
-"albertans",
-"care",
-"cyberattack",
-"government",
-"hacked",
-"had",
-"health",
-"leaked",
-"may",
-"numbers",
-"provincial",
-"sins",
-"their"
-]
-},
-{
-"e": [
-"dsa",
-"enables",
-"hypercore",
-"hyperliquid",
-"post",
-"quantum",
-"signatures",
-"slh",
-"testnet"
-],
-"k": [],
-"t": 1797787104.8302994,
-"u": [
-"https://t.me/wublockchainenglish/27219"
-],
-"w": [
-"dsa",
-"enables",
-"hypercore",
-"hyperliquid",
-"post",
-"quantum",
-"signatures",
-"slh",
-"testnet"
-]
-},
 {
 "e": [
 "ethereumog"
@@ -4625,71 +4561,107 @@
 "tradfi",
 "volume"
 ]
+},
+{
+"e": [
+"anthropic",
+"claude",
+"github",
+"today",
+"zcash",
+"zec"
+],
+"k": [],
+"t": 1797972310.6078632,
+"u": [
+"https://t.me/cointelegraph/74073"
+],
+"w": [
+"$710",
+"anthropic",
+"called",
+"claude",
+"cryptography",
+"deployed",
+"ever",
+"github",
+"jumped",
+"most",
+"note",
+"past",
+"perhaps",
+"research",
+"sophisticated",
+"today",
+"written",
+"zcash",
+"zec"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"30b53863b4a6",
+25,
+5,
+1
+],
+[
 "bf4d0d5d7d34",
 0,
-333,
+344,
+1
+],
+[
+"c2bbc2e10246",
+10,
+8,
 1
 ],
 [
 "2a47921b93c9",
-8,
-275,
+7,
+285,
 1
 ],
 [
 "fa34789a215a",
-4,
-227,
+3,
+237,
 1
 ],
 [
 "f94cd4bd2d6d",
 18,
-77,
-1
-],
-[
-"ecce02b4279a",
-10,
-28,
+88,
 1
 ],
 [
 "b96971e94d7f",
 18,
-47,
+57,
 1
 ],
 [
 "e43a2922c04c",
-8,
-244,
+7,
+254,
 1
 ],
 [
 "42813d41f58f",
 0,
-266,
+276,
 1
 ],
 [
 "9310c2ab6aa4",
 0,
-320,
-1
-],
-[
-"9eacd33ecc6d",
-0,
-339,
+330,
 1
 ]
 ],
-"top_at": 1797971700.4762552
+"top_at": 1797972310.6078632
 }
