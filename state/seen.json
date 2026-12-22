@@ -599,9 +599,10 @@
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph",
-"Watcher.Guru"
+"Watcher.Guru",
+"Yahoo Finance"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797972034.0,
 "tgtext": "\ud83d\udea8 TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d\n\nNews | Markets | YouTube\nJUST IN: Anthropic's new AI research says Zcash \"runs perhaps the most sophisticated cryptography ever deployed.\"\n\n$ZEC is up 20% to $729 today.\n\n@WatcherGuru",
 "title": "TODAY: Zcash (ZEC) jumped over 15% past $710 after Anthropic\u2019s GitHub research note, written by Claude, called Zcash \u201cperhaps the most sophisticated cryptography ever deployed.\u201d",
@@ -658,7 +659,7 @@
 "Pluang",
 "www.tokenpost.com"
 ],
-"t": 1797981058.8900998,
+"t": 1797981980.696,
 "t0": 1797971515.0,
 "tgtext": "",
 "title": "XRP rose 4.17% in 24 hours as $660,000 in positions were liquidated across three exchanges over one hour.",
@@ -926,7 +927,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797972571.0,
 "tgtext": "JUST IN: $100,000,000 worth of shorts liquidated from the crypto market in the past 30 minutes.\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "$100,000,000 worth of shorts liquidated from the crypto market in the past 30 minutes.",
@@ -1056,7 +1057,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797966054.0,
 "tgtext": "",
 "title": "A recruiter asked an AI decoy for $50. The crypto wallets took in over $320,000",
@@ -1753,7 +1754,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797976639.0,
 "tgtext": "JUST IN: Bitcoin surges to $48,000 and $ETH surpasses $1,550\n\n\ud83d\udd34Live Crypto Liquidations\n\n@WatcherGuru",
 "title": "Bitcoin surges to $48,000 and ETH surpasses $1,550",
@@ -1904,6 +1905,23 @@
 "title": "Tom Lee's 'BitMine' now holds 5% of Ethereum's total supply.",
 "url": "https://t.me/WatcherGuru/16898",
 "urls": []
+},
+"8fa0d835e684": {
+"coin": "",
+"src": "bloomingbit",
+"srcs": [
+"Cointelegraph",
+"The Defiant",
+"bloomingbit"
+],
+"t": 1797982288.3540964,
+"t0": 1797980548.0,
+"tgtext": "",
+"title": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KRnUzOXNyNzhVWlVoUWdvUXM1bm1HOXRPdXlYUDY4a3o0WjJDOXNtM2dZeFdSbFYwcDBYWE1UT3lnYmhTMy1SMVVxN3QzZU5GekdMcA?oc=5",
+"urls": [
+"https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "905e97d8b73f": {
 "coin": "",
@@ -2231,7 +2249,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797966584.0,
 "tgtext": "",
 "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
@@ -2366,7 +2384,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797969060.0,
 "tgtext": "",
 "title": "Binance\u2019s \u20ac2.8 Billion Profit Revealed in Ireland Filing, But That\u2019s Not the Full Picture",
@@ -2393,7 +2411,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797968862.0,
 "tgtext": "JUST IN: Elon Musk's SpaceX $SPCX successfully catches Starship rocket at launch tower.\n\n@WatcherGuru",
 "title": "Elon Musk's SpaceX SPCX successfully catches Starship rocket at launch tower.",
@@ -2577,11 +2595,11 @@
 "srcs": [
 "Bitcoin Magazine",
 "CoinDesk",
+"Seeking Alpha",
 "The Block",
-"Watcher.Guru",
-"Wu Blockchain"
+"Watcher.Guru"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797971822.0,
 "tgtext": "JUST IN: Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.\n\n@WatcherGuru\nAnthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that combines conventional elliptic-curve signatures with a SHRINCS-based post-quantum backup spending path.\n\nAnother describes Zcash as using \u201cperhaps the most sophisticated cryptography ever deployed.\u201d Using Zcash\u2019s proposed Tachyon protocol as a research setting, it explores hash- and lattice-based alternatives to elliptic-curve cryptography and develops 12 experimental ledgers, though full post-quantum security and privacy remain unresolved. The repository also covers post-quantum threshold signatures, signature aggregation and verifiable random functions (VRFs). Anthropic said it aims to advance discussion in cryptography by sharing preliminary research notes and working ideas. \u2014 link",
 "title": "Anthropic publishes AI research on cryptography upgrades for Bitcoin and other cryptocurrencies, including potential ways to protect them from quantum attacks.",
@@ -3229,7 +3247,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797981671.422154,
+"t": 1797982288.3540964,
 "t0": 1797967055.0,
 "tgtext": "JUST IN: Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "Elon Musk says Neuralink's brain chip that can restore sight to completely blind people is ready for its first human implant, pending FDA approval.",
@@ -3396,46 +3414,46 @@
 "zcash": 1797969862.190898
 },
 "probs": {
-"0d15150df0ed": 0.009,
+"0d15150df0ed": 0.023,
 "0e414d5905bc": 0.071,
-"11be185951c2": 0.011,
-"1673b41f4be9": 0.123,
 "1af099fd5ef9": 0.007,
 "1af53e2e5cfe": 0.017,
 "1c2ff25793d8": 0.046,
 "2005766805ae": 0.036,
 "2466cba0784b": 0.064,
 "256de7356c27": 0.017,
-"30b53863b4a6": 0.78,
-"33a2e68191cb": 0.089,
+"30b53863b4a6": 0.884,
+"35bcfedd7791": 0.025,
 "3d159d70a3d6": 0.007,
-"3f4952e0379e": 0.124,
-"43e1878c8ef6": 0.649,
-"59edc7b61ee5": 0.008,
+"43e1878c8ef6": 0.572,
+"59edc7b61ee5": 0.02,
+"5bd3acfefbae": 0.015,
+"6e9e92357d9f": 0.005,
 "7056a54b5207": 0.015,
-"71ac91b54089": 0.021,
 "721e34ed5170": 0.024,
+"78f7a83e386d": 0.036,
 "7a3038fae0a7": 0.008,
 "869d8690327b": 0.028,
 "86d7ffa0f036": 0.508,
-"884a126ec488": 0.076,
+"8bad6ae8ce0b": 0.02,
 "8bfe6e17c4ea": 0.021,
-"8e228c1c2caa": 0.051,
-"8fa0d835e684": 0.04,
+"8fa0d835e684": 0.419,
 "94443e5fef18": 0.011,
 "99f9d2ed604d": 0.039,
 "b646f0f4b35c": 0.014,
+"b696cf06f212": 0.073,
 "b71fc2736c01": 0.164,
 "b96971e94d7f": 0.236,
 "b9a9b7472d95": 0.014,
-"bae38a0236a5": 0.013,
-"c2bbc2e10246": 0.855,
-"c3566e5688f7": 0.026,
+"bae38a0236a5": 0.023,
+"c2bbc2e10246": 0.643,
 "c4b6c0765551": 0.017,
+"d19d6742afd7": 0.014,
+"d67d6203d60f": 0.009,
 "e6a25be4c279": 0.065,
 "ea1cc74535df": 0.142,
-"ef02629cd212": 0.096,
-"f94cd4bd2d6d": 0.359
+"edc7821123e2": 0.026,
+"f94cd4bd2d6d": 0.414
 },
 "sent": [
 {
@@ -4623,65 +4641,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"c2bbc2e10246",
-50,
-164,
-5
+"30b53863b4a6",
+55,
+171,
+3
 ],
 [
-"30b53863b4a6",
-35,
-161,
-2
+"c2bbc2e10246",
+50,
+174,
+6
 ],
 [
 "43e1878c8ef6",
 25,
-152,
+162,
 1
 ],
 [
 "86d7ffa0f036",
 20,
-84,
+94,
 1
 ],
 [
+"8fa0d835e684",
+60,
+29,
+3
+],
+[
 "f94cd4bd2d6d",
-10,
-244,
+9,
+254,
 1
 ],
 [
 "b96971e94d7f",
-14,
-213,
+13,
+224,
 1
 ],
 [
 "4c9f51e5769a",
 0,
-260,
+271,
 1
 ],
 [
 "b71fc2736c01",
-29,
-210,
+28,
+220,
 1
 ],
 [
 "ac984aed554e",
-1,
-251,
-1
-],
-[
-"5150e5d908b7",
 0,
-256,
+262,
 1
 ]
 ],
-"top_at": 1797981671.422154
+"top_at": 1797982288.3540964
 }
