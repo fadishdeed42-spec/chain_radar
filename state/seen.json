@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1797867617.3343167,
 1797872211.0849118,
 1797873724.5529993,
 1797878978.3807917,
@@ -17,7 +16,8 @@
 1797938409.7578673,
 1797945275.7114055,
 1797946154.0433817,
-1797952690.4040887
+1797952690.4040887,
+1797955421.2914586
 ],
 "menu": {
 "00b315c15e6c": {
@@ -443,7 +443,7 @@
 "PrimeXBT",
 "Watcher.Guru"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797948083.0,
 "tgtext": "JUST IN: Bitmine, Coinbase, Kraken and BNY form alliance to protect Ethereum from quantum attacks.\n\n@WatcherGuru",
 "title": "Bitmine, Coinbase, Kraken and BNY form alliance to protect Ethereum from quantum attacks.",
@@ -469,7 +469,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797945634.0,
 "tgtext": "This mysterious whale keeps swapping $BTC for $ETH!\n\nOver the past month, the whale has swapped a total of 3,914 $BTC ($177M now) for 127,232 $ETH ($186M now).\nhttps://x.com/lookonchain/status/2134923116837286234",
 "title": "This mysterious whale keeps swapping BTC for ETH!",
@@ -518,6 +518,19 @@
 "tgtext": "The largest creditor of Genesis Trading, who received 136,705 $ETH ($428.7M) in repayments, keeps dumping $ETH.\n\nHe has sold 29,850 $ETH ($43.53M) over the past week and still holds 72,535 $ETH ($105.26M).\nhttps://x.com/lookonchain/status/2133094510842568767",
 "title": "The largest creditor of Genesis Trading, who received 136,705 ETH ($428.7M) in repayments, keeps dumping ETH.",
 "url": "https://t.me/lookonchainchannel/11720",
+"urls": []
+},
+"2a47921b93c9": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1797955727.9590805,
+"t0": 1797955214.0,
+"tgtext": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%\n\nAccording to WuBlockchain Data Center, crypto exchanges recorded $1.1773 trillion in TradFi perpetual futures trading volume in November 2026, up 55.2% MoM. Stock, commodity and index contracts accounted for $915.7 billion (+68.9%), $224.1 billion (+10.7%) and $37.5 billion (+170.2%), respectively. Binance, OKX and Hyperliquid collectively accounted for 79.2% of total volume.\n\nSandisk led individual stock contracts with $103.2 billion, while Nvidia surged 697.8% MoM to $80.2 billion. ETFs and leveraged funds generated $362.7 billion (+101.8% MoM), led by SOXL at $212.3 billion. Contracts referencing unlisted companies reached $7.21 billion (+193.6% MoM), primarily comprising Anthropic and OpenAI. Trading between 9:00 a.m. and 4:00 p.m. ET accounted for 46.2% of total volume, while weekend trading rose 85.8% MoM to $83.4 billion, representing 7.1% of monthly volume. \u2014 link",
+"title": "2026 November TradFi Perpetual Futures Volume Report: Month-over-month +55.2%; NVDA volume surged ~8x; index sector volume +170%",
+"url": "https://t.me/wublockchainenglish/27240",
 "urls": []
 },
 "2a640261eb48": {
@@ -1372,23 +1385,6 @@
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd3hrLU11b1kycUpGWmpiUDlaWHRHU3M1NTducXRYa2RIejF3XzFCU05VZWtETE9iczhkLVNlai1sSnJyYUNrazVkOUlkZ184WTBvUWowOWNhWTBRcElFTllhRGpWZDVLTW5IN2hjR0JRWVhOQ0hlR1JnaTJIRXZzUElMN2JOLUg4TzIwMFZwYjZ4UVM4bDlsRENTSHoxclg1d2xxU2VCTVlTRnZCeXBZ?oc=5",
 "urls": []
 },
-"6265ae9ca00b": {
-"coin": "bitcoin",
-"src": "CryptoSlate",
-"srcs": [
-"CryptoSlate",
-"CryptoTicker.io",
-"News Karnataka"
-],
-"t": 1797782460.8769476,
-"t0": 1797765129.0,
-"tgtext": "",
-"title": "BlackRock\u2019s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
-"url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
-"urls": [
-"https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
-]
-},
 "627499da1f10": {
 "coin": "",
 "src": "Cointelegraph",
@@ -1651,7 +1647,7 @@
 "Bitcoin Magazine",
 "Decrypt"
 ],
-"t": 1797955113.4847202,
+"t": 1797955421.2914586,
 "t0": 1797944217.0,
 "tgtext": "",
 "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
@@ -1828,7 +1824,7 @@
 "CoinDesk",
 "Watcher.Guru"
 ],
-"t": 1797954146.7907925,
+"t": 1797955727.9590805,
 "t0": 1797942201.0,
 "tgtext": "JUST IN: VanEck launches tokenized money market fund allowing stablecoin issuers to earn daily yield on idle cash.\n\n@WatcherGuru",
 "title": "VanEck launches tokenized money market fund allowing stablecoin issuers to earn daily yield on idle cash.",
@@ -2026,19 +2022,6 @@
 "url": "https://t.me/WatcherGuru/16898",
 "urls": []
 },
-"8fd85fd29d7e": {
-"coin": "bitcoin",
-"src": "Observatorio Blockchain",
-"srcs": [
-"Observatorio Blockchain"
-],
-"t": 1797782460.8769476,
-"t0": 1797771601.0,
-"tgtext": "",
-"title": "Bitcoin after the ECB: how to read liquidations, ETFs and rates",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVhCWGRaZ2xYYm1uNXdYZmFjNDY0d1h2TjlEWGo4OGQ3YjFSUWlNVDVtZXlRdDluMEM1SUVXenU1aTRWN1lRdE15TjhxQUJ6NTh2dGo5UC1qdUdmZU5aUDV1Q25Xbkl0QVNHUjZPRC1hVF9BZG1hTkhObVg0UHI4TllyQmlHV3At?oc=5",
-"urls": []
-},
 "905e97d8b73f": {
 "coin": "",
 "src": "FinanceFeeds",
@@ -2058,7 +2041,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797952501.0,
 "tgtext": "\u26a1\ufe0f NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.\n\nNews | Markets | YouTube",
 "title": "Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.",
@@ -2071,7 +2054,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797954294.0,
 "tgtext": "JUST IN: \"Big Short\" investor Michael Burry says the AI bubble has popped.\n\n\ud83d\udd34Source: WG News Terminal\n\n@WatcherGuru",
 "title": "\"Big Short\" investor Michael Burry says the AI bubble has popped.",
@@ -2217,7 +2200,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797951377.0,
 "tgtext": "Aptos Mainnet Enables Post-Quantum Signatures Without Requiring Asset or Address Migration\n\nAptos announced that post-quantum digital signatures are now live on its mainnet following the approval of AIP-137 with no opposing votes. Users can opt in to SLH-DSA, a hash-based post-quantum signature scheme standardized by the U.S. National Institute of Standards and Technology (NIST), without changing their account addresses or transferring assets. Existing signature schemes remain supported. \u2014 link",
 "title": "Aptos Mainnet Enables Post-Quantum Signatures Without Requiring Asset or Address Migration",
@@ -2440,10 +2423,10 @@
 "Wu Blockchain",
 "bloomingbit"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797940185.0,
 "tgtext": "Glassnode: U.S. Spot Bitcoin ETF Outflows Total $14B Since October 2025, Average Holder Down 40%\n\nAccording to Glassnode, U.S. spot Bitcoin ETFs have recorded approximately $14 billion in outflows since October 2025, with their BTC holdings declining by about 15% from their peak. The funds still hold around 1.15 million BTC, worth approximately $52 billion. At current Bitcoin prices, ETF holders face an average unrealized loss of about 40%. \u2014 link",
-"title": "Wintermute Sees Bitcoin in $42,500-$48,000 Range by Year-End as ETF Outflows Weigh",
+"title": "Bitcoin May Stay in $42,500-$48,000 Range Through Year-End as ETF Outflows Weigh, Wintermute Says",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95S1RXd1RWVTJ5Q1E5eHdCNEkyVmZCS3laTU02OEthc1k0dkZMaHRUeFFCSUxNb1pzUzBYWTdNOFhmUlZZY0hnNHpEakdBekx5SVBNTg?oc=5",
 "urls": []
 },
@@ -2618,7 +2601,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797951698.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Over $500,000,000,000 erased from the US stock market in the first 30 minutes of trading today.",
@@ -3233,7 +3216,7 @@
 "The Cool Down",
 "bloomingbit"
 ],
-"t": 1797955113.4847202,
+"t": 1797955727.9590805,
 "t0": 1797943380.0,
 "tgtext": "",
 "title": "A $6.36 billion Binance hack drove North Korea's record year of crypto theft, researchers say",
@@ -3429,125 +3412,47 @@
 },
 "probs": {
 "0b370539209d": 0.054,
-"1038cde673fd": 0.024,
 "13c20657cae0": 0.107,
 "23c456970772": 0.047,
 "24ff031e1dbc": 0.592,
 "26a12cdb0736": 0.869,
+"2a47921b93c9": 0.99,
 "2b4058f4380d": 0.1,
 "40541203c915": 0.215,
 "44d7a04a3c29": 0.051,
-"57fef917dac9": 0.089,
-"5d61ea75a8d8": 0.322,
+"57fef917dac9": 0.202,
+"5d61ea75a8d8": 0.264,
+"60614119e69a": 0.185,
 "69fd7fd077e2": 0.072,
 "6a3a8f110d76": 0.185,
 "6bac54fce53d": 0.125,
 "7006c8d22d03": 0.137,
+"743fee4e99d2": 0.066,
 "7490e44051b2": 0.299,
-"78703e4b919d": 0.072,
-"8119f1531ea0": 0.292,
-"8664ca5e16af": 0.033,
-"8c0592b5eaca": 0.166,
+"78703e4b919d": 0.169,
+"8119f1531ea0": 0.524,
 "8cdb959f9e61": 0.086,
 "9310c2ab6aa4": 0.514,
 "96c79de8b412": 0.099,
 "985d8d802d07": 0.154,
+"988d723d0a36": 0.116,
 "9d5d563a0272": 0.15,
 "a53a9febc142": 0.04,
 "a66f9826d109": 0.047,
 "b1eb98004f55": 0.036,
 "b1fd84a7b0a5": 0.057,
 "b273edcd4e4c": 0.217,
-"b659bd078ca5": 0.543,
+"b659bd078ca5": 0.691,
 "becfe3a8c5ca": 0.045,
 "cbfdbdf1740d": 0.278,
 "cd40deb53211": 0.035,
-"d4fab94fdc28": 0.025,
-"dc2b62a9fb25": 0.03,
+"cf296ada4e43": 0.056,
 "e14ba8b117a3": 0.09,
 "f4b50fd2bc10": 0.393,
-"f73865fb9d79": 0.028,
-"fc4f799d2ce8": 0.014
+"f73865fb9d79": 0.015,
+"fc4f799d2ce8": 0.037
 },
 "sent": [
-{
-"e": [
-"michael",
-"saylor"
-],
-"k": [],
-"t": 1797780302.7487435,
-"u": [
-"https://t.me/WatcherGuru/16884"
-],
-"w": [
-"all",
-"bitcoin",
-"can",
-"michael",
-"night",
-"peacefully",
-"saylor",
-"secure",
-"sleep"
-]
-},
-{
-"e": [
-"senate"
-],
-"k": [],
-"t": 1797780921.5223026,
-"u": [
-"https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlNfSXVXS2ZXX0o2TnV6cngzTWZGVllNTFp6Q0lFMXRXbjd6MGNQbURSTHdrNEs1dUlOdVk0Z0ZpR1BwTFhueS0wV1hRQ2FzWXR1emhPNnBSd2FzZEZfTUNHNWo1cGF1OVRadTNYT2t3UkxjdDdMQmdDeGRCMTZicVBaOGI3dGp3UmlKSElUSFdORjJscUF0d2xXOHE2cW5aXzZxdWltWC1pSnFOdnpLQU41Yw?oc=5",
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwSDFPcUtXSXQwVWJrYk5CX2luaW5oZjlKWktKVnlYMGxSV0w2em4yeUc5WXlQMnRBVmgwcFVtQmdlRXRDMHVvOERKVDdQb0lYeW5KdHRYUW1VbkU?oc=5",
-"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ?oc=5",
-"https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
-],
-"w": [
-"cftc",
-"commissioners",
-"confirms",
-"looms",
-"markets",
-"oversight",
-"prediction",
-"sec",
-"senate"
-]
-},
-{
-"e": [
-"armor",
-"holds",
-"michael",
-"needs",
-"post",
-"quantum",
-"rushed",
-"satoshi",
-"saylor",
-"upgrade"
-],
-"k": [],
-"t": 1797781228.6730952,
-"u": [
-"https://t.me/wublockchainenglish/27218"
-],
-"w": [
-"armor",
-"bitcoin",
-"holds",
-"michael",
-"needs",
-"post",
-"quantum",
-"rushed",
-"satoshi",
-"saylor",
-"upgrade"
-]
-},
 {
 "e": [
 "albertans",
@@ -4684,71 +4589,102 @@
 "vitalik",
 "without"
 ]
+},
+{
+"e": [
+"futures",
+"month",
+"november",
+"nvda",
+"perpetual",
+"tradfi",
+"volume"
+],
+"k": [],
+"t": 1797955421.2914586,
+"u": [
+"https://t.me/wublockchainenglish/27240"
+],
+"w": [
+"170",
+"2026",
+"futures",
+"index",
+"month",
+"november",
+"nvda",
+"perpetual",
+"report",
+"sector",
+"surged",
+"tradfi",
+"volume"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"bf4d0d5d7d34",
-10,
-57,
+"2a47921b93c9",
+20,
+9,
 1
 ],
 [
-"26a12cdb0736",
-18,
-158,
+"bf4d0d5d7d34",
+10,
+67,
 1
 ],
 [
 "948b45d9405f",
 10,
-14,
+24,
 1
+],
+[
+"26a12cdb0736",
+18,
+168,
+1
+],
+[
+"b659bd078ca5",
+49,
+259,
+3
 ],
 [
 "24ff031e1dbc",
 28,
-117,
+127,
 2
 ],
 [
-"b659bd078ca5",
-50,
-249,
-3
+"8119f1531ea0",
+29,
+225,
+2
 ],
 [
 "9310c2ab6aa4",
 18,
-44,
+54,
 1
 ],
 [
 "9eacd33ecc6d",
 10,
-62,
+73,
 1
 ],
 [
 "f4b50fd2bc10",
-73,
-196,
+72,
+206,
 3
-],
-[
-"5d61ea75a8d8",
-32,
-48,
-1
-],
-[
-"7490e44051b2",
-41,
-182,
-2
 ]
 ],
-"top_at": 1797955113.4847202
+"top_at": 1797955727.9590805
 }
