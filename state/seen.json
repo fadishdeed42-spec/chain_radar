@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797913261.443434,
 1797926132.837732,
 1797930412.5508928,
 1797932550.5344791,
@@ -17,7 +16,8 @@
 1797972920.421014,
 1797977986.5971951,
 1797989361.8232152,
-1797992441.0023184
+1797992441.0023184,
+1798001871.2437122
 ],
 "menu": {
 "00b315c15e6c": {
@@ -727,7 +727,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1798000386.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) just bought another 8,237 $VVV ($240K).\n\nThe $HYPE, $ENA, and $UNI he previously bought are all in profit, with a total gain of $850K.\nhttps://x.com/lookonchain/status/2132780712038473978",
 "title": "Arthur Hayes(@CryptoHayes) just bought another 8,237 VVV ($240K).",
@@ -862,6 +862,19 @@
 "url": "https://t.me/WatcherGuru/16934",
 "urls": []
 },
+"3f42ea9c7cd3": {
+"coin": "uniswap",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1798002177.5952253,
+"t0": 1798001714.0,
+"tgtext": "Hayden Adams: Uniswap Processed $690B in 2026 Spot Trading Volume, Second Only to Binance\n\nUniswap founder Hayden Adams released his 2026 year-in-review, stating that Uniswap recorded over $690 billion in annual trading volume, expanding its share of DEX volume across EVM chains and Solana from 23% to 31% and ranking second only to Binance among global crypto trading platforms in spot volume. Over the year, Uniswap facilitated more than $160 billion in stablecoin-to-stablecoin swaps, while RWA trading volume grew nearly 10x to over $31 billion\u2014including more than $25 billion in tokenized stocks and ETFs, with 66% of tokenized stock volume occurring outside regular traditional equity market hours.\n\nAdditionally, Uniswap v4 has surpassed v3 to become the most-used version of the protocol, and roughly 95% of protocol trading volume now originates outside Uniswap's own interface. Adams noted that tokenized RWAs represent the largest growth opportunity today and will be a core focus for Uniswap in 2027. \u2014 link",
+"title": "Hayden Adams: Uniswap Processed $690B in 2026 Spot Trading Volume, Second Only to Binance",
+"url": "https://t.me/wublockchainenglish/27246",
+"urls": []
+},
 "3f4952e0379e": {
 "coin": "bitcoin",
 "src": "Yahoo Finance",
@@ -908,7 +921,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1798000863.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\udde6 Some Canadian bank branches are running out of cash just days after the government urged citizens to keep an emergency cash reserve in case of an AI cyberattack.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\udde6 Some Canadian bank branches are running out of cash just days after the government urged citizens to keep an emergency cash reserve in case of an AI cyberattack.",
@@ -1604,19 +1617,6 @@
 "url": "https://t.me/binance_announcements/9259",
 "urls": []
 },
-"6fb4ae7460e7": {
-"coin": "bitcoin",
-"src": "The Economic Times",
-"srcs": [
-"The Economic Times"
-],
-"t": 1797829029.003647,
-"t0": 1797814800.0,
-"tgtext": "",
-"title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?",
-"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcW5ST1RjdzVUVEJ2MXR6UnBfclpwS2hsYXZmZmhGazl3UFhBd3JINHpjbEdHWWg3aS1saTVrcUJtNkNUR3NhWWV3Y2ZpN1VEb2lvVTNsbFFWaGdsa2E5R0I5UDJ6NUJSLUc5RUhVUl8yVlBLYVlTdDJ4X2ZralN1UFRPVnVjRnFfN3Jxc1VGY0x0LXdNTDNwTEIyMGNPVTBHWXNQTWNNSVAxSVVTZnl4eUMzUXlsRjdZdC0xS0NGeE5hMVVidUpsdFZDY2NsSE96dUxVWGxuYWFON0pxQnZDbDFvZDY3NW5m0gHuAUFVX3lxTFBSYWszUHZmbFNzMUNwdzY3SG9VVVc4WFNqOEMtYTN3RUw2dHp1MG92d25waXlQdFB2OWNpMGNEQmhTaXpPLW1DcXkxMEYwZ2Z0RHd2b3d2enROZmNiVm0wOXNfdE93WG9VUkZkUGRrZWMzWWttU053amlqaGV4VG9oLWVJNG5wQlA2cFNfRTE5dDI5N3hZNzl6OWJnQlpFaF9USjE0emlWU21KUkdNVjREODJyazh2SWJiM0NCdURBanppaDNWQ2hQLVFmVjB4WHNHVHpZLXlYa1lXOTJOdWFsdHp5M29FemF4V09pV2c?oc=5",
-"urls": []
-},
 "7490e44051b2": {
 "coin": "",
 "src": "Bitcoin Magazine",
@@ -1963,7 +1963,7 @@
 "TradingView",
 "bloomingbit"
 ],
-"t": 1798001560.2831054,
+"t": 1798001871.2437122,
 "t0": 1797980548.0,
 "tgtext": "",
 "title": "One of Turkey's Largest Exchanges Paribu Hit by Hot Wallet Hack; Turkish Lira and Crypto Deposits and Withdrawals Halted",
@@ -2185,7 +2185,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1797994715.0,
 "tgtext": "This unknown hacker borrowed 7.34M $USDC from #Aave and bought 4,700 $ETH at $1,562.\n\nhttps://arkm.com/explorer/entity/53b8d4ca-7d86-4947-8c3d-c377a7dc846e",
 "title": "This unknown hacker borrowed 7.34M USDC from Aave and bought 4,700 ETH at $1,562.",
@@ -2238,7 +2238,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1797992101.0,
 "tgtext": "Trump Media just deposited another 500 $BTC($24.22M) to #Bybit 3 hours ago.\n\nhttps://arkm.com/explorer/entity/trump-media\nHut 8 (@Hut8Corp) deposited 1,623 $BTC ($73.36M) into #FalconX 6 hours ago, likely to sell.\n\nhttps://arkm.com/explorer/entity/hut-8\nAnother whale just bought 416.29B $PEPE ($1.67M) 7 hours ago.\n\nhttps://arkm.com/explorer/address/0xADE3a63Dbfa197A37F7f4B8944F0Cae90d14ff1A\nhttps://x.com/lookonchain/status/2134144810047111661",
 "title": "Trump Media just deposited another 500 BTC($24.22M) to Bybit 3 hours ago.",
@@ -2289,6 +2289,19 @@
 "urls": [
 "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"af7b10ca127a": {
+"coin": "binancecoin",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798002177.5952253,
+"t0": 1798001754.0,
+"tgtext": "Garrett (@GarrettBullish) just deposited 3,050 $BNB ($1.38M) into #Binance.\n\nhttps://arkm.com/explorer/address/0x4F83BEe69D205836024A1A0b5c9738854649C2a3",
+"title": "Garrett (@GarrettBullish) just deposited 3,050 BNB ($1.38M) into Binance.",
+"url": "https://t.me/lookonchainchannel/11737",
+"urls": []
 },
 "b0950ea4819f": {
 "coin": "",
@@ -2367,7 +2380,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1798001517.0,
 "tgtext": "TRON remains firmly in first place with $4.3M in weekly chain fees, far ahead of all other blockchains.\n\nhttps://defillama.com/chains?period=7d",
 "title": "TRON remains firmly in first place with $4.3M in weekly chain fees, far ahead of all other blockchains.",
@@ -2611,7 +2624,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1797995421.0,
 "tgtext": "Sky Co-founder Rune Christensen Says Leverage and Missteps Wiped Out Nearly All of His Personal Wealth\n\nSky (formerly MakerDAO) co-founder Rune Christensen posted that despite holding massive paper wealth over the past seven years, he has now lost nearly all of his personal fortune due to the use of leverage and a series of poor decisions. He stated that he plans to reflect on his shortcomings and move on to new ventures. Earlier in December, an investor group led by Galaxy Digital acquired roughly 3.227 billion SKY held by his firm, Calteram, for ~$103 million to repay debts tied to the stUSDS pool and the Sky Frontier Foundation. Christensen subsequently stepped down as a director of the foundation, though he remains in an advisory role. \u2014 link",
 "title": "Sky Co-founder Rune Christensen Says Leverage and Missteps Wiped Out Nearly All of His Personal Wealth",
@@ -2819,7 +2832,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1797989171.0,
 "tgtext": "Trader Boomer, who has made over $21M in profit, chased the rally and went long on 6,000 $ZEC ($4.55M) at $663.75 5 hours ago.\n\nHe's already up $568K.\n\nhttps://hyperbot.network/trader/0xbf732ea04197942783e34730ed6e0f6099575d58\nMeet this smart trader who made $2.56M on $ZEC in just 4 hours!\n\n5 hours ago, he went long on 28.1K $ZEC ($22M) at $693 and closed at $784 an hour ago, making $2.56M in just 4 hours.\n\nBeautiful trade!\n\nhttps://hyperdash.com/?chart1=ZEC&snoop=0xe614c6ce456226e0911df26cefe160d83843a519\nTrader 0xB400, who previously made $637K trading $ZEC on @Aster_DEX, opened a 5x short on 1,919.93 $ZEC ($1.4M) at $780.83 and is now up $95.8K.\n\nhttps://www.asterdex.com/en/explorer/address/0xB400F1E96Ac66e76eC1da660Ec7F14bACbf9A511",
 "title": "Trader Boomer, who has made over $21M in profit, chased the rally and went long on 6,000 ZEC ($4.55M) at $663.75 5 hours ago.",
@@ -3297,7 +3310,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798001560.2831054,
+"t": 1798002177.5952253,
 "t0": 1797995839.0,
 "tgtext": "FTX / Alameda Research deposited 250,000 $SOL ($14.84M) to #Wintermute 2 hours ago.\n\nhttps://arkm.com/explorer/address/9uyDy9VDBw4K7xoSkhmCAm8NAFCwu4pkF6JeHUCtVKcX",
 "title": "FTX / Alameda Research deposited 250,000 SOL ($14.84M) to Wintermute 2 hours ago.",
@@ -3496,114 +3509,44 @@
 "0dbf7d648022": 0.023,
 "0fddea5e6940": 0.022,
 "10bbc4df975e": 0.048,
-"2decebf04165": 0.035,
+"1bca4764aa62": 0.041,
+"2decebf04165": 0.034,
 "33e5c6a4682d": 0.034,
-"38839e23942e": 0.579,
-"420882b7db93": 0.7,
+"38839e23942e": 0.509,
+"3f42ea9c7cd3": 0.364,
+"420882b7db93": 0.628,
 "45883fe2d9dd": 0.135,
 "48a07845a72e": 0.119,
 "4b61ffb0f17e": 0.044,
+"4f4ed8838744": 0.14,
 "50d5638740eb": 0.06,
-"51f1bb850fe6": 0.3,
+"51f1bb850fe6": 0.101,
 "568f719a4448": 0.085,
 "72385a824733": 0.049,
-"76a66963cd7c": 0.071,
 "77671153d849": 0.173,
 "789212a6e269": 0.007,
 "84ecdd686f8c": 0.044,
-"8c55f76e40bc": 0.257,
-"8fa0d835e684": 0.497,
+"8fb5e750757d": 0.041,
 "968a21c1ce95": 0.191,
 "99cf0f104e73": 0.041,
 "a1c41c0a15fd": 0.041,
 "a40dff76e573": 0.678,
-"a9a50984fdcf": 0.006,
-"aaf099c31650": 0.994,
+"aaf099c31650": 0.938,
+"af7b10ca127a": 0.944,
 "b067a2ccca87": 0.166,
-"b52d9d389217": 0.335,
-"becfe3a8c5ca": 0.026,
+"b52d9d389217": 0.973,
 "c2256dd2ae32": 0.508,
-"ca5070557c9d": 0.031,
 "cbad549b1da8": 0.093,
-"ce2dfc70f152": 0.088,
+"d57149112c2c": 0.158,
 "d668b9ccf78e": 0.786,
 "db353ba24796": 0.284,
+"e12bb1abebbd": 0.07,
+"e7346901d03a": 0.053,
 "f00cfa2095f1": 0.075,
 "f20901843a8c": 0.022,
-"f380524ed803": 0.061,
 "f5faf5b7442f": 0.31
 },
 "sent": [
-{
-"e": [
-"adam",
-"back",
-"satoshi",
-"today"
-],
-"k": [],
-"t": 1797823493.2477942,
-"u": [
-"https://t.me/cointelegraph/74032",
-"https://t.me/wublockchainenglish/27222"
-],
-"w": [
-"adam",
-"back",
-"calls",
-"coins",
-"day",
-"dead",
-"his",
-"idea",
-"keys",
-"lost",
-"move",
-"one",
-"pure",
-"satoshi",
-"speculation",
-"thinks",
-"today"
-]
-},
-{
-"e": [
-"all",
-"amid",
-"bonuses",
-"cancels",
-"cuts",
-"employees",
-"end",
-"exclusive",
-"executive",
-"kucoin",
-"pay",
-"sanctions",
-"year"
-],
-"k": [],
-"t": 1797826260.0122614,
-"u": [
-"https://t.me/wublockchainenglish/27223"
-],
-"w": [
-"all",
-"amid",
-"bonuses",
-"cancels",
-"cuts",
-"employees",
-"end",
-"exclusive",
-"executive",
-"kucoin",
-"pay",
-"sanctions",
-"year"
-]
-},
 {
 "e": [
 "tqqq"
@@ -4776,71 +4719,129 @@
 "wealth",
 "wiped"
 ]
+},
+{
+"e": [
+"tron"
+],
+"k": [],
+"t": 1798001871.2437122,
+"u": [
+"https://t.me/lookonchainchannel/11736"
+],
+"w": [
+"ahead",
+"all",
+"blockchains",
+"chain",
+"far",
+"fees",
+"firmly",
+"first",
+"other",
+"place",
+"remains",
+"tron",
+"weekly"
+]
+},
+{
+"e": [
+"adams",
+"binance",
+"hayden",
+"only",
+"processed",
+"second",
+"spot",
+"trading",
+"uniswap",
+"volume"
+],
+"k": [],
+"t": 1798001871.2437122,
+"u": [
+"https://t.me/wublockchainenglish/27246"
+],
+"w": [
+"$690b",
+"2026",
+"adams",
+"binance",
+"hayden",
+"only",
+"processed",
+"second",
+"spot",
+"trading",
+"uniswap",
+"volume"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"b52d9d389217",
+16,
+11,
+1
+],
+[
+"af7b10ca127a",
+24,
+7,
+1
+],
+[
 "aaf099c31650",
 32,
-158,
+168,
 1
 ],
 [
 "d668b9ccf78e",
-28,
-206,
-1
-],
-[
-"420882b7db93",
-10,
-12,
+27,
+217,
 1
 ],
 [
 "a40dff76e573",
 10,
-114,
+124,
+1
+],
+[
+"420882b7db93",
+10,
+22,
 1
 ],
 [
 "38839e23942e",
 10,
-20,
+30,
 1
 ],
 [
 "c2256dd2ae32",
 10,
-102,
+113,
 1
 ],
 [
-"8fa0d835e684",
-63,
-350,
-4
-],
-[
-"b52d9d389217",
-16,
-1,
+"3f42ea9c7cd3",
+33,
+8,
 1
 ],
 [
 "f5faf5b7442f",
 16,
-95,
-1
-],
-[
-"51f1bb850fe6",
-18,
-136,
+106,
 1
 ]
 ],
-"top_at": 1798001560.2831054
+"top_at": 1798002177.5952253
 }
