@@ -586,38 +586,6 @@
 },
 "t": 1793636853.677
 },
-"9a8acfe9ca": {
-"coin": "",
-"facts": "Headline: CoinDCX confirms $16 million loss from retired wallets days after CEO called breach reports a \u2018false alarm\u2019\nSources: Crypto Briefing, Cryptonews.net, The Block\n\n",
-"item": {
-"chart": null,
-"focus": null,
-"hack": null,
-"span": null,
-"src": "The Block",
-"story": null,
-"t0": 1792953981.0,
-"tag": null,
-"title": "CoinDCX confirms $16 million loss from retired wallets days after CEO called breach reports a \u2018false alarm\u2019",
-"url": "https://www.theblock.co/news/business/2026-10-25-coindcx-confirms-16-million-loss-from-retired-wallets-days-after-ceo-called-breach-reports-a-false-alarm-431617"
-},
-"p": {
-"keyfact": "CoinDCX confirmed a $16 million loss from retired wallets after initially calling reports a false alarm.",
-"post": "First it was just a false alarm. Now CoinDCX confirms the reality. A staggering $16 million vanished from retired wallets days after the CEO denied the breach reports. Check the timeline and see how a denial turned into a multi-million dollar confirmation.",
-"quote": "NONE",
-"reply": "Denying a breach and confirming a $16 million loss days later is quite the plot twist.",
-"short": "",
-"stat": "$16M | Retired wallet loss",
-"symbol": "NONE",
-"tag": "BREAKING",
-"thread": "",
-"timeline": "Earlier = CEO called breach a false alarm ; Days later = CoinDCX confirmed the loss ; Result = $16M drained from retired wallets",
-"title": "CoinDCX confirms $16M loss",
-"versus": "Initial claim = False alarm || Actual loss = $16M drained",
-"visual": "ALERT"
-},
-"t": 1792964057.4952257
-},
 "a09cb90dab": {
 "coin": "bitcoin",
 "facts": "Headline: Bitcoin Mining Difficulty Has Remained Below Its ATH for 374 Consecutive Days, Setting an All-Time Record\nSources: Wu Blockchain\nCoin in this story: Bitcoin (BTC) $75,811, +0.2% in 24h\n\nTelegram news posts about it:\nBitcoin Mining Difficulty Has Remained Below Its ATH for 374 Consecutive Days, Setting an All-Time Record\n\nBitcoin's mining difficulty has spent 374 consecutive days below its all-time high of 155.97 T (set on October 29, 2025), officially marking the longest such stretch in the network's history and surpassing the previous 364-day record from the 2011 crash as well as the 253-day gap following China's 2021 mining ban. The protracted plateau is driven by muted BTC price action (~$76,000) and escalating overhead, prompting publicly listed miners to liquidate Bitcoin reserves and pivot site power toward AI colocation. \u2014 link\n",
@@ -810,6 +778,38 @@
 },
 "t": 1793009627.9362683
 },
+"f2081eca6b": {
+"coin": "",
+"facts": "Headline: Binance Reports Issues Affecting Some P2P Features, Says It Is Working on a Fix\nSources: Wu Blockchain\n\nTelegram news posts about it:\nBinance Reports Issues Affecting Some P2P Features, Says It Is Working on a Fix\n\nBinance posted that some P2P features are experiencing issues and that its team is actively working to find a solution. The exchange said it will provide updates as progress is made. \u2014 link\n",
+"item": {
+"chart": null,
+"focus": null,
+"hack": null,
+"span": null,
+"src": "Wu Blockchain",
+"story": null,
+"t0": 1798040708.0,
+"tag": null,
+"title": "Binance Reports Issues Affecting Some P2P Features, Says It Is Working on a Fix",
+"url": "https://t.me/wublockchainenglish/27252"
+},
+"p": {
+"keyfact": "Binance reported issues affecting some P2P features and stated it is working on a fix.",
+"post": "Binance reported that some P2P features are experiencing issues. The exchange stated its team is actively working on a fix and will provide updates as progress is made.",
+"quote": "NONE = NONE",
+"reply": "We are tracking the updates on this.",
+"short": "",
+"stat": "NONE | NONE",
+"symbol": "NONE",
+"tag": "BREAKING",
+"thread": "",
+"timeline": "NONE",
+"title": "Binance P2P Issues Reported",
+"versus": "NONE",
+"visual": "ALERT"
+},
+"t": 1798049186.0818348
+},
 "f28cb49437": {
 "coin": "hyperliquid",
 "facts": "Headline: HUGE: NYSE owner ICE, which asked U.S. regulators to rein in Hyperliquid, now plans to bring Hyperliquid-based perps to American retail traders with Trade[XYZ].\nSources: Cointelegraph, Wu Blockchain\nCoin in this story: Hyperliquid (HYPE) $86.52, +0.5% in 24h\n\nTelegram news posts about it:\nICE Reposts Trade[XYZ] Partnership Announcement, Emphasizing \"Plans to Bring\" and \"Subject to Regulatory Approvals\"\n\nFollowing the deletion of its earlier post, Intercontinental Exchange (ICE) reposted its partnership announcement with Trade[XYZ]. In the updated post, ICE amended its phrasing to emphasize that the two parties \"plan to bring Hyperliquid-based perps to the U.S.\" and that operating \"U.S. regulated versions\" remains strictly \"subject to regulatory approvals,\" with both parties seeking approvals to launch a new market built on Hyperliquid to operate KYC-compliant perp markets, including approvals to support leveraged trading. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 HUGE: NYSE owner ICE, which asked U.S. regulators to rein in Hyperliquid, now plans to bring Hyperliquid-based perps to American retail traders with Trade[XYZ].\n\nThis comes after X users were pointing out a deleted tweet on the matter\n\nNews | Markets | YouTube\n",
@@ -988,7 +988,7 @@
 "menu": {},
 "menu_v": 7,
 "mute_until": 1792902190.2352862,
-"offset": 138489430,
+"offset": 138489431,
 "otd": {
 "date": "Oct 21",
 "now": 83421,
