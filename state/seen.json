@@ -4,10 +4,6 @@
 },
 "init": true,
 "log": [
-1797926132.837732,
-1797930412.5508928,
-1797932550.5344791,
-1797938409.7578673,
 1797945275.7114055,
 1797946154.0433817,
 1797952690.4040887,
@@ -17,7 +13,8 @@
 1797977986.5971951,
 1797989361.8232152,
 1797992441.0023184,
-1798001871.2437122
+1798001871.2437122,
+1798027410.541714
 ],
 "menu": {
 "00b315c15e6c": {
@@ -39,9 +36,10 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"TradingView"
 ],
-"t": 1798023442.16165,
+"t": 1798027410.541714,
 "t0": 1798018694.0,
 "tgtext": "",
 "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
@@ -113,7 +111,7 @@
 "BeInCrypto",
 "TradingView"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798011041.0,
 "tgtext": "",
 "title": "Why Is Bitcoin Price Up Today? BTC Jumps 5% as Short Sellers Lose $198 Million",
@@ -1105,7 +1103,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798013592.0,
 "tgtext": "Bitcoin Spot ETFs Record $77.38M Net Outflow on Dec. 22 (ET)\n\nAccording to SoSoValue data, Bitcoin spot ETFs saw a total net outflow of $77.3839 million on December 22 (ET), led by Bitwise\u2019s BITB with a net outflow of $45.0091 million. Ethereum spot ETFs recorded a total net outflow of $32.5005 million yesterday, led by BlackRock\u2019s ETHA with a net outflow of $32.5005 million. \u2014 link",
 "title": "Bitcoin Spot ETFs Record $77.38M Net Outflow on Dec. 22 (ET)",
@@ -1118,7 +1116,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798026799.7686975,
+"t": 1798027106.9776435,
 "t0": 1798005691.0,
 "tgtext": "Binance Earn Yield Arena: Share 349.8 Million MON With This Week\u2019s New Limited-Time Offers! (2026-12-23)\n\n\nBinance Earn presents to you new offers that are newly added to Yield Arena this week. Stay tuned for more campaigns in Yield Arena to earn rewards from Simple Earn, ETH Staking, SOL Staking, Dual Investment, and more. \n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Binance Earn Yield Arena: Share 349.8 Million MON With This Week\u2019s New Limited-Time Offers! (2026-12-23)",
@@ -1253,23 +1251,6 @@
 "urls": [
 "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"588baee2b184": {
-"coin": "dogecoin",
-"src": "Kalkine Media",
-"srcs": [
-"Crypto News",
-"Cryptonews.net",
-"Kalkine Media",
-"The Cryptonomist",
-"The Defiant"
-],
-"t": 1797854470.055354,
-"t0": 1797833280.0,
-"tgtext": "",
-"title": "Dogecoin Bridge Exploit: Counterfeit DOGE Tokens Trigger Cross-Chain Security Concerns",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVENKT2xxNm1jamlVNVp2ckVwSVVseXExRHZsaGNxQUVJUFh1VFBWZjZLcDFkSzJVR1NVaGFJUGNjTkktbGN4bGVpUm9pMkpLQzRBQzVlcmZ6ZndPaEI5eklWUmpQNlFtb1lsMTBFdFg0dURQRnVtUzdZZ1ZpSHk2Mk02SWRiU2ZyOUJCQm5FWGRVRWJMTFZEdWIzSWd5MFdFRkR1ekNTSkVRd1JJMEllQ1pRSmVwYjJwbUFVekVRdGVxTjY0M1ZPTDZn?oc=5",
-"urls": []
 },
 "58fd2055066e": {
 "coin": "ethereum",
@@ -1482,7 +1463,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798012902.0,
 "tgtext": "Hold U in Any Binance Accounts to Earn Up to 2.0x the Base APR\n\n\nBinance is launching an airdrop campaign for U (United Stables). Eligible users who hold U on Binance automatically qualify for weekly U rewards from a 1,500,000 U prize pool. Grow your U holdings or trade U pairs to earn up to 2.0x the base APR.\n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Hold U in Any Binance Accounts to Earn Up to 2.0x the Base APR",
@@ -1553,7 +1534,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798012649.0,
 "tgtext": "Highlight Clip: Senator Elizabeth Warren Questions Whether WLFI's Bank Charter Approval Was a Special Exception for Trump\n\nSenator Elizabeth Warren Questions Whether WLFI's Bank Charter Approval Was a Special Exception for Trump\n\nOn December 15, 2026, U.S. Senator Elizabeth Warren questioned OCC Comptroller Jonathan Gould at a Senate Banking Committee hearing over whether the agency investigated three anti-money laundering risks before approving World Liberty's bank charter. She said Gould never answered these questions, using media reports as a shield and dodging with one excuse after another. She also said the OCC found that Witkoff \u2014 with only one year as an entry-level analyst \u2014 had the experience to run a multi-billion dollar bank. She said the committee must take a closer look, given that Gould's conduct was tantamount to being an accomplice to Trump's corruption. \u2014 link",
 "title": "Highlight Clip: Senator Elizabeth Warren Questions Whether WLFI's Bank Charter Approval Was a Special Exception for Trump",
@@ -2113,7 +2094,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798023340.0,
 "tgtext": "JUST IN: Elon Musk's SpaceX $SPCX to account for 35% of Nvidia's $700 billion in projected 2027 sales, NYT reports.\n\n@WatcherGuru",
 "title": "Elon Musk's SpaceX SPCX to account for 35% of Nvidia's $700 billion in projected 2027 sales, NYT reports.",
@@ -2150,11 +2131,12 @@
 "coin": "",
 "src": "Wu Blockchain",
 "srcs": [
+"Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798024144.0,
-"tgtext": "WSJ: UAE National Security Adviser-Backed Investment Entity Donates 49% Stake in WLFI to U.S. Charitable Trust Overseen by Former Democratic Senator\n\nAccording to The Wall Street Journal, an investment entity backed by UAE National Security Adviser Sheikh Tahnoon bin Zayed Al Nahyan has donated its 49% stake in Trump family-backed crypto project World Liberty Financial (WLFI) to a newly established U.S. charitable trust overseen by Tom Harkin, a former Democratic senator from Iowa. A UAE government spokesperson confirmed the divestment, stating that the investors made the decision at the encouragement of the UAE government. \u2014 link",
+"tgtext": "WSJ: UAE National Security Adviser-Backed Investment Entity Donates 49% Stake in WLFI to U.S. Charitable Trust Overseen by Former Democratic Senator\n\nAccording to The Wall Street Journal, an investment entity backed by UAE National Security Adviser Sheikh Tahnoon bin Zayed Al Nahyan has donated its 49% stake in Trump family-backed crypto project World Liberty Financial (WLFI) to a newly established U.S. charitable trust overseen by Tom Harkin, a former Democratic senator from Iowa. A UAE government spokesperson confirmed the divestment, stating that the investors made the decision at the encouragement of the UAE government. \u2014 link\n\ud83c\uddfa\ud83c\uddf8 JUST IN: UAE-backed investors donate their 49% stake in Trump-backed WLFI to a US trust as Democratic probes loom, per WSJ. \n\nNews | Markets | YouTube",
 "title": "WSJ: UAE National Security Adviser-Backed Investment Entity Donates 49% Stake in WLFI to U.S. Charitable Trust Overseen by Former Democratic Senator",
 "url": "https://t.me/wublockchainenglish/27249",
 "urls": []
@@ -2559,17 +2541,21 @@
 },
 "c25ed626e46a": {
 "coin": "",
-"src": "Lookonchain",
+"src": "FinanceFeeds",
 "srcs": [
+"Cointelegraph",
+"FinanceFeeds",
 "Lookonchain",
 "MLQ.ai"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798010058.0,
 "tgtext": "Crypto exchange #Paribu's hot wallet has been hacked, with ~$13.58M stolen!\n\nThe hacker has already swapped most of the stolen assets for 6,719 $ETH ($10.18M).\n\nhttps://arkm.com/explorer/entity/60436894-7170-4b67-bcaf-6206e1df729a",
-"title": "Crypto exchange Paribu's hot wallet has been hacked, with ~$13.58M stolen!",
-"url": "https://t.me/lookonchainchannel/11739",
-"urls": []
+"title": "Paribu Resumes Withdrawals After $13.6 Million Hot Wallet Hack, Tracks $9.9 Million in Stolen Funds",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmFhNnB0cGNWRWtwSWQ1ckpESHYzWlRuSEd5UzNtejFTMW9jZ0lXUkx1V2xZYW5DdkVkSGFZdGJ4eWU4ekh1NnhCdW1GRWtsR0JHTUwyMXdrV3c1Xy1kaURxYWw4cHBBVmI0V0YzclNfcVc0dF9XMTBvT0tZNUJVTWdUYi1UY3FvUUZLczEzX2ZrdlpveHN4cWtodUktaHAzWUN4d0VndnJQQjNsQTVseWt2S0JMbnRYV2ZBcWdDNA?oc=5",
+"urls": [
+"https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "c2bbc2e10246": {
 "coin": "bitcoin",
@@ -2810,7 +2796,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1798026799.7686975,
+"t": 1798027410.541714,
 "t0": 1798026397.0,
 "tgtext": "",
 "title": "Zcash jumps 17% to $718 as about $30 million in shorts get liquidated",
@@ -3183,7 +3169,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1798026496.2117238,
+"t": 1798027410.541714,
 "t0": 1798010940.0,
 "tgtext": "",
 "title": "Evernode Hack Drains 2K Accounts in Active Private Key Theft",
@@ -3440,209 +3426,48 @@
 "zcash": 1797969862.190898
 },
 "probs": {
-"05c548f31f69": 0.094,
-"08d0c53dc6ad": 0.24,
-"1288e9211e98": 0.016,
-"238ce65f062e": 0.157,
-"23c412802d91": 0.045,
-"27ec7700326f": 0.038,
-"3bb354ac302a": 0.18,
-"3f56981fe3b8": 0.06,
-"3ffebecdfd88": 0.099,
-"4463ce203010": 0.082,
-"460fd797a751": 0.038,
-"4d1aa337a4dc": 0.447,
-"4f1ffa90765c": 0.066,
-"509cd5a5a8b2": 0.063,
-"5125ec7e8ece": 0.093,
-"5ad428d448af": 0.166,
-"6928a4cb0b21": 0.243,
-"6b7e3c8ad21d": 0.22,
-"6edc6509f893": 0.812,
-"79b8c3e35a3c": 0.086,
-"7e1ff772caed": 0.026,
-"8533bcee8c6b": 0.095,
-"8ac0ba552ce9": 0.037,
-"9434186cfe0e": 0.009,
-"957c7431600a": 0.153,
-"9c0271aa2dc1": 0.025,
-"a2a5d4e52d4b": 0.527,
-"ab1dee2ff69c": 0.054,
-"b1f5eac96089": 0.061,
-"c25ed626e46a": 0.968,
-"cf536b544ece": 0.032,
-"d7f6adade594": 0.379,
-"de5aaa1dc97d": 0.108,
-"e3530c69561f": 0.039,
-"e8a886909e3c": 0.023,
-"eba600a6fbdc": 0.044,
-"ef4079675379": 0.215,
-"f430659d27d8": 0.067,
-"f63522a3b4c9": 0.015,
-"faa42845e6ec": 0.024
+"037583f11b92": 0.389,
+"05c548f31f69": 0.149,
+"08d0c53dc6ad": 0.585,
+"1288e9211e98": 0.027,
+"1f3602c9f1c6": 0.057,
+"238ce65f062e": 0.239,
+"23c412802d91": 0.188,
+"27ec7700326f": 0.062,
+"3951f5e81c02": 0.225,
+"3f56981fe3b8": 0.096,
+"460fd797a751": 0.062,
+"4d1aa337a4dc": 0.576,
+"4f1ffa90765c": 0.105,
+"509cd5a5a8b2": 0.102,
+"5125ec7e8ece": 0.148,
+"5ecb20dec91e": 0.106,
+"6928a4cb0b21": 0.35,
+"6b7e3c8ad21d": 0.321,
+"6edc6509f893": 0.879,
+"79b8c3e35a3c": 0.137,
+"8533bcee8c6b": 0.149,
+"8ac0ba552ce9": 0.061,
+"957c7431600a": 0.233,
+"9c0271aa2dc1": 0.042,
+"a2a5d4e52d4b": 0.651,
+"a4487f97e229": 0.024,
+"a5033c954037": 0.962,
+"ab1dee2ff69c": 0.048,
+"b1f5eac96089": 0.099,
+"c25ed626e46a": 0.998,
+"cf536b544ece": 0.053,
+"d7f6adade594": 0.507,
+"de5aaa1dc97d": 0.169,
+"e096d05f3dd7": 0.085,
+"e3530c69561f": 0.064,
+"e8a886909e3c": 0.038,
+"ef4079675379": 0.377,
+"f430659d27d8": 0.046,
+"f63522a3b4c9": 0.064,
+"faa42845e6ec": 0.04
 },
 "sent": [
-{
-"e": [
-"tqqq"
-],
-"k": [],
-"t": 1797833951.3960557,
-"u": [
-"https://t.me/lookonchainchannel/11701"
-],
-"w": [
-"$607k",
-"05m",
-"942",
-"aster",
-"dex",
-"long",
-"now",
-"tqqq",
-"went",
-"whale"
-]
-},
-{
-"e": [
-"bitget",
-"lido",
-"whale"
-],
-"k": [],
-"t": 1797838869.1231728,
-"u": [
-"https://t.me/lookonchainchannel/11702"
-],
-"w": [
-"$30",
-"0x4382",
-"155",
-"bitget",
-"deposited",
-"eth",
-"just",
-"lido",
-"redeemed",
-"whale"
-]
-},
-{
-"e": [],
-"k": [],
-"t": 1797840408.154606,
-"u": [
-"https://t.me/lookonchainchannel/11703"
-],
-"w": [
-"amounts",
-"btc",
-"eth",
-"large",
-"mysterious",
-"swapping",
-"whale"
-]
-},
-{
-"e": [
-"flows",
-"sol",
-"xrp"
-],
-"k": [
-"etf"
-],
-"t": 1797841330.1067197,
-"u": [
-"https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDl3c0c3Rld1UWlyNGNKZ0o4bXB6Z0pZNDJna1k4TXI0czNmV0tNVUR1WGUwMFRKZEFvYzN4bWc4WnNFN21jSGpnQVZhOHR0X0EyZV9wSnh1STRmVzBCM0xuck53dHRBTWduTjZEQUU3dktpejJWVkhHX1R5VkM0bFVTTzZIUzVFZ3F0Y3JB?oc=5",
-"https://t.me/cointelegraph/74037"
-],
-"w": [
-"btc",
-"etf",
-"etfs",
-"eth",
-"flows",
-"inflows",
-"last",
-"net",
-"outflows",
-"saw",
-"sol",
-"spot",
-"week",
-"while",
-"xrp"
-]
-},
-{
-"e": [
-"exploit",
-"finance",
-"five",
-"halts",
-"hits",
-"kai",
-"operations",
-"sui",
-"vaults"
-],
-"k": [
-"hack",
-"outage"
-],
-"t": 1797847480.5860107,
-"u": [
-"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkVhdGN1SUNic1pFOUMzbEJ6SVBoMGZUNEFJaGJwcGV5RTJUZG5Tak5OSDJoZkNaOHY2T2VWMkgyT0lSRldXSnpLcXZKM0RXN2M1ekcwNmprZF9mUXk2Nk9RdzZRWWE4NHJISnU5NV9GMmpES1EyT3Vaemc2MmM2TTRaMFR2M1RZRzZaOWJERG1ielNQNlVNT1Y1Z3lJUG1oQ1lrZUNsZzRKdw?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QZEVNNHFwNWtCaFVHalBTZ0tJeTloTmxIT0Y1NW9wY2Nrc2g5ckZMN1JYaFNYNFhRRjdhUzd0UjRwcnM3Y28ybHQ0dk92cHJIeWNGYg?oc=5"
-],
-"w": [
-"$448",
-"000",
-"exploit",
-"finance",
-"five",
-"halts",
-"hits",
-"kai",
-"operations",
-"sui",
-"vaults"
-]
-},
-{
-"e": [
-"japanese",
-"jpmorgan",
-"kinexys",
-"nikkei"
-],
-"k": [
-"ban"
-],
-"t": 1797850866.8431263,
-"u": [
-"https://t.me/cointelegraph/74039"
-],
-"w": [
-"banks",
-"blockchain",
-"border",
-"cross",
-"instant",
-"japanese",
-"jpmorgan",
-"kinexys",
-"near",
-"nikkei",
-"open",
-"payments",
-"per",
-"platform"
-]
-},
 {
 "e": [
 "arb",
@@ -4747,6 +4572,52 @@
 "today",
 "whether"
 ]
+},
+{
+"e": [
+"adviser",
+"backed",
+"charitable",
+"democratic",
+"donates",
+"entity",
+"former",
+"investment",
+"national",
+"overseen",
+"security",
+"senator",
+"stake",
+"trust",
+"uae",
+"wlfi",
+"wsj"
+],
+"k": [],
+"t": 1798027410.541714,
+"u": [
+"https://t.me/wublockchainenglish/27249",
+"https://t.me/cointelegraph/74081"
+],
+"w": [
+"adviser",
+"backed",
+"charitable",
+"democratic",
+"donates",
+"entity",
+"former",
+"investment",
+"national",
+"overseen",
+"security",
+"senator",
+"stake",
+"trust",
+"uae",
+"wlfi",
+"wsj"
+]
 }
 ],
 "stories": {},
@@ -4754,64 +4625,64 @@
 "top": [
 [
 "c25ed626e46a",
-52,
-279,
+71,
+289,
+4
+],
+[
+"a5033c954037",
+36,
+54,
 2
 ],
 [
 "6edc6509f893",
-11,
-236,
+10,
+246,
 1
 ],
 [
 "a2a5d4e52d4b",
 33,
-58,
+68,
 1
 ],
 [
+"08d0c53dc6ad",
+29,
+273,
+2
+],
+[
 "4d1aa337a4dc",
-23,
-220,
+22,
+230,
 1
 ],
 [
 "d7f6adade594",
 46,
-7,
+17,
 1
 ],
 [
-"4f121ea78741",
-2,
-352,
+"037583f11b92",
+20,
+145,
+2
+],
+[
+"ef4079675379",
+23,
+275,
 1
 ],
 [
 "6928a4cb0b21",
-12,
-232,
-1
-],
-[
-"08d0c53dc6ad",
-30,
-263,
-2
-],
-[
-"a5033c954037",
 10,
-44,
-1
-],
-[
-"6b7e3c8ad21d",
-20,
-167,
+242,
 1
 ]
 ],
-"top_at": 1798026799.7686975
+"top_at": 1798027410.541714
 }
