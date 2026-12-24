@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1798027410.541714,
 1798040913.1426675,
 1798045582.9796135,
 1798048032.5145204,
@@ -16,7 +15,9 @@
 1798078609.0738118,
 1798081358.5751512,
 1798098109.5201297,
-1798101771.7185323
+1798101771.7185323,
+1798118850.8911946,
+1798119167.8032281
 ],
 "menu": {
 "013dde5c1080": {
@@ -465,7 +466,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798106522.0,
 "tgtext": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-26\n\n\nHK Stock Trading on Binance will be temporarily unavailable due to a scheduled system upgrade by our partner broker. During this period, users will not be able to place stock trading orders on HK stocks. \n- System Upgrade Window: 2026-12-26 13:20 (UTC) - 2026-12-26 16:00 (UTC)\n\n\ud83d\udc49\ud83c\udffb Learn more here",
 "title": "Binance Will Support Scheduled Upgrade for HK Stock Trading Services - 2026-12-26",
@@ -591,23 +592,6 @@
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HMlNDbzJCYUk3eW1MbzRYcVNINVgzSGFDNnpzVGNSWlpCeVlhaUxXNjBJTWNJbkpjYXFRaldHUEhMLTNZb0FHZmdRYzNmeWVxQjFmRA?oc=5",
 "urls": []
 },
-"3cfe168e5394": {
-"coin": "bitcoin",
-"src": "Stocktwits",
-"srcs": [
-"24/7 Wall St.",
-"IG",
-"Stocktwits",
-"Wu Blockchain",
-"bloomingbit"
-],
-"t": 1797946154.0433817,
-"t0": 1797934323.0,
-"tgtext": "Glassnode: U.S. Spot Bitcoin ETF Outflows Total $14B Since October 2025, Average Holder Down 40%\n\nAccording to Glassnode, U.S. spot Bitcoin ETFs have recorded approximately $14 billion in outflows since October 2025, with their BTC holdings declining by about 15% from their peak. The funds still hold around 1.15 million BTC, worth approximately $52 billion. At current Bitcoin prices, ETF holders face an average unrealized loss of about 40%. \u2014 link",
-"title": "Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV2JYOXpIQklmZTM5Z2l5MkRnaHZGb0R2SmpkNHR3TnowQzZwUUJiVUJmRkp6LUQxZmdtNlNnT3VDNmpCMkZKanU5bXpSZEUzNnUwQkZsTWN1enBndjNQYkdQVFBTbHJLLWZSMkVfblB4dU1lUlNQODhmbjQxS18tMVZMazdtRHZ2RndrTHFZcTVaWXIxdGlwMm5NM2tNdk84cXpoSl9vQmJXNmttbFgyTUVJTERBMjRCTHBTRTNYYWVNQURDMVFEYzFkR3YzRUFibVlRS1pKU1R1SFpzRTZn?oc=5",
-"urls": []
-},
 "3e7124ee4406": {
 "coin": "zcash",
 "src": "Watcher.Guru",
@@ -654,7 +638,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798105295.0,
 "tgtext": "The \"$47.4M Profit Trader\" 0x15a4 is back with a different wallet.  He went short on 10,000 $ETH ($14.43M) at an entry price of $1,495.17 and is already up another $524K.  https://hypurrscan.io/address/0x380B7a85cA1DB98B6B11008Db09454987EcD5B84#perps http\u2026\nTrader 0x1FFa bought 2,000 $ETH ($4.48M) at an average price of $2,241 a month ago and sold them 1 hour ago, resulting in a loss of $1.34M(-30%).\n\nClassic buy high, sell low!\n\nhttps://arkm.com/explorer/address/0x1FFa4239f3622F455738d9648b9c48553D67343D",
 "title": "The \"$47.4M Profit Trader\" 0x15a4 is back with a different wallet. He went short on 10,000 ETH ($14.43M) at an entry price of $1,495.17 and is already up another $524K. https://hypurrscan.io/address/0x380B7a85cA1DB98B6B1",
@@ -908,12 +892,13 @@
 "coin": "bitcoin",
 "src": "TradingView",
 "srcs": [
+"Anadolu Ajans\u0131",
 "Bloomberg.com",
 "Coinpedia",
 "FXStreet",
 "TradingView"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798099911.0,
 "tgtext": "",
 "title": "Bitcoin Faces $10,000 Make-or-Break Move as Analyst Flags Critical Price Levels \u2014 Crypto Bettors Wager on BTC\u2019s Fate",
@@ -928,7 +913,7 @@
 "Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798101660.0,
 "tgtext": "Largest Bank in Eastern Europe and CIS, Sberbank, Officially Launches Crypto Trading\n\nAccording to RBC, Sberbank officially opened cryptocurrency trading to all clients on December 24. Users can open a crypto wallet via the bank's Android app and web portal, and upon passing a mandatory test, buy and sell BTC and ETH using rubles. The bank has already received over 40,000 applications to open crypto wallets and plans to add support for USDT trading as well as deposits and withdrawals to external wallets in early 2027. Under current Russian regulations, non-qualified investors are capped at purchasing 300,000 rubles worth of cryptocurrency per year through a single broker, while qualified investors are exempt from this limit. \u2014 link",
 "title": "Largest Bank in Eastern Europe and CIS, Sberbank, Officially Launches Crypto Trading",
@@ -1468,7 +1453,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798118538.846897,
+"t": 1798118850.8911946,
 "t0": 1798108310.0,
 "tgtext": "Binance Will Discontinue Support for the Scroll Network (2026-12-30)\n\nBinance will discontinue support for the Scroll network, and deposits and withdrawals of Scroll (SCR), USDC (USDC), and Ethereum (ETH) via the Scroll network will be suspended. Binance will open deposits and withdrawals of Scroll (SCR) via the Ethereum (ERC20) network.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
 "title": "Binance Will Discontinue Support for the Scroll Network (2026-12-30)",
@@ -1531,11 +1516,24 @@
 "The Cryptonomist",
 "WEEX"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798098232.0,
 "tgtext": "",
 "title": "South Korean court sentences QueenBee Coin operator to six years over $22 million QBZ fraud",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hR3BEU0ZuejJhYW1hcHlZTTlFZjRjV2Uxc3VPMlhqZnVaZ3VLeHFFQ3d4SzhQOHU5dHRiYmt2R3VFRjRpakRMMGhXcUtRV1BXY19hTFpB?oc=5",
+"urls": []
+},
+"78b232cb3f5b": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798119167.8032281,
+"t0": 1798118552.0,
+"tgtext": "\ud83d\udea8 ALERT: Blockaid detects ongoing Butter Network exploit, with losses reaching approximately $2.8 million from 179 wallets.\n\nNews | Markets | YouTube",
+"title": "Blockaid detects ongoing Butter Network exploit, with losses reaching approximately $2.8 million from 179 wallets.",
+"url": "https://t.me/cointelegraph/74096",
 "urls": []
 },
 "7939db9615dd": {
@@ -2002,7 +2000,7 @@
 "Crypto Briefing",
 "Crypto News"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798105451.0,
 "tgtext": "",
 "title": "Hylo hires ZeroShadow and files FBI complaint after 9.86 million hyUSD exploit",
@@ -2055,7 +2053,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798099509.0,
 "tgtext": "Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24\n\n\nBinance is excited to announce that the Zero Maker Fee Promotion for all bStocks trading pairs has been extended until 2027-01-31 23:59 (UTC). \n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24",
@@ -2749,7 +2747,7 @@
 "NST Online",
 "The Vibes"
 ],
-"t": 1798117567.0844183,
+"t": 1798118850.8911946,
 "t0": 1798098562.0,
 "tgtext": "",
 "title": "Cryptocurrency scam raid ends with RM324,000 in fines for 36 Chinese nationals",
@@ -2871,7 +2869,7 @@
 "KuCoin",
 "bloomingbit"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798106940.0,
 "tgtext": "",
 "title": "Butter Network Hack Spreads to Tron, Losses Swell to $3.2 Million",
@@ -2897,7 +2895,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798118538.846897,
+"t": 1798119167.8032281,
 "t0": 1798099681.0,
 "tgtext": "Binance Adds Eight Tokens to Watchlist, Warns of Possible Delistings\n\nBinance Adds Eight Tokens to Watchlist, Warns of Possible Delistings Binance said it will apply its Monitoring Tag to BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR and WAXP on Dec. 24, citing heightened volatility and risk. The tokens will undergo regular reviews and could be delisted if they fail to meet listing requirements. Other services will remain unaffected. \u2014 link",
 "title": "Binance Adds Eight Tokens to Watchlist, Warns of Possible Delistings",
@@ -3222,14 +3220,15 @@
 "0fc136043014": 0.216,
 "16fb231ac746": 0.158,
 "1f80c44098e9": 0.101,
+"273d03df5d2b": 0.074,
 "2c21e1ebe039": 0.065,
-"2fdd8b6e6f7e": 0.127,
+"2fdd8b6e6f7e": 0.279,
 "30cac126627d": 0.33,
 "400069cdfe50": 0.806,
 "448fe63dff07": 0.105,
 "4b6dc3913354": 0.039,
-"53b79fa790e8": 0.382,
-"545b905875aa": 0.411,
+"53b79fa790e8": 0.564,
+"545b905875aa": 0.728,
 "54e69fc1c0c2": 0.252,
 "583e74e069f6": 0.273,
 "5ca5b88302b2": 0.099,
@@ -3239,12 +3238,11 @@
 "7552982f9001": 0.145,
 "7657f1b85917": 0.353,
 "7685b06e1484": 0.066,
+"78b232cb3f5b": 0.955,
 "7a160c5350dd": 0.126,
-"944fe7095007": 0.095,
 "a3a736f20829": 0.579,
 "ac453c75febf": 0.025,
 "ad791ef8aeea": 0.028,
-"b301d3b20ee0": 0.167,
 "b3b8f673f96f": 0.255,
 "b8a17baf557d": 0.214,
 "c757f31fb193": 0.034,
@@ -3252,7 +3250,7 @@
 "de549dc389be": 0.299,
 "e13824101350": 0.239,
 "e40ec1f03a1b": 0.086,
-"e46031adca06": 0.54,
+"e46031adca06": 0.641,
 "f25e89d42ea8": 0.068,
 "f44f10779385": 0.068,
 "f5d1df78eb95": 0.176,
@@ -3261,151 +3259,6 @@
 "ff5ef9a59656": 0.031
 },
 "sent": [
-{
-"e": [
-"foundation",
-"group",
-"solana",
-"sovico",
-"vietnam"
-],
-"k": [],
-"t": 1797930412.5508928,
-"u": [
-"https://t.me/cointelegraph/74063"
-],
-"w": [
-"asset",
-"explore",
-"foundation",
-"group",
-"partners",
-"real",
-"solana",
-"sovico",
-"tokenization",
-"vietnam",
-"world"
-]
-},
-{
-"e": [
-"brokerage",
-"daiwa",
-"institutional",
-"japan",
-"plans",
-"reports",
-"reuters",
-"trading"
-],
-"k": [],
-"t": 1797932550.5344791,
-"u": [
-"https://t.me/wublockchainenglish/27235",
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE1xN2VENFZhdHZqdUtZQW83M1JOeDhIWFd0OWFjUm5OX2EtcjZYT2VmVXVqOHlMeTN3T3pkR192eklfNEw4aGJGVzdBd21yYUIwUUp1MUNVOUJwbllfNEhYNXotZjFJRjF2QU5RQV9pNVFkN041?oc=5",
-"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vdXl2NW13d1R1QVBYdnkxb0NMZ0ZveEgzaTdzXzZrbGNxb21ROF9pN0tNbUY1SjNFYUdaMktiNTEtU0psdlZldEEtQ2lpRHRrQzhNcA?oc=5"
-],
-"w": [
-"2027",
-"brokerage",
-"daiwa",
-"institutional",
-"japan",
-"plans",
-"reports",
-"reuters",
-"trading"
-]
-},
-{
-"e": [
-"eclipse",
-"feb",
-"march"
-],
-"k": [],
-"t": 1797938409.7578673,
-"u": [
-"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHJ0SUZ1UUZnUUxPemJDaUo4RUh3OUhldzRwZGpZNFRVbVp2SlNOeGNYV2JvTUt0RDBCYlI2d3hyNGlFN0RNZTc0UEVDem9zeU81THFBV3pUYklZNkwza21Vei1hOW45X0IyWi1HaDNpT1FSX2czWWdXRmJ0dmVZengzWWJyUjRGZThzV2FRaWZHd1RQSmxxbmZEb0xUbUp6VVc5bU1wV0l1SXM?oc=5",
-"https://t.me/wublockchainenglish/27237"
-],
-"w": [
-"ahead",
-"deadline",
-"eclipse",
-"ethereum",
-"feb",
-"layer",
-"march",
-"sets",
-"shutdown",
-"withdrawal"
-]
-},
-{
-"e": [
-"faces",
-"fees",
-"holiday",
-"liquidity",
-"lows",
-"network",
-"outflows",
-"sink",
-"squeeze",
-"top"
-],
-"k": [
-"etf"
-],
-"t": 1797945224.7155738,
-"u": [
-"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV2JYOXpIQklmZTM5Z2l5MkRnaHZGb0R2SmpkNHR3TnowQzZwUUJiVUJmRkp6LUQxZmdtNlNnT3VDNmpCMkZKanU5bXpSZEUzNnUwQkZsTWN1enBndjNQYkdQVFBTbHJLLWZSMkVfblB4dU1lUlNQODhmbjQxS18tMVZMazdtRHZ2RndrTHFZcTVaWXIxdGlwMm5NM2tNdk84cXpoSl9vQmJXNmttbFgyTUVJTERBMjRCTHBTRTNYYWVNQURDMVFEYzFkR3YzRUFibVlRS1pKU1R1SFpzRTZn?oc=5",
-"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1k3eWhLNUE1QTVJMmFOb3kxdk1YdXZKNHY3ckNYUmlGdDNJQmNSNmdvU0JCSVpHZVhIUGpZQ1VUVFZ6ODR3MkI0bzYwZkpneEIwakJRemxhaWZnS0hmT3BLUFZDdTVMREEtTzlzNTc1Nm82VndYV1FEbVVHM3ZwX2pvZVhsMGp5cW1MZ2k5VDR5OWdKd0FheUpvWmFLb2pSSjZqU1dVNkxOVENDTTZKTEpJSV80T3RWa3dj?oc=5",
-"https://t.me/wublockchainenglish/27238"
-],
-"w": [
-"$900m",
-"2020",
-"bitcoin",
-"etf",
-"faces",
-"fees",
-"holiday",
-"liquidity",
-"lows",
-"network",
-"outflows",
-"sink",
-"squeeze",
-"top"
-]
-},
-{
-"e": [
-"arc",
-"circle",
-"variational"
-],
-"k": [],
-"t": 1797946154.0433817,
-"u": [
-"https://t.me/cointelegraph/74065"
-],
-"w": [
-"$300m",
-"arc",
-"blockchain",
-"bring",
-"circle",
-"commits",
-"derivatives",
-"partnership",
-"trading",
-"variational"
-]
-},
 {
 "e": [
 "buterin",
@@ -4326,71 +4179,136 @@
 "sberbank",
 "trading"
 ]
+},
+{
+"e": [
+"blockaid",
+"butter",
+"network"
+],
+"k": [
+"hack"
+],
+"t": 1798118850.8911946,
+"u": [
+"https://t.me/cointelegraph/74096"
+],
+"w": [
+"179",
+"approximately",
+"blockaid",
+"butter",
+"detects",
+"exploit",
+"losses",
+"million",
+"network",
+"ongoing",
+"reaching",
+"wallets"
+]
+},
+{
+"e": [
+"profit",
+"trader"
+],
+"k": [],
+"t": 1798119167.8032281,
+"u": [
+"https://t.me/lookonchainchannel/11751",
+"https://t.me/lookonchainchannel/11752"
+],
+"w": [
+"$14",
+"$47",
+"$524k",
+"000",
+"0x15a4",
+"0x380b7a85ca1db98b6b1",
+"43m",
+"495",
+"address",
+"already",
+"another",
+"back",
+"different",
+"entry",
+"eth",
+"https",
+"hypurrscan",
+"price",
+"profit",
+"short",
+"trader",
+"wallet",
+"went"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"400069cdfe50",
-11,
-221,
+"78b232cb3f5b",
+41,
+10,
 1
 ],
 [
-"a3a736f20829",
-46,
-218,
-2
-],
-[
-"e46031adca06",
-50,
-193,
-2
-],
-[
-"e624f8673355",
-1,
-314,
+"400069cdfe50",
+10,
+231,
 1
 ],
 [
 "545b905875aa",
-17,
-281,
+16,
+292,
 3
 ],
 [
+"e46031adca06",
+48,
+204,
+2
+],
+[
+"a3a736f20829",
+45,
+229,
+2
+],
+[
 "53b79fa790e8",
-23,
-310,
-4
+22,
+321,
+5
+],
+[
+"e624f8673355",
+0,
+325,
+1
 ],
 [
 "7657f1b85917",
-43,
-338,
+42,
+349,
 4
 ],
 [
 "a5aea749ba0c",
 0,
-317,
+328,
 1
 ],
 [
 "30cac126627d",
-16,
-200,
-1
-],
-[
-"73b8554d5373",
-18,
-170,
+14,
+211,
 1
 ]
 ],
-"top_at": 1798118538.846897
+"top_at": 1798119167.8032281
 }
