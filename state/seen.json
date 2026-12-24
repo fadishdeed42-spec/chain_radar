@@ -335,7 +335,7 @@
 "srcs": [
 "Cryptopolitan"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798056631.0,
 "tgtext": "",
 "title": "XRPI will trade at 10 times its price with no value added",
@@ -493,7 +493,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798058311.0,
 "tgtext": "",
 "title": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ",
@@ -1091,7 +1091,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798069515.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 President Trump says the Federal Reserve is a bigger problem for US than China.\n\n\"The biggest problem we have isn't China, it's the Fed.\"\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d\n\nNews | Markets | YouTube",
 "title": "President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d",
@@ -1175,7 +1175,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798059781.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.",
@@ -1336,22 +1336,6 @@
 "title": "Binance made $3B in pre-tax profit through its Irish companies in 2025, double Coinbase's total, Reuters reports.",
 "url": "https://t.me/cointelegraph/74062",
 "urls": []
-},
-"6782a348e1f1": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"Coin Edition",
-"The Block"
-],
-"t": 1797903592.3173966,
-"t0": 1797884508.0,
-"tgtext": "",
-"title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-"url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-"urls": [
-"https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
-]
 },
 "68905d0a749e": {
 "coin": "bitcoin",
@@ -1543,7 +1527,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798069660.0,
 "tgtext": "",
 "title": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal",
@@ -2236,6 +2220,19 @@
 "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/"
 ]
 },
+"b2b76a90fc3c": {
+"coin": "bitcoin",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798076413.7659438,
+"t0": 1798076362.0,
+"tgtext": "Whale bc1qve sold 2,500 $BTC ($117.23M) that he bought 2 weeks ago at an average price of $48,540, taking a loss of $4.12M.\n\nhttps://arkm.com/explorer/address/bc1qvea3e99cfkylusfgdwdu0trmqx0wx9jv04hgr4",
+"title": "Whale bc1qve sold 2,500 BTC ($117.23M) that he bought 2 weeks ago at an average price of $48,540, taking a loss of $4.12M.",
+"url": "https://t.me/lookonchainchannel/11743",
+"urls": []
+},
 "b470301cbb38": {
 "coin": "",
 "src": "Cointelegraph",
@@ -2606,7 +2603,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798056847.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act.\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 NEW: US Treasury finalizes GENIUS Act rules for state oversight of stablecoin issuers with up to $10B in issuance.\n\nExisting state-licensed issuers get up to 12 months of safe harbor.\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act.",
@@ -2691,9 +2688,10 @@
 "src": "Bitcoin News",
 "srcs": [
 "Bitcoin News",
-"Cointelegraph"
+"Cointelegraph",
+"Crypto Briefing"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798062590.0,
 "tgtext": "",
 "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
@@ -2942,6 +2940,20 @@
 "url": "https://t.me/wublockchainenglish/27242",
 "urls": []
 },
+"edde0dcab4fc": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Briefs Finance",
+"Wu Blockchain"
+],
+"t": 1798076413.7659438,
+"t0": 1798056960.0,
+"tgtext": "Bloomberg: Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees\n\nBlackRock\u2019s IBIT and Grayscale\u2019s GBTC, two spot bitcoin ETFs, account for nearly half of the estimated $347 million in annual management fees across U.S. crypto ETFs, according to Bloomberg Intelligence. About two-thirds of the roughly 170 funds are projected to generate less than $300,000 each annually, below the industry\u2019s estimated break-even threshold. Together, they hold less than 2% of the sector\u2019s $75 billion in assets. Of those, 69 generate under $50,000 annually, including 18 earning less than $10,000. \u2014 link",
+"title": "Bloomberg: Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees",
+"url": "https://t.me/wublockchainenglish/27253",
+"urls": []
+},
 "ef02629cd212": {
 "coin": "bitcoin",
 "src": "Pluang",
@@ -3043,7 +3055,7 @@
 "srcs": [
 "Briefs Finance"
 ],
-"t": 1798076104.0435603,
+"t": 1798076413.7659438,
 "t0": 1798074060.0,
 "tgtext": "",
 "title": "Crypto Shakeout: $611M Liquidated Ahead of $9B BTC Options",
@@ -3136,8 +3148,8 @@
 "zcash": 1797969862.190898
 },
 "probs": {
-"06112d54ace9": 0.181,
-"09f6a3473c33": 0.029,
+"02212a7dc2a9": 0.013,
+"06112d54ace9": 0.105,
 "0a5dc7540fb2": 0.02,
 "14426b1af053": 0.076,
 "219cbce50222": 0.025,
@@ -3146,7 +3158,6 @@
 "3276c9411059": 0.136,
 "3cd85e04d9ba": 0.033,
 "3dda8982e731": 0.012,
-"45dd98412c0f": 0.057,
 "5627d2470d6a": 0.106,
 "56e7b2bfe89b": 0.921,
 "5bd170a315a3": 0.039,
@@ -3154,27 +3165,28 @@
 "5f25813df6b8": 0.086,
 "6088e6b6a105": 0.031,
 "621f6a398a6f": 0.073,
-"6d378f64864f": 0.105,
+"6d378f64864f": 0.07,
 "75ba0e093871": 0.184,
 "7e1ff772caed": 0.023,
 "8f725385c810": 0.026,
 "a346a39ce0bf": 0.042,
 "a602ebd2e89c": 0.036,
-"a686451920c4": 0.02,
 "a7b1b7cb6115": 0.117,
+"b2b76a90fc3c": 0.756,
 "b638d6897907": 0.046,
 "c10ddd0fbce9": 0.041,
 "cc1d694b12f0": 0.02,
 "d2d224ce5595": 0.064,
 "d43e673eb0b6": 0.044,
 "d4c1cca4ca61": 0.045,
-"d6dac161934e": 0.016,
+"d6dac161934e": 0.02,
 "d71f28ed3da5": 0.754,
-"db8b2909b9f1": 0.75,
+"db8b2909b9f1": 0.838,
 "eb15c54f568c": 0.061,
-"edde0dcab4fc": 0.017,
+"edde0dcab4fc": 0.212,
 "ef8c6ee4b1df": 0.024,
 "efb1edaf6180": 0.05,
+"f2e7891bef46": 0.031,
 "fb3a10ee836d": 0.353
 },
 "sent": [
@@ -4141,6 +4153,35 @@
 "plunges",
 "token"
 ]
+},
+{
+"e": [
+"whale"
+],
+"k": [],
+"t": 1798076413.7659438,
+"u": [
+"https://t.me/lookonchainchannel/11743"
+],
+"w": [
+"$117",
+"$48",
+"12m",
+"23m",
+"500",
+"540",
+"ago",
+"average",
+"bc1qve",
+"bought",
+"btc",
+"loss",
+"price",
+"sold",
+"taking",
+"weeks",
+"whale"
+]
 }
 ],
 "stories": {},
@@ -4149,63 +4190,63 @@
 [
 "56e7b2bfe89b",
 42,
-110,
-2
-],
-[
-"d71f28ed3da5",
-17,
-321,
+115,
 2
 ],
 [
 "db8b2909b9f1",
-49,
-225,
+59,
+230,
+3
+],
+[
+"b2b76a90fc3c",
+24,
+1,
+1
+],
+[
+"d71f28ed3da5",
+16,
+326,
 2
 ],
 [
 "fb3a10ee836d",
 46,
-34,
+39,
 1
 ],
 [
 "5ed34430f76c",
 0,
-272,
+277,
 1
 ],
 [
+"edde0dcab4fc",
+15,
+324,
+2
+],
+[
 "28fb3b160f06",
-28,
-297,
+27,
+302,
 1
 ],
 [
 "75ba0e093871",
 24,
-107,
+113,
 1
 ],
 [
 "13db38ea4bc2",
 0,
-325,
-1
-],
-[
-"06112d54ace9",
-20,
-269,
-1
-],
-[
-"36a9ec25f0a8",
-0,
-310,
+330,
 1
 ]
 ],
-"top_at": 1798076104.0435603
+"top_at": 1798076413.7659438
 }
