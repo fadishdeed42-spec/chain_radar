@@ -97,7 +97,7 @@
 "srcs": [
 "CoinSpot.io"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798059977.0,
 "tgtext": "",
 "title": "Bitcoin rose 10%: the market experienced $612 million in liquidations",
@@ -335,7 +335,7 @@
 "srcs": [
 "Cryptopolitan"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798056631.0,
 "tgtext": "",
 "title": "XRPI will trade at 10 times its price with no value added",
@@ -493,7 +493,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798058311.0,
 "tgtext": "",
 "title": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ",
@@ -659,7 +659,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1798075182.7678835,
+"t": 1798076104.0435603,
 "t0": 1798057534.0,
 "tgtext": "",
 "title": "Bitcoin (BTC) Price Today | Quotes & News",
@@ -1091,7 +1091,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798069515.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 President Trump says the Federal Reserve is a bigger problem for US than China.\n\n\"The biggest problem we have isn't China, it's the Fed.\"\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d\n\nNews | Markets | YouTube",
 "title": "President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d",
@@ -1175,7 +1175,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798059781.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.",
@@ -1543,7 +1543,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798069660.0,
 "tgtext": "",
 "title": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal",
@@ -2606,7 +2606,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798056847.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act.\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 NEW: US Treasury finalizes GENIUS Act rules for state oversight of stablecoin issuers with up to $10B in issuance.\n\nExisting state-licensed issuers get up to 12 months of safe harbor.\n\nNews | Markets | YouTube",
 "title": "\ud83c\uddfa\ud83c\uddf8 US Treasury officially finalizes rules for state regulation of crypto stablecoin issuers under the GENIUS Act.",
@@ -2690,14 +2690,17 @@
 "coin": "",
 "src": "Bitcoin News",
 "srcs": [
-"Bitcoin News"
+"Bitcoin News",
+"Cointelegraph"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798062590.0,
 "tgtext": "",
 "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThVd0luRi1YVE9tTVpKOEhyY2E0TXVobUJFcnA1LXhjSHByVEl3YnN0Ym9TbkQ2aWl2cEtzVWM1X2ttbnZ5cjE2aG5RWTBQXzNoQzN4VXQ2NVpwUGZfQjI4WW5IeUhwQ2x3X0lVVGJOSHEzWUVfZm54VW5BSzNYMFg0b3hTTUpSMy00azdRT1VFMElLeTZUMExvWQ?oc=5",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "dc7da2bf7cf4": {
 "coin": "",
@@ -3040,7 +3043,7 @@
 "srcs": [
 "Briefs Finance"
 ],
-"t": 1798075488.6863782,
+"t": 1798076104.0435603,
 "t0": 1798074060.0,
 "tgtext": "",
 "title": "Crypto Shakeout: $611M Liquidated Ahead of $9B BTC Options",
@@ -3137,9 +3140,10 @@
 "09f6a3473c33": 0.029,
 "0a5dc7540fb2": 0.02,
 "14426b1af053": 0.076,
-"219cbce50222": 0.104,
+"219cbce50222": 0.025,
 "224aab1c2f64": 0.044,
 "28fb3b160f06": 0.211,
+"3276c9411059": 0.136,
 "3cd85e04d9ba": 0.033,
 "3dda8982e731": 0.012,
 "45dd98412c0f": 0.057,
@@ -3148,11 +3152,11 @@
 "5bd170a315a3": 0.039,
 "5e815889cd47": 0.121,
 "5f25813df6b8": 0.086,
+"6088e6b6a105": 0.031,
 "621f6a398a6f": 0.073,
-"6d378f64864f": 0.042,
-"709f15733981": 0.101,
+"6d378f64864f": 0.105,
 "75ba0e093871": 0.184,
-"7e1ff772caed": 0.042,
+"7e1ff772caed": 0.023,
 "8f725385c810": 0.026,
 "a346a39ce0bf": 0.042,
 "a602ebd2e89c": 0.036,
@@ -3162,16 +3166,15 @@
 "c10ddd0fbce9": 0.041,
 "cc1d694b12f0": 0.02,
 "d2d224ce5595": 0.064,
-"d43e673eb0b6": 0.08,
+"d43e673eb0b6": 0.044,
 "d4c1cca4ca61": 0.045,
 "d6dac161934e": 0.016,
 "d71f28ed3da5": 0.754,
-"db8b2909b9f1": 0.651,
-"e2dfeacefd60": 0.046,
+"db8b2909b9f1": 0.75,
 "eb15c54f568c": 0.061,
 "edde0dcab4fc": 0.017,
+"ef8c6ee4b1df": 0.024,
 "efb1edaf6180": 0.05,
-"f2e7891bef46": 0.031,
 "fb3a10ee836d": 0.353
 },
 "sent": [
@@ -4108,6 +4111,36 @@
 "their",
 "trump"
 ]
+},
+{
+"e": [
+"accounts",
+"drains",
+"evernode",
+"evr",
+"exploit",
+"plunges",
+"token"
+],
+"k": [
+"hack",
+"crash"
+],
+"t": 1798076104.0435603,
+"u": [
+"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThVd0luRi1YVE9tTVpKOEhyY2E0TXVobUJFcnA1LXhjSHByVEl3YnN0Ym9TbkQ2aWl2cEtzVWM1X2ttbnZ5cjE2aG5RWTBQXzNoQzN4VXQ2NVpwUGZfQjI4WW5IeUhwQ2x3X0lVVGJOSHEzWUVfZm54VW5BSzNYMFg0b3hTTUpSMy00azdRT1VFMElLeTZUMExvWQ?oc=5",
+"https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+],
+"w": [
+"000",
+"accounts",
+"drains",
+"evernode",
+"evr",
+"exploit",
+"plunges",
+"token"
+]
 }
 ],
 "stories": {},
@@ -4116,63 +4149,63 @@
 [
 "56e7b2bfe89b",
 42,
-100,
+110,
 2
 ],
 [
 "d71f28ed3da5",
-18,
-311,
+17,
+321,
 2
 ],
 [
-"b8a9b754397f",
-1,
-356,
-1
-],
-[
 "db8b2909b9f1",
-41,
-215,
-1
+49,
+225,
+2
 ],
 [
 "fb3a10ee836d",
 46,
-24,
+34,
 1
 ],
 [
 "5ed34430f76c",
 0,
-262,
+272,
 1
 ],
 [
 "28fb3b160f06",
-29,
-286,
+28,
+297,
 1
 ],
 [
 "75ba0e093871",
 24,
-97,
+107,
 1
 ],
 [
 "13db38ea4bc2",
 0,
-314,
+325,
 1
 ],
 [
 "06112d54ace9",
-21,
-259,
+20,
+269,
+1
+],
+[
+"36a9ec25f0a8",
+0,
+310,
 1
 ]
 ],
-"top_at": 1798075488.6863782
+"top_at": 1798076104.0435603
 }
