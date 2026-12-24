@@ -4,7 +4,6 @@
 },
 "init": true,
 "log": [
-1797989361.8232152,
 1797992441.0023184,
 1798001871.2437122,
 1798027410.541714,
@@ -15,7 +14,8 @@
 1798049406.892929,
 1798050861.355702,
 1798056989.4876275,
-1798074244.230973
+1798074244.230973,
+1798078609.0738118
 ],
 "menu": {
 "00b315c15e6c": {
@@ -493,7 +493,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798058311.0,
 "tgtext": "",
 "title": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ",
@@ -1010,23 +1010,6 @@
 "url": "https://t.me/WatcherGuru/16918",
 "urls": []
 },
-"53b9f05b530b": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"Cointelegraph",
-"The Block"
-],
-"t": 1797906042.6085079,
-"t0": 1797885211.0,
-"tgtext": "",
-"title": "House passes bill banning prediction market bets on war and death, sending it to Trump\u2019s desk",
-"url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-"urls": [
-"https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-"https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "550ad6e60c6f": {
 "coin": "",
 "src": "Yahoo! Finance Canada",
@@ -1091,11 +1074,24 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798069515.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 President Trump says the Federal Reserve is a bigger problem for US than China.\n\n\"The biggest problem we have isn't China, it's the Fed.\"\n\n@WatcherGuru\n\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d\n\nNews | Markets | YouTube",
 "title": "President Trump says, \u201cThe biggest problem we have isn\u2019t China, it\u2019s the Fed, and their ridiculous interest rate hikes!\u201d",
 "url": "https://t.me/cointelegraph/74089",
+"urls": []
+},
+"56f807731c64": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1798078912.6583514,
+"t0": 1798078364.0,
+"tgtext": "BitMine Executive Chairman Tom Lee Defends $188M Compensation Package Amid Steep Losses\n\nBitmine Chairman Tom Lee defended his $188 million compensation package, saying the board tied most of it to performance over five years. The package includes $33 million in cash and $155 million in stock awards, with 75% of the stock units subject to performance targets, including a $125 share price for one tranche. Bitmine, the world\u2019s largest corporate ETH holder, faces roughly $11 billion in unrealized losses. Its shares have fallen 51% this year, compared with ETH\u2019s 48% decline. Lee acknowledged investors\u2019 frustration but said prices do not always reflect. \u2014 link",
+"title": "BitMine Executive Chairman Tom Lee Defends $188M Compensation Package Amid Steep Losses",
+"url": "https://t.me/wublockchainenglish/27254",
 "urls": []
 },
 "57fef917dac9": {
@@ -1162,7 +1158,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798059781.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 OpenAI CEO Sam Altman says AI models are now \"smarter than people\" and calls for US government to limit how much smarter AI can become than humans.",
@@ -1419,6 +1415,19 @@
 "tgtext": "",
 "title": "Global finance industry grapples with surge in cyberattacks",
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZDRNUGlENjFmWUwzWGJ1VGFUTGR5dmsycU9ZTG9SeGk5NTlyaHZXT29EMTgtQUxPLWJSUjFkWkd3cURKamEyNnE2UlFZaWc2S1E0eUJGbndWNUV3VVlTejZ1WGxzaUxoNjRxLWV1QmpUVEU3OG5IMjd2a0ctRTlRY0l0RE1hby1wQ1Z0QzJrZ3RCeDhMbGJmX0tLRGFrT2hQdDdxUzNTUlNLbVhUM2xqT3Rlc0VoWUNmM2pnX2gxOG9oR3ZONERmUjZXZDVCUdIB0wFBVV95cUxOZWpFVHFsYWdLRnNHa2ZDQ3FSR1NRUnZpdnYwNmkzWWJrQlRwQkd0ZHFYYWM1Smo5ekQ1T3dROG9QZnZkV2dxQnh2TFZveWtfYnZkU0NESUNMd1ViWkw3LXY0b2s0SUJ4WmJVa2RyWFprS3BSU0tKeG5tRjBPcHBvYTFrSzJuUUgyQVItemdHUTBtQmE3NEVTeXpHaDZJdnp5VTc5bnozdTk3eTByRGJ2TFJqR0pHTlJrcjlnV09hbGdwM2lmbGdHNWpvc0dwNmIyNVVr?oc=5",
+"urls": []
+},
+"6b8f52e008bb": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798078912.6583514,
+"t0": 1798058229.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: US Treasury finalizes GENIUS Act rules for state oversight of stablecoin issuers with up to $10B in issuance.\n\nExisting state-licensed issuers get up to 12 months of safe harbor.\n\nNews | Markets | YouTube",
+"title": "US Treasury finalizes GENIUS Act rules for state oversight of stablecoin issuers with up to $10B in issuance.",
+"url": "https://t.me/cointelegraph/74087",
 "urls": []
 },
 "6d378f64864f": {
@@ -2212,7 +2221,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798076362.0,
 "tgtext": "Whale bc1qve sold 2,500 $BTC ($117.23M) that he bought 2 weeks ago at an average price of $48,540, taking a loss of $4.12M.\n\nhttps://arkm.com/explorer/address/bc1qvea3e99cfkylusfgdwdu0trmqx0wx9jv04hgr4",
 "title": "Whale bc1qve sold 2,500 BTC ($117.23M) that he bought 2 weeks ago at an average price of $48,540, taking a loss of $4.12M.",
@@ -2537,6 +2546,19 @@
 "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads"
 ]
 },
+"d52d6629a1b3": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798078912.6583514,
+"t0": 1798078661.0,
+"tgtext": "\ud83d\udea8 NOW: Coinbase CEO Brian Armstrong says decentralized tech, not a slowdown, is the answer to people's anxiety about their future.\n\n\"Crypto gives anyone money nobody can freeze. Decentralize to ensure freedom.\"\n\nNews | Markets | YouTube",
+"title": "NOW: Coinbase CEO Brian Armstrong says decentralized tech, not a slowdown, is the answer to people's anxiety about their future.",
+"url": "https://t.me/cointelegraph/74091",
+"urls": []
+},
 "d5f296573372": {
 "coin": "bitcoin",
 "src": "Wu Blockchain",
@@ -2674,7 +2696,7 @@
 "Crypto Briefing",
 "TradingView"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798074000.0,
 "tgtext": "",
 "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
@@ -2859,7 +2881,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798078294.159735,
+"t": 1798078912.6583514,
 "t0": 1798076678.0,
 "tgtext": "Someone created a new wallet, deposited 5.51M $USDC into Hyperliquid, and opened a 1x long on 2B $PUMP ($5.52M).\n\nEntry price: $0.002756\n\nDoes he know something?\n\nhttps://hypurrscan.io/address/0xf59acc1f974ef52367497ac89963cd9412d50b3b#perps",
 "title": "Someone created a new wallet, deposited 5.51M USDC into Hyperliquid, and opened a 1x long on 2B PUMP ($5.52M).",
@@ -2976,6 +2998,20 @@
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFFmbE4tZDlaOFRmeUF4OGVpTTRWNFRnV29USVZRVVZkVmk5aUdjOUVxdTFjdmVLVTJBMDJwQ3I2MXBJbmIteGltcWpWMGo0Qk1SaXFCdUplSnNmNjlhWHFxd1VQNzdUdnRmRDVmeUlZWE43c2RjTnk4R2RONmJZcVl4VVlQYWxnQjR4Q3JaUQ?oc=5",
 "urls": []
 },
+"f24f8bcf0c0d": {
+"coin": "",
+"src": "Wu Blockchain",
+"srcs": [
+"TheStreet",
+"Wu Blockchain"
+],
+"t": 1798078912.6583514,
+"t0": 1798059600.0,
+"tgtext": "Bloomberg: Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees\n\nBlackRock\u2019s IBIT and Grayscale\u2019s GBTC, two spot bitcoin ETFs, account for nearly half of the estimated $347 million in annual management fees across U.S. crypto ETFs, according to Bloomberg Intelligence. About two-thirds of the roughly 170 funds are projected to generate less than $300,000 each annually, below the industry\u2019s estimated break-even threshold. Together, they hold less than 2% of the sector\u2019s $75 billion in assets. Of those, 69 generate under $50,000 annually, including 18 earning less than $10,000. \u2014 link",
+"title": "Bloomberg: Two-Thirds of U.S. Crypto ETFs Generate Less Than $300K in Estimated Annual Fees",
+"url": "https://t.me/wublockchainenglish/27253",
+"urls": []
+},
 "f4b50fd2bc10": {
 "coin": "",
 "src": "The Cool Down",
@@ -3051,7 +3087,7 @@
 "srcs": [
 "Briefs Finance"
 ],
-"t": 1798078294.159735,
+"t": 1798078609.0738118,
 "t0": 1798074060.0,
 "tgtext": "",
 "title": "Crypto Shakeout: $611M Liquidated Ahead of $9B BTC Options",
@@ -3149,22 +3185,24 @@
 "14426b1af053": 0.092,
 "224aab1c2f64": 0.044,
 "28fb3b160f06": 0.211,
+"3cd85e04d9ba": 0.033,
 "3dda8982e731": 0.012,
-"43f3f5f84917": 0.037,
-"4df1739d72ae": 0.174,
+"43f3f5f84917": 0.047,
+"4df1739d72ae": 0.044,
 "5627d2470d6a": 0.106,
 "56e7b2bfe89b": 0.752,
+"56f807731c64": 0.499,
 "5bd170a315a3": 0.039,
-"5e815889cd47": 0.121,
+"5e815889cd47": 0.068,
 "5f25813df6b8": 0.086,
 "621f6a398a6f": 0.073,
 "75ba0e093871": 0.184,
 "7adcec99fe0b": 0.017,
 "7e1ff772caed": 0.023,
-"7e519f9b92ff": 0.371,
+"7e519f9b92ff": 0.133,
 "8f725385c810": 0.066,
 "9db3c6898b08": 0.193,
-"a346a39ce0bf": 0.042,
+"a346a39ce0bf": 0.052,
 "a602ebd2e89c": 0.036,
 "a7b1b7cb6115": 0.117,
 "a88b99a9d616": 0.011,
@@ -3175,15 +3213,13 @@
 "cc1d694b12f0": 0.02,
 "d1a2d23a31fc": 0.018,
 "d2324d810ce3": 0.011,
-"d71f28ed3da5": 0.754,
+"d4c1cca4ca61": 0.056,
+"d52d6629a1b3": 0.646,
 "db8b2909b9f1": 0.837,
-"e50980ebcbc8": 0.586,
+"e50980ebcbc8": 0.505,
 "eb15c54f568c": 0.061,
-"edde0dcab4fc": 0.128,
-"ef8c6ee4b1df": 0.03,
 "efb1edaf6180": 0.027,
-"fb0cd2fc7703": 0.023,
-"fb3a10ee836d": 0.353
+"fb3a10ee836d": 0.089
 },
 "sent": [
 {
@@ -4178,6 +4214,40 @@
 "weeks",
 "whale"
 ]
+},
+{
+"e": [
+"amid",
+"bitmine",
+"chairman",
+"compensation",
+"defends",
+"executive",
+"lee",
+"losses",
+"package",
+"steep",
+"tom"
+],
+"k": [],
+"t": 1798078609.0738118,
+"u": [
+"https://t.me/wublockchainenglish/27254"
+],
+"w": [
+"$188m",
+"amid",
+"bitmine",
+"chairman",
+"compensation",
+"defends",
+"executive",
+"lee",
+"losses",
+"package",
+"steep",
+"tom"
+]
 }
 ],
 "stories": {},
@@ -4186,63 +4256,63 @@
 [
 "b2b76a90fc3c",
 24,
-32,
+43,
 1
 ],
 [
 "db8b2909b9f1",
 75,
-72,
+82,
 4
-],
-[
-"d71f28ed3da5",
-12,
-357,
-2
 ],
 [
 "56e7b2bfe89b",
 42,
-146,
+157,
 2
+],
+[
+"d52d6629a1b3",
+18,
+4,
+1
 ],
 [
 "e50980ebcbc8",
 16,
-27,
+37,
 1
 ],
 [
-"7e519f9b92ff",
-18,
-10,
+"56f807731c64",
+16,
+9,
 1
 ],
 [
-"fb3a10ee836d",
-46,
-71,
-1
+"f24f8bcf0c0d",
+2,
+322,
+2
 ],
 [
 "5ed34430f76c",
 0,
-309,
+319,
+1
+],
+[
+"6b8f52e008bb",
+4,
+345,
 1
 ],
 [
 "28fb3b160f06",
-23,
-333,
-1
-],
-[
-"9db3c6898b08",
-25,
-260,
+22,
+343,
 1
 ]
 ],
-"top_at": 1798078294.159735
+"top_at": 1798078912.6583514
 }
