@@ -173,7 +173,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798157798.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: President Trump says he'll sign a bill to tighten limits on China's access to advanced US AI chips.\n\n\"I think it's a bill that can cause lots of problems, but I'm going to sign it.\"\n\nNews | Markets | YouTube",
 "title": "President Trump says he'll sign a bill to tighten limits on China's access to advanced US AI chips.",
@@ -872,7 +872,7 @@
 "srcs": [
 "CryptoPotato"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798143840.0,
 "tgtext": "",
 "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
@@ -899,7 +899,7 @@
 "srcs": [
 "\u6df1\u6f6eTechFlow"
 ],
-"t": 1798162454.206203,
+"t": 1798162761.0839634,
 "t0": 1798161938.0,
 "tgtext": "",
 "title": "Crypto Morning Brief: Global Financial Markets Close for One Day Over Christmas, Russia's Largest Bank Sberbank Opens C\u2026",
@@ -938,11 +938,11 @@
 "srcs": [
 "CoinMarketCap",
 "Crypto News",
-"CryptoRank",
 "CryptoTicker.io",
-"Startup Fortune"
+"Startup Fortune",
+"grafa.com"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798144053.0,
 "tgtext": "",
 "title": "Binance Wallet flags old token approvals after Butter Network exploit",
@@ -1203,6 +1203,19 @@
 "tgtext": "",
 "title": "Bitcoin Potential Liquidations on Hyperliquid Rise 37% to $25.02 Million",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FSmNlNV9ZMkJpOFBVaHRfOUNKR2Zzbkp6U3paVnB4RU4xTWF1angtVnpwTUlaTWlUeGhvWFpsMXJLR2VWTG03cEVhT0sxZ2Q3ODUwaUtfTzlSQQ?oc=5",
+"urls": []
+},
+"58a8d60290fa": {
+"coin": "solana",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798163064.6369133,
+"t0": 1798162765.0,
+"tgtext": "Kyle Samani (@KyleSamani) dumped another 100,062 $SOL ($6.14M)!\n\nSince Nov 18, 2 wallets linked to him, dogeftw.sol and kylesamani.sol, transferred a total of 1.57M $SOL($98.59M) to #FalconX and #Wintermute.\n\nhttps://arkm.com/explorer/entity/kylesamani\nhttps://arkm.com/explorer/address/E3NiM5n6s5CKKWrrhaeVjVSTKscRrysCtZeXnxn6yMgp",
+"title": "Kyle Samani (@KyleSamani) dumped another 100,062 SOL ($6.14M)!",
+"url": "https://t.me/lookonchainchannel/11758",
 "urls": []
 },
 "5989fa0c1c35": {
@@ -1741,7 +1754,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798155679.0,
 "tgtext": "",
 "title": "Crypto liquidations reached $204.09 million in 24 hours, with short positions accounting for 57.3% of the total.",
@@ -1818,7 +1831,7 @@
 "srcs": [
 "RadarOnline"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798142625.0,
 "tgtext": "",
 "title": "Trump Family Crypto Empire Sheds $8.5 Billion as President Reportedly Pockets Millions in Fees",
@@ -2643,7 +2656,7 @@
 "srcs": [
 "Moomoo"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798150680.0,
 "tgtext": "",
 "title": "Bitcoin (BTC) Price Today | Quotes & News",
@@ -2687,7 +2700,7 @@
 "srcs": [
 "grafa.com"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798158422.0,
 "tgtext": "",
 "title": "Onyx Protocol contains exploit targeting over 6 billion XCN",
@@ -2721,7 +2734,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798142509.0,
 "tgtext": "JUST IN: Crypto wallet connection platform WalletConnect suffers cyberattack exposing personal user information.\n\nWalletConnect says there are no signs any wallet connection or transaction was compromised.\n\n@WatcherGuru",
 "title": "Crypto wallet connection platform WalletConnect suffers cyberattack exposing personal user information.",
@@ -3384,11 +3397,12 @@
 "coin": "ripple",
 "src": "Pluang",
 "srcs": [
+"CryptoQuant",
 "Cryptonews.net",
 "Pluang",
 "TOKENPOST"
 ],
-"t": 1798162454.206203,
+"t": 1798163064.6369133,
 "t0": 1798143559.0,
 "tgtext": "",
 "title": "Binance XRP short liquidations jumped 235.7% to an average of $769,600 a day in the week ending December 23.",
@@ -3509,7 +3523,8 @@
 "3b45cd8520f6": 0.055,
 "49f56463af2f": 0.145,
 "4c264d9277b2": 0.123,
-"4d7943c117cd": 0.326,
+"4d7943c117cd": 0.366,
+"58a8d60290fa": 0.467,
 "5afef26ab1ff": 0.078,
 "60fbc87cb961": 0.025,
 "689c9b65fdcd": 0.114,
@@ -3530,11 +3545,11 @@
 "c9befa68dd51": 0.022,
 "cdefd402eb59": 0.239,
 "cf949f02a521": 0.305,
-"d3f61c8f518f": 0.097,
 "d7da3fa0ee32": 0.044,
 "e70de4fcef25": 0.064,
 "e7ce95cd2a8e": 0.04,
-"f70600cf3cf2": 0.512
+"ed44887695c1": 0.036,
+"f70600cf3cf2": 0.352
 },
 "sent": [
 {
@@ -4579,65 +4594,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"f70600cf3cf2",
-42,
-315,
-3
+"58a8d60290fa",
+26,
+5,
+1
 ],
 [
 "4d7943c117cd",
-63,
-307,
-6
+61,
+317,
+5
+],
+[
+"f70600cf3cf2",
+50,
+325,
+4
 ],
 [
 "cf949f02a521",
 0,
-332,
+343,
 1
 ],
 [
 "cdefd402eb59",
 50,
-67,
+77,
 1
 ],
 [
 "772bce03511f",
 31,
-113,
+123,
 1
 ],
 [
 "0b3c713fad7b",
 18,
-78,
+88,
 1
 ],
 [
 "c52718d6f617",
-8,
-196,
+7,
+206,
 1
 ],
 [
 "7dad2732c890",
-13,
-330,
+12,
+341,
 1
 ],
 [
 "49f56463af2f",
-7,
-310,
-1
-],
-[
-"4c264d9277b2",
-10,
-9,
+6,
+320,
 1
 ]
 ],
-"top_at": 1798162454.206203
+"top_at": 1798163064.6369133
 }
