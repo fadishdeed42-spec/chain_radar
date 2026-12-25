@@ -50,7 +50,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798205817.0,
 "tgtext": "40 wallets, possibly belonging to the same whale, withdrew over $86M from #Coinbase, including 115.5 $cbBTC ($5.76M) and over 80M $USDC.  They then swapped most of the funds for 41,791 $ETH ($66.79M) and 18.68M $DAI.  This looks a bit suspicious.  https:/\u2026",
 "title": "40 wallets, possibly belonging to the same whale, withdrew over $86M from Coinbase, including 115.5 cbBTC ($5.76M) and over 80M USDC. They then swapped most of the funds for 41,791 ETH ($66.79M) and 18.68M DAI. This look",
@@ -773,13 +773,13 @@
 "coin": "",
 "src": "Watcher.Guru",
 "srcs": [
+"CoinDesk",
 "Cointelegraph",
 "Crypto Briefing",
 "Crypto News",
-"Howl.link",
-"MLQ.ai"
+"Howl.link"
 ],
-"t": 1798212160.2502484,
+"t": 1798221002.9934251,
 "t0": 1798199589.0,
 "tgtext": "MLM: $80M withdrawn from Coinbase; ZachXBT reportedly suspects a possible corporate or bank hack\n\nAccording to on-chain analyst MLM, a wallet withdrew approximately $80 million from Coinbase over the past few hours, primarily in USDC and a small amount of cbBTC, before swapping the funds for 38,000 ETH ($61 million) and 18.7 million DAI. MLM cited blockchain investigator ZachXBT as saying that the transaction pattern closely resembles the November cyberattack on French bank Cr\u00e9dit Mutuel Ark\u00e9a, suggesting that another bank or company may have been compromised. No theft has been officially confirmed. Cr\u00e9dit Mutuel Ark\u00e9a previously confirmed losses of approximately $113 million from the cyberattack.\n\nIn response to reports of approximately $80 million in outflows, Coinbase said its systems and accounts were not breached, but a small amount of corporate cash was stolen through a platform bug. The bug has been patched, and Coinbase is pursuing those responsible and working to recover the funds. The incident does not affect its operations or customer funds. \u2014 link\nCoinbase Confirms Theft of Corporate Funds via Platform Bug, Customer Funds Unaffected\n\nBreaking: Coinbase confirms that $80m was stolen through a platform bug, but says its systems and accounts were not breached. The bug has been patched, and customer funds remain unaffected.\n\nEarlier, on-chain analyst MLM reported that an entity had withdrawn approximately $80 million from Coinbase and swapped the funds for 38,000 ETH and 18.7 million DAI. According to MLM, ZachXBT suspected that the transactions could be linked to a corporate or bank hack. Coinbase did not disclose the amount stolen.\n\nOnchain Lens has identified 80 addresses linked to the suspected Coinbase exploiter, involving approximately $86.01 million in fund movements. The tracked wallets now hold $86.41 million in assets, including 42,454 ETH and 18.68 million DAI. Funds are being moved to fresh wallets, potentially in preparation for laundering.\n\nCoinbase Chief Security Officer Jeff Lunglhofer further disclosed that the incident stemmed from a deposit processing bug that was exploited to steal a small amount of corporate cash. The bug has been patched, and Coinbase is pursuing those responsible and working to recover the funds. No customer funds were affected. \u2014 link\n\ud83d\udea8 JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.\n\nThe bug is patched, and customer funds are unaffected.\n\nNews | Markets | ",
 "title": "Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.",
@@ -1367,18 +1367,18 @@
 },
 "64d59802d1c0": {
 "coin": "",
-"src": "Cointelegraph",
+"src": "Yahoo Finance",
 "srcs": [
 "Cointelegraph",
-"TheStreet",
 "TradingView",
+"Yahoo Finance",
 "roundtable.io"
 ],
-"t": 1798212160.2502484,
+"t": 1798221308.9257681,
 "t0": 1798205501.0,
 "tgtext": "",
-"title": "Coinbase confirms exploit on Christmas, says user funds safe",
-"url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
 "urls": [
 "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
@@ -1480,6 +1480,19 @@
 "tgtext": "",
 "title": "Butter Network Exploit Hits $3M, Users Told to Revoke Access",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFN2Wmk4MEhWWllOZ0NROVI1SDB3amhmSndnd2YwczY1QklVQ2FPVXkzaFJGZVRuck5Wa2xzaWdBUDBHNlhzcUFieFBJcnhmb0t3RTVBWEJCZG93YkxSWnFzSGxJMEltYlZQdGJ4Uzd4Qy1tSUI1OWFIdVB5M05sUHQzZmN4dV9JcXNuaUdFSG1OZw?oc=5",
+"urls": []
+},
+"6ad475e5ee08": {
+"coin": "",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk"
+],
+"t": 1798221308.9257681,
+"t0": 1798208670.0,
+"tgtext": "",
+"title": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
 "urls": []
 },
 "6aea355169b8": {
@@ -1721,7 +1734,7 @@
 "srcs": [
 "Cryptonews"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798215186.0,
 "tgtext": "",
 "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
@@ -1927,7 +1940,7 @@
 "srcs": [
 "Crypto News"
 ],
-"t": 1798220686.635422,
+"t": 1798221002.9934251,
 "t0": 1798219480.0,
 "tgtext": "",
 "title": "Sifi exploit drains $235,000 from wallets in just three transactions",
@@ -2042,7 +2055,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798207547.0,
 "tgtext": "CNBC: UAE Investors Relinquish 49% Stake in Trump Family\u2019s Proposed Crypto Bank\n\nAccording to CNBC, citing a person familiar with the matter, investors backed by UAE National Security Advisor Sheikh Tahnoon bin Zayed Al Nahyan have relinquished their 49% stake in the holding company of the Trump family\u2019s proposed crypto bank, fully exiting World Liberty Financial\u2019s ventures.\n\nThe proposed bank received preliminary conditional approval from the U.S. Office of the Comptroller of the Currency (OCC) in August. The investors previously agreed to pay $500 million for a stake in World Liberty in January 2025 and recently donated their 49% stake to a U.S. charitable trust. The divestment comes as congressional Democrats prepare to gain subpoena power and intensify scrutiny of the Trump family\u2019s business dealings. \u2014 link",
 "title": "CNBC: UAE Investors Relinquish 49% Stake in Trump Family\u2019s Proposed Crypto Bank",
@@ -2177,7 +2190,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798216373.0,
 "tgtext": "JUST IN: Banks, payment systems and government agencies hit by a series of AI cyberattacks this week.\n\n\u2022 \ud83c\uddf8\ud83c\uddf0\ud83c\udde8\ud83c\uddff Fio Bank\n\u2022 \ud83c\uddf0\ud83c\uddf7 Woori Bank\n\u2022 \ud83c\uddee\ud83c\uddf3 Bank of India\n\u2022 \ud83c\uddf8\ud83c\uddea Sweden's BankID\n\u2022 \ud83c\uddeb\ud83c\uddf7 France's Interior Ministry\n \u2022 \ud83c\uddf0\ud83c\uddf7 Korea Federation of Banks\n\u2022 \ud83c\uddf0\ud83c\uddf7 South Korea's Customs Service\n\u2022 \ud83c\uddee\ud83c\uddf3 India Meteorological Department\n\u2022 \ud83c\uddfb\ud83c\uddea Venezuela's National Transport Authority\n\nCrypto exchange Coinbase was also hacked on Christmas Day, with over $80,000,000 worth of corporate cash stolen through a now-patched bug.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: Banks face \"onslaught\" of AI cyberattacks, FT reports.\n\n@WatcherGuru",
 "title": "Banks, payment systems and government agencies hit by a series of AI cyberattacks this week.",
@@ -2620,7 +2633,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798208314.0,
 "tgtext": "Exclusive: Companies under Huobi founder Li Lin initiate layoffs\n\nCompanies under Huobi founder Lin Li\u2019s family office, including UMX, have initiated layoffs of 20% to 50% across teams.\n\nLi founded Huobi, formerly China\u2019s largest crypto exchange, and was once Asia\u2019s largest Bitcoin ETF holder.\n\nIn mid-December, rumors circulated that Li was under investigation, though UMX employees said he later returned to his Hong Kong office.\n\nUMX stated it is undergoing an AI-focused organizational upgrade to boost efficiency and quality, adding that future products and services will evolve to meet AI-era user demands. \u2014 link",
 "title": "Exclusive: Companies under Huobi founder Li Lin initiate layoffs",
@@ -2831,21 +2844,6 @@
 "title": "NOW: Coinbase CEO Brian Armstrong says decentralized tech, not a slowdown, is the answer to people's anxiety about their future.",
 "url": "https://t.me/cointelegraph/74091",
 "urls": []
-},
-"d6bdfb04c6c1": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1798048347.8467479,
-"t0": 1798027020.0,
-"tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: UAE-backed investors donate their 49% stake in Trump-backed WLFI to a US trust as Democratic probes loom, per WSJ. \n\nNews | Markets | YouTube",
-"title": "UAE-backed investors donate their 49% stake in Trump-backed WLFI to a US trust as Democratic probes loom, per WSJ.",
-"url": "https://t.me/cointelegraph/74081",
-"urls": [
-"https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "d71f28ed3da5": {
 "coin": "",
@@ -3279,7 +3277,7 @@
 "srcs": [
 "inkl"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798205318.0,
 "tgtext": "",
 "title": "Trump Crypto Firm Sent Millions to Family Wallets After Taking Money From Controversial Investors",
@@ -3300,6 +3298,23 @@
 "tgtext": "",
 "title": "South Korean Court Sentences QBZ(Queenbee) Coin Operator to Six Years in Prison Over Price Manipulation",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mV245Q0E4ME51UjRERkpJM2hIUWcwX3M1ODBfZXpkbUlWRExZUVlKTGdUYnkyMEV1TUpJa0lxMm9SS01QTmZOS0FHUjVuTnd0YzdNdktxTDg4WDFWemhnM1dSbXlmaUJuaC1xR3lyNzRDdw?oc=5",
+"urls": []
+},
+"f13caa01eedd": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Coinpaper",
+"Cointelegraph",
+"Crypto Briefing",
+"Crypto News",
+"Howl.link"
+],
+"t": 1798221308.9257681,
+"t0": 1798199882.0,
+"tgtext": "Coinbase Confirms Theft of Corporate Funds via Platform Bug, Customer Funds Unaffected\n\nBreaking: Coinbase confirms that $80m was stolen through a platform bug, but says its systems and accounts were not breached. The bug has been patched, and customer funds remain unaffected.\n\nEarlier, on-chain analyst MLM reported that an entity had withdrawn approximately $80 million from Coinbase and swapped the funds for 38,000 ETH and 18.7 million DAI. According to MLM, ZachXBT suspected that the transactions could be linked to a corporate or bank hack. Coinbase did not disclose the amount stolen.\n\nOnchain Lens has identified 80 addresses linked to the suspected Coinbase exploiter, involving approximately $86.01 million in fund movements. The tracked wallets now hold $86.41 million in assets, including 42,454 ETH and 18.68 million DAI. Funds are being moved to fresh wallets, potentially in preparation for laundering.\n\nCoinbase Chief Security Officer Jeff Lunglhofer further disclosed that the incident stemmed from a deposit processing bug that was exploited to steal a small amount of corporate cash. The bug has been patched, and Coinbase is pursuing those responsible and working to recover the funds. No customer funds were affected. \u2014 link\n\ud83d\udea8 JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.\n\nThe bug is patched, and customer funds are unaffected.\n\nNews | Markets | YouTube\nJUST IN: Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.\n\n@WatcherGuru",
+"title": "Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.",
+"url": "https://t.me/WatcherGuru/16970",
 "urls": []
 },
 "f1b0d85468c8": {
@@ -3366,7 +3381,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798220686.635422,
+"t": 1798221308.9257681,
 "t0": 1798203797.0,
 "tgtext": "Whale 0xBE42, who previously sold 16,700 $ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 $ETH at $1,633 2 hours ago.\n\nhttps://arkm.com/explorer/address/0xBE4265E12Cde8b8e1fFd54A92401037AB06a0c5F",
 "title": "Whale 0xBE42, who previously sold 16,700 ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 ETH at $1,633 2 hours ago.",
@@ -3515,15 +3530,14 @@
 "055378686b48": 0.993,
 "28051d878a25": 0.047,
 "2bef264b1461": 0.057,
-"2c320ab587de": 0.094,
-"2d89f2e3e201": 0.03,
-"3071666f20a9": 0.924,
+"2d448e237e16": 0.113,
 "3c2c6a05ade3": 0.034,
 "45bd060d6836": 0.027,
 "45d4a19d127c": 0.13,
-"4cd99c7ed81a": 0.07,
 "58c98906ae6a": 0.077,
 "599dc5b5498d": 0.08,
+"64d59802d1c0": 0.402,
+"6ad475e5ee08": 0.64,
 "6cf40a8ba259": 0.018,
 "6d239a373851": 0.094,
 "70cc0c6d24fc": 0.075,
@@ -3533,24 +3547,25 @@
 "8537b40d5c5b": 0.038,
 "8780838c3c02": 0.054,
 "8e6f9d628ca9": 0.554,
-"8e93ca723db6": 0.092,
-"90a6465d5446": 0.111,
+"8e93ca723db6": 0.213,
+"90a6465d5446": 0.062,
 "92cef27d4392": 0.06,
 "989d675c33f0": 0.292,
-"a2b384cab4d3": 0.006,
+"a2b384cab4d3": 0.017,
+"b3e6adb3a541": 0.042,
 "b7771fe3d1b7": 0.078,
 "bac5a078f7f2": 0.033,
 "bb4d6078b9ba": 0.023,
-"c15bb6700dad": 0.87,
 "c48cb446d2ec": 0.04,
 "c6309dd9da83": 0.075,
 "cb888a98b00f": 0.065,
 "d94cd4a3a5d0": 0.092,
 "e01758f9c62f": 0.026,
 "e3b2300307ac": 0.06,
-"e56fda5e7a65": 0.126,
-"e77dea0ef5ae": 0.033,
+"e56fda5e7a65": 0.072,
+"e77dea0ef5ae": 0.041,
 "ee947bc9992c": 0.31,
+"f13caa01eedd": 0.962,
 "f55b4188e0d0": 0.842
 },
 "sent": [
@@ -4472,64 +4487,64 @@
 "top": [
 [
 "055378686b48",
-23,
-248,
+22,
+258,
 1
 ],
 [
-"3071666f20a9",
+"f13caa01eedd",
 56,
-355,
-7
-],
-[
-"c15bb6700dad",
-64,
-299,
+357,
 10
 ],
 [
 "f55b4188e0d0",
-11,
-281,
+10,
+292,
+1
+],
+[
+"6ad475e5ee08",
+45,
+211,
 1
 ],
 [
 "8e6f9d628ca9",
-13,
-219,
+12,
+229,
 1
 ],
 [
 "bded5af3f526",
-7,
-206,
+6,
+217,
 1
 ],
 [
+"64d59802d1c0",
+62,
+263,
+4
+],
+[
 "ee947bc9992c",
-8,
-256,
+7,
+267,
 1
 ],
 [
 "767c80030ee2",
 55,
-92,
+102,
 1
 ],
 [
 "989d675c33f0",
 10,
-72,
-1
-],
-[
-"845a0008507a",
-35,
-20,
+82,
 1
 ]
 ],
-"top_at": 1798220686.635422
+"top_at": 1798221308.9257681
 }
