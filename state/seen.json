@@ -495,6 +495,21 @@
 "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"2f13567e52ba": {
+"coin": "bitcoin",
+"src": "CoinGape",
+"srcs": [
+"Bloomberg.com",
+"CoinGape",
+"ForkLog"
+],
+"t": 1798192156.7087555,
+"t0": 1798179196.0,
+"tgtext": "",
+"title": "Bitcoin Price Reclaims $50K on Christmas Day After $10.83B Options Expiry: More Recovery?",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnJBOG11akpiaDdzWVhpQThUNlNtLVRIdUZ2ZFRzT0pVaXMyRzJOeHlzaHozM0RZREJuT1ctVHdncFNZQnNacHpzVE5KdlVreUFsT29RVEp1WWlUQ1pZbkh1SHpQcExSVmJpeGRaTVdvRFQ2cjhWa0p2b1VlM1FRWm9idDFOSUlTcnZDNU1jWVpMSFZjVDMwWTl3SXpoS3R3V01xTHI4akt4cmxlMk5UVnVBMU1sQQ?oc=5",
+"urls": []
+},
 "2fdd8b6e6f7e": {
 "coin": "bitcoin",
 "src": "TradingView",
@@ -645,7 +660,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798181879.0,
 "tgtext": "This smart trader, who previously made $2.56M on $ZEC in just 4 hours, went long on $ZEC again 8 hours ago.\n\nHe opened a 10x long on 14,453 $ZEC ($11.76M) at an entry price of $800.09 and is already up another $181K.\n\nhttps://hypurrscan.io/address/0xe614c6ce456226e0911df26cefe160d83843a519#perps\nhttps://x.com/lookonchain/status/2135551631781658977",
 "title": "This smart trader, who previously made $2.56M on ZEC in just 4 hours, went long on ZEC again 8 hours ago.",
@@ -684,7 +699,7 @@
 "srcs": [
 "Free Press Journal"
 ],
-"t": 1798191541.6264334,
+"t": 1798191850.8674278,
 "t0": 1798182006.0,
 "tgtext": "",
 "title": "Excited To Play Against Him: Bronny James Opens Up On Potential Christmas Day Showdown Against Father LeBron",
@@ -822,7 +837,7 @@
 "TOKENPOST",
 "www.tokenpost.com"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798185207.0,
 "tgtext": "",
 "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
@@ -1172,7 +1187,7 @@
 "srcs": [
 "The Crypto Times"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798189088.0,
 "tgtext": "",
 "title": "Binance Hack: $4.8M TRX Traced to HitBTC, Investigator Says Exchange Now Works Like a Mixer",
@@ -1199,7 +1214,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798176124.0,
 "tgtext": "JUST IN: Elon Musk says AI will outperform all humans at everything in 2027.\n\n@WatcherGuru\n\u26a1\ufe0f ELON MUSK: \u201cDigital super intelligence will exceed almost all (maybe all) humans at everything in 2027.\u201d\n\nNews | Markets | YouTube",
 "title": "ELON MUSK: \u201cDigital super intelligence will exceed almost all (maybe all) humans at everything in 2027.\u201d",
@@ -2227,7 +2242,7 @@
 "srcs": [
 "The Globe and Mail"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798174684.0,
 "tgtext": "",
 "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
@@ -2296,9 +2311,10 @@
 "BigGo Finance",
 "CoinDesk",
 "Crypto News",
-"CryptoDaily"
+"CryptoDaily",
+"TradingView"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798179141.0,
 "tgtext": "",
 "title": "BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
@@ -2484,7 +2500,7 @@
 "TradingView",
 "Wu Blockchain"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798175922.0,
 "tgtext": "Bitcoin Spot ETFs Record $282 Million in Net Inflows on December 24\n\nOn December 24 (ET), Bitcoin spot ETFs recorded total net inflows of $282 million, led by Fidelity\u2019s FBTC with $141 million. Ethereum spot ETFs recorded total net inflows of $36.41 million, with Grayscale\u2019s ETH the only fund posting net inflows. \u2014 link",
 "title": "Bitcoin Spot ETFs Record $282 Million in Net Inflows on December 24",
@@ -2990,7 +3006,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798172860.0,
 "tgtext": "\ud83c\udde6\ud83c\uddea TODAY: UAE investors backed by \"Spy Sheikh\" Tahnoon have exited their 49% stake in the Trump family's planned crypto bank, per CNBC.\n\nNews | Markets | YouTube",
 "title": "TODAY: UAE investors backed by \"Spy Sheikh\" Tahnoon have exited their 49% stake in the Trump family's planned crypto bank, per CNBC.",
@@ -3443,16 +3459,19 @@
 },
 "fcbb2438d0d5": {
 "coin": "bitcoin",
-"src": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+"src": "Cointelegraph",
 "srcs": [
+"Cointelegraph",
 "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
 ],
-"t": 1798191541.6264334,
+"t": 1798192156.7087555,
 "t0": 1798188689.0,
 "tgtext": "",
-"title": "Bitcoin jumped above $50 000 for the first time in two weeks",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRm1hSUpaam5BXzZlNzItZ1pEeF9Pblh6X1VWdnN3OExva0VueTlGZlRRUU5DQ215Z3VTTExIdXhjQWVBN1lkbHVEVGRYVDUtNEItMWxoT2hjS3lBckEzQkNWWElzWnQ0dVgtWFJfUjhCdm9mRkdJcFFoNS02MmtxSlNCdXBCc2VBUGZkM0N6YVczUdIBkAFBVV95cUxOcEc3WDJTR3VWSlRwS2lQNWZiVWdFQXBkeXNjUmdoaE9FUWNHeEdSR3AxTWJjZUlSdHZmVHd1X2pEdWNKVWJvRnFoaDYtSDcwNTRfT0lRUS1CbWFGN2xQUW84UnBDdThRaDBfeWdWZjJzUUpiRllGS1pNbVJLODIzcm5WS0htaHc4dGhhY2hjWUQ?oc=5",
-"urls": []
+"title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+"url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"urls": [
+"https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "fe4b783ec450": {
 "coin": "bitcoin",
@@ -3493,8 +3512,10 @@
 "probs": {
 "1ae1608c5f4a": 0.05,
 "1c5668cad041": 0.02,
-"2f13567e52ba": 0.044,
+"2c320ab587de": 0.069,
+"2f13567e52ba": 0.284,
 "31c0c98ccc80": 0.032,
+"337e3cac9bb5": 0.037,
 "381e1caf1fec": 0.214,
 "39dae2cf7487": 0.023,
 "39f1fdd5ffc6": 0.106,
@@ -3509,23 +3530,22 @@
 "70c6ff388999": 0.031,
 "783d7156ce40": 0.032,
 "78f7a83e386d": 0.098,
-"7dbe0b0a245e": 0.07,
 "904fb547c6c7": 0.034,
 "9367af06432b": 0.073,
 "a3e5e69e840a": 0.31,
 "a70e5ba1de8b": 0.02,
-"a73f6ed10787": 0.209,
+"a73f6ed10787": 0.356,
 "b5eefc2802fa": 0.325,
 "bb0c94db73b6": 0.063,
 "c0096eb0ecd2": 0.019,
 "cfc17c4b33f1": 0.02,
 "de480531a87d": 0.702,
 "e3b2300307ac": 0.044,
-"eaf6b49f59d7": 0.091,
+"eaf6b49f59d7": 0.088,
 "f1833ea1e9ab": 0.032,
 "f563bc65c9e3": 0.075,
 "f5c8872b7bb8": 0.041,
-"fcbb2438d0d5": 0.216
+"fcbb2438d0d5": 0.458
 },
 "sent": [
 {
@@ -4270,64 +4290,64 @@
 "top": [
 [
 "de480531a87d",
-1,
-311,
+0,
+322,
 1
 ],
 [
 "58d32b4cef72",
-18,
-257,
+17,
+267,
 2
 ],
 [
+"fcbb2438d0d5",
+28,
+58,
+2
+],
+[
+"a73f6ed10787",
+57,
+217,
+5
+],
+[
 "b5eefc2802fa",
-52,
-260,
+50,
+271,
 3
 ],
 [
 "a3e5e69e840a",
 0,
-281,
+291,
 1
+],
+[
+"2f13567e52ba",
+41,
+216,
+3
 ],
 [
 "488d9d882736",
 61,
-106,
+116,
 4
-],
-[
-"fcbb2438d0d5",
-10,
-48,
-1
 ],
 [
 "381e1caf1fec",
 31,
-161,
+171,
 1
-],
-[
-"a73f6ed10787",
-58,
-207,
-4
 ],
 [
 "58545bf6ef55",
 49,
-41,
-1
-],
-[
-"39f1fdd5ffc6",
-10,
-159,
+51,
 1
 ]
 ],
-"top_at": 1798191541.6264334
+"top_at": 1798192156.7087555
 }
