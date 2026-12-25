@@ -12,7 +12,8 @@
 1798207889.4199545,
 1798210633.1509752,
 1798214601.989749,
-1798214601.989749
+1798214601.989749,
+1798225356.0991247
 ],
 "menu": {
 "013dde5c1080": {
@@ -50,7 +51,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798205817.0,
 "tgtext": "40 wallets, possibly belonging to the same whale, withdrew over $86M from #Coinbase, including 115.5 $cbBTC ($5.76M) and over 80M $USDC.  They then swapped most of the funds for 41,791 $ETH ($66.79M) and 18.68M $DAI.  This looks a bit suspicious.  https:/\u2026",
 "title": "40 wallets, possibly belonging to the same whale, withdrew over $86M from Coinbase, including 115.5 cbBTC ($5.76M) and over 80M USDC. They then swapped most of the funds for 41,791 ETH ($66.79M) and 18.68M DAI. This look",
@@ -102,17 +103,20 @@
 "urls": []
 },
 "06ece234fefc": {
-"coin": "",
-"src": "Altcoin Buzz",
+"coin": "bitcoin",
+"src": "The Block",
 "srcs": [
-"Altcoin Buzz"
+"Altcoin Buzz",
+"The Block"
 ],
-"t": 1798225046.7196696,
+"t": 1798225356.0991247,
 "t0": 1798223027.0,
 "tgtext": "",
-"title": "Binance Hack Drives 65% of 2026's Record $10 Billion Crypto Theft",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcXJXMXktcmNtYWxOOWY2cnNQWGMteDB0S2pLSGMxQzQ0Y0gtMlRHUVY0dFg5bC1mbDRGcWhaQ3lGWV8wV3I4aEl6ZFAxbWlrOTdNTHRTMWJBdDV1ZnNmeA?oc=5",
-"urls": []
+"title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+"url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+]
 },
 "088260a2e2f3": {
 "coin": "bitcoin",
@@ -1288,7 +1292,7 @@
 "Crypto News",
 "CryptoTicker.io"
 ],
-"t": 1798225046.7196696,
+"t": 1798225356.0991247,
 "t0": 1798203797.0,
 "tgtext": "JUST IN: Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.\n\n@WatcherGuru",
 "title": "Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.",
@@ -1386,20 +1390,22 @@
 },
 "64d59802d1c0": {
 "coin": "",
-"src": "Yahoo Finance",
+"src": "Pasquale Pillitteri",
 "srcs": [
+"CoinDesk",
+"Coinpaper",
 "Cointelegraph",
-"TradingView",
-"Yahoo Finance",
-"roundtable.io"
+"CryptoSlate",
+"CryptoTicker.io"
 ],
-"t": 1798221308.9257681,
+"t": 1798225671.806146,
 "t0": 1798205501.0,
 "tgtext": "",
-"title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
+"title": "Coinbase deposit bug exploited on Christmas Day as trackers put losses above $80 million",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0FuTnFnQ1kwaGk0WU5qTENMLXRmcjI3dEdCbmhURzh4RERQSlpQcks3X1RqdFV3eTdaVHJXN3duNTk5NkxCakJmdUd0bE5QRV9aLUdGQ0VMUWhaTnpNTktNRzE2X0FsY1hsTVNtNTNwSENPTFA4N0h3VDM0bnhLbi1ZUVFHWFhtX0E2Tkd3?oc=5",
 "urls": [
-"https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
 ]
 },
 "66bd6be7df60": {
@@ -1723,7 +1729,7 @@
 "srcs": [
 "Cryptonews"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798215186.0,
 "tgtext": "",
 "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
@@ -1929,7 +1935,7 @@
 "srcs": [
 "Crypto News"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798219480.0,
 "tgtext": "",
 "title": "Sifi exploit drains $235,000 from wallets in just three transactions",
@@ -1983,6 +1989,21 @@
 "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xWcUoxRDhuVFloQzZiempoYjh1YXlQaWpEaUMxNzVaeGI0TXNwUWdoa1FhR0FUWTgyc2R4SDhnbjNId3hyZ2pVX21PME9uRy1sWDFHN0xvV1VGWEd0dG1waG45bldPalV0TmhKSldQdW1qeGVBWE40VzVBdGN5LVZtR05XTnRvOG5UT2RiMEMxam9zeVlXS1lncFVnSUNleXpmM3NhYUkwTXNHVklKZzMtNlNyRkRSOVpTZzJGME1YNVMydkVma2VFQnpqaFFNdWQ5VGpLQVRZZ0ZMcTU0S1NQQlRqNjhUa2c?oc=5",
 "urls": [
 "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"89c0ad348b13": {
+"coin": "bitcoin",
+"src": "The Block",
+"srcs": [
+"The Block"
+],
+"t": 1798225671.806146,
+"t0": 1798225260.0,
+"tgtext": "",
+"title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+"url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2p4UjhHZUNRU0dqaHRQb3ZqZHRQcVpkTnNjRnVmMkJ1RWRQaDV5ZGp1V19WakJXOGJCVV8wcE1DeGpuVGNQTWFkUC1acG9PY082Ykw4WjhjQ04xSXljay1MUlRoOFZSeENWQWxUMDVWenpRVVFOMDFkT2xEanI5SVpTY0ZCd19fSVZwWXpFNEItX2JrUGFSMlVrVVB6TGpvallfQkF4LW5PdkExTEUyV1B4aFFRODI3X2JMSjRKZzY5SV9uMHpFYzk1SDNoYXFublZyZzZ3VkpIcFk0cVJ2TG1zcWhUSWZMM19EbnhPQ1NqREZucExfdy1nWUtuazI0SEZSb1V2amJUcDZraF83VmxtOGF1UzA?oc=5",
+"urls": [
+"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
 ]
 },
 "8d1982167bcb": {
@@ -2044,7 +2065,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798207547.0,
 "tgtext": "CNBC: UAE Investors Relinquish 49% Stake in Trump Family\u2019s Proposed Crypto Bank\n\nAccording to CNBC, citing a person familiar with the matter, investors backed by UAE National Security Advisor Sheikh Tahnoon bin Zayed Al Nahyan have relinquished their 49% stake in the holding company of the Trump family\u2019s proposed crypto bank, fully exiting World Liberty Financial\u2019s ventures.\n\nThe proposed bank received preliminary conditional approval from the U.S. Office of the Comptroller of the Currency (OCC) in August. The investors previously agreed to pay $500 million for a stake in World Liberty in January 2025 and recently donated their 49% stake to a U.S. charitable trust. The divestment comes as congressional Democrats prepare to gain subpoena power and intensify scrutiny of the Trump family\u2019s business dealings. \u2014 link",
 "title": "CNBC: UAE Investors Relinquish 49% Stake in Trump Family\u2019s Proposed Crypto Bank",
@@ -2193,7 +2214,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798216373.0,
 "tgtext": "JUST IN: Banks, payment systems and government agencies hit by a series of AI cyberattacks this week.\n\n\u2022 \ud83c\uddf8\ud83c\uddf0\ud83c\udde8\ud83c\uddff Fio Bank\n\u2022 \ud83c\uddf0\ud83c\uddf7 Woori Bank\n\u2022 \ud83c\uddee\ud83c\uddf3 Bank of India\n\u2022 \ud83c\uddf8\ud83c\uddea Sweden's BankID\n\u2022 \ud83c\uddeb\ud83c\uddf7 France's Interior Ministry\n \u2022 \ud83c\uddf0\ud83c\uddf7 Korea Federation of Banks\n\u2022 \ud83c\uddf0\ud83c\uddf7 South Korea's Customs Service\n\u2022 \ud83c\uddee\ud83c\uddf3 India Meteorological Department\n\u2022 \ud83c\uddfb\ud83c\uddea Venezuela's National Transport Authority\n\nCrypto exchange Coinbase was also hacked on Christmas Day, with over $80,000,000 worth of corporate cash stolen through a now-patched bug.\n\n\ud83d\udd34Source: WG News Terminal \n\n@WatcherGuru\nJUST IN: Banks face \"onslaught\" of AI cyberattacks, FT reports.\n\n@WatcherGuru",
 "title": "Banks, payment systems and government agencies hit by a series of AI cyberattacks this week.",
@@ -2414,21 +2435,6 @@
 "url": "https://t.me/WatcherGuru/16947",
 "urls": []
 },
-"b0074e114cf9": {
-"coin": "zcash",
-"src": "Howl.link",
-"srcs": [
-"Howl.link",
-"NewsBTC",
-"TOKENPOST"
-],
-"t": 1798052697.5067744,
-"t0": 1798031403.0,
-"tgtext": "",
-"title": "Zcash Rallies 17% to $718 as $30 Million in Short Positions Are Liquidated - Hokanews",
-"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4bVFHNUh5OTlhRnVKQUZMR1R4YXhveG1JNlpYeEwxa1RJQllCWER0UWd6WkJ3cVFubmpF?oc=5",
-"urls": []
-},
 "b2b76a90fc3c": {
 "coin": "bitcoin",
 "src": "Lookonchain",
@@ -2609,7 +2615,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798208314.0,
 "tgtext": "Exclusive: Companies under Huobi founder Li Lin initiate layoffs\n\nCompanies under Huobi founder Lin Li\u2019s family office, including UMX, have initiated layoffs of 20% to 50% across teams.\n\nLi founded Huobi, formerly China\u2019s largest crypto exchange, and was once Asia\u2019s largest Bitcoin ETF holder.\n\nIn mid-December, rumors circulated that Li was under investigation, though UMX employees said he later returned to his Hong Kong office.\n\nUMX stated it is undergoing an AI-focused organizational upgrade to boost efficiency and quality, adding that future products and services will evolve to meet AI-era user demands. \u2014 link",
 "title": "Exclusive: Companies under Huobi founder Li Lin initiate layoffs",
@@ -2704,6 +2710,19 @@
 "tgtext": "",
 "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
 "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanFVMnRiUG00bTNkanEyQ18tSm5zLWxhZzFzZWlMSmZpZzAwMGE1dHMtTktNQ1JKaVltdnhjQWhIWmdkTmFLT0NCM2kyeUI3MkdKdW5pUTFzOEFUb1Q3d3ppTThzSkdGbmI0bzdmOV92azNpV0NaTHd0V0NzMW1WdFNTMGRXS21YQUpjZVB4N3RpOF81SHJUbVlwX1N1YUk1MUxaMHZmQTBaZw?oc=5",
+"urls": []
+},
+"c7f87bd92bc4": {
+"coin": "",
+"src": "Howl.link",
+"srcs": [
+"Howl.link"
+],
+"t": 1798225671.806146,
+"t0": 1798206360.0,
+"tgtext": "",
+"title": "$80 Million Withdrawn From Coinbase as ZachXBT Suspects Possible Corporate or Bank Hack - Hokanews",
+"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mOHRIelU0YjY3cUY0VlVVVXYxVnROVnV4Q2xXb2xzMXpEU2RiYXhwU012OXJtd0V6Qldr?oc=5",
 "urls": []
 },
 "cdefd402eb59": {
@@ -3244,7 +3263,7 @@
 "srcs": [
 "inkl"
 ],
-"t": 1798225046.7196696,
+"t": 1798225671.806146,
 "t0": 1798205318.0,
 "tgtext": "",
 "title": "Trump Crypto Firm Sent Millions to Family Wallets After Taking Money From Controversial Investors",
@@ -3348,7 +3367,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798225046.7196696,
+"t": 1798225356.0991247,
 "t0": 1798203797.0,
 "tgtext": "Whale 0xBE42, who previously sold 16,700 $ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 $ETH at $1,633 2 hours ago.\n\nhttps://arkm.com/explorer/address/0xBE4265E12Cde8b8e1fFd54A92401037AB06a0c5F",
 "title": "Whale 0xBE42, who previously sold 16,700 ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 ETH at $1,633 2 hours ago.",
@@ -3511,196 +3530,44 @@
 "04e7bb4f2e0d": 0.007,
 "055378686b48": 0.964,
 "05d50b8ff206": 0.103,
-"06ece234fefc": 0.113,
+"1c5b2d157344": 0.018,
 "28051d878a25": 0.009,
 "2d448e237e16": 0.051,
-"3c23a469a7e7": 0.032,
 "3c2c6a05ade3": 0.012,
-"3e0a31d8b839": 0.04,
+"405299b3d86d": 0.068,
 "45bd060d6836": 0.012,
 "45d4a19d127c": 0.026,
 "58c98906ae6a": 0.034,
 "599dc5b5498d": 0.028,
-"5b6ef710f9a4": 0.88,
+"64d59802d1c0": 0.365,
 "6d239a373851": 0.018,
 "70cc0c6d24fc": 0.026,
 "767c80030ee2": 0.123,
 "816a3269a59a": 0.024,
 "845a0008507a": 0.105,
 "8780838c3c02": 0.01,
+"89c0ad348b13": 0.265,
 "8c3308eebe47": 0.011,
 "8e6f9d628ca9": 0.344,
-"90a6465d5446": 0.022,
 "989d675c33f0": 0.121,
-"a2b384cab4d3": 0.006,
-"a3ec4c6ca59d": 0.031,
+"a2b384cab4d3": 0.003,
 "b7771fe3d1b7": 0.027,
 "bac5a078f7f2": 0.006,
 "bb4d6078b9ba": 0.008,
 "c48cb446d2ec": 0.014,
 "c6309dd9da83": 0.027,
+"c7f87bd92bc4": 0.103,
 "c9044e3f2f93": 0.016,
 "cb888a98b00f": 0.009,
 "e01758f9c62f": 0.011,
-"e56fda5e7a65": 0.025,
+"e56fda5e7a65": 0.032,
 "e77dea0ef5ae": 0.014,
-"f55b4188e0d0": 0.692,
+"e7a2c2201a7e": 0.018,
+"ee947bc9992c": 0.13,
 "ff345f10b870": 0.011,
 "ff8acff96fab": 0.063
 },
 "sent": [
-{
-"e": [
-"foundation",
-"ledger",
-"ripple",
-"xrp"
-],
-"k": [],
-"t": 1798045557.4057896,
-"u": [
-"https://t.me/WatcherGuru/16949",
-"https://t.me/cointelegraph/74085"
-],
-"w": [
-"2027",
-"foundation",
-"full",
-"ledger",
-"post",
-"quantum",
-"resistant",
-"ripple",
-"security",
-"signatures",
-"successfully",
-"target",
-"testing",
-"transition",
-"xrp"
-]
-},
-{
-"e": [
-"financial",
-"liberty",
-"president",
-"sheikh",
-"tahnoon",
-"trump",
-"uae",
-"wlfi",
-"world"
-],
-"k": [],
-"t": 1798048032.5145204,
-"u": [
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTA3SVc2dkdjejRHcTNvN2M4WDh6WVZlUjRxSDZfeVA5ME5mVTEwc0MxTzZVUDRWNXdjcV9MemJpSXJzeUdCY3d5dUppRDA3RW0xc2E4UVFRc2U1dDAzM21ic1dxZ1pPVHFwS2VwOW9QNUc2d2pBZWVWdkV2WFZCSGViVk1lQXNGWWlYWWdvS1JJamtUb3pfaXVmZ1d3aUd1QXo0cXFtNXN5VFZMZ2x2THhn?oc=5",
-"https://t.me/WatcherGuru/16951"
-],
-"w": [
-"exits",
-"financial",
-"liberty",
-"president",
-"royal",
-"sheikh",
-"tahnoon",
-"trump",
-"uae",
-"venture",
-"wlfi",
-"world"
-]
-},
-{
-"e": [
-"bets",
-"get",
-"liquidated",
-"million",
-"past",
-"rebounds",
-"short"
-],
-"k": [
-"crash"
-],
-"t": 1798048032.5145204,
-"u": [
-"https://news.google.com/rss/articles/CBMidkFVX3lxTE4xX0JlOXlMSjhCVkJfWWNtLVlqUkpXVGFDNVlaVk50ajZyRDM5WGktaml2OFBVbnpTV3FpdEc4UXhBS1pfdTllT0hfS2lLVVU4NFRxOTVNYlBCSGxCdXdScEV3MzJmSjl1LTJSNUZiY3FoRy1vbHc?oc=5",
-"https://news.google.com/rss/articles/CBMiekFVX3lxTE1nWEI3bnhwaWUwS21sSTBvTUN2MkZIQ1d6Z202bFl3X3FFMFAzTkRnd1p2Z1J1c2laRmVscWJTWjhidlZ1NHNnU3drQ0liRFZzOWtqWlMybmYxbGdWWFNoTlFzbVlmZk1acUdDUUxVLWdSWDc5WWJSempB0gF_QVVfeXFMUDVPcGpKQnRfd1NvQmVfbEV3YmZzMlREcHR5WU5URTFKOE5HeUVSUnZpUWtSdm1fRDgtbENaclRIeGpwOWdfdkMtQzI3NFJZbzM5YW1NZVlSX0NrSzcwZmJ5Qk5nME90VVh4RkVaOWRJd0xPT2dWa2stV2tUT3JDVQ?oc=5",
-"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1waDhGMnVubHU3eGVUNmRKSHVzS0hFSFZ5S25KeWVPR0ZkaEdlcllhSG14TmhGaXpHTmJ4VWkzZWp0WEhTU2ZaSC1KcHFXWE9ScEZHcnk3a2VIUQ?oc=5",
-"https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4bVFHNUh5OTlhRnVKQUZMR1R4YXhveG1JNlpYeEwxa1RJQllCWER0UWd6WkJ3cVFubmpF?oc=5",
-"https://news.google.com/rss/articles/CBMingFBVV95cUxOTmRsQzhELTRrc2diUFZsRVRHZXlXMlBuTzIyRTFIXzF0WTFBTzlCS01NTEhPa0JqazdDR2NOd3JRM251MFIzVHhBOHc4QndXM2JoUzl0S3B3RWN0cnJBN2hzUFg5Q0lLT1FKSEQ3a2xyWmtiN0RMNkdVNzgyQWRfYU1TblV0ckhIdl9SOGxLazdMbzNNRUFVWERFTW1SQQ?oc=5"
-],
-"w": [
-"$405",
-"$47",
-"000",
-"bets",
-"bitcoin",
-"get",
-"liquidated",
-"million",
-"past",
-"rebounds",
-"short"
-]
-},
-{
-"e": [
-"trump",
-"uae"
-],
-"k": [],
-"t": 1798049279.3613904,
-"u": [
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXRYWmYyUUZEUXAyVEI0bkh2NjBHMmtfa0JoSWtEbVdUR2lzLW9KRXp1YUZUTUJMbURTeUJLWWRSckp4bjdzMnQ5R2d2T3hmNTlpWlRXbkhTNjZvV3BjU0RaS2UwTGVZOWR2UjN3Mktmdmdlc1c4dm9LZjJ0R1ZkMk9DXzZuQTNoU01tUktMcURhblNjX1NxTnFJbTJubl9qdXBiYWxocDlKOUR4THBoUlpn?oc=5",
-"https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTVCRW1SSi1XY2NQeExjQzVjVDFzMFZvTk1Ic2V0LURQaWtIX3BEOEhJclhaWmxOTmdGRUVWa0s5VTY3azMtNXJRTXBGRGJPclFQeVRMS2VnQ3RQRy14WXhIYTQwZmdPTkdfbGY5VllrZTNLbmtXM011QVZXZmYzRU5zb2JBNGJsYWfSAZ4BQVVfeXFMTVkwYlZ4bW52dElyMFotYzh6dm9yU1ZJM01vQjdfZGUzWDFOek1XeF96eU1hMlRYWURqdmhyZURPeG1LcHBnM1ZVeHc5QW1Ec1ozWUtJUmV6aWhFTW5GUnpVQk02TVlMdUVJdXdxU3NQWDUzZlVjR291N0tEOGdIUTg0amZTcW5TN2VCRG5adWxFQTlDcE51eFl6eVdsZXc?oc=5",
-"https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ2Q1dnZGek5mdEkwTVFVRjRwRHhGT0hKUldaZC00Smp1bUhyWm9oeTQtOHdITkZqZjFsbkgxSy1QektzRElDY0lXdW9IR0RiN1Y2RDRUV2N6MXZ6cGJKd19scy1oekVtY3VoVXNBRWpvYWNlUFdWbmVXdDJ6a2R5bWFTTWx5NzgyM1E?oc=5",
-"https://news.google.com/rss/articles/CBMidEFVX3lxTE93OXEwSWpoR1N6djRtNF9fdEhpa0RKRGVlVW1rUkdqSnVOTFRLNjl6Qkt2Q09sWHppRGxNMW1XLTR5Q295ODU1aFpBZjhvSktTVUN2RF9VVTVQVzFveXNXNUw0YThhR2wwZl9JQ0ZDZEJTa0la?oc=5"
-],
-"w": [
-"family",
-"firm",
-"investors",
-"linked",
-"pulling",
-"stake",
-"trump",
-"uae"
-]
-},
-{
-"e": [
-"existing",
-"holders",
-"law",
-"profits",
-"sales",
-"signs",
-"taxing",
-"zelenskyy"
-],
-"k": [],
-"t": 1798050835.8883555,
-"u": [
-"https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1FRdnBxek81M3dKSTgzYzAwQVJkR0FxNjgyZ0N3eWdjRExnWnBMOHZ4Z3FNUTh3dHJWMDE3V004ZkgwOW9XSEJjUkFwY1JOY3M4b2tOU3ZwYmNrajh3OUpmOWZodnNlSzA1WXFvVTZ4TWVtTHFhTzVjVEJMaGtmdmlKMHA5ZlZvQ2VvdEFIbk9hYVM0bFZzbjkwZW9OTERfcVNPS1dfdXlPY3lzYl9aZFpn?oc=5",
-"https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://t.me/WatcherGuru/16952"
-],
-"w": [
-"existing",
-"holders",
-"law",
-"profits",
-"sales",
-"signs",
-"taxing",
-"zelenskyy"
-]
-},
 {
 "e": [
 "act",
@@ -4460,6 +4327,36 @@
 "nearly",
 "today"
 ]
+},
+{
+"e": [
+"binance",
+"strategy"
+],
+"k": [
+"hack"
+],
+"t": 1798225356.0991247,
+"u": [
+"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcXJXMXktcmNtYWxOOWY2cnNQWGMteDB0S2pLSGMxQzQ0Y0gtMlRHUVY0dFg5bC1mbDRGcWhaQ3lGWV8wV3I4aEl6ZFAxbWlrOTdNTHRTMWJBdDV1ZnNmeA?oc=5",
+"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+],
+"w": [
+"2026",
+"bear",
+"biggest",
+"billion",
+"binance",
+"bitcoin",
+"btc",
+"hack",
+"market",
+"sales",
+"stocks",
+"stories",
+"strategy",
+"tokenized"
+]
 }
 ],
 "stories": {},
@@ -4467,64 +4364,64 @@
 "top": [
 [
 "055378686b48",
-14,
-320,
+12,
+331,
 1
 ],
 [
-"5b6ef710f9a4",
-56,
-354,
-11
-],
-[
-"f55b4188e0d0",
-1,
-354,
-1
+"64d59802d1c0",
+65,
+336,
+13
 ],
 [
 "8e6f9d628ca9",
-4,
-292,
+2,
+302,
+1
+],
+[
+"89c0ad348b13",
+63,
+7,
 1
 ],
 [
 "bded5af3f526",
 0,
-279,
+289,
 1
 ],
 [
 "ee947bc9992c",
 0,
-329,
+339,
 1
 ],
 [
 "767c80030ee2",
 55,
-164,
+175,
 1
 ],
 [
 "989d675c33f0",
 10,
-145,
-1
-],
-[
-"06ece234fefc",
-55,
-34,
+155,
 1
 ],
 [
 "845a0008507a",
 35,
-93,
+103,
+1
+],
+[
+"c7f87bd92bc4",
+31,
+322,
 1
 ]
 ],
-"top_at": 1798225046.7196696
+"top_at": 1798225671.806146
 }
