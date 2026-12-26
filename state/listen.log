@@ -375,3 +375,28 @@ channel fail WatcherGuru ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host=
 telegram channels ok: ['wublockchainenglish', 'cointelegraph', 'lookonchainchannel', 'TheBlockNews', 'crypto_headlines'] | failed: ['WatcherGuru', 'binance_announcements'] | posts 6
 market 100 news 25 reddit 0 hacks 3
 alerts sent 0
+fetch fail https://www.coindesk.com/arc/outboundfeeds/rss/ 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+fetch fail https://www.reddit.com/r/CryptoCurrency/rising.json 403 Client Error: Blocked for url: https://www.reddit.com/r/CryptoCurrency/rising.json?limit=30
+fetch fail https://www.reddit.com/r/CryptoCurrency/hot.json 403 Client Error: Blocked for url: https://www.reddit.com/r/CryptoCurrency/hot.json?limit=30
+fetch fail https://www.reddit.com/r/CryptoCurrency/rising/.rss 404 Client Error: Not Found for url: https://www.reddit.com/r/CryptoCurrency/rising/.rss
+fetch fail https://www.reddit.com/r/CryptoCurrency/hot/.rss 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CryptoCurrency/hot/.rss
+channel fail WatcherGuru ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail TheBlockNews ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail wublockchainenglish ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+telegram channels ok: ['cointelegraph', 'lookonchainchannel', 'binance_announcements', 'crypto_headlines'] | failed: ['WatcherGuru', 'wublockchainenglish', 'TheBlockNews'] | posts 4
+market 100 news 23 reddit 0 hacks 3
+alerts sent 0
+fetch fail https://www.coindesk.com/arc/outboundfeeds/rss/ 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+fetch fail https://www.reddit.com/r/CryptoCurrency/rising.json 403 Client Error: Blocked for url: https://www.reddit.com/r/CryptoCurrency/rising.json?limit=30
+fetch fail https://www.reddit.com/r/CryptoCurrency/hot.json 403 Client Error: Blocked for url: https://www.reddit.com/r/CryptoCurrency/hot.json?limit=30
+fetch fail https://www.reddit.com/r/CryptoCurrency/rising/.rss 404 Client Error: Not Found for url: https://www.reddit.com/r/CryptoCurrency/rising/.rss
+fetch fail https://www.reddit.com/r/CryptoCurrency/hot/.rss 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CryptoCurrency/hot/.rss
+channel fail TheBlockNews ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail WatcherGuru ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail lookonchainchannel ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail crypto_headlines ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail cointelegraph ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+channel fail wublockchainenglish ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='t.me', port=443): Read t
+telegram channels ok: ['binance_announcements'] | failed: ['WatcherGuru', 'wublockchainenglish', 'cointelegraph', 'lookonchainchannel', 'TheBlockNews', 'crypto_headlines'] | posts 0
+market 100 news 19 reddit 0 hacks 3
+alerts sent 0
