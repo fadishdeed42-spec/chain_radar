@@ -2,14 +2,12 @@
 "hacks": {},
 "init": true,
 "log": [
-1798214601.989749,
-1798214601.989749,
-1798225356.0991247,
 1798251595.9599352,
 1798263410.6763806,
 1798274185.113149,
 1798279411.8348424,
-1798300570.3791537
+1798300570.3791537,
+1798311795.1508274
 ],
 "menu": {
 "00fb9f10e848": {
@@ -514,7 +512,7 @@
 "srcs": [
 "TradingView"
 ],
-"t": 1798311177.5021067,
+"t": 1798311487.9929287,
 "t0": 1798299831.0,
 "tgtext": "",
 "title": "Does the Golden Cross Work for Bitcoin? Every Cross Since 2019 for BINANCE:BTCUSDT by MyCryptoParadise",
@@ -527,7 +525,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798290273.0,
 "tgtext": "\ud83c\uddf8\ud83c\uddfb LATEST: El Salvador just bought another Bitcoin.\n\nThat's 31 $BTC in 30 days and over 7,876 in total.\n\nOne a day, like vitamins.\n\nNews | Markets | YouTube",
 "title": "El Salvador just bought another Bitcoin.",
@@ -1424,7 +1422,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798308287.0,
 "tgtext": "\ud83d\udd25 JUST IN: Circle just minted 250M $USDC on Solana.\n\nIs someone getting a late Christmas present?\n\nNews | Markets | YouTube",
 "title": "Circle just minted 250M USDC on Solana.",
@@ -1469,7 +1467,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798304591.0,
 "tgtext": "\ud83d\udd25 BIG: Wall Street sees gold at $4,500 by the end of 2027.\n\nIt's at $3,630 now, after its worst year since 2013.\n\nNews | Markets | YouTube",
 "title": "BIG: Wall Street sees gold at $4,500 by the end of 2027.",
@@ -1671,7 +1669,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798309922.0,
 "tgtext": "",
 "title": "Nvidia director sold $1.39 billion in stock before shares plunged 40%: How did Mark Stevens get the timing",
@@ -2012,7 +2010,7 @@
 "CryptoRank",
 "Howl.link"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798290660.0,
 "tgtext": "\u26a1 LATEST: Binance's Yi He is backing Coinbase after its Christmas exploit.\n\nShe says it will fix its bugs and calls Brian Armstrong \"a powerful CEO.\"\n\nNews | Markets | YouTube",
 "title": "Coinbase Exploit Update: Bybit Reportedly Helps Freeze 604,000 USDC",
@@ -2301,7 +2299,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798300800.0,
 "tgtext": "\ud83c\uddf0\ud83c\uddf7 REGULATION: South Korea plans to write cross-border stablecoin payments into its FX law in late 2027.\n\nStablecoin issuers get their own AML rules too.\n\nNews | Markets | YouTube",
 "title": "REGULATION: South Korea plans to write cross-border stablecoin payments into its FX law in late 2027.",
@@ -2373,7 +2371,7 @@
 "srcs": [
 "The Cryptonomist"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798301374.0,
 "tgtext": "",
 "title": "Gno.land exploit drains 1 million GNOT and halts token transfers",
@@ -2470,7 +2468,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798306307.0,
 "tgtext": "",
 "title": "Bitcoin fell 2.9% as leveraged long liquidations added pressure, though no single cause for the decline was confirmed.",
@@ -2939,6 +2937,19 @@
 "urls": [
 "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"c333a05de79c": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798311795.1508274,
+"t0": 1798311647.0,
+"tgtext": "\ud83d\udd25 JUST IN: Someone just moved 1,199 $BTC to Binance.\n\nThat's $58.7M from an unknown wallet. Probably nothing.\n\nNews | Markets | YouTube",
+"title": "Someone just moved 1,199 BTC to Binance.",
+"url": "https://t.me/cointelegraph/74120",
+"urls": []
 },
 "c39293d3e667": {
 "coin": "ethereum",
@@ -3475,7 +3486,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798311177.5021067,
+"t": 1798311795.1508274,
 "t0": 1798297200.0,
 "tgtext": "\ud83d\udd25 BIG: Amazon is in talks to let OpenAI and Meta's AI agents shop on its site, per the FT.\n\nIt has spent more than a year keeping outside bots out.\n\nNews | Markets | YouTube",
 "title": "BIG: Amazon is in talks to let OpenAI and Meta's AI agents shop on its site, per the FT.",
@@ -3859,7 +3870,7 @@
 },
 "movers": {},
 "probs": {
-"05b2b5c726f5": 0.036,
+"05b2b5c726f5": 0.045,
 "10f28ef0ba5e": 0.043,
 "1bf6ef99460e": 0.009,
 "1caaffbbe854": 0.036,
@@ -3873,7 +3884,6 @@
 "58d1f7f9f73d": 0.004,
 "5a510457eae1": 0.056,
 "5bb7cb971dac": 0.122,
-"5bee2b76df09": 0.016,
 "5c0acc29f379": 0.009,
 "5d8bbc522959": 0.009,
 "63b5b8be32ed": 0.02,
@@ -3883,78 +3893,25 @@
 "69d2553bb2c1": 0.053,
 "6ec337cdcb18": 0.031,
 "6f91aa5fea5c": 0.008,
-"772f2762564b": 0.018,
+"772f2762564b": 0.023,
 "7dec68131992": 0.672,
 "8f35c8732764": 0.096,
 "8ff0f81fcb57": 0.02,
 "9233a772628a": 0.145,
-"9454b1332d8f": 0.016,
 "9ffa615fc57a": 0.027,
 "a0850f8cccb1": 0.115,
 "a8a1ea339479": 0.004,
 "aa7f2c28dad2": 0.025,
+"c333a05de79c": 0.891,
 "d5c1e4b535dd": 0.036,
 "dede592f5c25": 0.008,
 "e24a6d428c2c": 0.009,
 "e3309dab1eab": 0.018,
+"e398fb20e883": 0.315,
 "e54639b2974a": 0.016,
 "fdf0d5c0fe42": 0.012
 },
 "sent": [
-{
-"e": [
-"billion",
-"bridge",
-"exploit",
-"halts",
-"involving",
-"onyx",
-"xcn"
-],
-"k": [
-"hack",
-"outage"
-],
-"t": 1798128168.391954,
-"u": [
-"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rc0dLdVZyLVFzajc0c3V2SlVGWlNSTlNhNEJReVFxTjVFTHhROGZaTXZkeUs1Y2hWWU5GU3ZtUkE3bjA0T2p4MUFST2VUdmplajM0aW5HbU50MzQ?oc=5",
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQU54UnNTUVpvSHF2WU9ndVFELVJBLVB1ekRhS0phcXR6dUZuRmtjdFV2a2doczVIanpSeGJES05peFBRTG5Lb1BoWG9WdzBaaE52N3pfb2F1M21HMTM3QnRDV24wM3dmMUotZ0d0YktzZFlLc3hWSGtiQnJyMk5JMEN1dl9hV21YSTNyX2FYOA?oc=5"
-],
-"w": [
-"billion",
-"bridge",
-"exploit",
-"halts",
-"involving",
-"onyx",
-"xcn"
-]
-},
-{
-"e": [
-"dubai",
-"moscow",
-"russian"
-],
-"k": [],
-"t": 1798128782.816284,
-"u": [
-"https://t.me/WatcherGuru/16960"
-],
-"w": [
-"dead",
-"dubai",
-"figures",
-"found",
-"his",
-"investor",
-"linked",
-"moscow",
-"powerful",
-"russian",
-"wife"
-]
-},
 {
 "e": [
 "ant",
@@ -4450,71 +4407,90 @@
 "steal",
 "yuan"
 ]
+},
+{
+"e": [
+"binance",
+"someone"
+],
+"k": [],
+"t": 1798311795.1508274,
+"u": [
+"https://t.me/cointelegraph/74120"
+],
+"w": [
+"199",
+"binance",
+"btc",
+"just",
+"moved",
+"someone"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"c333a05de79c",
+18,
+2,
+1
+],
+[
 "7dec68131992",
-64,
-342,
-6
+63,
+352,
+7
 ],
 [
 "e398fb20e883",
-3,
-233,
+2,
+243,
 1
 ],
 [
 "9233a772628a",
 55,
-163,
+174,
 1
 ],
 [
 "2754c49124d7",
 0,
-348,
+359,
 1
 ],
 [
 "5bb7cb971dac",
 10,
-110,
+120,
 1
 ],
 [
 "a0850f8cccb1",
 25,
-81,
+91,
 1
 ],
 [
 "8f35c8732764",
 10,
-173,
+183,
 1
 ],
 [
 "5a510457eae1",
 10,
-48,
+58,
 1
 ],
 [
 "69d2553bb2c1",
 35,
-21,
-1
-],
-[
-"26b5b83cb6e5",
-17,
-189,
+31,
 1
 ]
 ],
-"top_at": 1798311177.5021067
+"top_at": 1798311795.1508274
 }
