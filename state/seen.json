@@ -14,7 +14,8 @@
 1798374139.964274,
 1798374451.6056423,
 1798376930.381542,
-1798380018.8729181
+1798380018.8729181,
+1798380649.3735332
 ],
 "menu": {
 "00fb9f10e848": {
@@ -29,6 +30,19 @@
 "tgtext": "",
 "title": "Crypto Liquidations Reach $179.3 Million in 24 Hours as Shorts Lead",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tb3FWb0FGeDFGRzFIaklfWmJwdFhiUy0xN1NIWnVrakdUVkQtRHIzY3hhSG04c1VCczRiVTM5cHQ5NDUzblNROXZBMUkweGdjbm1oQ3pRRDFYQQ?oc=5",
+"urls": []
+},
+"01d63873258c": {
+"coin": "bitcoin",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798380962.3980367,
+"t0": 1798380329.0,
+"tgtext": "\ud83d\udd25 OPINION: She sold her apartment and moved her savings and pension into Bitcoin.\n\nEfrat Fenigson says growing financial surveillance and shrinking individual freedoms across the West make a plan B more important than ever.\n\nHer advice is to build yours first.\n\nNews | Markets | YouTube",
+"title": "OPINION: She sold her apartment and moved her savings and pension into Bitcoin.",
+"url": "https://t.me/cointelegraph/74147",
 "urls": []
 },
 "021d107de576": {
@@ -633,20 +647,6 @@
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGI0YXZuYVNYZ1FVLTJ0XzdKb2Ntd0JJVzYtZmdXMWM0bVJPVi1ncGVWX05vdHRVS2JiZkFJdEhtQXZvWWxscGV3azlDTndoZ09UNm5hc2lUcGtfdEluQmFKM1lpOTRHclJqRGdNMzdnaThJWS1rdFVTZnZzZ1NKUGplSHpfWGFSS3lVX2s4RWRFSUNfNzUtcXVheWUzZw?oc=5",
 "urls": []
 },
-"29f90b5ff2bb": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru",
-"bloomingbit"
-],
-"t": 1798207582.9255075,
-"t0": 1798200619.0,
-"tgtext": "JUST IN: Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.\n\n@WatcherGuru",
-"title": "Coinbase confirms $80 million worth of corporate cash was hacked through a now-patched bug.",
-"url": "https://t.me/WatcherGuru/16970",
-"urls": []
-},
 "2a040154db06": {
 "coin": "",
 "src": "Stocktwits",
@@ -738,7 +738,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798370053.0,
 "tgtext": "Trader 0x8F43 went long on 11.655 $BTC ($580K) on @Aster_DEX near the bottom at $42,900 10 days ago and is now up $80.5K (+69.36%).\n\nhttps://www.asterdex.com/en/explorer/address/0x8F43b207D4C426557efEBC71a333a4da35B02f36",
 "title": "Trader 0x8F43 went long on 11.655 BTC ($580K) on @Aster_DEX near the bottom at $42,900 10 days ago and is now up $80.5K (+69.36%).",
@@ -842,7 +842,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798365894.0,
 "tgtext": "\ud83d\udd25 HUGE: The world's data center spending almost doubled in a year.\n\nIt jumped 95% in Q3, and the pace sped up from 92% the quarter before.\n\nPower supply is now one of the things slowing it down.\n\nNews | Markets | YouTube",
 "title": "HUGE: The world's data center spending almost doubled in a year.",
@@ -1230,7 +1230,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798376689.0,
 "tgtext": "\ud83d\udea8 REKT: Bonds are heading for their first losing year since 2022.\n\nThe 10-year Treasury yield started 2026 at 4.18%. In October it hit 5.31%, the highest since 2002.\n\nThe \"safe\" trade had a rough one too.\n\nNews | Markets | YouTube",
 "title": "REKT: Bonds are heading for their first losing year since 2022.",
@@ -1262,7 +1262,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798379754.0,
 "tgtext": "Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit\n\nOnchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase\u2019s Christmas Day deposit-bug exploit, bringing estimated losses to roughly $86 million, exceeding the exchange\u2019s $61.7 million Q3 operating income.\n\nCoinbase previously said the incident affected only a small amount of corporate cash with no impact on customer funds, but has not confirmed the exact figure. Investigator r00k also found two linked wallets withdrew about $150,000 on Dec. 20 and $400,000 on Dec. 23, pointing to possible rehearsals using an automated script that repeatedly drained 99% of available balances. \u2014 link",
 "title": "Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit",
@@ -1363,7 +1363,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798370404.0,
 "tgtext": "Whale bc1qu9 withdrew another 359.3 $BTC ($17.68M) from #OKX 8 hours ago.\n\nOver the past 2 months, this whale has withdrawn a total of 8,698.8 $BTC ($544.8M) from #OKX at an average price of $62,631 and is now down $112M.\n\nhttps://arkm.com/explorer/address/bc1qu9mlg6h65m7pz667ur2knc3nv6e798x09qnk34hevxl3rvc98ruqgae2uy",
 "title": "Whale bc1qu9 withdrew another 359.3 BTC ($17.68M) from OKX 8 hours ago.",
@@ -2493,7 +2493,7 @@
 "Daily Pakistan",
 "LinkedIn"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798364714.0,
 "tgtext": "",
 "title": "Coinbase Christmas Day hack: Crypto exchange says hackers exploited platform bug to steal corporate funds - CNBC TV18",
@@ -2579,7 +2579,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798380326.3005898,
+"t": 1798380649.3735332,
 "t0": 1798359259.0,
 "tgtext": "Star Xu: AI Has Replaced 99% of Manual Coding at OKX, Which Aims to Become AI-Native in 2027\n\nOKX founder and CEO Star Xu said the value of simply writing source code will gradually approach zero from 2027 onward. AI has already replaced 99% of manual coding work at OKX, which aims to become a truly AI-native company in 2027. Xu warned that companies relying heavily on outsourcing and third-party software could face serious crises as early as 2027 if vulnerability discovery outpaces remediation.\n\nWithout adequate engineering capabilities, AI could accelerate technical debt and security risks. He stressed that coding an entire crypto exchange with AI is vastly different from actually operating one. Future competitiveness will depend on engineering and security capabilities and the ability to turn AI into sustainable productivity. Becoming AI-native is no longer optional but a matter of survival. \u2014 link",
 "title": "Star Xu: AI Has Replaced 99% of Manual Coding at OKX, Which Aims to Become AI-Native in 2027",
@@ -2610,22 +2610,6 @@
 "tgtext": "",
 "title": "Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000",
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlZiVkh2QWZFZWllYVRkUUZhd0dmSXZ3aDRoaldDZnFJMTJyamwtUlI3dXhwQ2lyUVVNa2ZhZlhzajZzMnBhUUFhNmgtZHJxZmJnYi1GU3FnX1ZiNmdtam1Xd3hISjJKZDZVUGxNd09ZQWcyM1ZlMVRaYTUwTFFEQXNydHJfeU5MNGZXTHJ0Q093V1Rael81STgzRmJJSjlI?oc=5",
-"urls": []
-},
-"b71a417d39b0": {
-"coin": "",
-"src": "Wu Blockchain",
-"srcs": [
-"Crypto Briefing",
-"Crypto News",
-"The Crypto Times",
-"Wu Blockchain"
-],
-"t": 1798207582.9255075,
-"t0": 1798198046.0,
-"tgtext": "MLM: $80M withdrawn from Coinbase; ZachXBT reportedly suspects a possible corporate or bank hack\n\nAccording to on-chain analyst MLM, a wallet withdrew approximately $80 million from Coinbase over the past few hours, primarily in USDC and a small amount of cbBTC, before swapping the funds for 38,000 ETH ($61 million) and 18.7 million DAI. MLM cited blockchain investigator ZachXBT as saying that the transaction pattern closely resembles the November cyberattack on French bank Cr\u00e9dit Mutuel Ark\u00e9a, suggesting that another bank or company may have been compromised. No theft has been officially confirmed. Cr\u00e9dit Mutuel Ark\u00e9a previously confirmed losses of approximately $113 million from the cyberattack.\n\nIn response to reports of approximately $80 million in outflows, Coinbase said its systems and accounts were not breached, but a small amount of corporate cash was stolen through a platform bug. The bug has been patched, and Coinbase is pursuing those responsible and working to recover the funds. The incident does not affect its operations or customer funds. \u2014 link",
-"title": "MLM: $80M withdrawn from Coinbase; ZachXBT reportedly suspects a possible corporate or bank hack",
-"url": "https://t.me/wublockchainenglish/27266",
 "urls": []
 },
 "b7771fe3d1b7": {
@@ -2675,7 +2659,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798363040.0,
 "tgtext": "Former Huobi Technical VP Builds and Open-Sources Crypto Exchange System With AI, Reaching 376,000 Lines of Code\n\nFormer Huobi Technical VP Raymond Shen has reportedly independently developed and open-sourced Matchengine Raft, a crypto exchange system built with AI assistance. Shen said the project consumed approximately 22 billion AI tokens. Initially designed as a matching engine, it has expanded to support spot trading, perpetual futures, delivery futures, and European options. Built in Rust using Raft consensus, the project reportedly grew from over 2,800 lines of Rust code in early October to approximately 376,000 lines in late December.\n\nCommenting on the project, OKX founder and CEO Star Xu said that building an entire exchange codebase with AI is impressive, but writing the code and actually operating an exchange are entirely different things. He stressed that true engineering capabilities lie in accurate accounting, system resilience under extreme market conditions, real-time attack detection and prevention, and rapid incident recovery. \u2014 link",
 "title": "Former Huobi Technical VP Builds and Open-Sources Crypto Exchange System With AI, Reaching 376,000 Lines of Code",
@@ -2881,7 +2865,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798373509.435953,
+"t": 1798380962.3980367,
 "t0": 1798369425.0,
 "tgtext": "\u26a1 LATEST: Bitcoin traders are paying less for downside protection.\n\nGlassnode says the premium on puts is fading, though it's still high.\n\nNews | Markets | YouTube",
 "title": "Bitcoin traders are paying less for downside protection.",
@@ -3661,7 +3645,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798380326.3005898,
+"t": 1798380962.3980367,
 "t0": 1798373124.0,
 "tgtext": "\ud83d\udea8 BIG: Bitcoin investors used to cheer when governments got involved. In 2026, they watched government wallets for signs of a sell-off.\n\nGovernment adoption finally came, and it brought a hefty price tag with it.\n\nNews | Markets | YouTube",
 "title": "BIG: Bitcoin investors used to cheer when governments got involved. In 2026, they watched government wallets for signs of a sell-off.",
@@ -3742,10 +3726,13 @@
 },
 "movers": {},
 "probs": {
+"01d63873258c": 0.918,
 "06b4d466198a": 0.126,
+"0ba2c5870cbf": 0.039,
 "12ef3221ee6e": 0.069,
 "14cd5a6c9dc4": 0.037,
 "1d41d5de1d3a": 0.121,
+"22329aabbd3c": 0.031,
 "2bd11e7691a2": 0.357,
 "2f5706427063": 0.847,
 "30d8ac2cf4e8": 0.14,
@@ -3757,25 +3744,22 @@
 "515f908ca9cc": 0.042,
 "51dc353913e3": 0.06,
 "536906483bcf": 0.51,
-"57bb846d2f08": 0.894,
+"57bb846d2f08": 0.865,
 "5d89ae7bc7ae": 0.851,
 "5e506b0f8b27": 0.088,
 "6fc141dae6ba": 0.411,
 "722b20e38602": 0.056,
-"9465a5ece289": 0.128,
-"9aa6f08c7467": 0.167,
+"891c83f58676": 0.137,
 "9fb406827e6a": 0.147,
 "a2634fad6b2c": 0.206,
 "abddf05ab825": 0.59,
-"ac766d92423c": 0.449,
-"b48b5034db65": 0.663,
+"ac766d92423c": 0.303,
 "b77bc3f9a463": 0.116,
 "b85b12e1cfe1": 0.011,
-"ba4b11461ff4": 0.561,
 "bc8db0215f8b": 0.039,
 "bf4009317043": 0.043,
 "c4bcde8b2ed2": 0.325,
-"c52185106cc9": 0.37,
+"c52185106cc9": 0.426,
 "cd00874d4d2d": 0.08,
 "d9f2529559a1": 0.249,
 "dd11fb90bde2": 0.128,
@@ -4422,71 +4406,93 @@
 "tested",
 "withdrawal"
 ]
+},
+{
+"e": [
+"opinion",
+"she"
+],
+"k": [],
+"t": 1798380649.3735332,
+"u": [
+"https://t.me/cointelegraph/74147"
+],
+"w": [
+"apartment",
+"bitcoin",
+"her",
+"moved",
+"opinion",
+"pension",
+"savings",
+"she",
+"sold"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"01d63873258c",
+10,
+11,
+1
+],
+[
 "57bb846d2f08",
 49,
-10,
+20,
 1
 ],
 [
 "5d89ae7bc7ae",
 24,
-165,
+176,
 1
 ],
 [
 "2f5706427063",
 10,
-171,
-1
-],
-[
-"b48b5034db65",
-0,
-351,
+182,
 1
 ],
 [
 "abddf05ab825",
-49,
-260,
+47,
+271,
 2
 ],
 [
 "389fce1a12d9",
-2,
-241,
+1,
+251,
 1
 ],
 [
 "ba4b11461ff4",
 0,
-288,
+299,
 1
 ],
 [
 "536906483bcf",
 10,
-61,
+71,
 1
 ],
 [
 "f821d9ddfa72",
 10,
-120,
+131,
 1
 ],
 [
-"ac766d92423c",
-20,
-215,
+"c52185106cc9",
+9,
+192,
 1
 ]
 ],
-"top_at": 1798380326.3005898
+"top_at": 1798380962.3980367
 }
