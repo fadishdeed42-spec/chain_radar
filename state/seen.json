@@ -2,12 +2,11 @@
 "hacks": {},
 "init": true,
 "log": [
-1798251595.9599352,
-1798263410.6763806,
 1798274185.113149,
 1798279411.8348424,
 1798300570.3791537,
-1798311795.1508274
+1798311795.1508274,
+1798355137.031989
 ],
 "menu": {
 "00fb9f10e848": {
@@ -60,7 +59,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798345895.0,
 "tgtext": "Kyle Samani (@KyleSamani) dumped another 180,509 $SOL ($10.86M) 13 hours ago!\n\nIn less than a month, he has sold a total of 1.91M $SOL ($118.8M).\n\nhttps://arkm.com/explorer/entity/kylesamani\nhttps://arkm.com/explorer/address/E3NiM5n6s5CKKWrrhaeVjVSTKscRrysCtZeXnxn6yMgp",
 "title": "Kyle Samani (@KyleSamani) dumped another 180,509 SOL ($10.86M) 13 hours ago!",
@@ -182,20 +181,6 @@
 "tgtext": "",
 "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
 "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORnZ6aEZYZDN2RmQtME4ta3hPQS1DMmVSQXo1UWFfd3EzZDR1WWRfWm8yanFOU0Q0X0xCUUpJV0hQbG5jLVNEN3RSOU5MRzgxZjdkcFNXMTlXUzNSalF2Wm05a3lkeENOUlZ1V1loNG1pSnNQelNQQ2RncDFsTXlFM3h3WDR1cTJGcmFybjFKeERTTFlmcGktUg?oc=5",
-"urls": []
-},
-"0cec2b92cc56": {
-"coin": "",
-"src": "ForkLog",
-"srcs": [
-"CryptoTicker.io",
-"ForkLog"
-],
-"t": 1798182623.5789666,
-"t0": 1798161818.0,
-"tgtext": "",
-"title": "Onyx Halts Cross-Chain Bridge Operations Following Network Hack",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVBMQm5UN3FnNTFVTlh5NDhpLXNRa2MtLVl0bnJjUkhtRzYyWEtPNXdQcUdJaGFfVHZqUmI0aVNNdlladU5sZjF0OEZvUVN6RVk3NDIwX3ZkaVIyRWNYZE5vSU42NVVDWmRDaTFZU2swRzZ2d1RxS2pPa0VDbXVyNzNzTkhNOVJHVEwyQW5JazM?oc=5",
 "urls": []
 },
 "0d81c7dea32b": {
@@ -353,7 +338,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798351354.0,
 "tgtext": "\ud83c\uddec\ud83c\udded REGULATION: Ghana's central bank is making crypto licensing a major priority for 2027.\n\nCrypto firms will be licensed and supervised under a law passed in 2025.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Ghana's central bank is making crypto licensing a major priority for 2027.",
@@ -528,6 +513,19 @@
 "tgtext": "",
 "title": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules \u2013 Details",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDY5aHN1RnBFMzkySFdSU1FTUmdLZjhvVXNDQ1NURWw1LUJ5bTdZVXl1dnBDbkZJc1FSUFg0VzdVSWtfaWFUSlRhWk03TktJaDM1dnpFc0ZIRU8tc2VHdW5aZFNta2hJczJLVTNTNzB2MnhvbXBJakp0QmQ2RW11d2JJYjZXYkRVRHFvZ1paai1RU2FEVGc?oc=5",
+"urls": []
+},
+"208848401d0b": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798355440.482768,
+"t0": 1798354879.0,
+"tgtext": "\u26a1 BIG: Nvidia pulled in $107.6B from data centers in a single quarter.\n\nThat's up 110% since last year's Q3.\n\nFour years ago the same quarter brought in $3.83B. That's 28x.\n\nNews | Markets | YouTube",
+"title": "BIG: Nvidia pulled in $107.6B from data centers in a single quarter.",
+"url": "https://t.me/cointelegraph/74137",
 "urls": []
 },
 "21f84955b6a8": {
@@ -1491,6 +1489,19 @@
 "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
 ]
 },
+"6549e8ac8f91": {
+"coin": "venice-token",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798355440.482768,
+"t0": 1798354775.0,
+"tgtext": "A newly created wallet withdrew 251,326 $VVV ($8.36M) from #Bybit and staked all of it.\n\nhttps://arkm.com/explorer/address/0x68a476499327A5778fe30812DC3320A2dbA93dA4",
+"title": "A newly created wallet withdrew 251,326 VVV ($8.36M) from Bybit and staked all of it.",
+"url": "https://t.me/lookonchainchannel/11788",
+"urls": []
+},
 "6745a6541709": {
 "coin": "",
 "src": "The Crypto Times",
@@ -2056,7 +2067,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798344226.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: The Fed's favorite inflation gauge just hit its highest level since 2023.\n\nCore PCE has climbed every month since August, from 3.1% to 3.4%.\n\nThe target is 2%. Close enough, right?\n\nNews | Markets | YouTube",
 "title": "The Fed's favorite inflation gauge just hit its highest level since 2023.",
@@ -2201,6 +2212,23 @@
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3FOT0ZOVHp0NmdoR2ROeGtTaHE5RkJ4VklXeWRFNGZRb0Ruay1Ra2dtMUlrb1Q4LUsyamlDZGkwZGVzMXNRTFRzTWxtS25weFp5U2d0b0NXa1RYcHdzLUR5N2pQN1kwUXk3SU9TOW9pcm5pNUNGTWc1Ykc2VTc4b1pULTZwTWF6YzF4RTJYU21DelZRLVo3NFdKZzF1SjRGc2Nya01SZmZiRVRRTllkMW9CVDFSeXc?oc=5",
 "urls": []
 },
+"94317abb3811": {
+"coin": "",
+"src": "Benzinga",
+"srcs": [
+"Benzinga",
+"Goa Chronicle",
+"The Economic Times",
+"The Times of India",
+"Yahoo Finance"
+],
+"t": 1798355137.031989,
+"t0": 1798343640.0,
+"tgtext": "",
+"title": "Coinbase Calls Christmas Day Hack 'Small' as Blockchain Trackers Flag More Than $86 Million in Withdrawal",
+"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLU0zbU1zUm5YNEU3MTRPWlJScHg5TUFKRzRYeUxaNnF0cDBSUnY5X2hMU3ZYdkIwMHNGejFhT2diWUlYWEM5VjZFclRGWmdrOFEtSEJ3LU1LYi02dnFZTEdaRmxsTXVOYWl0d29Sc1p0YUtmYU1BM2VZdmJPYUdpQ2ZKbWlGWjRVaDVVemFhd1Rncy1sYVB6Tkpwd2NjUFBSNW1Za1ppZnRkT0RyNGt2NWt4M1ZuS1VJY0dKRGIySmltbXVrdDVPOHFwc2hKVFowX05XMDhNaTVhcmxReUMzUzZBQTlpRXZSSmRHeG9xTkdKRW4yX010dA?oc=5",
+"urls": []
+},
 "95f0cf681c2f": {
 "coin": "",
 "src": "Cointelegraph",
@@ -2222,7 +2250,7 @@
 "srcs": [
 "WEEX"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798339407.0,
 "tgtext": "",
 "title": "Sifi users across seven chains urged to revoke approvals after $235,000 exploit",
@@ -2648,7 +2676,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798336903.0,
 "tgtext": "Santa's verdict on crypto's 2026 is in.\n\nNice list: tokenized real-world assets nearly doubled this year to $39B. \nNaughty list: Every. Single. Hack.\n\nWhat's on your list?\n\nNews | Markets | YouTube",
 "title": "Santa's verdict on crypto's 2026 is in.",
@@ -2947,6 +2975,23 @@
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVmZDX3pOQjFwRlFUNW1YLW1FOF9fMGk5cU1HM01JZDZSVDAxV1FUSnhXanFaSGVQZlBmRTdTdVlRWko2RmtPYXh5VUxKMEpNQktRRGtkVlVQRjBWRnhIM21naklRYjROQ3E2aEwzNkh0ZUI4cURna3dMNldicmdMeTBIWTJYTUZUU1dvM0Z2R01UdklQSWtkRG1FN3RfdjIxY3lj0gGoAUFVX3lxTFAzV3BMYk1VV2RzR2ozb2xQM0M4VWJjbDM4em1wX2t6VzFXSU51aGc4Q1E1cWhaYnVGd2ZsNDl2ajJlS1ExMVlRZ1NXb0R6UFBaZTI4WkgweGFnX1hQeUpEMEtjZGtGSG4yem04VXJabEtOcTh4cXQ1Zk1URnlGYTBXMXdoWWRCcENFLVp5NnNSd3ZkdUtwdExHUmpGUkFPQnh3dHVaczVXUg?oc=5",
 "urls": []
 },
+"cd9c74eb4e08": {
+"coin": "",
+"src": "Business Today",
+"srcs": [
+"Benzinga",
+"Business Today",
+"Goa Chronicle",
+"The Economic Times",
+"The Financial Express"
+],
+"t": 1798355440.482768,
+"t0": 1798337267.0,
+"tgtext": "",
+"title": "Christmas heist: Hackers exploit Coinbase bug to drain $86 million, firm says customer funds safe",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNay0tM3ZjRHU3N2hzX2VVN1BMMHI0eVQ5T1daWi1LVGRZTFB2bVdsOENtSm1la2ppSUIzYTFhMEI0Q0Y2Q2hMbVZkbzM0bmVDOGZ2M0t4aEpFZFVBZXlsZVJoVmY3NXdLYkRSb0pxVzl1b0QtVEd2c2d6Q01QcVBWUWNKejFmblNBelRlcERrRGptQlRtVk1VRnN1SC00emh3cjk1UjFndXJybkJKS3UzN2llcTBGejJMRkhCa0MwbkxUZFRVc2hVd0stWGdLbG9qbTdPdDZ2UDhEaV96T0J5emJQUkpIeTg3N2Y1SHlZa9IB9AFBVV95cUxNZ3RyZEJweEo3TTQ5YmdJc1NqaExMMWhEN19tWmdGdy1MSkFzcTF2d1BoVHpUdlJ2NncxekhGTE1NZk9qRkRCMUx2OVhwVXBxbzRwbHRmN2x1ZnFyeWJtY0xnY3VaNGNxOUMyQXhhdFB4SFg1MFdZaUQ0SjVoWWRjbG5TWlVrMzlTclZ4ZlFuOHBZUnpmSXFkQUp4blBZSmNtQk5aQjhhMENCYno2dnh2SnNNa19Jd2piRm50RFBvbmgwMmg4dDBXeUxiUDhPdmN5TkpVUFl1WU1fVGJhYzhpLXpXanJfSWVWSHNZMWhCQzFVZTc3?oc=5",
+"urls": []
+},
 "d0bdd43152ed": {
 "coin": "",
 "src": "Bitcoin.com",
@@ -3203,7 +3248,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798340643.0,
 "tgtext": "\ud83d\udd25 NEW: Adam Back wants to let Bitcoiners choose when to ditch today's signatures.\n\nHis compromise adds an optional switch to opt out of the current ones as quantum-safe signatures come in.\n\nWould you flip it?\n\nNews | Markets | YouTube",
 "title": "Adam Back wants to let Bitcoiners choose when to ditch today's signatures.",
@@ -3630,7 +3675,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798354830.3185408,
+"t": 1798355440.482768,
 "t0": 1798347863.0,
 "tgtext": "\ud83d\udea8 BIG: Hackers stole over $10B in crypto this year, the most ever.\n\nThat's more than double 2025's $4.34B.\n\nSuspected North Korean hackers took nearly $8B of it in just 41 attacks.\n\nNews | Markets | YouTube",
 "title": "BIG: Hackers stole over $10B in crypto this year, the most ever.",
@@ -3655,97 +3700,45 @@
 },
 "movers": {},
 "probs": {
-"02a161176d33": 0.234,
 "0301a900b645": 0.213,
 "05f6510cf1cf": 0.067,
 "0d81c7dea32b": 0.151,
 "161df9d28145": 0.347,
-"169418d58185": 0.086,
+"208848401d0b": 0.866,
+"219cbce50222": 0.015,
 "2757277a1b20": 0.013,
 "300a371efc7c": 0.041,
 "4c115b9ece43": 0.075,
 "4e7e3a885a5d": 0.148,
+"4fe80c1c4131": 0.032,
 "50a4dcc6e9a3": 0.021,
 "513ea4efa4f0": 0.072,
 "5d90c91f449d": 0.049,
 "605fbacd6ff5": 0.021,
+"6549e8ac8f91": 0.411,
 "6a03a94ced3b": 0.048,
 "6b62ee7c49b1": 0.142,
 "78a18385c923": 0.049,
 "7a387fe253f6": 0.055,
 "7c53481c90f4": 0.02,
-"8827fabee652": 0.109,
 "8b2bdf3dbcfb": 0.056,
 "8d63ccc1f25f": 0.518,
 "8d66af807e1d": 0.042,
 "96186a8cb44a": 0.373,
-"975ef1d7d15c": 0.166,
-"a2634fad6b2c": 0.109,
+"b26d58fb95c5": 0.112,
 "b65828cfebdc": 0.073,
 "bbb9bc444bcd": 0.223,
-"c3ee14bea751": 0.029,
 "c6e7c145c697": 0.065,
-"c7c8fda75ef0": 0.204,
 "c849b4e2489a": 0.187,
+"cd9c74eb4e08": 0.462,
 "d1f462c9974a": 0.045,
 "db58d462eada": 0.048,
 "e2b747611971": 0.344,
+"e38a9803a7cd": 0.083,
 "f5f21087cb53": 0.085,
 "fed327e4ed7f": 0.56
 },
 "sent": [
-{
-"e": [
-"ant",
-"largest",
-"shorter"
-],
-"k": [],
-"t": 1798168866.9911907,
-"u": [
-"https://t.me/lookonchainchannel/11763"
-],
-"w": [
-"$12",
-"$44",
-"0xecc8",
-"285",
-"37m",
-"404",
-"56m",
-"ant",
-"his",
-"largest",
-"now",
-"short",
-"shorter"
-]
-},
-{
-"e": [
-"zec"
-],
-"k": [],
-"t": 1798182314.1101577,
-"u": [
-"https://t.me/lookonchainchannel/11764"
-],
-"w": [
-"56m",
-"again",
-"ago",
-"hours",
-"just",
-"long",
-"made",
-"previously",
-"smart",
-"trader",
-"went",
-"who",
-"zec"
-]
-},
 {
 "e": [],
 "k": [],
@@ -4208,71 +4201,92 @@
 "moved",
 "someone"
 ]
+},
+{
+"e": [
+"big",
+"nvidia"
+],
+"k": [],
+"t": 1798355137.031989,
+"u": [
+"https://t.me/cointelegraph/74137"
+],
+"w": [
+"$107",
+"big",
+"centers",
+"data",
+"nvidia",
+"pulled",
+"quarter",
+"single"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"208848401d0b",
+25,
+9,
+1
+],
+[
 "fed327e4ed7f",
 25,
-116,
+126,
 1
 ],
 [
 "8d63ccc1f25f",
 24,
-177,
+187,
+1
+],
+[
+"cd9c74eb4e08",
+69,
+303,
+9
+],
+[
+"6549e8ac8f91",
+16,
+11,
 1
 ],
 [
 "96186a8cb44a",
-25,
-257,
+24,
+267,
 1
 ],
 [
 "161df9d28145",
 10,
-58,
+68,
 1
 ],
 [
 "e2b747611971",
-3,
-236,
+2,
+247,
 1
-],
-[
-"02a161176d33",
-56,
-356,
-6
 ],
 [
 "bbb9bc444bcd",
 0,
-299,
+309,
 1
 ],
 [
 "0301a900b645",
 26,
-149,
-1
-],
-[
-"c7c8fda75ef0",
-0,
-358,
-1
-],
-[
-"c849b4e2489a",
-0,
-339,
+159,
 1
 ]
 ],
-"top_at": 1798354830.3185408
+"top_at": 1798355440.482768
 }
