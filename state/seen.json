@@ -348,10 +348,11 @@
 "src": "The Economic Times",
 "srcs": [
 "Bloomberg.com",
+"Investing.com",
 "The Economic Times",
 "The Straits Times"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798321345.0,
 "tgtext": "",
 "title": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange. Details here",
@@ -390,7 +391,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798318900.0,
 "tgtext": "\ud83d\udea8 UPDATE: There's now almost 8x more $ETH trying to leave staking than get in.\n\nLeaving takes over 22 days while getting in takes less than 3.\n\nEasier to check in than check out.\n\nNews | Markets | YouTube",
 "title": "There's now almost 8x more ETH trying to leave staking than get in.",
@@ -525,6 +526,19 @@
 "tgtext": "",
 "title": "Tokenized stocks surge 501% as SEC rethinks U.S. trading rules \u2013 Details",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObDY5aHN1RnBFMzkySFdSU1FTUmdLZjhvVXNDQ1NURWw1LUJ5bTdZVXl1dnBDbkZJc1FSUFg0VzdVSWtfaWFUSlRhWk03TktJaDM1dnpFc0ZIRU8tc2VHdW5aZFNta2hJczJLVTNTNzB2MnhvbXBJakp0QmQ2RW11d2JJYjZXYkRVRHFvZ1paai1RU2FEVGc?oc=5",
+"urls": []
+},
+"21f84955b6a8": {
+"coin": "",
+"src": "Limapagi",
+"srcs": [
+"Limapagi"
+],
+"t": 1798330798.2252104,
+"t0": 1798327080.0,
+"tgtext": "",
+"title": "Coinbase Confirms Christmas Day Exploit After Crypto Theft",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TGg5NjE2NElNdHpabExjdWdzcmYtRTZvQzlDcG1PdXVINkowTUx1bHVodVlhc0RPTEt3R1FLQS0xUG5FYWREeWxvWmVEcU84aEx6TDJwaE5JTG5ybll3dWJFWTRGR0pWU1Zxag?oc=5",
 "urls": []
 },
 "23f90afc505a": {
@@ -1012,7 +1026,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798322460.0,
 "tgtext": "\ud83c\uddef\ud83c\uddf5 BIG: Japan's yen stablecoin JPYC just pushed its Series B to about $41M.\n\nIt's already issued over $80M in about a year. The digital yen crowd is getting serious money.\n\nPegasus Tech Ventures is the new name on the cap table.\n\nNews | Markets | YouTube",
 "title": "BIG: Japan's yen stablecoin JPYC just pushed its Series B to about $41M.",
@@ -1262,19 +1276,6 @@
 "urls": [
 "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
 ]
-},
-"56016d27a5fd": {
-"coin": "",
-"src": "Cryptonews.net",
-"srcs": [
-"Cryptonews.net"
-],
-"t": 1798157516.352466,
-"t0": 1798144487.0,
-"tgtext": "",
-"title": "Crypto rally liquidates 63,643 traders in 24 hours",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMnpUQWFxSzY5YzZSYnV0eGIzOTZ0MENsdlRmQzNIMXc1VXV1eFFpZzZPQVFiVXJOdDdYTjhQLVhFRmJfU1Z3dEFIdkJ4QkJFM28tYmFrUlUyeDg?oc=5",
-"urls": []
 },
 "58545bf6ef55": {
 "coin": "tron",
@@ -1638,7 +1639,7 @@
 "srcs": [
 "The Economic Times"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798309922.0,
 "tgtext": "",
 "title": "Nvidia director sold $1.39 billion in stock before shares plunged 40%: How did Mark Stevens get the timing",
@@ -1806,7 +1807,7 @@
 "MedyaPress",
 "The Block"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798312196.0,
 "tgtext": "",
 "title": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
@@ -1956,7 +1957,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798326102.0,
 "tgtext": "\ud83d\udea8 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included.\n\nNews | Markets | YouTube",
 "title": "BIG: 1.77M BTC just moved out of quantum danger in 30 days.",
@@ -2527,29 +2528,13 @@
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yYkNKcWwtSnlObm1UbkRZU19wQ0c5WHBfZlB6V0UzUkZxZml3WHR5SlNoMHdKX29lQUlJWk5FZWJJejNGdXVIR3JRV2hnMDVjMVBvTHFob0hwcTBsQ25DTnBra2NfQVE1SWJFNXZHRldVeHBPMnQzcmpoa3A?oc=5",
 "urls": []
 },
-"b37e2db55309": {
-"coin": "",
-"src": "NewsCord",
-"srcs": [
-"CoinMarketCap",
-"Crypto News",
-"NewsCord",
-"grafa.com"
-],
-"t": 1798157825.4034257,
-"t0": 1798136411.0,
-"tgtext": "",
-"title": "Attacker Drains Estimated $3.2 Million From Butter Network Wallets Across Five Blockchains: 5 outlets compared",
-"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON2xWcUoxRDhuVFloQzZiempoYjh1YXlQaWpEaUMxNzVaeGI0TXNwUWdoa1FhR0FUWTgyc2R4SDhnbjNId3hyZ2pVX21PME9uRy1sWDFHN0xvV1VGWEd0dG1waG45bldPalV0TmhKSldQdW1qeGVBWE40VzVBdGN5LVZtR05XTnRvOG5UT2RiMEMxam9zeVlXS1lncFVnSUNleXpmM3NhYUkwTXNHVklKZzMtNlNyRkRSOVpTZzJGME1YNVMydkVma2VFQnpqaFFNdWQ5VGpLQVRZZ0ZMcTU0S1NQQlRqNjhUa2c?oc=5",
-"urls": []
-},
 "b4f1d6c67d2d": {
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798329910.0,
 "tgtext": "\ud83d\udd25 HUGE: Tesla just delivered its first Cybercab to a private buyer.\n\nIt has no steering wheel and no pedals.\n\nThe car drove itself to his house. The delivery guy was the delivery.\n\nNews | Markets | YouTube",
 "title": "HUGE: Tesla just delivered its first Cybercab to a private buyer.",
@@ -2811,7 +2796,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798311647.0,
 "tgtext": "\ud83d\udd25 JUST IN: Someone just moved 1,199 $BTC to Binance.\n\nThat's $58.7M from an unknown wallet. Probably nothing.\n\nNews | Markets | YouTube",
 "title": "Someone just moved 1,199 BTC to Binance.",
@@ -3380,7 +3365,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798330184.1461031,
+"t": 1798330798.2252104,
 "t0": 1798315372.0,
 "tgtext": "\ud83d\udea8 UPDATE: 2026 has wiped out $1.2 trillion from the crypto market.\n\nWith only 5 days left in the year, can we pull off a miracle?\n\nNews | Markets | YouTube",
 "title": "2026 has wiped out $1.2 trillion from the crypto market.",
@@ -3487,20 +3472,6 @@
 "tgtext": "",
 "title": "Ethereum ICO whale buys $30m worth of ETH after November selloff",
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2lDYlNCelZhQVdKNzRWYWg2Mkx2YTZLSGNiSjFYOTg2M3Z3X3ZZSUNrQmx1bjFUUk9wT04yd1ZlMFh5UjIwVElqcjE5cm44MlBERGNsN1UxZ2tvM0NidHNoOXlZcUkzaDNwbG53U2ZpQzZZUHowNjJ2eHJlMmdCa3pqTHhPTXg0LXlodw?oc=5",
-"urls": []
-},
-"f2c9998da57f": {
-"coin": "",
-"src": "Finance Magnates",
-"srcs": [
-"Finance Magnates",
-"TradingView"
-],
-"t": 1798157825.4034257,
-"t0": 1798136520.0,
-"tgtext": "",
-"title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2pWM3JpbWxZbGdyTWE4ZXBlSmp6QTdBak5fMDRPRWpJc216ZURadWVWaU40ZnJUdkM4TzAyczVULXp1UXpyazRzOFFCYzZPbzlKU2lobmxyenVIOUtENmNlbkgyZlppQWxMdlhBUmxjdFJSTVJ1ZVo0d09PZ2FZbjZYM2FObUx6WUIxV1VKZ09zZXEtRkFncjA3VXdYVUhuQUVRV1ZMM090NHlIaWI5TnAtSmM1b2VPR0hzbA?oc=5",
 "urls": []
 },
 "f38bff94e4cc": {
@@ -3661,30 +3632,31 @@
 "movers": {},
 "probs": {
 "01b56f00fac3": 0.031,
-"14b1f6adf9d9": 0.184,
+"044b78960d3e": 0.044,
+"14b1f6adf9d9": 0.136,
 "1a92bafd2cb7": 0.643,
 "1d271118e42d": 0.06,
-"2ea78e790bfe": 0.201,
+"21f84955b6a8": 0.168,
 "3153adefa4e9": 0.086,
 "40ad115271a5": 0.143,
 "46403fe18ff4": 0.027,
 "514b6e755c5a": 0.049,
-"54f642a50306": 0.041,
+"54f642a50306": 0.052,
 "5c4e249d3659": 0.052,
 "5efd9fdde192": 0.082,
 "65796692ac13": 0.066,
 "69d2553bb2c1": 0.16,
-"72ade3b2430a": 0.354,
+"72ade3b2430a": 0.279,
 "7d070dd5ba97": 0.027,
 "7e4546fb1203": 0.539,
 "7f37130a1731": 0.088,
 "9e18b4172f17": 0.04,
 "abab842c3694": 0.057,
 "b12e8ea3748e": 0.042,
-"b4f1d6c67d2d": 0.422,
+"b4f1d6c67d2d": 0.346,
 "c333a05de79c": 0.566,
 "d72b3a08000a": 0.037,
-"ddee1cc6e1c4": 0.051,
+"ddee1cc6e1c4": 0.028,
 "e09593fd715b": 0.115,
 "e3466f88ffba": 0.064,
 "ec917d281b57": 0.632,
@@ -4214,64 +4186,64 @@
 "top": [
 [
 "1a92bafd2cb7",
-9,
-188,
+8,
+198,
 1
 ],
 [
 "ec917d281b57",
-2,
-247,
+0,
+257,
 1
 ],
 [
 "c333a05de79c",
-1,
-309,
+0,
+319,
 1
 ],
 [
 "7e4546fb1203",
 10,
-68,
+78,
 1
 ],
 [
 "b4f1d6c67d2d",
 18,
-5,
+15,
 1
 ],
 [
 "72ade3b2430a",
-60,
-300,
+58,
+310,
 3
 ],
 [
-"2ea78e790bfe",
-46,
-357,
-3
-],
-[
-"14b1f6adf9d9",
-63,
-147,
-3
+"21f84955b6a8",
+43,
+62,
+1
 ],
 [
 "69d2553bb2c1",
-14,
-338,
+13,
+348,
 1
 ],
 [
 "40ad115271a5",
 16,
-129,
+139,
 1
+],
+[
+"14b1f6adf9d9",
+73,
+158,
+4
 ]
 ],
-"top_at": 1798330184.1461031
+"top_at": 1798330798.2252104
 }
