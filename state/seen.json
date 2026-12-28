@@ -2,10 +2,6 @@
 "hacks": {},
 "init": true,
 "log": [
-1798380018.8729181,
-1798380649.3735332,
-1798387525.425964,
-1798402425.892228,
 1798442528.4668307,
 1798450882.96938,
 1798450882.96938,
@@ -15,7 +11,8 @@
 1798463104.9548452,
 1798463411.9642706,
 1798464326.7612154,
-1798465130.303965
+1798465130.303965,
+1798493299.0017023
 ],
 "menu": {
 "01d63873258c": {
@@ -208,7 +205,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1798492989.3891335,
+"t": 1798493299.0017023,
 "t0": 1798471723.0,
 "tgtext": "",
 "title": "Several killed, over 60 injured as police disperse Hasina supporters in Bangladesh",
@@ -339,6 +336,23 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzlwNzZLZjl0Qi14a2s3b2RhMzgyMGd1dXlaZWhtM1BaUk4wTWRhYjZjTm9NNkltMll2R3lvVklqNjl2d1FvRzBmeE90czA5d196dUJVUDBscjFNSXRXMlY5WmczazRIaURBS0NoRG9VdG1TejVIZVNENjVCajJfeGJib1ZMVHFWbjRiRDRva0oycjFtM0NGS2NINU4xSmpScS1Ud3pJY1BlWkN6Z2RZQm5ZdThob0Y1bW93MlBFeDFKQTJh?oc=5",
 "urls": [
 "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"1804263bf15c": {
+"coin": "bitcoin",
+"src": "CryptoSlate",
+"srcs": [
+"Bitcoin Magazine",
+"CryptoSlate"
+],
+"t": 1798493603.9477527,
+"t0": 1798479360.0,
+"tgtext": "",
+"title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
+"url": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
+"urls": [
+"https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+"https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/"
 ]
 },
 "1972334befb2": {
@@ -482,7 +496,7 @@
 "Barron's",
 "WSJ"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798472640.0,
 "tgtext": "",
 "title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
@@ -848,7 +862,7 @@
 "srcs": [
 "Pluang"
 ],
-"t": 1798491455.5435808,
+"t": 1798493603.9477527,
 "t0": 1798484368.0,
 "tgtext": "",
 "title": "BitMart liquidators report unauthorized crypto ...",
@@ -1411,9 +1425,10 @@
 "src": "Crypto Briefing",
 "srcs": [
 "Cointelegraph",
-"Crypto Briefing"
+"Crypto Briefing",
+"TradingView"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798491372.0,
 "tgtext": "",
 "title": "Aave DAO votes to spend up to 39,639 ETH on Kelp exploit bad debt",
@@ -1643,7 +1658,7 @@
 "CryptoSlate",
 "The Block"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798473508.0,
 "tgtext": "",
 "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
@@ -1689,7 +1704,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798474993.0,
 "tgtext": "\ud83d\udea8 UPDATE: Bernie Sanders questions Sam Altman\u2019s reported doomsday preparations, his off-grid power and emergency upgrades.\n\nHe asks, \"What do they know that we don\u2019t know?\"\n\nNews | Markets | YouTube",
 "title": "Bernie Sanders questions Sam Altman\u2019s reported doomsday preparations, his off-grid power and emergency upgrades.",
@@ -1721,25 +1736,6 @@
 "title": "REGULATION: South Korea plans to write cross-border stablecoin payments into its FX law in late 2027.",
 "url": "https://t.me/cointelegraph/74117",
 "urls": []
-},
-"9076ebac4ed0": {
-"coin": "",
-"src": "The Block",
-"srcs": [
-"BleepingComputer",
-"CryptoRank",
-"Howl.link",
-"ShiftDelete.Net",
-"Tech Build Africa"
-],
-"t": 1798320478.9677863,
-"t0": 1798299154.0,
-"tgtext": "",
-"title": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
-"url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-"urls": [
-"https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-]
 },
 "9149d3ee71f3": {
 "coin": "",
@@ -1883,7 +1879,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798480257.0,
 "tgtext": "Dragonfly\u2019s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC\n\nDragonfly managing partner Haseeb Qureshi predicts that the post-quantum transition will force the crypto industry to make difficult trade-offs between security and decentralization. Bitcoin could face its biggest internal dispute since the block size wars over whether to freeze Satoshi Nakamoto\u2019s coins. He expects BTC to reach $80,000 by the end of 2027, with altcoins significantly outperforming BTC and both ZEC and PRL more than doubling against BTC. Most blockchains, including Bitcoin, are expected to be ready for opt-in post-quantum key migrations by Q2, followed by Ethereum in Q3.\n\nQureshi also expects DeFi consolidation to accelerate, Binance to remain the leading exchange despite further market share losses, and RWAs to account for 66% of perpetual DEX trading volume. Formal verification will become a minimum security requirement for on-chain applications. Venice is projected to exceed an $800 million annualized revenue run rate, while crypto card payment volume will double and Rain\u2019s revenue will triple.\n\nOf Qureshi\u2019s 32 predictions for 2026, he assessed 21 as correct, seven as incorrect, and four as inconclusive, representing a 75% accuracy rate among assessable predictions. He disclosed that Dragonfly has invested in several of the projects mentioned. \u2014 link",
 "title": "Dragonfly\u2019s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC",
@@ -2229,7 +2225,7 @@
 "FXStreet",
 "TradingNEWS"
 ],
-"t": 1798492989.3891335,
+"t": 1798493299.0017023,
 "t0": 1798482205.0,
 "tgtext": "",
 "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue",
@@ -2476,7 +2472,7 @@
 "srcs": [
 "unchainedcrypto.com"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798487100.0,
 "tgtext": "",
 "title": "Kain Warwick Says Arbitrum\u2019s April Freeze Spurred Synthetix to Act After the Binance Hack",
@@ -2576,16 +2572,17 @@
 },
 "d2ddd946157d": {
 "coin": "bitcoin",
-"src": "PrimeXBT",
+"src": "TradingNEWS",
 "srcs": [
 "Decrypt",
-"PrimeXBT"
+"PrimeXBT",
+"TradingNEWS"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798477325.0,
 "tgtext": "",
-"title": "Fidelity\u2019s Bitcoin Fund Receives 2,607 BTC as Price Drops Below $48,000",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR245eHNDNWd0RF9kT1pSano1RHBNS2hmLVpoYmtYaWp6MWIwWDRkejVZdFdwNDVRTk5QWWt6amgwY0d5NC1JTzhJeXhlT0dlYU04aHFRc25EaHo2V2t3S1dhRm1pTXFsOHBvaE90dUVzeXhIYm80TVBtV2ZaemM4Q3E3dy1CdGl5N2hFV2tBMVdnQTFoelNQelpB?oc=5",
+"title": "Bitcoin Price Forecast \u2014 BTC-USD ($48,537) $55,000 Upside Target on Mt. Gox Transfer and $281.7M ETF Inflow",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGVrcUVpWlV4clczZTZ1NnU0MjJOYnZmcjZNVzc3WV9VZmx3Ry1RRzBCTTk5TllJbzFDS205NWp3R3BQQnVscmlwOVRiWkZOVGQ0ZnpyTFB5d2FZS3RiUWItX01RWXBoZ1c1QzFlLV90cWNxNjVkdzlqM3NRQjBEaVd5V3ZKSjJPQWJ2SGtERm11WHY2ZE91UGlQMHhEZHRJZWpTUE5oWExqMHpETDhXVW5MQjRqSjBtbDc0?oc=5",
 "urls": [
 "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
 ]
@@ -3072,7 +3069,7 @@
 "Bitcoin Magazine",
 "CryptoRank"
 ],
-"t": 1798492989.3891335,
+"t": 1798493603.9477527,
 "t0": 1798473821.0,
 "tgtext": "",
 "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
@@ -3175,76 +3172,34 @@
 "4b07e0f25429": 0.032,
 "4face8207173": 0.017,
 "558fc2c559da": 0.045,
-"580dc89f1bba": 0.032,
+"580dc89f1bba": 0.018,
+"5f1bd9dabb89": 0.062,
 "61d647ceaf7d": 0.029,
-"6533365b29b9": 0.051,
-"6df80f30a1b2": 0.191,
+"6df80f30a1b2": 0.435,
 "703ae9237289": 0.008,
 "7f7f99f9894d": 0.008,
 "80a41db04831": 0.01,
 "8244506b2b5f": 0.016,
-"880053f4825e": 0.115,
 "974a829732a7": 0.023,
 "a8c8660ff9eb": 0.034,
 "a9436daa02db": 0.026,
 "acf62fa7bc8e": 0.021,
-"b76df2f01182": 0.095,
+"b76df2f01182": 0.053,
 "c324e6eb0138": 0.033,
 "c9418029c0b0": 0.128,
 "d159762f9273": 0.04,
-"d2ddd946157d": 0.085,
+"d2ddd946157d": 0.155,
 "d8354c748c96": 0.028,
-"dd349d072b4a": 0.038,
+"e50289d78aa6": 0.026,
 "e563720fb718": 0.012,
+"ebe9a2d59fb4": 0.017,
 "ee9687020a39": 0.024,
-"f77405e2c4a7": 0.027,
+"f77405e2c4a7": 0.034,
 "fa8ff74faca2": 0.079,
 "fc51ab6a58fe": 0.011,
-"ff7fc3494353": 0.023
+"ff7fc3494353": 0.013
 },
 "sent": [
-{
-"e": [
-"chinese"
-],
-"k": [
-"hack"
-],
-"t": 1798300570.3791537,
-"u": [
-"https://t.me/WatcherGuru/16975"
-],
-"w": [
-"chinese",
-"cyberattack",
-"firms",
-"hackers",
-"hit",
-"millions",
-"payment",
-"steal",
-"yuan"
-]
-},
-{
-"e": [
-"binance",
-"someone"
-],
-"k": [],
-"t": 1798311795.1508274,
-"u": [
-"https://t.me/cointelegraph/74120"
-],
-"w": [
-"199",
-"binance",
-"btc",
-"just",
-"moved",
-"someone"
-]
-},
 {
 "e": [
 "big",
@@ -4356,71 +4311,98 @@
 "ethereum",
 "price"
 ]
+},
+{
+"e": [
+"aave",
+"kelp"
+],
+"k": [
+"hack"
+],
+"t": 1798493299.0017023,
+"u": [
+"https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://news.google.com/rss/articles/CBMixgFBVV95cUxONVlQejBrUkVTaUs1UU5BMTdVZFhpWVBNcVJaOEhHX000bTVSQzJkaGVkMGxwdjJSaEZoOUwwems3Tjc1SG55aXpNRTUwOGhtb1d6MEhKbGpJVXRKZUx2dHJNR0MxYUtqTXVGaGtONHNoNHZfTFJxSmVzWkdSdWJfdjBKQ05EYTNIZmtvMWRLN2N0SkpObDNiQ1R2a0dEaVNZYjRGT2xJRzh4aTl5NnVkSVRrNXJrdmI0OWhMczRyc1JBWG5IV1E?oc=5",
+"https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMDBHRTRwVjlCcDhHRXlwTGNSNDh3V012NmJzQzgwbWM5SFZneGQ1QVpDSmlWTnFxbHc2QWtkRGx4SUtGRkxta24wRlJYc2dRSkhFYzFsMEZsR0FHVjZWS09SMjlBVVhDRmFMVTlMcHNnU1gzV0E?oc=5"
+],
+"w": [
+"639",
+"aave",
+"bad",
+"dao",
+"debt",
+"eth",
+"exploit",
+"kelp",
+"spend",
+"votes"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"9b1b97a3295e",
-6,
-212,
-1
+"6df80f30a1b2",
+69,
+37,
+3
 ],
 [
-"6df80f30a1b2",
-59,
-27,
-2
+"9b1b97a3295e",
+5,
+222,
+1
 ],
 [
 "8c3467bac28b",
 0,
-300,
+310,
 1
 ],
 [
-"0f9e5312b01e",
-0,
-354,
-1
+"d2ddd946157d",
+46,
+271,
+3
 ],
 [
 "c9418029c0b0",
 55,
-98,
+108,
 1
 ],
 [
 "880053f4825e",
-7,
-325,
+6,
+335,
 2
 ],
 [
 "243d7dbf57c0",
-54,
-339,
+53,
+349,
 3
-],
-[
-"b76df2f01182",
-20,
-180,
-2
-],
-[
-"d2ddd946157d",
-18,
-261,
-2
 ],
 [
 "fa8ff74faca2",
-51,
-319,
+50,
+330,
 3
+],
+[
+"1804263bf15c",
+25,
+237,
+2
+],
+[
+"3f7a59ae129f",
+25,
+154,
+1
 ]
 ],
-"top_at": 1798492989.3891335
+"top_at": 1798493603.9477527
 }
