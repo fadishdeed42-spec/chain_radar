@@ -95,7 +95,7 @@
 "srcs": [
 "TheStreet"
 ],
-"t": 1798500671.7784529,
+"t": 1798501286.1114929,
 "t0": 1798483200.0,
 "tgtext": "",
 "title": "Mysterious trader sees 934% return on Trump\u2019s Cuba strike",
@@ -247,7 +247,7 @@
 "srcs": [
 "American Banker"
 ],
-"t": 1798495757.6680274,
+"t": 1798501594.3500824,
 "t0": 1798485093.0,
 "tgtext": "",
 "title": "Coinbase hack part of $10 billion crypto theft surge in 2026",
@@ -486,7 +486,7 @@
 "srcs": [
 "Decrypt"
 ],
-"t": 1798500976.747846,
+"t": 1798501286.1114929,
 "t0": 1798480247.0,
 "tgtext": "",
 "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
@@ -978,7 +978,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798492485.0,
 "tgtext": "",
 "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -1027,7 +1027,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798483516.0,
 "tgtext": "",
 "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -1155,7 +1155,7 @@
 "srcs": [
 "FinanceFeeds"
 ],
-"t": 1798500671.7784529,
+"t": 1798501594.3500824,
 "t0": 1798482480.0,
 "tgtext": "",
 "title": "GOPAX Reopens Crypto Trading After 52-Day Shutdown as $164 Million Equity Deficit Threatens Regulatory Compliance",
@@ -1282,7 +1282,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798493088.0,
 "tgtext": "",
 "title": "Ethereum Price Outlook Ahead of ETH 3.0 as Developers Launch New Testnet",
@@ -1442,15 +1442,17 @@
 },
 "6df80f30a1b2": {
 "coin": "ethereum",
-"src": "Cointelegraph",
+"src": "Crypto Briefing",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"Crypto Briefing",
+"Cryptonews.net"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798491372.0,
 "tgtext": "",
-"title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-"url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"title": "Aave DAO votes to spend up to 39,639 ETH on Kelp exploit bad debt",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMDBHRTRwVjlCcDhHRXlwTGNSNDh3V012NmJzQzgwbWM5SFZneGQ1QVpDSmlWTnFxbHc2QWtkRGx4SUtGRkxta24wRlJYc2dRSkhFYzFsMEZsR0FHVjZWS09SMjlBVVhDRmFMVTlMcHNnU1gzV0E?oc=5",
 "urls": [
 "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
@@ -1495,6 +1497,21 @@
 "title": "Asia\u2019s Weekly TOP10 Crypto News",
 "url": "https://t.me/wublockchainenglish/27283",
 "urls": []
+},
+"7090876fc520": {
+"coin": "bitcoin",
+"src": "CryptoSlate",
+"srcs": [
+"CryptoSlate"
+],
+"t": 1798501286.1114929,
+"t0": 1798488262.0,
+"tgtext": "",
+"title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
+"url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+"urls": [
+"https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
+]
 },
 "71f58465108c": {
 "coin": "ethereum",
@@ -1565,7 +1582,7 @@
 "srcs": [
 "\u6df1\u6f6eTechFlow"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798495519.0,
 "tgtext": "",
 "title": "$313 million liquidated across the entire market in the past 24 hours, with ETH liquidations exceeding $100 million",
@@ -1897,7 +1914,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798480257.0,
 "tgtext": "Dragonfly\u2019s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC\n\nDragonfly managing partner Haseeb Qureshi predicts that the post-quantum transition will force the crypto industry to make difficult trade-offs between security and decentralization. Bitcoin could face its biggest internal dispute since the block size wars over whether to freeze Satoshi Nakamoto\u2019s coins. He expects BTC to reach $80,000 by the end of 2027, with altcoins significantly outperforming BTC and both ZEC and PRL more than doubling against BTC. Most blockchains, including Bitcoin, are expected to be ready for opt-in post-quantum key migrations by Q2, followed by Ethereum in Q3.\n\nQureshi also expects DeFi consolidation to accelerate, Binance to remain the leading exchange despite further market share losses, and RWAs to account for 66% of perpetual DEX trading volume. Formal verification will become a minimum security requirement for on-chain applications. Venice is projected to exceed an $800 million annualized revenue run rate, while crypto card payment volume will double and Rain\u2019s revenue will triple.\n\nOf Qureshi\u2019s 32 predictions for 2026, he assessed 21 as correct, seven as incorrect, and four as inconclusive, representing a 75% accuracy rate among assessable predictions. He disclosed that Dragonfly has invested in several of the projects mentioned. \u2014 link",
 "title": "Dragonfly\u2019s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC",
@@ -2230,7 +2247,7 @@
 "FXStreet",
 "TradingNEWS"
 ],
-"t": 1798500976.747846,
+"t": 1798501594.3500824,
 "t0": 1798482205.0,
 "tgtext": "",
 "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue",
@@ -2477,7 +2494,7 @@
 "srcs": [
 "Crypto Headlines"
 ],
-"t": 1798500976.747846,
+"t": 1798501286.1114929,
 "t0": 1798480471.0,
 "tgtext": "\ud83c\udf84 \u0423\u043f\u0440\u0430\u0432\u043b\u044f\u044e\u0449\u0438\u0439 \u043f\u0430\u0440\u0442\u043d\u0435\u0440 Dragonfly \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u0438\u0440\u0443\u0435\u0442 \u0440\u043e\u0441\u0442 \u0411\u0438\u0442\u043a\u043e\u0438\u043d\u0430 \u0434\u043e $80,000 \u043a \u043a\u043e\u043d\u0446\u0443 2027 \u0433\u043e\u0434\u0430 (X)\n\n\u0414\u0440\u0443\u0433\u0438\u0435 \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u044b:\n\n\u279f \u0410\u043b\u044c\u0442\u043a\u043e\u0438\u043d\u044b \u0437\u043d\u0430\u0447\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u043e\u0431\u0433\u043e\u043d\u044f\u0442 BTC \u043f\u043e \u0434\u043e\u0445\u043e\u0434\u043d\u043e\u0441\u0442\u0438. Zcash (ZEC) \u0438 Pearl (PEARL) \u0432\u044b\u0440\u0430\u0441\u0442\u0443\u0442 \u0431\u043e\u043b\u0435\u0435 \u0447\u0435\u043c \u0432\u0434\u0432\u043e\u0435 \u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0435\u043b\u044c\u043d\u043e BTC.\n\n\u279f \u041a\u0440\u0443\u043f\u043d\u0435\u0439\u0448\u0438\u0439 \u0440\u0430\u0441\u043a\u043e\u043b \u0432 \u0411\u0438\u0442\u043a\u043e\u0438\u043d-\u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0435 \u0441\u043e \u0432\u0440\u0435\u043c\u0435\u043d \u0432\u043e\u0439\u043d\u044b \u0437\u0430 \u0440\u0430\u0437\u043c\u0435\u0440 \u0431\u043b\u043e\u043a\u0430: \u0431\u0438\u0437\u043d\u0435\u0441 \u0438 \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u0447\u0438\u043a\u0438 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u0430\u0442 \u0437\u0430\u043c\u043e\u0440\u043e\u0437\u043a\u0443 \u043c\u043e\u043d\u0435\u0442 \u0421\u0430\u0442\u043e\u0448\u0438, \u0430 \u0440\u044f\u0434\u043e\u0432\u044b\u0435 \u0443\u0447\u0430\u0441\u0442\u043d\u0438\u043a\u0438 \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 \u0432\u044b\u0441\u0442\u0443\u043f\u044f\u0442 \u043f\u0440\u043e\u0442\u0438\u0432.\n\n\u279f \u0411\u043e\u043b\u044c\u0448\u0438\u043d\u0441\u0442\u0432\u043e \u0431\u043b\u043e\u043a\u0447\u0435\u0439\u043d\u043e\u0432 \u043d\u0430\u0447\u043d\u0443\u0442 \u043f\u0435\u0440\u0435\u0445\u043e\u0434 \u043d\u0430 \u043f\u043e\u0441\u0442\u043a\u0432\u0430\u043d\u0442\u043e\u0432\u044b\u0435 \u043a\u043b\u044e\u0447\u0438 \u0432\u043e \u0432\u0442\u043e\u0440\u043e\u043c \u043a\u0432\u0430\u0440\u0442\u0430\u043b\u0435, Ethereum \u2013 \u0432 \u0442\u0440\u0435\u0442\u044c\u0435\u043c.\n\n\u279f \u041a\u0430\u043a \u043c\u0438\u043d\u0438\u043c\u0443\u043c \u043e\u0434\u0438\u043d \u043a\u0440\u0443\u043f\u043d\u044b\u0439 \u043a\u0440\u0438\u043f\u0442\u043e\u043f\u0440\u043e\u0435\u043a\u0442 \u043e\u0442\u043a\u0430\u0436\u0435\u0442\u0441\u044f \u043e\u0442 \u043f\u043b\u0430\u043d\u043e\u0432 \u043f\u043e \u0434\u0435\u0446\u0435\u043d\u0442\u0440\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0438.\n\n\u279f \u041c\u0430\u0441\u0441\u043e\u0432\u043e\u0435 \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u0435 \u043d\u0435\u0431\u043e\u043b\u044c\u0448\u0438\u0445 DeFi-\u043f\u0440\u043e\u0442\u043e\u043a\u043e\u043b\u043e\u0432 \u043d\u0430 \u0444\u043e\u043d\u0435 \u0440\u043e\u0441\u0442\u0430 \u0447\u0438\u0441\u043b\u0430 \u0432\u0437\u043b\u043e\u043c\u043e\u0432 \u0441 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435\u043c \u0418\u0418.\n\n\u279f Binance \u0441\u043e\u0445\u0440\u0430\u043d\u0438\u0442 \u043b\u0438\u0434\u0435\u0440\u0441\u0442\u0432\u043e, \u043d\u043e \u043f\u043e\u0442\u0435\u0440\u044f\u0435\u0442 \u0447\u0430\u0441\u0442\u044c \u0440\u044b\u043d\u043e\u0447\u043d\u043e\u0439 \u0434\u043e\u043b\u0438.\n\n\u279f \u041d\u0430 RWA \u043f\u0440\u0438\u0434\u0435\u0442\u0441\u044f 66% \u043e\u0431\u044a\u0435\u043c\u0430 \u0442\u043e\u0440\u0433\u043e\u0432 \u043d\u0430 \u0434\u0435\u0446\u0435\u043d\u0442\u0440\u0430\u043b\u0438\u0437\u043e\u0432\u0430\u043d\u043d\u044b\u0445 \u0431\u0438\u0440\u0436\u0430\u0445.\n\n\u279f \u0420\u044b\u043d\u043a\u0438 \u043f\u0440\u0435\u0434\u0441\u043a\u0430\u0437\u0430\u043d\u0438\u0439 \u043e\u0431\u043d\u043e\u0432\u044f\u0442 \u0440\u0435\u043a\u043e\u0440\u0434\u044b, \u0430 Polymarket \u043e\u0442\u0432\u043e\u044e\u0435\u0442 \u0447\u0430\u0441\u0442\u044c \u0440\u044b\u043d\u043e\u0447\u043d\u043e\u0439 \u0434\u043e\u043b\u0438 Kalshi.\n\n\u279f \u0413\u043e\u0434\u043e\u0432\u043e\u0439 \u043e\u0431\u044a\u0435\u043c \u0442\u043e\u0440\u0433\u043e\u0432 \u043c\u0435\u043c\u043a\u043e\u0438\u043d\u0430\u043c\u0438 \u043e\u043f\u0443\u0441\u0442\u0438\u0442\u0441\u044f \u043d\u0438\u0436\u0435 $500 \u043c\u043b\u0440\u0434.\n\nP.S. \u0413\u043e\u0434 \u043d\u0430\u0437\u0430\u0434 \u041a\u0443\u0440\u0435\u0448\u0438 \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u0438\u0440\u043e\u0432\u0430\u043b \u0440\u043e\u0441\u0442 BTC \u0432\u044b\u0448\u0435 $150,000 \u043a \u043a\u043e\u043d\u0446\u0443 2026 \u0433\u043e\u0434\u0430. Dragonfly \u2013 \u043e\u0434\u043d\u0430 \u0438\u0437 \u043a\u0440\u0443\u043f\u043d\u0435\u0439\u0448\u0438\u0445 \u0432\u0435\u043d\u0447\u0443\u0440\u043d\u044b\u0445 \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0439 \u0432 \u043a\u0440\u0438\u043f\u0442\u043e\u0438\u043d\u0434\u0443\u0441\u0442\u0440\u0438\u0438 \u0441 \u0430\u043a\u0442\u0438\u0432\u0430\u043c\u0438 \u043f\u043e\u0434 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435\u043c \u043e\u043a\u043e\u043b\u043e $4 \u043c\u043b\u0440\u0434. \u0412 \u0444\u0435\u0432\u0440\u0430\u043b\u0435 2026 \u0433\u043e\u0434\u0430 \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u044f \u043f\u0440\u0438\u0432\u043b\u0435\u043a\u043b\u0430 $650 \u043c\u043b\u043d \u0434\u043b\u044f \u0441\u0432\u043e\u0435\u0433\u043e \u0447\u0435\u0442\u0432\u0435\u0440\u0442\u043e\u0433\u043e \u0444\u043e\u043d\u0434\u0430.\n\nCrypto Headlines",
 "title": "\u0423\u043f\u0440\u0430\u0432\u043b\u044f\u044e\u0449\u0438\u0439 \u043f\u0430\u0440\u0442\u043d\u0435\u0440 Dragonfly \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u0438\u0440\u0443\u0435\u0442 \u0440\u043e\u0441\u0442 \u0411\u0438\u0442\u043a\u043e\u0438\u043d\u0430 \u0434\u043e $80,000 \u043a \u043a\u043e\u043d\u0446\u0443 2027 \u0433\u043e\u0434\u0430 (X)",
@@ -2490,7 +2507,7 @@
 "srcs": [
 "unchainedcrypto.com"
 ],
-"t": 1798500671.7784529,
+"t": 1798501594.3500824,
 "t0": 1798487100.0,
 "tgtext": "",
 "title": "Kain Warwick Says Arbitrum\u2019s April Freeze Spurred Synthetix to Act After the Binance Hack",
@@ -3201,46 +3218,46 @@
 },
 "movers": {},
 "probs": {
+"03fc940baf8a": 0.055,
 "04cc585d2c00": 0.014,
-"1ce312d24db3": 0.037,
+"14f900e4a252": 0.123,
 "26dc913d8d16": 0.053,
 "2c18631bba66": 0.008,
+"3f7a59ae129f": 0.042,
 "42f405c840dc": 0.005,
-"45e2f3e8332f": 0.014,
 "498a5a94a727": 0.067,
 "49c6eafaa5d6": 0.036,
-"4aa99801bcdf": 0.06,
-"4face8207173": 0.021,
-"558fc2c559da": 0.026,
+"4b07e0f25429": 0.04,
+"53dd229130c3": 0.034,
+"540bdb7d6f76": 0.023,
 "580dc89f1bba": 0.018,
 "5f1bd9dabb89": 0.062,
 "61d647ceaf7d": 0.029,
-"6df80f30a1b2": 0.146,
-"703ae9237289": 0.01,
+"6df80f30a1b2": 0.407,
 "7090876fc520": 0.047,
+"73d685325f74": 0.03,
 "770a104d20de": 0.177,
 "78f7a83e386d": 0.036,
+"7ce3655fc24e": 0.031,
+"7e742dc5bb89": 0.031,
 "7f7f99f9894d": 0.008,
 "80a41db04831": 0.01,
-"8244506b2b5f": 0.016,
+"8244506b2b5f": 0.02,
 "82ff798d114b": 0.021,
-"974a829732a7": 0.028,
 "982fbfec4ddc": 0.016,
 "9b1b97a3295e": 0.269,
-"a8c8660ff9eb": 0.042,
 "acf62fa7bc8e": 0.021,
 "b76df2f01182": 0.066,
-"c4429044043b": 0.032,
-"c8ff0a86ea6f": 0.054,
-"cc052fb289f3": 0.092,
-"d159762f9273": 0.022,
-"d6b4af8c2044": 0.008,
-"d8354c748c96": 0.028,
-"e563720fb718": 0.016,
+"c324e6eb0138": 0.033,
+"c9418029c0b0": 0.182,
+"d159762f9273": 0.028,
+"d8354c748c96": 0.035,
+"e50289d78aa6": 0.026,
 "ebe9a2d59fb4": 0.017,
 "ee9687020a39": 0.016,
 "fc51ab6a58fe": 0.011,
-"fd97acf4c078": 0.021
+"fd97acf4c078": 0.021,
+"ff7fc3494353": 0.013
 },
 "sent": [
 {
@@ -4387,65 +4404,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"6df80f30a1b2",
+61,
+170,
+3
+],
+[
 "9b1b97a3295e",
 0,
-345,
+356,
+1
+],
+[
+"c9418029c0b0",
+47,
+242,
 1
 ],
 [
 "770a104d20de",
 31,
-91,
+101,
 1
 ],
 [
-"6df80f30a1b2",
-41,
-160,
-1
-],
-[
-"cc052fb289f3",
-31,
-128,
+"14f900e4a252",
+43,
+275,
 1
 ],
 [
 "498a5a94a727",
 35,
-142,
+152,
 1
 ],
 [
 "b76df2f01182",
-3,
-313,
+1,
+323,
 2
 ],
 [
 "5f1bd9dabb89",
 10,
-131,
+142,
 1
 ],
 [
 "4aa99801bcdf",
 0,
-291,
+301,
 1
 ],
 [
-"c8ff0a86ea6f",
+"558fc2c559da",
 0,
-342,
-1
-],
-[
-"26dc913d8d16",
-0,
-345,
+319,
 1
 ]
 ],
-"top_at": 1798500976.747846
+"top_at": 1798501594.3500824
 }
