@@ -42,7 +42,7 @@
 "srcs": [
 "Denver Gazette"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798579798.0,
 "tgtext": "",
 "title": "North Korea accused of stealing almost $7B in crypto assets",
@@ -309,9 +309,10 @@
 "coin": "bitcoin",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"PrimeXBT"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798582363.0,
 "tgtext": "",
 "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
@@ -578,7 +579,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798578613.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Federal judge says President Trump is likely violating the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month.",
@@ -971,7 +972,7 @@
 "Decrypt",
 "Oninvest"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798564920.0,
 "tgtext": "",
 "title": "BTIG lowered its price target for Coinbase shares by nearly a third following the crypto exchange's hack",
@@ -1375,19 +1376,6 @@
 "url": "https://t.me/cointelegraph/74160",
 "urls": []
 },
-"57ad91a67b12": {
-"coin": "",
-"src": "Watcher.Guru",
-"srcs": [
-"Watcher.Guru"
-],
-"t": 1798413085.053542,
-"t0": 1798391655.0,
-"tgtext": "JUST IN: \ud83c\uddea\ud83c\uddfa Europe's second-largest telecom company 'Vodafone' hit by cyberattack.\n\n@WatcherGuru",
-"title": "\ud83c\uddea\ud83c\uddfa Europe's second-largest telecom company 'Vodafone' hit by cyberattack.",
-"url": "https://t.me/WatcherGuru/16978",
-"urls": []
-},
 "591eda528093": {
 "coin": "",
 "src": "Bitcoin Magazine",
@@ -1472,7 +1460,7 @@
 "Bitcoinist.com",
 "PrimeXBT"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798571629.0,
 "tgtext": "",
 "title": "Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse | Bitcoinist.com",
@@ -2044,7 +2032,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798570466.0,
 "tgtext": "",
 "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency \u2018acted unlawfully\u2019",
@@ -2510,7 +2498,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798579513.0,
 "tgtext": "",
 "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
@@ -2685,7 +2673,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798585642.7312202,
+"t": 1798586252.260347,
 "t0": 1798566761.0,
 "tgtext": "U.S. Federal Court Stays CFTC Approvals for Stock Perpetuals on Kalshi, Bitnomial and Coinbase Derivatives\n\nThe U.S. District Court for the Southern District of New York granted a preliminary injunction on December 29, staying the CFTC\u2019s November 3 approvals for single-stock perpetual contracts on Kalshi, Bitnomial and Coinbase Derivatives. The court found that the contracts, which lack fixed expiration dates and delivery obligations, should be classified as security-based swaps subject to the SEC\u2019s exclusive jurisdiction rather than security futures. Court filings show that Kalshi\u2019s stock perpetuals recorded $10.75 billion in notional trading volume in November, with a daily peak of $1.76 billion. The CFTC must comply with the order within seven days, and the injunction will remain in effect until a final judgment or further court order.\n\nCFTC Chairman Mike Selig expressed disappointment with the Southern District of New York\u2019s ruling on single-stock perpetual futures, arguing that the court misunderstood the mechanics of perpetual futures and other cash-settled derivatives, the plain language of the Commodity Exchange Act, and the CFTC\u2019s regulatory framework. The CFTC intends to appeal to the Second Circuit. \u2014 link\nJUST IN: \ud83c\uddfa\ud83c\uddf8 Federal judge blocks Coinbase and Kalshi stock perps weeks after launch.\n\n@WatcherGuru",
 "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
@@ -3082,7 +3070,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1798585339.520744,
+"t": 1798586252.260347,
 "t0": 1798578829.0,
 "tgtext": "",
 "title": "Bitget Wallet denies $100M exploit, leaves other questions unanswered",
@@ -3175,12 +3163,13 @@
 "coin": "bitcoin",
 "src": "bloomingbit",
 "srcs": [
+"CoinMarketCap",
 "Cointelegraph",
 "NewsCord",
 "TradingView",
 "bloomingbit"
 ],
-"t": 1798585339.520744,
+"t": 1798586252.260347,
 "t0": 1798566109.0,
 "tgtext": "",
 "title": "Brazil's Brasil Bitcoin Halts Platform Access After Suspected Hack, Estimated $6.7 Million Drained",
@@ -3635,28 +3624,29 @@
 "01165fd41bcf": 0.121,
 "0889ee23e307": 0.018,
 "1343be1de04b": 0.035,
-"1467faf5a629": 0.07,
+"1467faf5a629": 0.137,
 "1eed88be5168": 0.02,
 "28ae39954a3e": 0.353,
 "2e0e08dd9488": 0.049,
-"3205af0a04bd": 0.025,
 "3d28ac51bfda": 0.013,
 "3db0cdd90535": 0.021,
 "3e5308525229": 0.249,
 "405f6e4d80cb": 0.016,
+"4b3ded2329f5": 0.069,
 "52e1c571e93e": 0.017,
 "57ad5c76e77c": 0.016,
+"5b2ccc1b578c": 0.021,
 "5e73179718d7": 0.228,
 "641713cad1af": 0.04,
 "6f1a91390675": 0.009,
 "6f59fea6640d": 0.03,
-"7cc5c3111adb": 0.024,
 "845f55858fe7": 0.024,
+"88e8b83eb5df": 0.023,
 "91c93db3270d": 0.208,
 "93aad7173e82": 0.014,
-"942c2be6e770": 0.019,
+"942c2be6e770": 0.081,
 "9470f42c76a2": 0.061,
-"996ba470d231": 0.008,
+"9d819b9d6887": 0.043,
 "b13ecde416a4": 0.04,
 "b918305b5644": 0.127,
 "ba33c8fbc5de": 0.015,
@@ -3664,11 +3654,10 @@
 "c2561cd20e45": 0.019,
 "c5c40903d701": 0.906,
 "c6c049a8b8c4": 0.035,
-"d2f80902284f": 0.013,
-"d7dd19dcf2b9": 0.229,
+"d8f1d191c32f": 0.145,
 "d9f5c83590c2": 0.005,
-"da9a6e23ba39": 0.045,
 "dcd67d129569": 0.022,
+"e5ea98b8b6b3": 0.39,
 "f12d5db12506": 0.035,
 "f512fa240808": 0.04,
 "f577269f2533": 0.05
@@ -4957,64 +4946,64 @@
 "top": [
 [
 "c5c40903d701",
-53,
-315,
+51,
+325,
+5
+],
+[
+"e5ea98b8b6b3",
+65,
+336,
 5
 ],
 [
 "28ae39954a3e",
 18,
-117,
+127,
 1
 ],
 [
 "3e5308525229",
-47,
-345,
+46,
+356,
 3
 ],
 [
-"d7dd19dcf2b9",
-62,
-359,
-6
-],
-[
 "5e73179718d7",
-34,
-234,
+33,
+244,
 2
 ],
 [
 "91c93db3270d",
-23,
-253,
+21,
+263,
 1
+],
+[
+"d8f1d191c32f",
+41,
+124,
+1
+],
+[
+"1467faf5a629",
+20,
+65,
+2
 ],
 [
 "b918305b5644",
 35,
-102,
+112,
 2
 ],
 [
 "01165fd41bcf",
 25,
-97,
-1
-],
-[
-"f67ac2c414f4",
-2,
-240,
-1
-],
-[
-"1467faf5a629",
-10,
-55,
+108,
 1
 ]
 ],
-"top_at": 1798585642.7312202
+"top_at": 1798586252.260347
 }
