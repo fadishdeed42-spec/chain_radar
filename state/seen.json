@@ -95,7 +95,7 @@
 "srcs": [
 "TheStreet"
 ],
-"t": 1798501286.1114929,
+"t": 1798502208.4487998,
 "t0": 1798483200.0,
 "tgtext": "",
 "title": "Mysterious trader sees 934% return on Trump\u2019s Cuba strike",
@@ -247,7 +247,7 @@
 "srcs": [
 "American Banker"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798485093.0,
 "tgtext": "",
 "title": "Coinbase hack part of $10 billion crypto theft surge in 2026",
@@ -978,7 +978,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798492485.0,
 "tgtext": "",
 "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -1027,7 +1027,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798483516.0,
 "tgtext": "",
 "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
@@ -1155,7 +1155,7 @@
 "srcs": [
 "FinanceFeeds"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798482480.0,
 "tgtext": "",
 "title": "GOPAX Reopens Crypto Trading After 52-Day Shutdown as $164 Million Equity Deficit Threatens Regulatory Compliance",
@@ -1282,7 +1282,7 @@
 "srcs": [
 "Cryptonews.net"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798493088.0,
 "tgtext": "",
 "title": "Ethereum Price Outlook Ahead of ETH 3.0 as Developers Launch New Testnet",
@@ -1448,7 +1448,7 @@
 "Crypto Briefing",
 "Cryptonews.net"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798491372.0,
 "tgtext": "",
 "title": "Aave DAO votes to spend up to 39,639 ETH on Kelp exploit bad debt",
@@ -1582,7 +1582,7 @@
 "srcs": [
 "\u6df1\u6f6eTechFlow"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798495519.0,
 "tgtext": "",
 "title": "$313 million liquidated across the entire market in the past 24 hours, with ETH liquidations exceeding $100 million",
@@ -2247,7 +2247,7 @@
 "FXStreet",
 "TradingNEWS"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798482205.0,
 "tgtext": "",
 "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue",
@@ -2507,7 +2507,7 @@
 "srcs": [
 "unchainedcrypto.com"
 ],
-"t": 1798501594.3500824,
+"t": 1798502208.4487998,
 "t0": 1798487100.0,
 "tgtext": "",
 "title": "Kain Warwick Says Arbitrum\u2019s April Freeze Spurred Synthetix to Act After the Binance Hack",
@@ -3218,10 +3218,9 @@
 },
 "movers": {},
 "probs": {
-"03fc940baf8a": 0.055,
 "04cc585d2c00": 0.014,
+"060664503714": 0.037,
 "14f900e4a252": 0.123,
-"26dc913d8d16": 0.053,
 "2c18631bba66": 0.008,
 "3f7a59ae129f": 0.042,
 "42f405c840dc": 0.005,
@@ -3230,6 +3229,7 @@
 "4b07e0f25429": 0.04,
 "53dd229130c3": 0.034,
 "540bdb7d6f76": 0.023,
+"558fc2c559da": 0.056,
 "580dc89f1bba": 0.018,
 "5f1bd9dabb89": 0.062,
 "61d647ceaf7d": 0.029,
@@ -3245,8 +3245,8 @@
 "8244506b2b5f": 0.02,
 "82ff798d114b": 0.021,
 "982fbfec4ddc": 0.016,
-"9b1b97a3295e": 0.269,
 "acf62fa7bc8e": 0.021,
+"ae2a395f0a16": 0.022,
 "b76df2f01182": 0.066,
 "c324e6eb0138": 0.033,
 "c9418029c0b0": 0.182,
@@ -4406,63 +4406,63 @@
 [
 "6df80f30a1b2",
 61,
-170,
+181,
 3
 ],
 [
-"9b1b97a3295e",
-0,
-356,
-1
-],
-[
 "c9418029c0b0",
-47,
-242,
+46,
+252,
 1
 ],
 [
 "770a104d20de",
 31,
-101,
+111,
 1
 ],
 [
 "14f900e4a252",
-43,
-275,
+41,
+285,
 1
 ],
 [
 "498a5a94a727",
 35,
-152,
+162,
 1
 ],
 [
 "b76df2f01182",
-1,
-323,
+0,
+333,
 2
 ],
 [
 "5f1bd9dabb89",
 10,
-142,
+152,
 1
 ],
 [
 "4aa99801bcdf",
 0,
-301,
+312,
 1
 ],
 [
 "558fc2c559da",
 0,
-319,
+329,
+1
+],
+[
+"03fc940baf8a",
+0,
+317,
 1
 ]
 ],
-"top_at": 1798501594.3500824
+"top_at": 1798502208.4487998
 }
