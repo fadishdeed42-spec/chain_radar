@@ -700,7 +700,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798535276.0,
 "tgtext": "VVV is pumping!  Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime.  0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA\u2026",
 "title": "VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3",
@@ -1196,7 +1196,7 @@
 "TOKENPOST",
 "The Crypto Times"
 ],
-"t": 1798545971.2651198,
+"t": 1798546841.5014327,
 "t0": 1798533383.0,
 "tgtext": "",
 "title": "Venice (VVV) Token Price Surges Past $37 on Burns, Whale Activity, and Short Liquidations",
@@ -1639,7 +1639,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798526242.0,
 "tgtext": "\ud83c\uddf7\ud83c\uddfa TODAY: Russia's President Putin signs a law that makes illegal crypto mining punishable by up to 5 years in prison.\n\nNews | Markets | YouTube",
 "title": "TODAY: Russia's President Putin signs a law that makes illegal crypto mining punishable by up to 5 years in prison.",
@@ -1796,7 +1796,7 @@
 "The Block",
 "Watcher.Guru"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798531951.0,
 "tgtext": "JUST IN: \ud83c\uddf0\ud83c\uddf7 South Korea to ease regulations to boost blockchain adoption by financial institutions.\n\n@WatcherGuru",
 "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
@@ -1842,7 +1842,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798538417.0,
 "tgtext": "Brazilian Crypto Exchange Brasil Bitcoin Suspected of Over $4M in Theft Across 15 Blockchains\n\nAccording to Scam Sniffer, over $4 million in USDT, BTC, ETH, XRP, SOL and other tokens has been moved out of Brazilian crypto exchange Brasil Bitcoin\u2019s hot wallets across 15 blockchains since 08:15 UTC. Separately, SlowMist confirmed approximately $1.83 million in suspicious transactions, including 26.42 BTC ($1.29 million) and $541,000 in ETH and various ERC-20 tokens, warning of a potential security breach. The suspected theft has yet to be confirmed by the exchange. \u2014 link",
 "title": "Brazilian Crypto Exchange Brasil Bitcoin Suspected of Over $4M in Theft Across 15 Blockchains",
@@ -2352,7 +2352,7 @@
 "FlipItMoney",
 "Moneycontrol.com"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798528446.0,
 "tgtext": "",
 "title": "North Korea\u2019s Crypto Heists Surge to Nearly $7 Billion in 2026 With No End in Sight, South Korean Intelligence Says",
@@ -2568,14 +2568,17 @@
 "coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Cointelegraph",
 "Wu Blockchain"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798534671.0,
 "tgtext": "Kazakhstan Launches First Strategic Crypto Mining Project, Allocating Mined Bitcoin to State Crypto Reserve\n\nAccording to Qazinform, Kazakhstan\u2019s Deputy Prime Minister and Minister of AI and Digital Development Zhaslan Madiyev said the country has launched its first strategic cryptocurrency mining project, with a portion of the mined Bitcoin going directly into the state crypto reserve. Under previously announced rules, participating miners can secure power quotas and direct electricity supply agreements of up to 10 years, while contributing 10% of digital assets remaining after electricity procurement and transmission costs to the national strategic crypto reserve. The initiative requires no public funding. \u2014 link",
 "title": "Kazakhstan Launches First Strategic Crypto Mining Project, Allocating Mined Bitcoin to State Crypto Reserve",
 "url": "https://t.me/wublockchainenglish/27302",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "d267cfb2e84f": {
 "coin": "ethereum",
@@ -2808,9 +2811,11 @@
 "coin": "",
 "src": "NewsCord",
 "srcs": [
-"NewsCord"
+"Mena FN",
+"NewsCord",
+"PrimeXBT"
 ],
-"t": 1798544719.6664305,
+"t": 1798546535.8158932,
 "t0": 1798525204.0,
 "tgtext": "",
 "title": "BitOK Says Coinbase Hacker Tested Exchanges for 19 Months Before Exploit: 7 outlets compared",
@@ -2836,7 +2841,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798534572.0,
 "tgtext": "A newly created wallet (t1dUdV) withdrew 2.803 $ZEC($2.29M) from #Binance and #Bitget 3 hours ago.\n\nhttps://arkm.com/explorer/address/t1dUdVTUmuGc3WKocwk7Wkkcf3NkVbfxMQN",
 "title": "A newly created wallet (t1dUdV) withdrew 2.803 ZEC($2.29M) from Binance and Bitget 3 hours ago.",
@@ -2972,10 +2977,12 @@
 "src": "Substack",
 "srcs": [
 "Invezz",
+"Mena FN",
+"PrimeXBT",
 "Substack",
 "shattered.io"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798527089.0,
 "tgtext": "",
 "title": "Coinbase Loses $80 Million in Hack: How Did the \"Most Trusted\" Crypto Exchange Fall Victim?",
@@ -3057,7 +3064,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798546278.1513944,
+"t": 1798546841.5014327,
 "t0": 1798527443.0,
 "tgtext": "US Bitcoin ETFs Draw $148M as Ether ETFs Shed $9.68M\n\nU.S. spot bitcoin ETFs recorded net inflows of $148 million on Dec. 28, according to SoSoValue. BlackRock, the world\u2019s largest asset manager, led inflows with $78.11 million through its IBIT fund. Spot ether ETFs posted net outflows of $9.68 million, matching withdrawals from Grayscale\u2019s Ethereum Trust (ETHE). \u2014 link",
 "title": "US Bitcoin ETFs Draw $148M as Ether ETFs Shed $9.68M",
@@ -3219,46 +3226,46 @@
 "canton-network": 1798538523.6463382
 },
 "probs": {
-"068a58417359": 0.49,
-"13a1a5d79f1b": 0.194,
 "171b0b166381": 0.035,
 "182bec8c653d": 0.187,
 "1b53f44986f7": 0.062,
-"1d139d0086ce": 0.098,
 "1e3661674108": 0.06,
-"1e77cc748029": 0.137,
 "285a5befceb8": 0.057,
 "354b339c6a43": 0.06,
 "377673ff7368": 0.886,
-"48c0f6100bda": 0.238,
-"5480cd53bf37": 0.039,
-"55bd4c5a7d62": 0.482,
+"48c0f6100bda": 0.216,
+"55bd4c5a7d62": 0.586,
 "562756fc455a": 0.267,
+"57ad5c76e77c": 0.022,
 "5b36e6f182df": 0.045,
 "607bba7770e2": 0.161,
+"6149b7de6cfc": 0.065,
 "640d92c7645e": 0.079,
+"6465a39fd15e": 0.184,
 "65e2b6f180d3": 0.043,
 "66811a29857c": 0.044,
 "77c29a9b12e7": 0.115,
 "7aedfa1f0558": 0.055,
 "7e4c67795dbe": 0.038,
+"7fc65fb35bd9": 0.103,
 "8efc13f4be91": 0.081,
-"933d19199333": 0.681,
+"933d19199333": 0.607,
 "960cb624ac8e": 0.591,
 "a2af0777a5f7": 0.073,
-"a38896967228": 0.378,
 "b9918c80eeab": 0.139,
-"be43c7f21b4a": 0.614,
+"be43c7f21b4a": 0.661,
 "bffc8a9ff7d1": 0.059,
+"c2561cd20e45": 0.045,
+"c453125a98ab": 0.072,
+"d1ac13407c4e": 0.665,
 "d714da8eddb1": 0.356,
-"d9e684589b63": 0.233,
+"d9e684589b63": 0.341,
 "df5ccacbcee5": 0.132,
 "e6249a177e7f": 0.774,
-"e91883f48909": 0.123,
+"e91883f48909": 0.16,
 "ea159e24673e": 0.117,
-"ef7ee4ac5969": 0.576,
-"f1cdd4fea9e7": 0.052,
-"f5ff332c73b7": 0.071
+"ef7ee4ac5969": 0.603,
+"f5ff332c73b7": 0.039
 },
 "sent": [
 {
@@ -4625,64 +4632,64 @@
 "top": [
 [
 "377673ff7368",
-39,
-183,
+38,
+193,
 1
 ],
 [
 "e6249a177e7f",
-22,
-195,
+21,
+204,
 1
 ],
 [
-"933d19199333",
-13,
-239,
+"d1ac13407c4e",
+17,
+203,
 2
 ],
 [
 "be43c7f21b4a",
-70,
-297,
+69,
+307,
 4
+],
+[
+"933d19199333",
+11,
+248,
+2
+],
+[
+"ef7ee4ac5969",
+60,
+329,
+5
 ],
 [
 "960cb624ac8e",
 16,
-131,
+140,
 1
+],
+[
+"55bd4c5a7d62",
+79,
+224,
+3
 ],
 [
 "7d56cc680c26",
 0,
-334,
-1
-],
-[
-"ef7ee4ac5969",
-51,
-320,
-3
-],
-[
-"d1ac13407c4e",
-9,
-193,
+343,
 1
 ],
 [
 "f529dab05544",
 0,
-314,
+323,
 1
-],
-[
-"068a58417359",
-56,
-357,
-4
 ]
 ],
-"top_at": 1798546278.1513944
+"top_at": 1798546841.5014327
 }
