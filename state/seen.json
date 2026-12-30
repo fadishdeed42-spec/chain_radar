@@ -350,7 +350,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -736,7 +736,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -800,7 +800,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1768,7 +1768,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798657799.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Nearly all Fed officials say another interest rate hike will likely be necessary.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Nearly all Fed officials say another interest rate hike will likely be necessary.",
@@ -1842,7 +1842,7 @@
 "CryptoRank",
 "Decrypt"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798642936.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -1932,7 +1932,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2091,7 +2091,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2287,7 +2287,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2341,7 +2341,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -3581,7 +3581,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798663245.5028849,
+"t": 1798663859.4194808,
 "t0": 1798644251.0,
 "tgtext": "JUST IN: BRICS New Development Bank plans to build a blockchain-based financing platform.\n\n@WatcherGuru",
 "title": "BRICS New Development Bank plans to build a blockchain-based financing platform.",
@@ -3994,46 +3994,46 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
+"004abad55533": 0.039,
 "0256b4c01c45": 0.051,
-"0d4d7aa9b877": 0.009,
 "1437170a0f92": 0.396,
 "1c1ffd8fbf5e": 0.113,
 "2489c864dd73": 0.041,
 "2c63bff240ed": 0.411,
-"2f7167805c46": 0.04,
 "30e4d04102ce": 0.527,
 "336de48f514f": 0.04,
-"35632a9fdb51": 0.031,
-"3653c45f653a": 0.02,
 "38cf5ae83070": 0.013,
+"3e3aa9cb823d": 0.01,
 "4409418c7906": 0.129,
+"465ac5557945": 0.014,
 "48c7676e2be6": 0.021,
 "4b51de5f96b3": 0.018,
 "5b9b5bcbd621": 0.009,
 "5cf6bfa1c224": 0.019,
 "66f2bb766e0a": 0.013,
 "74249ab02dd8": 0.148,
+"7567020cc890": 0.032,
 "789ac8245417": 0.015,
 "7a03d0efff9d": 0.627,
-"8670d8f24193": 0.294,
+"85e629480f6e": 0.023,
+"8670d8f24193": 0.182,
 "8a3e31f243eb": 0.141,
 "8e6c7e347f3a": 0.014,
-"9382690902de": 0.066,
 "9569c5d01cbc": 0.426,
 "968dc96fc73b": 0.072,
 "9ea735c677f8": 0.181,
 "a8e7aeed68c7": 0.029,
 "a9cd632c9334": 0.044,
-"ac3568f67966": 0.006,
 "b2f5ace15608": 0.102,
 "b7e3a0a614a0": 0.031,
+"bd196f7a4e7e": 0.015,
 "c536abcb9bf6": 0.018,
-"cddc33b3638c": 0.033,
 "ce65f49cc143": 0.01,
 "d351a839831f": 0.035,
-"d88d6a257004": 0.027,
+"d65acfe32580": 0.027,
+"dd1dcda33275": 0.013,
 "ed60b24992c6": 0.002,
-"fe23ed6d553f": 0.049
+"fe23ed6d553f": 0.028
 },
 "sent": [
 {
@@ -5112,64 +5112,64 @@
 "top": [
 [
 "7a03d0efff9d",
-64,
-338,
+63,
+349,
 7
 ],
 [
 "30e4d04102ce",
 28,
-174,
+184,
 2
 ],
 [
 "9569c5d01cbc",
-18,
-260,
+16,
+270,
 2
 ],
 [
 "2c63bff240ed",
 25,
-39,
+49,
 1
 ],
 [
 "1437170a0f92",
 24,
-65,
+75,
 1
 ],
 [
 "e8e73a80f79b",
 0,
-317,
+327,
 1
 ],
 [
 "8670d8f24193",
-20,
-219,
+19,
+229,
 1
 ],
 [
 "9ea735c677f8",
 25,
-98,
+108,
 1
 ],
 [
 "74249ab02dd8",
 24,
-91,
+101,
 1
 ],
 [
 "8a3e31f243eb",
-18,
-198,
+17,
+209,
 2
 ]
 ],
-"top_at": 1798663245.5028849
+"top_at": 1798663859.4194808
 }
