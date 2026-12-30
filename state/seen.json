@@ -60,7 +60,7 @@
 "Decrypt",
 "Watcher.Guru"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798647035.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -337,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -708,7 +708,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -772,7 +772,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1932,7 +1932,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -1986,23 +1986,6 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYXpBQlZiSWxQVnNiMU1pQUFXWUxSang5Z0lfZTF5NFJMeElhaHYzdl9FOFJMRzJIUFJZWm1TZ0p6Rmk3SXg1Y2FCQWVMWXUtUFJMdWNmT1dqRHN4OElhcWpLUjdrUEZMQWtHb2g4XzZpV1QxenRJeWE0ZW1JdWtWdEhVNkpEWDdVUjEybUdmRE94aWJmN0NabnlNQS1xRTFLRGNOWllFV1pndV90Y3VwY3h2dnFGa2lMUGlLYzRndG4wNllEaHFxM09n?oc=5",
 "urls": [
 "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
-"880053f4825e": {
-"coin": "bitcoin",
-"src": "The Block",
-"srcs": [
-"CryptoSlate",
-"The Block"
-],
-"t": 1798494832.5756097,
-"t0": 1798473508.0,
-"tgtext": "",
-"title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-"url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-"urls": [
-"https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-"https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
 ]
 },
 "88792239953d": {
@@ -2091,7 +2074,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2287,7 +2270,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2327,7 +2310,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -2473,7 +2456,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2866,7 +2849,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798667559.038593,
+"t": 1798668173.3706808,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -3997,27 +3980,27 @@
 "004abad55533": 0.046,
 "0256b4c01c45": 0.014,
 "036dc83b7fda": 0.533,
+"07d10ddf7bac": 0.044,
 "0d4d7aa9b877": 0.011,
 "1437170a0f92": 0.169,
 "2489c864dd73": 0.026,
 "2c63bff240ed": 0.454,
 "2f7167805c46": 0.047,
-"30e4d04102ce": 0.57,
+"30e4d04102ce": 0.415,
 "336de48f514f": 0.047,
 "3653c45f653a": 0.025,
 "370159993aef": 0.018,
 "38cf5ae83070": 0.015,
 "465ac5557945": 0.017,
 "48c7676e2be6": 0.053,
+"59536f27b0b9": 0.097,
 "5b9b5bcbd621": 0.011,
 "5cf6bfa1c224": 0.012,
 "66f2bb766e0a": 0.015,
 "73864636c933": 0.004,
 "74249ab02dd8": 0.051,
 "7567020cc890": 0.038,
-"8670d8f24193": 0.209,
 "8e6c7e347f3a": 0.009,
-"968dc96fc73b": 0.047,
 "9ea735c677f8": 0.208,
 "a7be605379bb": 0.009,
 "a8e7aeed68c7": 0.018,
@@ -4026,13 +4009,13 @@
 "b2f5ace15608": 0.171,
 "b5a06ed37776": 0.032,
 "b7e3a0a614a0": 0.037,
-"bd196f7a4e7e": 0.018,
 "c536abcb9bf6": 0.021,
 "cddc33b3638c": 0.038,
 "ce65f49cc143": 0.006,
 "ebecf20551ab": 0.017,
 "ed60b24992c6": 0.007,
-"fe23ed6d553f": 0.013
+"fd2b300f53b3": 0.056,
+"fe23ed6d553f": 0.033
 },
 "sent": [
 {
@@ -5110,65 +5093,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"30e4d04102ce",
-20,
-246,
-2
-],
-[
 "036dc83b7fda",
-48,
-342,
+47,
+352,
 3
 ],
 [
 "9569c5d01cbc",
-8,
-332,
+7,
+342,
 2
 ],
 [
 "2c63bff240ed",
 25,
-110,
+121,
+1
+],
+[
+"30e4d04102ce",
+18,
+256,
+2
+],
+[
+"8670d8f24193",
+9,
+301,
 1
 ],
 [
 "c9b7e83e7d4f",
 10,
-49,
-1
-],
-[
-"8670d8f24193",
-11,
-291,
+59,
 1
 ],
 [
 "9ea735c677f8",
 25,
-170,
+180,
 1
 ],
 [
 "8a3e31f243eb",
-8,
-270,
+7,
+281,
 2
 ],
 [
 "b2f5ace15608",
-73,
-235,
+72,
+246,
 2
 ],
 [
 "1437170a0f92",
 24,
-137,
+147,
 1
 ]
 ],
-"top_at": 1798667559.038593
+"top_at": 1798668173.3706808
 }
