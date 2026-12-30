@@ -502,7 +502,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798654024.0,
 "tgtext": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method\n\nCryptography researcher asanso shared an update on Project ManhattAIn, an initiative combining human cryptanalysis with AI models. The team claims to have substantially reduced the algorithm\u2019s constant factors, estimating that it comfortably outperforms Pollard\u2019s rho on P-521 and narrowly outperforms it on P-384, with potential to surpass it on P-256. The underlying algorithm remains undisclosed, and the team has yet to produce a formally verified zero-knowledge proof, releasing only the hash of its research note.\n\nDragonfly Managing Partner Haseeb Qureshi noted that Ethereum Foundation cryptographers may have rediscovered an attack previously identified by the NSA within weeks using open AI models. While it remains unclear whether the attacks are identical, Qureshi said the method has not been sufficiently optimized for real-world attacks and emphasized the urgency of cryptographic migration. \u2014 link",
 "title": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method",
@@ -544,7 +544,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798634407.0,
 "tgtext": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026\n\nBinance Co-CEOs Yi He and Richard Teng disclosed in a December 30 year-end letter that Binance\u2019s stock and gold perpetuals trading volume exceeded $3 trillion in 2026, accounting for over half of global volume in these products in November. Users in eligible markets gained access to over 9,000 Hong Kong- and U.S.-listed stocks and ETFs. Binance Pay\u2019s merchant payment volume rose 56% YoY in the first 11 months, while Binance Earn distributed over $880 million in rewards this year.\n\nRegarding the October 29 hot wallet security incident involving $6.34 billion in digital assets, Binance said it covered all direct losses and fully replenished affected assets within two weeks. The affected systems have been rebuilt, with three specialist firms conducting independent security reviews. Binance has also begun making precautionary changes to its cold wallets and established a Post-Quantum Support Program with a commitment of at least $10 million. \u2014 link",
 "title": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026",
@@ -792,7 +792,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1535,25 +1535,6 @@
 "url": "https://t.me/wublockchainenglish/27311",
 "urls": []
 },
-"591eda528093": {
-"coin": "",
-"src": "Bitcoin Magazine",
-"srcs": [
-"Bitcoin Magazine",
-"CoinCodex",
-"CryptoRank",
-"FinanceFeeds",
-"Schaeffer's Investment Research"
-],
-"t": 1798482960.590342,
-"t0": 1798461600.0,
-"tgtext": "",
-"title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-"url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-"urls": [
-"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
-]
-},
 "5aaa3daa1c79": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1772,7 +1753,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798640063.0,
 "tgtext": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid.\n\nEntry price: $158.15\nLiq. price: $192.97\n\nhttps://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233\nhttps://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
 "title": "Trader 0xaa3f bought 9,487 wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 TAO ($2.11M) on Hyperliquid.",
@@ -2030,7 +2011,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2161,7 +2142,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798638558.0,
 "tgtext": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip!\n\nWhile the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25.\n\nAfter $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K).\n\nhttps://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
 "title": "Smart trader 0x1cf0 made $779K by buying the wTAO dip!",
@@ -2194,6 +2175,25 @@
 "title": "Argentina bars Bitcoin, stablecoins and other cryptocurrencies from its $500,000 citizenship-by-investment program, effective Dec. 30.",
 "url": "https://t.me/cointelegraph/74174",
 "urls": []
+},
+"8b8fce4bca29": {
+"coin": "bittensor",
+"src": "FinanceFeeds",
+"srcs": [
+"CoinDesk",
+"Cointelegraph",
+"Crypto Briefing",
+"Crypto News",
+"CryptoRank"
+],
+"t": 1798655854.5908406,
+"t0": 1798635093.0,
+"tgtext": "",
+"title": "Bittensor Hack Drains 230,000 TAO Through a RISC Zero Bug Disclosed 15 Days Earlier",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FNXBCUlBrdFZ0cWNYR3Zld091Ul9yT0FsS3RPN2tEaWJkMVRNVUQzZExnVWtpSmF4Sm50TXgydkVzSUQwWXpzX01YVTVicG51dWVvWnVDWEFyckQ1RWRWYmd1cW5GQXNhUnk0aFZB?oc=5",
+"urls": [
+"https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "8bfe50593bda": {
 "coin": "bittensor",
@@ -2349,7 +2349,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2787,7 +2787,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798638845.0,
 "tgtext": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
 "title": "Abraxas Capital withdrew 2,919.8 BTC($142M) from Binance and Kraken 3 hours ago.",
@@ -3464,7 +3464,7 @@
 "CryptoRank",
 "Cryptonews"
 ],
-"t": 1798655240.516433,
+"t": 1798655854.5908406,
 "t0": 1798640746.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -3978,7 +3978,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798655240.516433,
+"t": 1798655549.684786,
 "t0": 1798636072.0,
 "tgtext": "",
 "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
@@ -4113,11 +4113,13 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
+"08bffa9eca5f": 0.038,
 "12647bea6c5c": 0.009,
 "148a76a5af5f": 0.032,
+"18001d0bfa66": 0.018,
 "1e32c472d8f8": 0.012,
 "2489c864dd73": 0.041,
-"30e4d04102ce": 0.367,
+"30e4d04102ce": 0.295,
 "32fc300c0a8e": 0.008,
 "35632a9fdb51": 0.058,
 "3653c45f653a": 0.035,
@@ -4127,20 +4129,19 @@
 "4b51de5f96b3": 0.034,
 "4e1a26ee39cb": 0.066,
 "5a7fbf54fc13": 0.03,
+"66f2bb766e0a": 0.013,
 "67de31482a95": 0.061,
 "6e1af4c5edd1": 0.022,
-"74cfb9a7f1dd": 0.037,
 "79f8310eb655": 0.042,
 "8670d8f24193": 0.294,
-"8b8fce4bca29": 0.139,
+"8b8fce4bca29": 0.298,
 "8e6c7e347f3a": 0.014,
-"9382690902de": 0.066,
-"9569c5d01cbc": 0.582,
-"a8e7aeed68c7": 0.011,
+"9569c5d01cbc": 0.266,
+"9cfb0ec99498": 0.04,
+"a8e7aeed68c7": 0.019,
 "ab93917e86ed": 0.05,
 "c15c3d07fd69": 0.369,
 "c958e1d8ae5f": 0.016,
-"c993a4567e62": 0.014,
 "ce65f49cc143": 0.01,
 "d351a839831f": 0.025,
 "d3a92cbd6e29": 0.013,
@@ -4148,9 +4149,8 @@
 "d98106d1ca0c": 0.031,
 "dab4b8121d0d": 0.02,
 "dad436bcaafc": 0.05,
-"df0b06da2bc4": 0.576,
-"e0b5410fb930": 0.157,
-"e8e73a80f79b": 0.087,
+"dde749238139": 0.03,
+"df0b06da2bc4": 0.262,
 "f6432cae4058": 0.241,
 "fc5748c4d04a": 0.07
 },
@@ -5172,65 +5172,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"9569c5d01cbc",
-28,
-127,
-2
-],
-[
-"df0b06da2bc4",
-71,
-242,
-7
-],
-[
-"1c1ffd8fbf5e",
-10,
-20,
-1
-],
-[
 "c15c3d07fd69",
-12,
-273,
+11,
+283,
 1
-],
-[
-"30e4d04102ce",
-36,
-41,
-2
 ],
 [
 "6b68236b1673",
-7,
-253,
+5,
+263,
 1
 ],
 [
 "897111b36b11",
 0,
-278,
+288,
 1
 ],
 [
 "22a799f7efbd",
 0,
-347,
+357,
 1
+],
+[
+"1c1ffd8fbf5e",
+10,
+31,
+1
+],
+[
+"8b8fce4bca29",
+78,
+346,
+7
+],
+[
+"30e4d04102ce",
+36,
+51,
+2
 ],
 [
 "8670d8f24193",
 25,
-86,
+96,
 1
 ],
 [
-"f6432cae4058",
-22,
-319,
-1
+"9569c5d01cbc",
+28,
+137,
+2
+],
+[
+"df0b06da2bc4",
+70,
+252,
+7
 ]
 ],
-"top_at": 1798655240.516433
+"top_at": 1798655854.5908406
 }
