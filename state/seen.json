@@ -15,7 +15,8 @@
 1798639182.7250016,
 1798647858.8093736,
 1798650300.9837196,
-1798654087.7986693
+1798654087.7986693,
+1798657697.24037
 ],
 "menu": {
 "000b661adeb7": {
@@ -93,26 +94,6 @@
 "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013"
-]
-},
-"046791dc4095": {
-"coin": "bitcoin",
-"src": "Bitcoin Magazine",
-"srcs": [
-"Bitcoin Magazine",
-"Cointelegraph",
-"The Block",
-"Wu Blockchain"
-],
-"t": 1798484498.837201,
-"t0": 1798463162.0,
-"tgtext": "Strategy Pauses Bitcoin Purchases, Raises $300M to Repurchase STRC Shares\n\nAccording to its latest SEC filing, Strategy made no Bitcoin purchases or sales between December 21 and 27. The company sold 4.87 million MSTR shares for $300 million, using $242.6 million to repurchase 2.48 million STRC preferred shares and allocating $57.4 million to USD Cash. Strategy continues to hold 855,000 BTC acquired for approximately $64.42 billion at an average cost of $75,340 per BTC. Its USD Reserve and USD Cash stood at $3.64 billion and $1.14 billion, respectively. \u2014 link",
-"title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
-"url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
-"urls": [
-"https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
-"https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
 ]
 },
 "04c973883bff": {
@@ -376,6 +357,21 @@
 "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"148a76a5af5f": {
+"coin": "",
+"src": "Crypto News",
+"srcs": [
+"Crypto News",
+"The Defiant",
+"WEEX"
+],
+"t": 1798657697.24037,
+"t0": 1798638567.0,
+"tgtext": "",
+"title": "Aave V3 clears $83.7 million in bad debt eight months after Kelp hack",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa051RC05QzhXMHdxTWhsODZJLVdJZ3VFUkdHRnlXMEVwaDBjV3N6UmVtWnNuN2RRMWpWc05nNnI3MjdiOV9XVW5yUmtrQnNPWHAycU1hZEVSSEh0NnIzZ0lFaGZ1Smp1MDBqeWNYYXBRM2lrQXFQRjBVdkprMF9qVmpxX016c0VVeW5CM3dNQndQclE?oc=5",
+"urls": []
+},
 "14f900e4a252": {
 "coin": "",
 "src": "www.mcgoo.com.au",
@@ -502,7 +498,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798654024.0,
 "tgtext": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method\n\nCryptography researcher asanso shared an update on Project ManhattAIn, an initiative combining human cryptanalysis with AI models. The team claims to have substantially reduced the algorithm\u2019s constant factors, estimating that it comfortably outperforms Pollard\u2019s rho on P-521 and narrowly outperforms it on P-384, with potential to surpass it on P-256. The underlying algorithm remains undisclosed, and the team has yet to produce a formally verified zero-knowledge proof, releasing only the hash of its research note.\n\nDragonfly Managing Partner Haseeb Qureshi noted that Ethereum Foundation cryptographers may have rediscovered an attack previously identified by the NSA within weeks using open AI models. While it remains unclear whether the attacks are identical, Qureshi said the method has not been sufficiently optimized for real-world attacks and emphasized the urgency of cryptographic migration. \u2014 link",
 "title": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method",
@@ -792,7 +788,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1113,7 +1109,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798657083.1482487,
+"t": 1798657392.297592,
 "t0": 1798643088.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US restaurant bankruptcies in 2026 hit highest level ever recorded.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 US restaurant bankruptcies in 2026 hit highest level ever recorded.",
@@ -1753,7 +1749,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798640063.0,
 "tgtext": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid.\n\nEntry price: $158.15\nLiq. price: $192.97\n\nhttps://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233\nhttps://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
 "title": "Trader 0xaa3f bought 9,487 wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 TAO ($2.11M) on Hyperliquid.",
@@ -2011,7 +2007,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2142,7 +2138,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798638558.0,
 "tgtext": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip!\n\nWhile the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25.\n\nAfter $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K).\n\nhttps://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
 "title": "Smart trader 0x1cf0 made $779K by buying the wTAO dip!",
@@ -2349,7 +2345,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2395,6 +2391,19 @@
 "tgtext": "",
 "title": "Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K?",
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2h2Qlg4dGhhRzVhWV91WE9FNVh1bV91MDlqOWpWMG1hYWtmYUdHV1VmY0c5VmVyMWdjMmhOV1VfbTVveXR5cjBOVFEwZjVmOUM5UFF2SFdxbjNKT0RtcUZWZGRkci1yaHduT1ZXQ1B1Qy1mUmNNSkVOT0t0eGRJb2RBbThSaWdWb2lUaE9lTGx4aUprZTkxTnJB?oc=5",
+"urls": []
+},
+"9ea735c677f8": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798657697.24037,
+"t0": 1798657366.0,
+"tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
+"title": "Satoshi may be $1B richer than we thought.",
+"url": "https://t.me/cointelegraph/74190",
 "urls": []
 },
 "9eafb999c6ca": {
@@ -2769,7 +2778,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798638845.0,
 "tgtext": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
 "title": "Abraxas Capital withdrew 2,919.8 BTC($142M) from Binance and Kraken 3 hours ago.",
@@ -3446,7 +3455,7 @@
 "CryptoRank",
 "Cryptonews"
 ],
-"t": 1798657083.1482487,
+"t": 1798657392.297592,
 "t0": 1798640746.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -3684,7 +3693,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798657083.1482487,
+"t": 1798657697.24037,
 "t0": 1798644251.0,
 "tgtext": "JUST IN: BRICS New Development Bank plans to build a blockchain-based financing platform.\n\n@WatcherGuru",
 "title": "BRICS New Development Bank plans to build a blockchain-based financing platform.",
@@ -4090,50 +4099,50 @@
 },
 "movers": {
 "canton-network": 1798538523.6463382,
-"magma-finance": 1798614375.1257796,
+"magma-finance": 1798657697.24037,
 "memecore": 1798617787.722351,
 "zcash": 1798614068.6823468
 },
 "probs": {
-"08bffa9eca5f": 0.038,
-"148a76a5af5f": 0.032,
-"18001d0bfa66": 0.018,
-"193da691ff19": 0.195,
+"0d4d7aa9b877": 0.009,
+"148a76a5af5f": 0.283,
 "1c1ffd8fbf5e": 0.328,
-"1e32c472d8f8": 0.012,
+"1e32c472d8f8": 0.006,
 "2489c864dd73": 0.041,
 "30e4d04102ce": 0.527,
 "32fc300c0a8e": 0.008,
-"35632a9fdb51": 0.058,
+"35632a9fdb51": 0.056,
 "3653c45f653a": 0.035,
 "38cf5ae83070": 0.013,
-"3e27720d905e": 0.061,
+"3e3aa9cb823d": 0.01,
 "41f5b0b9585b": 0.055,
 "4409418c7906": 0.218,
 "4b51de5f96b3": 0.034,
-"4e1a26ee39cb": 0.066,
 "5a7fbf54fc13": 0.03,
 "5cf6bfa1c224": 0.019,
 "66f2bb766e0a": 0.013,
 "67de31482a95": 0.014,
-"7657a3684485": 0.042,
 "85e629480f6e": 0.023,
 "8670d8f24193": 0.294,
 "8a3e31f243eb": 0.08,
+"8ce1519c9011": 0.023,
 "8e6c7e347f3a": 0.014,
 "9382690902de": 0.066,
 "9569c5d01cbc": 0.266,
+"9647467e331d": 0.163,
+"9ea735c677f8": 0.806,
 "a8e7aeed68c7": 0.011,
 "c958e1d8ae5f": 0.009,
 "ce65f49cc143": 0.01,
 "d351a839831f": 0.025,
+"d65acfe32580": 0.022,
 "d88d6a257004": 0.05,
 "dab4b8121d0d": 0.02,
 "dad436bcaafc": 0.027,
 "dde749238139": 0.03,
-"df0b06da2bc4": 0.303,
+"df0b06da2bc4": 0.262,
 "f016de0d4005": 0.004,
-"f6432cae4058": 0.145,
+"f080140131e0": 0.089,
 "fa17f5dcdf2d": 0.007
 },
 "sent": [
@@ -5148,71 +5157,88 @@
 "train",
 "using"
 ]
+},
+{
+"e": [
+"satoshi"
+],
+"k": [],
+"t": 1798657697.24037,
+"u": [
+"https://t.me/cointelegraph/74190"
+],
+"w": [
+"$1b",
+"may",
+"richer",
+"satoshi",
+"thought"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"9ea735c677f8",
+25,
+6,
+1
+],
+[
 "30e4d04102ce",
 28,
-72,
+82,
 2
 ],
 [
 "c15c3d07fd69",
-8,
-304,
+7,
+314,
 1
 ],
 [
 "6b68236b1673",
-3,
-284,
+1,
+294,
 1
 ],
 [
 "897111b36b11",
 0,
-309,
+319,
 1
 ],
 [
 "1c1ffd8fbf5e",
 10,
-51,
+61,
 1
 ],
 [
 "e8e73a80f79b",
-6,
-214,
+5,
+224,
 1
-],
-[
-"df0b06da2bc4",
-67,
-272,
-7
 ],
 [
 "8670d8f24193",
 25,
-116,
+127,
 1
+],
+[
+"148a76a5af5f",
+43,
+319,
+3
 ],
 [
 "9569c5d01cbc",
 28,
-157,
+168,
 2
-],
-[
-"4409418c7906",
-25,
-233,
-1
 ]
 ],
-"top_at": 1798657083.1482487
+"top_at": 1798657697.24037
 }
