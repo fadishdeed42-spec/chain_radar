@@ -4,8 +4,6 @@
 },
 "init": true,
 "log": [
-1798564126.2070005,
-1798566897.099008,
 1798575875.1239245,
 1798600802.5106368,
 1798609133.6361349,
@@ -16,7 +14,8 @@
 1798634549.8397965,
 1798639182.7250016,
 1798647858.8093736,
-1798650300.9837196
+1798650300.9837196,
+1798654087.7986693
 ],
 "menu": {
 "000b661adeb7": {
@@ -49,6 +48,24 @@
 "title": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack",
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNktpbklFZVJfcDdiUDU5eVZEc0tmbDFFX2NaQURNS21oNUpPbXJrbnlrb1lldkkybmJIVUpmX3dEUlpLVjJpcDltcFpKcU9ZQzhGTWJWbEtybkRBaGtmeEVadVFKWUZ0WFVhQW80QS15VTgwTW1nQWFza3Zob2J0c1YxN2hVcWk0dnI3TmxwRHNrc2hfOW5Vb1IwM05oWkxVaEhIQ3hGRWVHZDZINlVpUXpUNF9CRm8?oc=5",
 "urls": []
+},
+"036dc83b7fda": {
+"coin": "",
+"src": "Bitcoin Magazine",
+"srcs": [
+"Bitcoin Magazine",
+"Decrypt",
+"Watcher.Guru"
+],
+"t": 1798653706.6634371,
+"t0": 1798647035.0,
+"tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
+"title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+"url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"urls": [
+"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+]
 },
 "03fc940baf8a": {
 "coin": "",
@@ -514,7 +531,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798634407.0,
 "tgtext": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026\n\nBinance Co-CEOs Yi He and Richard Teng disclosed in a December 30 year-end letter that Binance\u2019s stock and gold perpetuals trading volume exceeded $3 trillion in 2026, accounting for over half of global volume in these products in November. Users in eligible markets gained access to over 9,000 Hong Kong- and U.S.-listed stocks and ETFs. Binance Pay\u2019s merchant payment volume rose 56% YoY in the first 11 months, while Binance Earn distributed over $880 million in rewards this year.\n\nRegarding the October 29 hot wallet security incident involving $6.34 billion in digital assets, Binance said it covered all direct losses and fully replenished affected assets within two weeks. The affected systems have been rebuilt, with three specialist firms conducting independent security reviews. Binance has also begun making precautionary changes to its cold wallets and established a Post-Quantum Support Program with a commitment of at least $10 million. \u2014 link",
 "title": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026",
@@ -753,6 +770,22 @@
 "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
 "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
 "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+]
+},
+"30e4d04102ce": {
+"coin": "",
+"src": "Decrypt",
+"srcs": [
+"Cointelegraph",
+"Decrypt"
+],
+"t": 1798654011.5873835,
+"t0": 1798652792.0,
+"tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
+"title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+"url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+"urls": [
+"https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
 ]
 },
 "3195084a22bc": {
@@ -1053,19 +1086,6 @@
 "tgtext": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record\n\nAccording to CoinGlass, the Coinbase Bitcoin Premium Index has remained negative for 98 consecutive days, marking its longest negative streak on record. The index currently stands at -0.10%, with a 30-day average of -0.10%. The index measures the Bitcoin price gap between Coinbase and Binance, with a persistent negative premium typically indicating relatively weak buying demand or greater selling pressure in the U.S. market. Previously, the index turned positive on August 24, ending a 97-day negative streak. \u2014 link",
 "title": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record",
 "url": "https://t.me/wublockchainenglish/27311",
-"urls": []
-},
-"405b8a64e676": {
-"coin": "ethereum",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1798481115.5009754,
-"t0": 1798459648.0,
-"tgtext": "Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538.\n\nhttps://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
-"title": "Whale 0xB096 deposited 5,312 ETH ($12.04M) into Kraken at $2,267 7 months ago and withdrew 5,043 ETH ($7.76M) back from Kraken today at $1,538.",
-"url": "https://t.me/lookonchainchannel/11802",
 "urls": []
 },
 "426f9d9261cb": {
@@ -1752,7 +1772,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798640063.0,
 "tgtext": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid.\n\nEntry price: $158.15\nLiq. price: $192.97\n\nhttps://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233\nhttps://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
 "title": "Trader 0xaa3f bought 9,487 wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 TAO ($2.11M) on Hyperliquid.",
@@ -2010,7 +2030,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2141,7 +2161,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798638558.0,
 "tgtext": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip!\n\nWhile the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25.\n\nAfter $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K).\n\nhttps://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
 "title": "Smart trader 0x1cf0 made $779K by buying the wTAO dip!",
@@ -2344,7 +2364,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2801,7 +2821,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798638845.0,
 "tgtext": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
 "title": "Abraxas Capital withdrew 2,919.8 BTC($142M) from Binance and Kraken 3 hours ago.",
@@ -2814,7 +2834,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798638876.8155081,
+"t": 1798653706.6634371,
 "t0": 1798637681.0,
 "tgtext": "Russia\u2019s Largest Bank Sberbank Issues Ruble-Pegged Stablecoin RUBS on Ethereum\n\nAccording to Bits media, Sberbank, Russia\u2019s largest bank, has issued RUBS, a ruble-pegged stablecoin on Ethereum, in the form of a digital financial asset (DFA), legally representing a monetary claim against its subsidiary Sberbank CIB. Independent digital asset tax expert Kirill Soppa said RUBS is Russia\u2019s first DFA circulating on a public blockchain. Users can transfer RUBS to Belarusian crypto exchange Whitebird, exchange it for other cryptocurrencies, and withdraw them to any wallet. RUBS has a maturity date of June 30, 2125, to comply with Russian regulatory restrictions on non-qualified investors holding perpetual monetary claims, while allowing early redemption at any time. Its smart contract includes administrative controls that allow the issuer to blacklist wallets, restrict transfers, and freeze or burn tokens. \u2014 link",
 "title": "Russia\u2019s Largest Bank Sberbank Issues Ruble-Pegged Stablecoin RUBS on Ethereum",
@@ -3478,7 +3498,7 @@
 "CryptoRank",
 "Cryptonews"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798640746.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -3716,7 +3736,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798644251.0,
 "tgtext": "JUST IN: BRICS New Development Bank plans to build a blockchain-based financing platform.\n\n@WatcherGuru",
 "title": "BRICS New Development Bank plans to build a blockchain-based financing platform.",
@@ -3992,7 +4012,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798653397.4322498,
+"t": 1798654011.5873835,
 "t0": 1798636072.0,
 "tgtext": "",
 "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
@@ -4127,46 +4147,46 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"08bffa9eca5f": 0.107,
-"12647bea6c5c": 0.048,
-"148a76a5af5f": 0.312,
-"2489c864dd73": 0.112,
-"30e4d04102ce": 0.067,
-"32fc300c0a8e": 0.041,
-"35632a9fdb51": 0.151,
-"3653c45f653a": 0.099,
-"4409418c7906": 0.238,
-"4b51de5f96b3": 0.095,
-"4e1a26ee39cb": 0.49,
-"5a7fbf54fc13": 0.085,
-"67de31482a95": 0.164,
-"6b68236b1673": 0.567,
-"6e1af4c5edd1": 0.062,
-"7376b14dc276": 0.098,
-"79f8310eb655": 0.117,
-"8670d8f24193": 0.556,
-"8b8fce4bca29": 0.326,
-"9569c5d01cbc": 0.807,
-"a8e7aeed68c7": 0.032,
-"ab93917e86ed": 0.137,
-"b2858c1fad47": 0.024,
-"c15c3d07fd69": 0.636,
-"c958e1d8ae5f": 0.046,
-"c959f144f909": 0.102,
-"c993a4567e62": 0.041,
-"d351a839831f": 0.257,
-"d3a92cbd6e29": 0.038,
-"d566a75c63ae": 0.073,
-"d88d6a257004": 0.056,
-"d98106d1ca0c": 0.089,
-"dab4b8121d0d": 0.222,
-"dad436bcaafc": 0.136,
-"df0b06da2bc4": 0.803,
-"e0b5410fb930": 0.357,
-"e8e73a80f79b": 0.521,
-"ed98c6e82712": 0.094,
-"f6432cae4058": 0.488,
-"fc5748c4d04a": 0.184
+"12647bea6c5c": 0.017,
+"148a76a5af5f": 0.132,
+"2489c864dd73": 0.041,
+"30e4d04102ce": 0.888,
+"32fc300c0a8e": 0.014,
+"35632a9fdb51": 0.058,
+"3653c45f653a": 0.035,
+"38cf5ae83070": 0.013,
+"4409418c7906": 0.095,
+"4b51de5f96b3": 0.034,
+"4e1a26ee39cb": 0.066,
+"5a7fbf54fc13": 0.03,
+"67de31482a95": 0.061,
+"6b68236b1673": 0.304,
+"6e1af4c5edd1": 0.022,
+"7376b14dc276": 0.035,
+"74cfb9a7f1dd": 0.037,
+"8670d8f24193": 0.294,
+"8b8fce4bca29": 0.139,
+"9382690902de": 0.066,
+"9569c5d01cbc": 0.582,
+"a8e7aeed68c7": 0.011,
+"ab93917e86ed": 0.05,
+"b2858c1fad47": 0.008,
+"c15c3d07fd69": 0.369,
+"c958e1d8ae5f": 0.016,
+"c959f144f909": 0.037,
+"c993a4567e62": 0.014,
+"ce65f49cc143": 0.01,
+"d351a839831f": 0.103,
+"d3a92cbd6e29": 0.013,
+"d88d6a257004": 0.019,
+"d98106d1ca0c": 0.031,
+"dab4b8121d0d": 0.087,
+"dad436bcaafc": 0.05,
+"df0b06da2bc4": 0.576,
+"e0b5410fb930": 0.157,
+"e8e73a80f79b": 0.267,
+"f6432cae4058": 0.241,
+"fc5748c4d04a": 0.07
 },
 "sent": [
 {
@@ -5144,71 +5164,107 @@
 "unveil",
 "zec"
 ]
+},
+{
+"e": [
+"caught",
+"claude",
+"engineers",
+"get",
+"grok",
+"musk",
+"secretly",
+"sinks",
+"spacex",
+"stock",
+"train",
+"using"
+],
+"k": [],
+"t": 1798654011.5873835,
+"u": [
+"https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+"https://t.me/cointelegraph/74188"
+],
+"w": [
+"caught",
+"claude",
+"engineers",
+"get",
+"grok",
+"musk",
+"secretly",
+"sinks",
+"spacex",
+"stock",
+"train",
+"using"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"30e4d04102ce",
+36,
+20,
+2
+],
+[
 "9569c5d01cbc",
 28,
-96,
+106,
 2
 ],
 [
 "df0b06da2bc4",
-75,
-211,
+74,
+221,
 7
 ],
 [
 "c15c3d07fd69",
-16,
-243,
+15,
+253,
 1
 ],
 [
 "897111b36b11",
-2,
-247,
+0,
+258,
 1
 ],
 [
 "22a799f7efbd",
 0,
-317,
+327,
 1
 ],
 [
 "6b68236b1673",
-11,
-222,
+10,
+232,
 1
 ],
 [
 "8670d8f24193",
 25,
-55,
+65,
 1
 ],
 [
 "e8e73a80f79b",
 10,
-152,
+163,
 1
-],
-[
-"4e1a26ee39cb",
-40,
-297,
-2
 ],
 [
 "f6432cae4058",
-26,
-289,
+25,
+299,
 1
 ]
 ],
-"top_at": 1798653397.4322498
+"top_at": 1798654011.5873835
 }
