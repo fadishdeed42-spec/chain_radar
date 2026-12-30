@@ -53,17 +53,22 @@
 "urls": []
 },
 "036dc83b7fda": {
-"coin": "solana",
-"src": "Watcher.Guru",
+"coin": "",
+"src": "Bitcoin Magazine",
 "srcs": [
+"Bitcoin Magazine",
+"Decrypt",
 "Watcher.Guru"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798647035.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
-"title": "Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.",
-"url": "https://t.me/WatcherGuru/17000",
-"urls": []
+"title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+"url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"urls": [
+"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+]
 },
 "03fc940baf8a": {
 "coin": "",
@@ -332,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -541,21 +546,6 @@
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmFmU1A4Z0ZsNjlsR2NtZzlkV2poNTBfLUdnX0drUnE3UEdSWGhWVGhqUFc3SjFRQ3dGLW0tMWx6emphN2FRaDh3WGFnem5aVGZqMGw0Q21sVmtnRWh3WHJkUjF3ckJfNUxvQmRDZzNSa2o4LW9QcU9fbHZibGhDWWRWZU1TVmV4VEo0VkdFZVZHUkNNb3hMYVdUOEZzLWtyUDJEb3lR?oc=5",
 "urls": []
 },
-"243d7dbf57c0": {
-"coin": "bitcoin",
-"src": "Barron's",
-"srcs": [
-"American Banker",
-"Barron's",
-"WSJ"
-],
-"t": 1798494218.0558476,
-"t0": 1798472640.0,
-"tgtext": "",
-"title": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dBelJIQlNaZGdMOTY4RkNZVzRvbkw5ckRsYTM5OEFWR3hmTVVTQkRUQlZfV0RfdlE1SVhkQ3MyTXdoMFo5QWRHVk81b0UwV1VBd2IzajhTMVhUZERVR19yNFhYOHIxZ0RTcl9nNFRqVFRlU2Zub3lYRGZXbVN6eWZMZi1xX1FWdmpr?oc=5",
-"urls": []
-},
 "246d6e5193c8": {
 "coin": "ethereum",
 "src": "Lookonchain",
@@ -718,7 +708,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -782,7 +772,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1060,7 +1050,7 @@
 "Decrypt",
 "FinanceFeeds"
 ],
-"t": 1798666937.7821374,
+"t": 1798667253.0817165,
 "t0": 1798645772.0,
 "tgtext": "",
 "title": "Bittensor Halts Blockchain Amid Suspected $39 Million Exploit as Coinbase Suspends TAO Trading and Staking",
@@ -1942,7 +1932,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2101,7 +2091,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2297,7 +2287,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2337,7 +2327,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -2483,7 +2473,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798666317.0623426,
+"t": 1798667559.038593,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2876,7 +2866,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798666937.7821374,
+"t": 1798667559.038593,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -3915,23 +3905,6 @@
 "url": "https://t.me/wublockchainenglish/27309",
 "urls": []
 },
-"fa8ff74faca2": {
-"coin": "",
-"src": "Bitcoin Magazine",
-"srcs": [
-"Baltimore Sun",
-"Bitcoin Magazine",
-"CryptoRank"
-],
-"t": 1798494218.0558476,
-"t0": 1798473821.0,
-"tgtext": "",
-"title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-"url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-"urls": [
-"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
-]
-},
 "fc5748c4d04a": {
 "coin": "zcash",
 "src": "Cointelegraph",
@@ -4023,6 +3996,7 @@
 "00310d491710": 0.027,
 "004abad55533": 0.046,
 "0256b4c01c45": 0.014,
+"036dc83b7fda": 0.533,
 "0d4d7aa9b877": 0.011,
 "1437170a0f92": 0.169,
 "2489c864dd73": 0.026,
@@ -4033,7 +4007,6 @@
 "3653c45f653a": 0.025,
 "370159993aef": 0.018,
 "38cf5ae83070": 0.015,
-"42329d9725d9": 0.358,
 "465ac5557945": 0.017,
 "48c7676e2be6": 0.053,
 "5b9b5bcbd621": 0.011,
@@ -4043,21 +4016,21 @@
 "74249ab02dd8": 0.051,
 "7567020cc890": 0.038,
 "8670d8f24193": 0.209,
-"8a3e31f243eb": 0.163,
-"8e6c7e347f3a": 0.016,
-"9569c5d01cbc": 0.469,
+"8e6c7e347f3a": 0.009,
 "968dc96fc73b": 0.047,
 "9ea735c677f8": 0.208,
 "a7be605379bb": 0.009,
 "a8e7aeed68c7": 0.018,
-"a9cd632c9334": 0.052,
+"a9cd632c9334": 0.028,
 "ac3568f67966": 0.007,
+"b2f5ace15608": 0.171,
+"b5a06ed37776": 0.032,
 "b7e3a0a614a0": 0.037,
 "bd196f7a4e7e": 0.018,
 "c536abcb9bf6": 0.021,
-"cddc33b3638c": 0.039,
+"cddc33b3638c": 0.038,
 "ce65f49cc143": 0.006,
-"d65acfe32580": 0.032,
+"ebecf20551ab": 0.017,
 "ed60b24992c6": 0.007,
 "fe23ed6d553f": 0.013
 },
@@ -5138,64 +5111,64 @@
 "top": [
 [
 "30e4d04102ce",
-21,
-236,
+20,
+246,
 2
 ],
 [
+"036dc83b7fda",
+48,
+342,
+3
+],
+[
 "9569c5d01cbc",
-10,
-322,
+8,
+332,
 2
 ],
 [
 "2c63bff240ed",
 25,
-100,
+110,
 1
-],
-[
-"42329d9725d9",
-77,
-353,
-5
 ],
 [
 "c9b7e83e7d4f",
 10,
-38,
+49,
 1
 ],
 [
 "8670d8f24193",
-12,
-281,
+11,
+291,
 1
 ],
 [
 "9ea735c677f8",
 25,
-160,
-1
-],
-[
-"036dc83b7fda",
-0,
-332,
-1
-],
-[
-"1437170a0f92",
-24,
-126,
+170,
 1
 ],
 [
 "8a3e31f243eb",
-10,
-260,
+8,
+270,
 2
+],
+[
+"b2f5ace15608",
+73,
+235,
+2
+],
+[
+"1437170a0f92",
+24,
+137,
+1
 ]
 ],
-"top_at": 1798666937.7821374
+"top_at": 1798667559.038593
 }
