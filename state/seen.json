@@ -337,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -467,7 +467,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798654024.0,
 "tgtext": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method\n\nCryptography researcher asanso shared an update on Project ManhattAIn, an initiative combining human cryptanalysis with AI models. The team claims to have substantially reduced the algorithm\u2019s constant factors, estimating that it comfortably outperforms Pollard\u2019s rho on P-521 and narrowly outperforms it on P-384, with potential to surpass it on P-256. The underlying algorithm remains undisclosed, and the team has yet to produce a formally verified zero-knowledge proof, releasing only the hash of its research note.\n\nDragonfly Managing Partner Haseeb Qureshi noted that Ethereum Foundation cryptographers may have rediscovered an attack previously identified by the NSA within weeks using open AI models. While it remains unclear whether the attacks are identical, Qureshi said the method has not been sufficiently optimized for real-world attacks and emphasized the urgency of cryptographic migration. \u2014 link",
 "title": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method",
@@ -672,27 +672,13 @@
 "url": "https://t.me/wublockchainenglish/27320",
 "urls": []
 },
-"2c5e17fb7cf3": {
-"coin": "",
-"src": "WSJ",
-"srcs": [
-"American Banker",
-"WSJ"
-],
-"t": 1798500671.7784529,
-"t0": 1798479230.0,
-"tgtext": "",
-"title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbW9GVnE0WjFmaGxMek1sYUJOM3h1R0J0Tkt2YkoxSXYwNFZKb1dKOWNqNHlmc0JrTnFKNUpjWGF6ZXM2SHNUOUQxS0FMWGNLRXB0UDNyOUF3bU00b1F5clRzZ0FnUG0wdGlyOFFGYV8zX1pyTWpWRERkQ0s3Y0R3UEJaS2lRdk03SUpMLUJ3TkRucWVFMXVEWE9SZw?oc=5",
-"urls": []
-},
 "2c63bff240ed": {
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -756,7 +742,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1449,7 +1435,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798673166.193672,
+"t": 1798673474.305325,
 "t0": 1798667173.0,
 "tgtext": "",
 "title": "Fed officials float larger rate hikes as inflation progress stalls",
@@ -1649,7 +1635,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798671644.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.",
@@ -1662,7 +1648,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -2204,7 +2190,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798673166.193672,
+"t": 1798673474.305325,
 "t0": 1798652100.0,
 "tgtext": "",
 "title": "The Trillion-Dollar Haircut",
@@ -2325,7 +2311,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -2423,6 +2409,24 @@
 "url": "https://t.me/WatcherGuru/16987",
 "urls": []
 },
+"a9cd632c9334": {
+"coin": "bitcoin",
+"src": "The Economic Times",
+"srcs": [
+"24/7 Wall St.",
+"Bitcoin Magazine",
+"Cryptonews.net",
+"The Economic Times"
+],
+"t": 1798673778.7666175,
+"t0": 1798656120.0,
+"tgtext": "",
+"title": "Bitcoin price prediction 2027: Will BTC USD hit $100,000 after the New Year begins or is another 2022-style bear market looming? Here's what crypto traders need to watch",
+"url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNb1lwTFpaaE5GRDJpZFY5ZkYzT1dXV1AwNDJRaHM2V2RyQkZGSW9xX2Z3UFRZSVNhUUFocl8xak83WlhhbF9falhmaVYtNUdYSU9VRHhpNXdnU0tpTTM3dlhjdVB1VW5vREhvTXBNb29uREE5Mi1lNWhUNm4tQTh0cHJJazBEX3Bwc0g4cnRKZDBVVXlRck5VVGphUkc2RWlBRjJDemhFaWN0ZXNDQ3RTc0RWUVF1QVJWcWRlemI0SHBTVzl1a0xaWHVPVGI2S2hMbnVDcENGTGNnLVVINXNtRzhKTVNZTWNWUUI1bXhDX1dkbnMxNnBGOGJOb3pzOTdzMTZXMFltaV9Jbktjc2lDYnE2STFVZEZMTUNQVXJpdjhHaUt1WEdoR2UwWmI4MFBEWWRKeWwtbU4yRGZrc2Fra04xaHhUbVgwQ0J4djktNkdsV3c?oc=5",
+"urls": [
+"https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+]
+},
 "ab3739cca3bb": {
 "coin": "zcash",
 "src": "Watcher.Guru",
@@ -2472,7 +2476,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798673166.193672,
+"t": 1798673778.7666175,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2831,6 +2835,19 @@
 "tgtext": "",
 "title": "Delhi Police Busts Crypto Network Used to Move Cyber-Fraud Proceeds Abroad; 23 Held",
 "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02TjJrZi1QekdMRldMaHhVWkl1NVpqcThDajhSMEEyd1psZkxRVWptUE5jZ05Tb01qMEtZ?oc=5",
+"urls": []
+},
+"c845e2378620": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1798673778.7666175,
+"t0": 1798673180.0,
+"tgtext": "JUST IN: \ud83c\uddee\ud83c\uddf9 Dozens of Italian financial firms hit by cyberattack, including Deutsche Bank Italy.\n\nThe attack on shared IT provider Xchanging Italy occurred in late September to early October, but its full scope was only disclosed today.\n\nAround 30 financial firms were affected. Stolen customer data included addresses and social security numbers.\n\n@WatcherGuru",
+"title": "\ud83c\uddee\ud83c\uddf9 Dozens of Italian financial firms hit by cyberattack, including Deutsche Bank Italy.",
+"url": "https://t.me/WatcherGuru/17005",
 "urls": []
 },
 "c8ff0a86ea6f": {
@@ -3956,6 +3973,7 @@
 "0c482d9b4dcd": 0.012,
 "0d4d7aa9b877": 0.029,
 "1216aee5e080": 0.017,
+"12647bea6c5c": 0.006,
 "1437170a0f92": 0.098,
 "15aec4490447": 0.012,
 "175835002225": 0.013,
@@ -3965,7 +3983,6 @@
 "2c63bff240ed": 0.178,
 "2f7167805c46": 0.047,
 "336de48f514f": 0.084,
-"370c848b7a50": 0.043,
 "59536f27b0b9": 0.097,
 "5b9b5bcbd621": 0.011,
 "6a05e0bc4eda": 0.24,
@@ -3976,20 +3993,20 @@
 "8ea40874caa6": 0.006,
 "9b4100a98009": 0.035,
 "9ea735c677f8": 0.123,
-"a9cd632c9334": 0.033,
+"a8d34874846b": 0.028,
+"a9cd632c9334": 0.159,
 "aa0b232458f5": 0.014,
 "aaac2bf355ab": 0.029,
 "ac3568f67966": 0.024,
 "b0883186d6b2": 0.013,
-"b2f5ace15608": 0.256,
+"b2f5ace15608": 0.297,
 "b5a06ed37776": 0.032,
 "c536abcb9bf6": 0.011,
 "c9b7e83e7d4f": 0.073,
 "dd4a593918d1": 0.007,
 "e620b9dfdb06": 0.019,
 "eb3514c15ba1": 0.07,
-"fd2b300f53b3": 0.056,
-"fe23ed6d553f": 0.018
+"fd2b300f53b3": 0.056
 },
 "sent": [
 {
@@ -5068,64 +5085,64 @@
 "top": [
 [
 "30e4d04102ce",
-7,
-340,
+6,
+350,
 2
 ],
 [
 "b2f5ace15608",
-71,
-329,
+69,
+339,
 3
 ],
 [
 "6a05e0bc4eda",
 33,
-82,
+92,
 1
 ],
 [
 "68bf6f639e17",
 10,
-25,
+36,
 1
 ],
 [
 "2c63bff240ed",
-22,
-204,
+21,
+214,
 1
 ],
 [
 "1c1ffd8fbf5e",
 0,
-319,
+329,
 1
 ],
 [
+"a9cd632c9334",
+25,
+294,
+4
+],
+[
 "9ea735c677f8",
-14,
-263,
+13,
+274,
+1
+],
+[
+"c845e2378620",
+10,
+10,
 1
 ],
 [
 "1437170a0f92",
-18,
-230,
-1
-],
-[
-"59536f27b0b9",
-24,
-100,
-1
-],
-[
-"9382690902de",
-0,
-351,
+16,
+240,
 1
 ]
 ],
-"top_at": 1798673166.193672
+"top_at": 1798673778.7666175
 }
