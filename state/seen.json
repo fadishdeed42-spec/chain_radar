@@ -478,7 +478,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798610085.0,
 "tgtext": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates\n\nCoinbase Senior Director Conor Grogan has open-sourced satoshi-bitcoin-ledger, a mining forensics-based ledger linking 1,116,702.49 BTC (~$53.6B) to Satoshi, over 20,000 BTC (~$1B) above public estimates such as Arkham\u2019s 1.096M BTC. Key findings include 350 additional blocks traced through the final two mining lanes beyond block 49,973, potential external payments of 500 BTC to 1PYYj on May 17, 2010, and 100 BTC an hour later (all 12 mining txids ended in \u201cff,\u201d including the previously overlooked block 14,450), and false positives in early Patoshi estimates due to algorithmic bias. Satoshi reportedly phased out parallel mining lanes in 2009\u20132010, reducing his hashrate share from 79.7% to 8.6%, and shut down the final two on May 3, 2010. \u2014 link",
 "title": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates",
@@ -599,7 +599,7 @@
 "PrimeXBT",
 "WEEX"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798614096.0,
 "tgtext": "Bittensor ($TAO) appears to have been exploited!\ud83d\udea8  Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).  This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta\u2026\nBittensor Suspected of Being Exploited as WTAO Plunges 77%, Upbit Suspends TAO Deposits and Withdrawals\n\nAccording to Lookonchain, Bittensor (TAO) may have been exploited. Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then sold them for 7,871 ETH (~$12.36M), causing TAO to drop 9.6% and WTAO to plunge 77%. The analysis also noted that the Bittensor network has not produced a new block for over 30 minutes. Upbit has also suspended TAO deposits and withdrawals due to the suspected security incident. \u2014 link",
 "title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
@@ -646,7 +646,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798601741.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) just bought another 8,271 $VVV ($300K)!\n\nSince Arthur Hayes called for $VVV to hit $40 on Nov 17, $VVV has surged 89% to a new a ATH.\n\nOver the past week, he has bought a total of 64,304 $VVV ($2.07M) at an average price of $32.24 and is now up $255K.\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes(@CryptoHayes) just bought another 8,271 VVV ($300K)!",
@@ -875,7 +875,7 @@
 "Crypto News",
 "Lookonchain"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798608762.0,
 "tgtext": "It looks like a hacker is dumping $TAO!\ud83d\udea8\n\nOver the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).\n\nSelling is ongoing \u2014 be careful!\n\nhttps://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A\nIt looks like a hacker is dumping $TAO!\ud83d\udea8  Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).  Selling is ongoing \u2014 be careful!  https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
 "title": "It looks like a hacker is dumping TAO!\ud83d\udea8 Over the past hour, wallet 0xbace has sold 55,734 TAO for 5,067 ETH($7.9M). Selling is ongoing \u2014 be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbF",
@@ -1097,7 +1097,7 @@
 "Wu Blockchain",
 "grafa.com"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798600562.0,
 "tgtext": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025\n\nCoinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploited a flaw in its Solana deposit verification software, equivalent to about 1% of its cash and cash equivalents as of September 30. The attackers attempted 298 fraudulent deposits across 54 accounts. Coinbase stopped crediting fraudulent deposits within 34 minutes and reversed approximately $11 million in fraudulent credits before withdrawal.\n\nThe vulnerability stemmed from insufficient verification of token account ownership at the end of a Solana transaction. Coinbase traced the earliest related tests to May 2025, with tests involving Coinbase beginning in June 2026. The exchange said the bug has been fixed, no customer funds or accounts were affected, and it has shared vulnerability details with the Solana Foundation, Crypto-ISAC, and other exchanges. Coinbase is working with law enforcement to recover the stolen funds. \u2014 link",
 "title": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025",
@@ -1471,9 +1471,9 @@
 "CryptoPotato",
 "KuCoin",
 "Lookonchain",
-"TOKENPOST"
+"PrimeXBT"
 ],
-"t": 1798617787.722351,
+"t": 1798621494.4383588,
 "t0": 1798610700.0,
 "tgtext": "Bittensor Suspected of Being Exploited as WTAO Plunges 77%, Upbit Suspends TAO Deposits and Withdrawals\n\nAccording to Lookonchain, Bittensor (TAO) may have been exploited. Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then sold them for 7,871 ETH (~$12.36M), causing TAO to drop 9.6% and WTAO to plunge 77%. The analysis also noted that the Bittensor network has not produced a new block for over 30 minutes. Upbit has also suspended TAO deposits and withdrawals due to the suspected security incident. \u2014 link\nBittensor ($TAO) appears to have been exploited!\ud83d\udea8  Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).  This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta\u2026",
 "title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
@@ -2587,6 +2587,19 @@
 "url": "https://t.me/WatcherGuru/16990",
 "urls": []
 },
+"aeb77dfb51f8": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1798621800.2756228,
+"t0": 1798621058.0,
+"tgtext": "JUST IN: \ud83c\uddfb\ud83c\uddf3 Vietnam officially approves its first-ever crypto exchange.\n\n@WatcherGuru",
+"title": "\ud83c\uddfb\ud83c\uddf3 Vietnam officially approves its first-ever crypto exchange.",
+"url": "https://t.me/WatcherGuru/16996",
+"urls": []
+},
 "afab2cc16db2": {
 "coin": "",
 "src": "bloomingbit",
@@ -2639,7 +2652,7 @@
 "Wu Blockchain",
 "Yahoo Finance"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798602447.0,
 "tgtext": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record\n\nAccording to CoinGlass, the Coinbase Bitcoin Premium Index has remained negative for 98 consecutive days, marking its longest negative streak on record. The index currently stands at -0.10%, with a 30-day average of -0.10%. The index measures the Bitcoin price gap between Coinbase and Binance, with a persistent negative premium typically indicating relatively weak buying demand or greater selling pressure in the U.S. market. Previously, the index turned positive on August 24, ending a 97-day negative streak. \u2014 link\nSpot Bitcoin ETFs Record $12.62M in Net Outflows on December 29\n\nAccording to SoSoValue, spot Bitcoin ETFs recorded total net outflows of $12.62M on December 29 (ET), led by BlackRock\u2019s IBIT with $14.09M in net outflows. Spot Ethereum ETFs recorded total net outflows of $20.03M, led by BlackRock\u2019s ETHA with $24.94M in net outflows. \u2014 link",
 "title": "Bitcoin\u2019s Coinbase Discount Just Hit Its Longest Streak On Record\u2014 Are US Buyers Finally Coming Back?",
@@ -2965,19 +2978,6 @@
 "url": "https://t.me/wublockchainenglish/27295",
 "urls": []
 },
-"cb666bd52542": {
-"coin": "venice-token",
-"src": "Lookonchain",
-"srcs": [
-"Lookonchain"
-],
-"t": 1798448741.215416,
-"t0": 1798427216.0,
-"tgtext": "Whale 0x68a4 bought another 160,001 $VVV ($5.23M).\n\nOver the past 2 days, this whale has withdrawn a total of 411,327 $VVV ($13.59M) from #Bybit.\nhttps://x.com/lookonchain/status/2137080929676087425",
-"title": "Whale 0x68a4 bought another 160,001 VVV ($5.23M).",
-"url": "https://t.me/lookonchainchannel/11795",
-"urls": []
-},
 "cc052fb289f3": {
 "coin": "",
 "src": "Pluang",
@@ -3041,7 +3041,7 @@
 "Pluang",
 "index.vn"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798602360.0,
 "tgtext": "",
 "title": "Bittensor\u2019s TAO fell 6.50% in 24 hours on Dec. 30, with $360,000 in long liquidations over one hour.",
@@ -3323,7 +3323,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798621184.731837,
+"t": 1798621800.2756228,
 "t0": 1798600936.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.\n\nNews | Markets | YouTube",
 "title": "Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.",
@@ -3345,6 +3345,19 @@
 "urls": [
 "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"dbdc91839406": {
+"coin": "",
+"src": "Binance",
+"srcs": [
+"Binance"
+],
+"t": 1798621800.2756228,
+"t0": 1798621266.0,
+"tgtext": "Binance Updates Interest Rebate Program for Institutional Loans\n\nBinance is introducing an updated Interest Rebate Program for Institutional Loans, effective from 2027-02-01 00:00 (UTC). Eligible borrowers can receive a full rebate of the interest paid on borrowings of up to 10 million USDT by meeting a fixed incremental monthly trading volume target in Spot, Futures or Options.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
+"title": "Binance Updates Interest Rebate Program for Institutional Loans",
+"url": "https://t.me/binance_announcements/9284",
+"urls": []
 },
 "dcde53c543a1": {
 "coin": "",
@@ -3821,21 +3834,6 @@
 "title": "21Shares will shut down its US Ethereum staking (TETH), Solana staking (TSOL) and Dogecoin (TDOG) ETFs, with the last trading day set for Jan. 28.",
 "url": "https://t.me/cointelegraph/74185",
 "urls": []
-},
-"fe6e6a747871": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"BitKE",
-"CoinDesk",
-"Wu Blockchain"
-],
-"t": 1798448741.215416,
-"t0": 1798427217.0,
-"tgtext": "2026 Could Mark Bitcoin\u2019s First Annual Mining Difficulty Decline Since the Network\u2019s Launch in 2009\n\nAccording to The Block, Bitcoin mining difficulty fell 5.94% to 126.67 trillion on Dec. 27, down 14.6% year-to-date, putting 2026 on track to record the first annual decline since Bitcoin\u2019s launch in 2009. The next difficulty adjustment is not expected until around Jan. 10, 2027. The latest adjustment marked the 14th downward adjustment this year, a record high. The seven-day average hashrate stood at 859 EH/s, down about 20% year-over-year. Hashprice hit an all-time low of $18.27 per PH/s/day on Dec. 5 before recovering to around $25. Ten major mining companies sold an estimated 17,021 BTC between Dec. 1 and 22, the highest monthly total since records began in 2018. The latest difficulty adjustment is expected to boost remaining miners\u2019 BTC earnings by approximately 6.3% for the same computing power. \u2014 link",
-"title": "2026 Could Mark Bitcoin\u2019s First Annual Mining Difficulty Decline Since the Network\u2019s Launch in 2009",
-"url": "https://t.me/wublockchainenglish/27286",
-"urls": []
 }
 },
 "movers": {
@@ -3845,46 +3843,46 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"12cf994fec83": 0.088,
-"1ab6c83d546a": 0.515,
-"1d1354a9b6df": 0.037,
-"227c7f359aa0": 0.115,
-"246d6e5193c8": 0.988,
-"2ab54fdb8309": 0.271,
-"32d9115f3e2b": 0.933,
-"346174b8de60": 0.069,
-"3cb818926bf8": 0.838,
-"45e37c2d866a": 0.28,
-"460dc8fe5124": 0.011,
-"4693afee6542": 0.245,
-"54032185ea10": 0.012,
-"5602c184d891": 0.116,
-"5dbb7a42a9fd": 0.018,
-"62a789451e67": 0.082,
-"62a9bcf6382d": 0.06,
-"6309563715e6": 0.037,
-"74a439e655b5": 0.077,
-"787236e4ddf0": 0.031,
-"8a5c633a4e5c": 0.095,
-"9c941bede1b7": 0.033,
-"aeb77dfb51f8": 0.224,
-"b5067261973a": 0.335,
-"be793d71c697": 0.08,
-"c0a4c58a6a66": 0.092,
-"c2035c9f26da": 0.045,
-"ccb493794e4d": 0.241,
-"ccc8805f5488": 0.021,
-"cdf70d0c2ac3": 0.606,
-"d0da1819d446": 0.016,
-"d8453f60cdcd": 0.04,
-"d9f5c83590c2": 0.023,
-"e9f72f295b1e": 0.128,
-"ebb813e7c5e8": 0.034,
-"ec3b2cdae30f": 0.018,
-"f4fb06c21565": 0.042,
-"fd1ce4183662": 0.017,
-"fdd59c6843ac": 0.139,
-"fde48296f15f": 0.031
+"12cf994fec83": 0.108,
+"174cbfc0a3d1": 0.027,
+"1d1354a9b6df": 0.046,
+"227c7f359aa0": 0.141,
+"246d6e5193c8": 0.991,
+"2ab54fdb8309": 0.32,
+"32d9115f3e2b": 0.946,
+"346174b8de60": 0.048,
+"3cb818926bf8": 0.867,
+"45e37c2d866a": 0.207,
+"460dc8fe5124": 0.014,
+"4693afee6542": 0.053,
+"5602c184d891": 0.142,
+"5dbb7a42a9fd": 0.022,
+"6309563715e6": 0.026,
+"74a439e655b5": 0.096,
+"787236e4ddf0": 0.039,
+"7dbcacf77cd1": 0.107,
+"88dfab1bc6f2": 0.317,
+"8a5c633a4e5c": 0.117,
+"9c941bede1b7": 0.041,
+"aeb77dfb51f8": 0.335,
+"b5067261973a": 0.388,
+"be793d71c697": 0.099,
+"c0a4c58a6a66": 0.114,
+"c2035c9f26da": 0.056,
+"ccb493794e4d": 0.26,
+"ccc8805f5488": 0.014,
+"cdf70d0c2ac3": 0.66,
+"d0da1819d446": 0.02,
+"d8453f60cdcd": 0.05,
+"d9f5c83590c2": 0.015,
+"dbdc91839406": 0.358,
+"e9f72f295b1e": 0.156,
+"ebb813e7c5e8": 0.043,
+"ef820381d273": 0.063,
+"f4fb06c21565": 0.053,
+"fd1ce4183662": 0.022,
+"fdd59c6843ac": 0.112,
+"fde48296f15f": 0.039
 },
 "sent": [
 {
@@ -5052,63 +5050,63 @@
 [
 "246d6e5193c8",
 85,
-118,
+128,
 6
 ],
 [
 "32d9115f3e2b",
-33,
-207,
+32,
+217,
 2
 ],
 [
 "3cb818926bf8",
-58,
-344,
+56,
+354,
 5
 ],
 [
 "cdf70d0c2ac3",
-24,
-314,
+22,
+324,
 2
+],
+[
+"1ab6c83d546a",
+8,
+195,
+1
 ],
 [
 "d96b2cecfc60",
 0,
-337,
+348,
 1
 ],
 [
 "251f85e1231e",
 0,
-324,
-1
-],
-[
-"1ab6c83d546a",
-10,
-185,
+334,
 1
 ],
 [
 "b5067261973a",
-29,
-312,
+27,
+323,
 2
 ],
 [
-"45e37c2d866a",
-20,
-292,
+"dbdc91839406",
+18,
+9,
 1
 ],
 [
-"2ab54fdb8309",
-11,
-250,
-2
+"aeb77dfb51f8",
+10,
+12,
+1
 ]
 ],
-"top_at": 1798621184.731837
+"top_at": 1798621800.2756228
 }
