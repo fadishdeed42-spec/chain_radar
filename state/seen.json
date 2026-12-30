@@ -133,7 +133,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798598924.0,
 "tgtext": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.\n\nSince Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now).\n\nOf these, 201,531 $ETH ($316M) have already been staked.\n\nhttps://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
 "title": "This mysterious whale swapped another 334.88 BTC for 10,387 ETH ($16M) over the past 12 hours.",
@@ -210,7 +210,7 @@
 "THE ELEC, Korea Electronics Industry Media",
 "TradingView"
 ],
-"t": 1798607593.4298763,
+"t": 1798607841.625835,
 "t0": 1798586472.0,
 "tgtext": "",
 "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
@@ -397,7 +397,7 @@
 "CryptoSlate",
 "WEEX"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798589400.0,
 "tgtext": "",
 "title": "Aave plans to tighten liquidation thresholds, putting $139.6 million in ETH loans at greater risk",
@@ -618,7 +618,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798601741.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) just bought another 8,271 $VVV ($300K)!\n\nSince Arthur Hayes called for $VVV to hit $40 on Nov 17, $VVV has surged 89% to a new a ATH.\n\nOver the past week, he has bought a total of 64,304 $VVV ($2.07M) at an average price of $32.24 and is now up $255K.\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes(@CryptoHayes) just bought another 8,271 VVV ($300K)!",
@@ -1014,7 +1014,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798597267.0,
 "tgtext": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.\n\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
 "title": "Whale t1MYTM accumulated 16,114 ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.",
@@ -1069,14 +1069,18 @@
 "coin": "solana",
 "src": "Wu Blockchain",
 "srcs": [
+"Cointelegraph",
+"TradingView",
 "Wu Blockchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798600562.0,
 "tgtext": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025\n\nCoinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploited a flaw in its Solana deposit verification software, equivalent to about 1% of its cash and cash equivalents as of September 30. The attackers attempted 298 fraudulent deposits across 54 accounts. Coinbase stopped crediting fraudulent deposits within 34 minutes and reversed approximately $11 million in fraudulent credits before withdrawal.\n\nThe vulnerability stemmed from insufficient verification of token account ownership at the end of a Solana transaction. Coinbase traced the earliest related tests to May 2025, with tests involving Coinbase beginning in June 2026. The exchange said the bug has been fixed, no customer funds or accounts were affected, and it has shared vulnerability details with the Solana Foundation, Crypto-ISAC, and other exchanges. Coinbase is working with law enforcement to recover the stolen funds. \u2014 link",
 "title": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025",
 "url": "https://t.me/wublockchainenglish/27310",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "3e1fb90723aa": {
 "coin": "bitcoin",
@@ -1152,13 +1156,13 @@
 "urls": []
 },
 "3f9dd06c5685": {
-"coin": "",
+"coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
 "Cryptonews.net",
 "Wu Blockchain"
 ],
-"t": 1798607287.3144562,
+"t": 1798608147.7156336,
 "t0": 1798601630.0,
 "tgtext": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record\n\nAccording to CoinGlass, the Coinbase Bitcoin Premium Index has remained negative for 98 consecutive days, marking its longest negative streak on record. The index currently stands at -0.10%, with a 30-day average of -0.10%. The index measures the Bitcoin price gap between Coinbase and Binance, with a persistent negative premium typically indicating relatively weak buying demand or greater selling pressure in the U.S. market. Previously, the index turned positive on August 24, ending a 97-day negative streak. \u2014 link",
 "title": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record",
@@ -2721,7 +2725,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798604815.8756835,
+"t": 1798608147.7156336,
 "t0": 1798590196.0,
 "tgtext": "\u26a1\ufe0f NEW: Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"\n\nHe has since apologized for his language, but says the excerpts were taken out of context.\n\nNews | Markets | YouTube",
 "title": "Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"",
@@ -2797,7 +2801,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798588465.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.\n\nNews | Markets | YouTube",
 "title": "CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.",
@@ -3584,7 +3588,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798595112.0,
 "tgtext": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave.\n\nThe whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave.\n\nhttps://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F\nWhale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago.\n\nOver the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI.\n\nhttps://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
 "title": "Whale 0x9671 spent another 720 ETH ($1.11M) to buy 242,959 UNI 4 hours ago.",
@@ -3674,7 +3678,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798607593.4298763,
+"t": 1798608147.7156336,
 "t0": 1798591902.0,
 "tgtext": "Highlight Clip: Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin\n\nStrategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin\n\nOn December 22, 2026, Strategy CEO Phong Le said in an interview with RE:Bitcoin that Strategy should not have used all the proceeds from its digital credit issuances to purchase Bitcoin, but should instead have maintained enough US dollar reserves to cover two to three years of expenses. He also said that any decision to issue additional MSTR shares to repurchase STRC should be based on whether it increases Bitcoin holdings per share, adding that the company aims to achieve an mNAV of 1.5x. Additionally, Phong Le said Bitcoin has established a relatively mature process for security protocol upgrades, and expects to see a more mature upgrade framework by the second quarter of next year to address security challenges posed by quantum computing and AI. He believes Bitcoin could become one of the world's safest financial assets over the next 100 years. \u2014 link",
 "title": "Highlight Clip: Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin",
@@ -3764,10 +3768,9 @@
 "magma-finance": 1798553054.5785794
 },
 "probs": {
-"0436ea37bc4c": 0.166,
+"0436ea37bc4c": 0.096,
 "04c973883bff": 0.03,
 "04e5785e73c0": 0.837,
-"0b4f85ab64a5": 0.642,
 "0d502816e2f2": 0.096,
 "15709c6744cc": 0.439,
 "1d3ecf1a5599": 0.072,
@@ -3775,32 +3778,33 @@
 "251f85e1231e": 0.416,
 "27fdc41b3ef2": 0.068,
 "280e82472e91": 0.118,
+"2ab54fdb8309": 0.153,
 "2b3be027e62a": 0.036,
 "346174b8de60": 0.073,
 "3a184166cd7f": 0.41,
-"3cb818926bf8": 0.413,
+"3cb818926bf8": 0.823,
+"3f9dd06c5685": 0.745,
+"41e4e7815823": 0.04,
 "45e37c2d866a": 0.056,
 "5108f729a401": 0.018,
 "51899bf51476": 0.011,
 "5fcfa3fdfb0a": 0.144,
 "60ccedd76c9a": 0.058,
 "627d817efadb": 0.04,
+"6f1a91390675": 0.022,
 "7561cfe3a300": 0.027,
 "813f079e5a9c": 0.036,
 "bc021098fd79": 0.198,
-"bef354d5ac2d": 0.202,
+"bef354d5ac2d": 0.152,
 "c3e60744d0e0": 0.356,
-"c5bc8bd3acad": 0.695,
 "ccb493794e4d": 0.041,
 "ce0cb5c2e859": 0.161,
-"d2134c0a80fa": 0.07,
 "d24b2d71b7bb": 0.238,
 "d96b2cecfc60": 0.22,
 "d9f5c83590c2": 0.009,
-"dcd67d129569": 0.058,
 "e0c527cee5da": 0.247,
 "e17a82104d61": 0.086,
-"e7508b8937dd": 0.052,
+"e9f72f295b1e": 0.048,
 "f2b2ba7be694": 0.794,
 "f4fb06c21565": 0.074,
 "fed1346a3cfe": 0.041
@@ -5071,63 +5075,63 @@
 [
 "04e5785e73c0",
 24,
-144,
+154,
 1
+],
+[
+"3cb818926bf8",
+69,
+126,
+3
 ],
 [
 "f2b2ba7be694",
-29,
-208,
+28,
+217,
 1
 ],
 [
-"c5bc8bd3acad",
+"3f9dd06c5685",
 40,
-101,
+109,
 2
-],
-[
-"0b4f85ab64a5",
-47,
-352,
-3
 ],
 [
 "fa83dbbb8f37",
 0,
-262,
+271,
 1
 ],
 [
 "15709c6744cc",
-25,
-303,
+24,
+312,
 2
 ],
 [
 "251f85e1231e",
 10,
-98,
-1
-],
-[
-"3cb818926bf8",
-24,
-117,
+107,
 1
 ],
 [
 "3a184166cd7f",
 39,
-172,
+181,
 1
 ],
 [
 "c3e60744d0e0",
 0,
-319,
+328,
+1
+],
+[
+"bf040c6d99e0",
+0,
+299,
 1
 ]
 ],
-"top_at": 1798607593.4298763
+"top_at": 1798608147.7156336
 }
