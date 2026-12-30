@@ -337,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -467,7 +467,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798654024.0,
 "tgtext": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method\n\nCryptography researcher asanso shared an update on Project ManhattAIn, an initiative combining human cryptanalysis with AI models. The team claims to have substantially reduced the algorithm\u2019s constant factors, estimating that it comfortably outperforms Pollard\u2019s rho on P-521 and narrowly outperforms it on P-384, with potential to surpass it on P-256. The underlying algorithm remains undisclosed, and the team has yet to produce a formally verified zero-knowledge proof, releasing only the hash of its research note.\n\nDragonfly Managing Partner Haseeb Qureshi noted that Ethereum Foundation cryptographers may have rediscovered an attack previously identified by the NSA within weeks using open AI models. While it remains unclear whether the attacks are identical, Qureshi said the method has not been sufficiently optimized for real-world attacks and emphasized the urgency of cryptographic migration. \u2014 link",
 "title": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method",
@@ -665,7 +665,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798671941.2341814,
+"t": 1798672249.1539261,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -692,7 +692,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -756,7 +756,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -813,7 +813,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798671636.6584032,
+"t": 1798672553.6067111,
 "t0": 1798658030.0,
 "tgtext": "",
 "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
@@ -1647,7 +1647,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798671644.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.",
@@ -1660,7 +1660,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -2085,7 +2085,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2308,7 +2308,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798670715.190804,
+"t": 1798672553.6067111,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -2455,7 +2455,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798671941.2341814,
+"t": 1798672553.6067111,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2848,7 +2848,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798671941.2341814,
+"t": 1798672249.1539261,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -3939,40 +3939,40 @@
 "0c482d9b4dcd": 0.012,
 "0d4d7aa9b877": 0.029,
 "1216aee5e080": 0.017,
-"1437170a0f92": 0.169,
+"1437170a0f92": 0.098,
 "15aec4490447": 0.012,
 "175835002225": 0.013,
 "1935aaf2b411": 0.035,
 "217b9ba6e24b": 0.009,
-"2c32cef6dad7": 0.257,
+"2c32cef6dad7": 0.083,
 "2c63bff240ed": 0.178,
 "2f7167805c46": 0.047,
-"30e4d04102ce": 0.415,
 "336de48f514f": 0.147,
 "59536f27b0b9": 0.097,
 "5b9b5bcbd621": 0.011,
 "66f2bb766e0a": 0.008,
 "6a05e0bc4eda": 0.24,
 "74249ab02dd8": 0.028,
-"7eb5d2c98cb5": 0.007,
+"7eb5d2c98cb5": 0.019,
 "8a65497d223c": 0.046,
 "8e0ddaf907d1": 0.028,
+"8ea40874caa6": 0.006,
 "9b4100a98009": 0.035,
 "9ea735c677f8": 0.123,
 "a9cd632c9334": 0.033,
 "aa0b232458f5": 0.014,
 "aaac2bf355ab": 0.029,
-"ac3568f67966": 0.102,
+"ac3568f67966": 0.024,
 "b0883186d6b2": 0.005,
 "b2f5ace15608": 0.256,
 "b5a06ed37776": 0.032,
 "c536abcb9bf6": 0.021,
-"c9b7e83e7d4f": 0.233,
+"c9b7e83e7d4f": 0.073,
 "dd4a593918d1": 0.007,
 "e620b9dfdb06": 0.019,
 "eb3514c15ba1": 0.07,
 "fd2b300f53b3": 0.056,
-"fe23ed6d553f": 0.033
+"fe23ed6d553f": 0.018
 },
 "sent": [
 {
@@ -5051,64 +5051,64 @@
 "top": [
 [
 "30e4d04102ce",
-10,
-319,
-2
-],
-[
-"2c32cef6dad7",
-20,
-108,
+9,
+329,
 2
 ],
 [
 "b2f5ace15608",
-73,
-308,
+72,
+319,
 3
-],
-[
-"68bf6f639e17",
-10,
-5,
-1
 ],
 [
 "6a05e0bc4eda",
 33,
-61,
-1
-],
-[
-"c9b7e83e7d4f",
-10,
-122,
+71,
 1
 ],
 [
 "8a3e31f243eb",
 0,
-343,
+354,
 2
 ],
 [
-"2c63bff240ed",
-25,
-183,
+"68bf6f639e17",
+10,
+15,
 1
 ],
 [
-"1437170a0f92",
-21,
-210,
+"2c63bff240ed",
+24,
+194,
 1
 ],
 [
 "1c1ffd8fbf5e",
 0,
-299,
+309,
+1
+],
+[
+"336de48f514f",
+20,
+242,
+2
+],
+[
+"9ea735c677f8",
+16,
+253,
+1
+],
+[
+"1437170a0f92",
+19,
+220,
 1
 ]
 ],
-"top_at": 1798671941.2341814
+"top_at": 1798672553.6067111
 }
