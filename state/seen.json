@@ -514,7 +514,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798634407.0,
 "tgtext": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026\n\nBinance Co-CEOs Yi He and Richard Teng disclosed in a December 30 year-end letter that Binance\u2019s stock and gold perpetuals trading volume exceeded $3 trillion in 2026, accounting for over half of global volume in these products in November. Users in eligible markets gained access to over 9,000 Hong Kong- and U.S.-listed stocks and ETFs. Binance Pay\u2019s merchant payment volume rose 56% YoY in the first 11 months, while Binance Earn distributed over $880 million in rewards this year.\n\nRegarding the October 29 hot wallet security incident involving $6.34 billion in digital assets, Binance said it covered all direct losses and fully replenished affected assets within two weeks. The affected systems have been rebuilt, with three specialist firms conducting independent security reviews. Binance has also begun making precautionary changes to its cold wallets and established a Post-Quantum Support Program with a commitment of at least $10 million. \u2014 link",
 "title": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026",
@@ -1364,7 +1364,7 @@
 "CryptoDaily",
 "Pluang"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798635600.0,
 "tgtext": "",
 "title": "Bitcoin fell about 2% as a strong dollar drove more than $225 million in crypto liquidations; traders await Fed minutes.",
@@ -1752,7 +1752,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798640063.0,
 "tgtext": "Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid.\n\nEntry price: $158.15\nLiq. price: $192.97\n\nhttps://debank.com/profile/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233\nhttps://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps",
 "title": "Trader 0xaa3f bought 9,487 wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 TAO ($2.11M) on Hyperliquid.",
@@ -2010,7 +2010,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2141,7 +2141,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798638558.0,
 "tgtext": "Smart trader 0x1cf0 made $779K by buying the $wTAO dip!\n\nWhile the #Bittensor hacker was dumping $wTAO, he bought 7,612 $wTAO ($190K) at an average price of $25.\n\nAfter $wTAO rebounded, he sold 1,674 $wTAO ($189K) at an average price of $113 and still holds 5,937 $wTAO ($780K).\n\nhttps://debank.com/profile/0x1cf0d41ce30f394687aaf705de74169e3639ca7c",
 "title": "Smart trader 0x1cf0 made $779K by buying the wTAO dip!",
@@ -2344,7 +2344,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2682,8 +2682,8 @@
 ]
 },
 "bb78790576e2": {
-"coin": "",
-"src": "Bitcoin Magazine",
+"coin": "bittensor",
+"src": "FinanceFeeds",
 "srcs": [
 "Bitcoin Magazine",
 "CCN.com",
@@ -2691,11 +2691,11 @@
 "Cryptonews",
 "Cryptopolitan"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798631121.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
-"title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
-"url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"title": "Bittensor Halts Blockchain Amid Suspected $39 Million Exploit as Coinbase Suspends TAO Trading and Staking",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSWxheFhyOXBhZTdxM1BZNEJGQXZTYkVqendya0NYSEFEQjFENVZUVXRZMzl3ZWxZdFR5Q3R0eHZud2Zqa1U4UUwzc0tud1E3ZkhSNmlaTDA0akJlQjZxWnlzLTk5MEhmN2ZaSElkZGpFX2pybFc5UlhoQmdhQWJwbThrLUI2UUVrbmcweUFjYk5WOHJYSEpNQng5U1l2TWlFbVdLcVdhTjk1ZElkRlNNTlJJZmdnZTB4SkdDT1RCcmZnaVZHT3lXTU1uZw?oc=5",
 "urls": [
 "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
 "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss"
@@ -2801,7 +2801,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798638845.0,
 "tgtext": "Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.\n\nhttps://arkm.com/explorer/entity/abraxas-capital-heka-funds",
 "title": "Abraxas Capital withdrew 2,919.8 BTC($142M) from Binance and Kraken 3 hours ago.",
@@ -3495,12 +3495,12 @@
 "urls": []
 },
 "e0b5410fb930": {
-"coin": "",
+"coin": "bitcoin",
 "src": "The Economic Times",
 "srcs": [
 "The Economic Times"
 ],
-"t": 1798647858.8093736,
+"t": 1798650928.0975902,
 "t0": 1798643486.0,
 "tgtext": "",
 "title": "Mt. Gox just moved $1.66 billion in Bitcoin: Could 34,358 BTC put pressure on the price of your crypto hol",
@@ -3696,7 +3696,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798650300.9837196,
+"t": 1798650928.0975902,
 "t0": 1798644251.0,
 "tgtext": "JUST IN: BRICS New Development Bank plans to build a blockchain-based financing platform.\n\n@WatcherGuru",
 "title": "BRICS New Development Bank plans to build a blockchain-based financing platform.",
@@ -4129,16 +4129,14 @@
 "01973b8e820d": 0.032,
 "0c81c5dd5330": 0.042,
 "0d207e0f8fe8": 0.062,
-"12db985ca673": 0.005,
 "148a76a5af5f": 0.312,
-"193da691ff19": 0.184,
 "19b55fbfacf0": 0.03,
-"1e32c472d8f8": 0.035,
 "1e3cd64c4519": 0.287,
 "32fc300c0a8e": 0.041,
-"33fcf5f4533a": 0.216,
+"33fcf5f4533a": 0.106,
 "35632a9fdb51": 0.151,
 "3653c45f653a": 0.099,
+"3e27720d905e": 0.173,
 "4409418c7906": 0.238,
 "4b51de5f96b3": 0.095,
 "4e1a26ee39cb": 0.49,
@@ -4146,24 +4144,26 @@
 "60cccc87e2dd": 0.053,
 "67de31482a95": 0.114,
 "6b68236b1673": 0.567,
-"7376b14dc276": 0.133,
-"8670d8f24193": 0.959,
-"8bd0ed100dde": 0.091,
-"8e7a4ccd2976": 0.386,
+"6e1af4c5edd1": 0.095,
+"7376b14dc276": 0.033,
+"8670d8f24193": 0.696,
+"8b8fce4bca29": 0.326,
 "9569c5d01cbc": 0.61,
 "ab93917e86ed": 0.229,
+"b2858c1fad47": 0.024,
 "b9c431e195ad": 0.296,
-"bb78790576e2": 0.825,
+"bb78790576e2": 0.663,
+"bb85cda9d597": 0.156,
 "bce8c9f2cb90": 0.1,
 "c15c3d07fd69": 0.766,
-"c68a87c4d0eb": 0.402,
+"c68a87c4d0eb": 0.128,
+"c959f144f909": 0.102,
 "c993a4567e62": 0.041,
 "d351a839831f": 0.257,
 "d566a75c63ae": 0.073,
 "d88d6a257004": 0.056,
 "dad436bcaafc": 0.136,
 "e0b5410fb930": 0.357,
-"e84877a9221d": 0.496,
 "f6432cae4058": 0.263,
 "fc5748c4d04a": 0.297
 },
@@ -5149,65 +5149,65 @@
 "tg_offset": 138489119,
 "top": [
 [
+"c15c3d07fd69",
+22,
+201,
+1
+],
+[
 "8670d8f24193",
 25,
-3,
+14,
 1
 ],
 [
 "bb78790576e2",
-61,
-320,
-7
-],
-[
-"c15c3d07fd69",
-23,
-191,
-1
+80,
+330,
+8
 ],
 [
 "897111b36b11",
-8,
-196,
+7,
+206,
 1
 ],
 [
 "22a799f7efbd",
-7,
-265,
+6,
+275,
 1
 ],
 [
 "9569c5d01cbc",
 36,
-44,
+55,
 2
 ],
 [
 "6b68236b1673",
 16,
-171,
+181,
 1
 ],
 [
 "e8e73a80f79b",
 10,
-101,
+111,
 1
 ],
 [
-"e84877a9221d",
-77,
-355,
-4
+"4e1a26ee39cb",
+45,
+255,
+2
 ],
 [
-"4e1a26ee39cb",
-47,
-245,
-2
+"e0b5410fb930",
+25,
+124,
+1
 ]
 ],
-"top_at": 1798650300.9837196
+"top_at": 1798650928.0975902
 }
