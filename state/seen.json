@@ -479,7 +479,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798610085.0,
 "tgtext": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates\n\nCoinbase Senior Director Conor Grogan has open-sourced satoshi-bitcoin-ledger, a mining forensics-based ledger linking 1,116,702.49 BTC (~$53.6B) to Satoshi, over 20,000 BTC (~$1B) above public estimates such as Arkham\u2019s 1.096M BTC. Key findings include 350 additional blocks traced through the final two mining lanes beyond block 49,973, potential external payments of 500 BTC to 1PYYj on May 17, 2010, and 100 BTC an hour later (all 12 mining txids ended in \u201cff,\u201d including the previously overlooked block 14,450), and false positives in early Patoshi estimates due to algorithmic bias. Satoshi reportedly phased out parallel mining lanes in 2009\u20132010, reducing his hashrate share from 79.7% to 8.6%, and shut down the final two on May 3, 2010. \u2014 link",
 "title": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates",
@@ -858,7 +858,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798608762.0,
 "tgtext": "It looks like a hacker is dumping $TAO!\ud83d\udea8\n\nOver the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).\n\nSelling is ongoing \u2014 be careful!\n\nhttps://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A\nIt looks like a hacker is dumping $TAO!\ud83d\udea8  Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).  Selling is ongoing \u2014 be careful!  https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
 "title": "It looks like a hacker is dumping TAO!\ud83d\udea8 Over the past hour, wallet 0xbace has sold 55,734 TAO for 5,067 ETH($7.9M). Selling is ongoing \u2014 be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbF",
@@ -1314,11 +1314,11 @@
 "srcs": [
 "Crypto News",
 "Daily Excelsior",
+"NewsX",
 "Pluang",
-"The 420.in",
-"The Crypto Times"
+"The 420.in"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798608480.0,
 "tgtext": "",
 "title": "Delhi Police arrested 23 people over an alleged money-laundering network tied to a suspected $850 million USDT trail.",
@@ -1780,7 +1780,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798624982.0,
 "tgtext": "The #Bittensor is really smart! \n\nHe not only stole and dumped $wTAO but also bought the dip with another wallet and sold after the rebound, making $787K in profit.\n\nWallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash.\n\nIt spent 198 $ETH ($312K) to buy 9,406 $wTAO at $33, then sold 6,534 $wTAO at $117 for 487 $ETH ($767K).\n\nIt still holds 2,871 $wTAO ($332K), bringing its total profit to $787K.\n\nGiven the timing of their creation, we strongly suspect both wallets belong to the same hacker.\n\nhttps://arkm.com/explorer/address/0x6A067EaeD8D0D428B0EeAc239C9c111100EA8580\nhttps://arkm.com/explorer/address/0xb8875cC642e952492D781652966AFab7035F0Bee",
 "title": "The Bittensor is really smart!",
@@ -2047,25 +2047,6 @@
 "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
 ]
 },
-"806f20f0cdd8": {
-"coin": "",
-"src": "bloomingbit",
-"srcs": [
-"CoinDesk",
-"Cointelegraph",
-"Mena FN",
-"TradingView",
-"Wu Blockchain"
-],
-"t": 1798454857.314257,
-"t0": 1798433400.0,
-"tgtext": "Spot Bitcoin ETFs Record $7.44 Million in Net Inflows Last Week\n\nFrom Dec. 21 to Dec. 24 (ET), spot Bitcoin ETFs recorded $7.44 million in net inflows, led by BlackRock\u2019s IBIT with $101 million. Spot Ethereum ETFs saw $16.80 million in net inflows, led by Grayscale\u2019s ETH fund with $42.58 million. \u2014 link",
-"title": "Christmas Holiday Digital-Asset Hacks Hit Record High, Causing More Than $8 Million in Losses Over Three Days",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeV9kemRaSkFsU3daeEI2OTMzVHRFVU5xdmlleElKQXlSVFVUc055WHUzLWt5eVZWdGVpRnktZE5ETHRKc2xLQ2RnTzZGWGJlVkFYbg?oc=5",
-"urls": [
-"https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "8336684c5ad0": {
 "coin": "",
 "src": "Siam Blockchain",
@@ -2189,7 +2170,7 @@
 "Traders Union",
 "bloomingbit"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798621262.0,
 "tgtext": "",
 "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
@@ -2246,12 +2227,13 @@
 "coin": "bittensor",
 "src": "Cointelegraph",
 "srcs": [
+"Bitcoin Sistemi",
 "Cointelegraph",
 "Crypto Briefing",
 "NewsCord",
 "WEEX"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798615242.0,
 "tgtext": "\ud83d\udea8 ALERT: Bittensor halts block production amid suspected exploit after 229,000 TAO worth $39 million leaves five accounts.\n\nRead more: https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\n\nNews | Markets | YouTube",
 "title": "Bittensor halts block production amid suspected exploit after 229,000 TAO worth $39 million leaves five accounts.",
@@ -2616,7 +2598,7 @@
 "Pluang",
 "Wu Blockchain"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798613151.0,
 "tgtext": "Bittensor ($TAO) appears to have been exploited!\ud83d\udea8  Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).  This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta\u2026\nBittensor Suspected of Being Exploited as WTAO Plunges 77%, Upbit Suspends TAO Deposits and Withdrawals\n\nAccording to Lookonchain, Bittensor (TAO) may have been exploited. Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then sold them for 7,871 ETH (~$12.36M), causing TAO to drop 9.6% and WTAO to plunge 77%. The analysis also noted that the Bittensor network has not produced a new block for over 30 minutes. Upbit has also suspended TAO deposits and withdrawals due to the suspected security incident. \u2014 link",
 "title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
@@ -3440,7 +3422,7 @@
 "srcs": [
 "Binance"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798624982.0,
 "tgtext": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week\u2019s New Limited-Time Offers! (2026-12-30)\n\n\nBinance Earn presents to you new offers that are newly added to Yield Arena this week. Stay tuned for more campaigns in Yield Arena to earn rewards from Simple Earn, ETH Staking, SOL Staking, Dual Investment, Featured ETF and more.\n\n\ud83d\udc49\ud83c\udffb Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
 "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week\u2019s New Limited-Time Offers! (2026-12-30)",
@@ -3485,7 +3467,7 @@
 "Crypto Briefing",
 "TradingView"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798617109.0,
 "tgtext": "",
 "title": "Bittensor tokens plunge amid suspected $12 million exploit",
@@ -3897,7 +3879,7 @@
 "Crypto News",
 "The Crypto Times"
 ],
-"t": 1798627387.4221013,
+"t": 1798628006.3916326,
 "t0": 1798609520.0,
 "tgtext": "\ud83d\udea8 LATEST: 21Shares will shut down its US Ethereum staking (TETH), Solana staking (TSOL) and Dogecoin (TDOG) ETFs, with the last trading day set for Jan. 28.\n\nNews | Markets | YouTube",
 "title": "21Shares will shut down its US Ethereum staking (TETH), Solana staking (TSOL) and Dogecoin (TDOG) ETFs, with the last trading day set for Jan. 28.",
@@ -3912,8 +3894,8 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"07df63ac36d9": 0.08,
-"174cbfc0a3d1": 0.027,
+"07df63ac36d9": 0.044,
+"174cbfc0a3d1": 0.015,
 "1caf3ba110db": 0.066,
 "1d1354a9b6df": 0.053,
 "22fb0f43a16b": 0.121,
@@ -3921,10 +3903,12 @@
 "32d9115f3e2b": 0.976,
 "346174b8de60": 0.203,
 "460dc8fe5124": 0.014,
-"4693afee6542": 0.399,
+"4693afee6542": 0.322,
 "4e3e7c4b269b": 0.037,
 "5602c184d891": 0.041,
+"5c640cc630eb": 0.012,
 "5dbb7a42a9fd": 0.022,
+"61e388961328": 0.012,
 "65893312729a": 0.181,
 "6682cb3252f5": 0.919,
 "706fe16f166f": 0.191,
@@ -3933,12 +3917,11 @@
 "88dfab1bc6f2": 0.337,
 "89046355d909": 0.036,
 "8a24141ef257": 0.041,
-"8bfe50593bda": 0.482,
-"9c941bede1b7": 0.041,
+"8bfe50593bda": 0.907,
 "9fa9ffb8bb3d": 0.084,
+"aeb77dfb51f8": 0.087,
 "b0fe8680ab5c": 0.998,
 "b7f8262291eb": 0.045,
-"be793d71c697": 0.099,
 "c0a4c58a6a66": 0.114,
 "d382abc9a322": 0.039,
 "dbdc91839406": 0.095,
@@ -3949,7 +3932,6 @@
 "e2ddc52c763b": 0.504,
 "ef820381d273": 0.063,
 "f3da74922369": 0.175,
-"f4fb06c21565": 0.029,
 "f5cfc68c7ac0": 0.216,
 "fdd59c6843ac": 0.49
 },
@@ -5050,64 +5032,64 @@
 "top": [
 [
 "b0fe8680ab5c",
-68,
-237,
+66,
+248,
 3
 ],
 [
 "32d9115f3e2b",
-24,
-310,
+23,
+321,
 1
 ],
 [
 "6682cb3252f5",
 25,
-40,
+50,
 1
+],
+[
+"8bfe50593bda",
+96,
+213,
+5
 ],
 [
 "1ab6c83d546a",
 0,
-288,
+299,
 1
 ],
 [
 "df27fe5d2089",
 18,
-40,
+50,
 1
 ],
 [
 "e2ddc52c763b",
 96,
-171,
+182,
 4
 ],
 [
 "fdd59c6843ac",
-15,
-298,
+13,
+308,
 3
-],
-[
-"8bfe50593bda",
-98,
-202,
-4
-],
-[
-"4693afee6542",
-46,
-315,
-10
 ],
 [
 "88dfab1bc6f2",
 85,
-102,
+112,
 4
+],
+[
+"4693afee6542",
+45,
+325,
+11
 ]
 ],
-"top_at": 1798627387.4221013
+"top_at": 1798628006.3916326
 }
