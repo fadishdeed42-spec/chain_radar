@@ -41,7 +41,7 @@
 "Denver Gazette",
 "Newswav"
 ],
-"t": 1798600802.5106368,
+"t": 1798601111.9265862,
 "t0": 1798579798.0,
 "tgtext": "",
 "title": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack",
@@ -133,7 +133,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798598924.0,
 "tgtext": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.\n\nSince Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now).\n\nOf these, 201,531 $ETH ($316M) have already been staked.\n\nhttps://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
 "title": "This mysterious whale swapped another 334.88 BTC for 10,387 ETH ($16M) over the past 12 hours.",
@@ -344,20 +344,6 @@
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0JTYWJsRjl4enJVajl4WTJfVHJUcUhzandsellVeUZSYWE1NFBNS0F5YWdPRENxRzlOM3ZGZFhLRzZYVjRHclB4NS1wWkxLOVFwRS13Z3pjaUJCaGp1dnh0NVcxaWluQXdnZUVaN3ZXRXRSVTRiLTVacTVWSTVOMFZXOEViS3p5RjJuMElvRm5Jbk5WaXhTSURacURqSjk5MlBmbHlZd3R1SHc?oc=5",
 "urls": []
 },
-"12c75e63b809": {
-"coin": "bitcoin",
-"src": "Moomoo",
-"srcs": [
-"Moomoo",
-"The Globe and Mail"
-],
-"t": 1798428028.644327,
-"t0": 1798409408.0,
-"tgtext": "",
-"title": "Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1pNUJEbVZIcVBucHZfZjNpQ09jTFJHRzhJczF4TkN6ZlJkLU96eHdfaldTSmZKS0cwTmxnbldLN1U4X2h2amJfQkEwdmtCMUVQNC00aFpnOVJlY0NYZ2s2MDZWU3BNMEw3R0FIOEpRdXpMQWNJM2FYb0g3V0ZqTjhfY0hhTWZMVUgyLXhmdXhRSTFlWG1ycW15OEtRYmc0ekJRcGFXOFBmQlEtdVRn?oc=5",
-"urls": []
-},
 "1467faf5a629": {
 "coin": "bitcoin",
 "src": "Cointelegraph",
@@ -386,6 +372,21 @@
 "title": "Coinbase Shares Slide After Christmas Day Hack as Record 2026 Crypto Theft Tops $10 Billion \u2014 What Was Taken?",
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0ZULU50UVVzejdWZmdBWUtQX0RydU1Sb05lVU9GVlE2ODlreHJkaWh4anhOb1BNNU9xdEliMnpXT3Izb3pvemdNUFFndmFGdjBvb3ZXQ1FZSGw2QW9qdEoxbDRNMFNSeGhQRE1WVGI1V0dac1BWU2xQYUo2YUJ3WWp1ZUQ0WENQSTVCSmNzVFpEWEw2WHFJZ25BcWFxekRtdFRhT0ZqQmRqZkw0RGYzck5NZm8zX0VudEprTlhoTlktb2Q4Y3JwMmQxNA?oc=5",
 "urls": []
+},
+"15709c6744cc": {
+"coin": "ethereum",
+"src": "CryptoSlate",
+"srcs": [
+"CryptoSlate"
+],
+"t": 1798601420.4804952,
+"t0": 1798589400.0,
+"tgtext": "",
+"title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWNXN0g4enlGMEc4UWJ1UVNvUVU1MnhaV1FncDBrbHhjdy1Dd3Y3cU8yYjhYZGU4ZDItZ2o0UDVSbzRQblB1ZzZzeko2aXRGc2pDcDJHSkx4ZlV3UC1QNk9sZVBqaFFPYjZDcHZnUjl1Z1FSa3RtaUZIX1JFUldKUW4zZnZYSy13eE1kT3hnOGFQdTZPQWRkam1sNkdLT2ZKNmhMTDRhM1Y5dUlpZ0VMX1ExNk5hUVRk?oc=5",
+"urls": [
+"https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/"
+]
 },
 "168bdbaa5f45": {
 "coin": "",
@@ -526,23 +527,6 @@
 "title": "Bitcoin slips just below the average price paid on Binance since December 22",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmFmU1A4Z0ZsNjlsR2NtZzlkV2poNTBfLUdnX0drUnE3UEdSWGhWVGhqUFc3SjFRQ3dGLW0tMWx6emphN2FRaDh3WGFnem5aVGZqMGw0Q21sVmtnRWh3WHJkUjF3ckJfNUxvQmRDZzNSa2o4LW9QcU9fbHZibGhDWWRWZU1TVmV4VEo0VkdFZVZHUkNNb3hMYVdUOEZzLWtyUDJEb3lR?oc=5",
 "urls": []
-},
-"236bb28c036d": {
-"coin": "",
-"src": "Around Prague",
-"srcs": [
-"Around Prague",
-"Cointelegraph",
-"Simply Wall St"
-],
-"t": 1798428338.0051625,
-"t0": 1798406842.0,
-"tgtext": "",
-"title": "Coinbase Exploit: Why a Bybit Freeze Recovers Only a Sliver of the Stolen Funds",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0VRcG95ajhqNklCRWp1ZEs1Q0g2ZUpJeE5JYzhkTkMtWlVxdFpQbmZKQVZYM3RPS1BBU1lFQzQ2RUVJYVdrQmR4elI2bGRvU0UwajFkSG9hQlZuUmJjcGdrdld6NGdHa3ZBWHZxN2hHbkgwSW1VYm9HSDBYa3ItaGFLQXVOeE5uWWtOQzRRWUc3a2dqODhfRGRQbVBvZFQ4cFlUM2I2eUdTejhGWnNhWEQ3dw?oc=5",
-"urls": [
-"https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
 },
 "2428e95d24a5": {
 "coin": "",
@@ -999,7 +983,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798597267.0,
 "tgtext": "Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.\n\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
 "title": "Whale t1MYTM accumulated 16,114 ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.",
@@ -2032,7 +2016,7 @@
 "THE ELEC, Korea Electronics Industry Media",
 "Wu Blockchain"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798580163.0,
 "tgtext": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025\n\nCoinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploited a flaw in its Solana deposit verification software, equivalent to about 1% of its cash and cash equivalents as of September 30. The attackers attempted 298 fraudulent deposits across 54 accounts. Coinbase stopped crediting fraudulent deposits within 34 minutes and reversed approximately $11 million in fraudulent credits before withdrawal.\n\nThe vulnerability stemmed from insufficient verification of token account ownership at the end of a Solana transaction. Coinbase traced the earliest related tests to May 2025, with tests involving Coinbase beginning in June 2026. The exchange said the bug has been fixed, no customer funds or accounts were affected, and it has shared vulnerability details with the Solana Foundation, Crypto-ISAC, and other exchanges. Coinbase is working with law enforcement to recover the stolen funds. \u2014 link",
 "title": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025",
@@ -2618,7 +2602,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798600802.5106368,
+"t": 1798601111.9265862,
 "t0": 1798579513.0,
 "tgtext": "",
 "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
@@ -2715,7 +2699,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798590196.0,
 "tgtext": "\u26a1\ufe0f NEW: Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"\n\nHe has since apologized for his language, but says the excerpts were taken out of context.\n\nNews | Markets | YouTube",
 "title": "Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"",
@@ -2791,7 +2775,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798588465.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.\n\nNews | Markets | YouTube",
 "title": "CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.",
@@ -2978,7 +2962,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798595658.0,
 "tgtext": "",
 "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
@@ -3204,6 +3188,19 @@
 "tgtext": "",
 "title": "Bitget Wallet denies $100M exploit, leaves other questions unanswered",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0MjFVZUpFQXFMUFRSbDFWYm9BcDh0TF9nSUxTUXZrZk51aHFGUktyeXBFbWU2dEtyS09CS3FWRnRtbDEyeVpqcG5TQVNOQkJzUnd4ckFjbDVHQQ?oc=5",
+"urls": []
+},
+"d96b2cecfc60": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798601420.4804952,
+"t0": 1798600936.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.\n\nNews | Markets | YouTube",
+"title": "Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.",
+"url": "https://t.me/cointelegraph/74183",
 "urls": []
 },
 "d9e684589b63": {
@@ -3568,7 +3565,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798595112.0,
 "tgtext": "Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave.\n\nThe whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave.\n\nhttps://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F\nWhale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago.\n\nOver the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI.\n\nhttps://arkm.com/explorer/address/0x9671B4E6dE7A85a45Eb603dafbD53a92800b0Ba9",
 "title": "Whale 0x9671 spent another 720 ETH ($1.11M) to buy 242,959 UNI 4 hours ago.",
@@ -3641,29 +3638,12 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798600802.5106368,
+"t": 1798601420.4804952,
 "t0": 1798591902.0,
 "tgtext": "Highlight Clip: Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin\n\nStrategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin\n\nOn December 22, 2026, Strategy CEO Phong Le said in an interview with RE:Bitcoin that Strategy should not have used all the proceeds from its digital credit issuances to purchase Bitcoin, but should instead have maintained enough US dollar reserves to cover two to three years of expenses. He also said that any decision to issue additional MSTR shares to repurchase STRC should be based on whether it increases Bitcoin holdings per share, adding that the company aims to achieve an mNAV of 1.5x. Additionally, Phong Le said Bitcoin has established a relatively mature process for security protocol upgrades, and expects to see a more mature upgrade framework by the second quarter of next year to address security challenges posed by quantum computing and AI. He believes Bitcoin could become one of the world's safest financial assets over the next 100 years. \u2014 link",
 "title": "Highlight Clip: Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin",
 "url": "https://t.me/wublockchainenglish/27309",
 "urls": []
-},
-"fa87767a45d9": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Cointelegraph",
-"The Block",
-"Wu Blockchain"
-],
-"t": 1798428028.644327,
-"t0": 1798406435.0,
-"tgtext": "\ud83d\udea8 REKT: US Bitcoin ETFs are heading for their first losing year ever.\n\n2024: +$35.25B\n2025: +$21.35B\n2026: -$7.45B\n\nNovember alone lost $6.2B, the worst month on record.\n\nNews | Markets | YouTube\n2026 Could Mark Bitcoin\u2019s First Annual Mining Difficulty Decline Since the Network\u2019s Launch in 2009\n\nAccording to The Block, Bitcoin mining difficulty fell 5.94% to 126.67 trillion on Dec. 27, down 14.6% year-to-date, putting 2026 on track to record the first annual decline since Bitcoin\u2019s launch in 2009. The next difficulty adjustment is not expected until around Jan. 10, 2027. The latest adjustment marked the 14th downward adjustment this year, a record high. The seven-day average hashrate stood at 859 EH/s, down about 20% year-over-year. Hashprice hit an all-time low of $18.27 per PH/s/day on Dec. 5 before recovering to around $25. Ten major mining companies sold an estimated 17,021 BTC between Dec. 1 and 22, the highest monthly total since records began in 2018. The latest difficulty adjustment is expected to boost remaining miners\u2019 BTC earnings by approximately 6.3% for the same computing power. \u2014 link",
-"title": "2026 Could Mark Bitcoin\u2019s First Annual Mining Difficulty Decline Since the Network\u2019s Launch in 2009",
-"url": "https://t.me/wublockchainenglish/27286",
-"urls": [
-"https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
-]
 },
 "fa8ff74faca2": {
 "coin": "",
@@ -3748,7 +3728,6 @@
 "magma-finance": 1798553054.5785794
 },
 "probs": {
-"01165fd41bcf": 0.329,
 "0436ea37bc4c": 0.166,
 "04c973883bff": 0.044,
 "04e5785e73c0": 0.952,
@@ -3756,36 +3735,37 @@
 "0da466c8b021": 0.11,
 "1343be1de04b": 0.045,
 "1467faf5a629": 0.154,
-"15709c6744cc": 0.094,
+"15709c6744cc": 0.218,
 "24b16a8de610": 0.034,
 "27fdc41b3ef2": 0.094,
+"280e82472e91": 0.089,
 "316ab3c7d980": 0.146,
 "3a184166cd7f": 0.876,
 "41e4e7815823": 0.04,
 "4b3ded2329f5": 0.16,
 "5108f729a401": 0.018,
 "51899bf51476": 0.02,
-"52e1c571e93e": 0.04,
+"6032f19b3cae": 0.032,
 "60ccedd76c9a": 0.022,
 "627d817efadb": 0.04,
 "641713cad1af": 0.063,
 "6f1a91390675": 0.022,
 "7561cfe3a300": 0.027,
-"78f7a83e386d": 0.083,
 "845f55858fe7": 0.057,
-"85ff0ea0d17d": 0.972,
+"85ff0ea0d17d": 0.769,
 "93aad7173e82": 0.033,
 "942c2be6e770": 0.09,
 "9470f42c76a2": 0.136,
 "a6f399bc25a2": 0.049,
-"b918305b5644": 0.312,
 "bc021098fd79": 0.085,
 "bf040c6d99e0": 0.258,
 "c3e60744d0e0": 0.304,
 "cb63627a891c": 0.092,
 "d24b2d71b7bb": 0.238,
+"d96b2cecfc60": 0.599,
 "d9f5c83590c2": 0.024,
-"e0c527cee5da": 0.064,
+"dcd67d129569": 0.104,
+"e0c527cee5da": 0.154,
 "f2b2ba7be694": 0.848,
 "fa83dbbb8f37": 0.453
 },
@@ -5095,65 +5075,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"85ff0ea0d17d",
-58,
-344,
-4
-],
-[
 "04e5785e73c0",
 24,
-31,
+42,
 1
 ],
 [
 "3a184166cd7f",
 24,
-59,
+69,
 1
 ],
 [
 "f2b2ba7be694",
 32,
-95,
+105,
+1
+],
+[
+"85ff0ea0d17d",
+56,
+354,
+4
+],
+[
+"d96b2cecfc60",
+18,
+8,
 1
 ],
 [
 "fa83dbbb8f37",
 10,
-148,
-1
-],
-[
-"01165fd41bcf",
-43,
-350,
-2
-],
-[
-"b918305b5644",
-2,
-355,
+159,
 1
 ],
 [
 "c3e60744d0e0",
-15,
-206,
+14,
+216,
 1
 ],
 [
 "bf040c6d99e0",
 10,
-177,
+187,
 1
 ],
 [
 "d24b2d71b7bb",
 24,
-86,
+96,
+1
+],
+[
+"15709c6744cc",
+29,
+200,
 1
 ]
 ],
-"top_at": 1798600802.5106368
+"top_at": 1798601420.4804952
 }
