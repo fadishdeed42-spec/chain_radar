@@ -337,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -467,7 +467,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798654024.0,
 "tgtext": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method\n\nCryptography researcher asanso shared an update on Project ManhattAIn, an initiative combining human cryptanalysis with AI models. The team claims to have substantially reduced the algorithm\u2019s constant factors, estimating that it comfortably outperforms Pollard\u2019s rho on P-521 and narrowly outperforms it on P-384, with potential to surpass it on P-256. The underlying algorithm remains undisclosed, and the team has yet to produce a formally verified zero-knowledge proof, releasing only the hash of its research note.\n\nDragonfly Managing Partner Haseeb Qureshi noted that Ethereum Foundation cryptographers may have rediscovered an attack previously identified by the NSA within weeks using open AI models. While it remains unclear whether the attacks are identical, Qureshi said the method has not been sufficiently optimized for real-world attacks and emphasized the urgency of cryptographic migration. \u2014 link",
 "title": "AI-Assisted Cryptanalysis Project Claims Progress on ECC Attacks, Potentially Rediscovering NSA Method",
@@ -691,7 +691,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -755,7 +755,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -880,7 +880,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798669134.939731,
+"t": 1798671327.8400626,
 "t0": 1798668478.0,
 "tgtext": "U.S. Agencies Flag DSA, Deprecated Diffie-Hellman Groups and Pairing-Based Cryptography as Most Vulnerable, Urge Accelerated PQC Migration\n\nFive U.S. agencies, including the NSA, CISA, and NIST, issued a joint statement on December 30 urging accelerated migration to post-quantum cryptography (PQC), citing mathematical discoveries by U.S. frontier SI labs that pose risks to certain traditional public-key cryptography. The agencies identified DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and prime-field elliptic curve cryptography other than P-384 and P-521 as priorities for migration. The first three categories were identified as the most vulnerable, requiring immediate mitigation. High-value assets and related systems should be prioritized where algorithms and exposure levels are equivalent. \u2014 link",
 "title": "U.S. Agencies Flag DSA, Deprecated Diffie-Hellman Groups and Pairing-Based Cryptography as Most Vulnerable, Urge Accelerated PQC Migration",
@@ -1629,7 +1629,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1912,7 +1912,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2054,7 +2054,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2423,7 +2423,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2816,7 +2816,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798670715.190804,
+"t": 1798671327.8400626,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -3874,19 +3874,6 @@
 "url": "https://t.me/cointelegraph/74186",
 "urls": []
 },
-"fd7a814cf557": {
-"coin": "",
-"src": "The Defiant",
-"srcs": [
-"The Defiant"
-],
-"t": 1798498520.0050492,
-"t0": 1798477103.0,
-"tgtext": "",
-"title": "DeBank Says It Refunded Users After 'Hi' Messaging Bug",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGNrTWlWVTl1cmE0MmhQQmdDVWpZVTdtcTlHTU1uME1LbnpnVDZ3SG5vTTRPY1RaZ2VNSWxGQmlsNlpjX2NVUVdINmhTNm5lLUQyUFk4OUdpVk42MXFqcnlraWpNbldiYXY3SU5fb3FmeUJJUjVTVkg5S2kydDBnTEJEWWRjSkE5Tk0wMWtGcDFvdw?oc=5",
-"urls": []
-},
 "fdd59c6843ac": {
 "coin": "ethereum",
 "src": "Cointelegraph",
@@ -3949,22 +3936,22 @@
 "5b9b5bcbd621": 0.011,
 "66f2bb766e0a": 0.008,
 "6a05e0bc4eda": 0.24,
-"74249ab02dd8": 0.051,
+"74249ab02dd8": 0.028,
 "7eb5d2c98cb5": 0.007,
-"8e0ddaf907d1": 0.028,
+"8a65497d223c": 0.046,
 "8e6c7e347f3a": 0.009,
 "9b4100a98009": 0.035,
-"9ea735c677f8": 0.208,
+"9ea735c677f8": 0.123,
 "a9cd632c9334": 0.059,
 "aa0b232458f5": 0.014,
 "aaac2bf355ab": 0.029,
 "ac3568f67966": 0.102,
+"b0883186d6b2": 0.005,
 "b2f5ace15608": 0.202,
 "b5a06ed37776": 0.032,
 "b7e3a0a614a0": 0.037,
 "c536abcb9bf6": 0.021,
 "c9b7e83e7d4f": 0.233,
-"ce65f49cc143": 0.006,
 "e620b9dfdb06": 0.019,
 "ebecf20551ab": 0.017,
 "ed60b24992c6": 0.004,
@@ -5048,64 +5035,64 @@
 "top": [
 [
 "30e4d04102ce",
-13,
-299,
+11,
+309,
 2
 ],
 [
 "8670d8f24193",
-4,
-344,
+2,
+354,
 1
 ],
 [
 "6a05e0bc4eda",
 33,
-41,
+51,
 1
 ],
 [
 "c9b7e83e7d4f",
 10,
-101,
-1
-],
-[
-"9ea735c677f8",
-20,
-222,
+112,
 1
 ],
 [
 "b2f5ace15608",
-66,
-288,
+65,
+298,
 2
 ],
 [
 "8a3e31f243eb",
-1,
-323,
+0,
+333,
 2
 ],
 [
 "2c63bff240ed",
 25,
-163,
+173,
 1
 ],
 [
 "1437170a0f92",
-23,
-189,
+22,
+199,
 1
 ],
 [
 "1c1ffd8fbf5e",
 0,
-278,
+288,
+1
+],
+[
+"370c848b7a50",
+10,
+47,
 1
 ]
 ],
-"top_at": 1798670715.190804
+"top_at": 1798671327.8400626
 }
