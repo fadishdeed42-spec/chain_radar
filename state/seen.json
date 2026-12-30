@@ -350,7 +350,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -736,7 +736,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -800,7 +800,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1777,6 +1777,19 @@
 "url": "https://t.me/wublockchainenglish/27297",
 "urls": []
 },
+"74249ab02dd8": {
+"coin": "",
+"src": "Watcher.Guru",
+"srcs": [
+"Watcher.Guru"
+],
+"t": 1798662631.4162087,
+"t0": 1798657799.0,
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Nearly all Fed officials say another interest rate hike will likely be necessary.\n\n@WatcherGuru",
+"title": "\ud83c\uddfa\ud83c\uddf8 Nearly all Fed officials say another interest rate hike will likely be necessary.",
+"url": "https://t.me/WatcherGuru/17002",
+"urls": []
+},
 "743ade870fea": {
 "coin": "",
 "src": "Khaosod English",
@@ -1832,6 +1845,26 @@
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNHNRN0cyRHN6eUl6WU5JY05tRlRNMzFwTXJmX0dBNW9Sa01qWDBERmVLc0JRWDdCXzkzcVVHMFBIbkJtcXEtRHhsdzUzTlVKeW0yaHFmaWh5OUF6RHlELWJFcTBjU3RPUHN1Q1J3cC14eExiN3Juc2JFM3cxLUVjT3RWRGhRenNOM0JSTUd0d2dBRGRVekFOWFMzcjM?oc=5",
 "urls": [
 "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
+"7a03d0efff9d": {
+"coin": "",
+"src": "Bitcoin Magazine",
+"srcs": [
+"Bitcoin Magazine",
+"CCN.com",
+"CoinDesk",
+"CryptoRank",
+"Decrypt"
+],
+"t": 1798662631.4162087,
+"t0": 1798642936.0,
+"tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
+"title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+"url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"urls": [
+"https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+"https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
 ]
 },
 "7a7c2b70b66e": {
@@ -1914,7 +1947,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2073,7 +2106,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2269,7 +2302,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2323,7 +2356,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -3339,7 +3372,7 @@
 "CryptoRank",
 "Cryptonews"
 ],
-"t": 1798662017.766221,
+"t": 1798662326.516066,
 "t0": 1798640746.0,
 "tgtext": "JUST IN: Coinbase says hackers stole $87,000,000 of its own funds by exploiting a bug in its Solana deposit system.\n\n@WatcherGuru",
 "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
@@ -3577,7 +3610,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798662017.766221,
+"t": 1798662631.4162087,
 "t0": 1798644251.0,
 "tgtext": "JUST IN: BRICS New Development Bank plans to build a blockchain-based financing platform.\n\n@WatcherGuru",
 "title": "BRICS New Development Bank plans to build a blockchain-based financing platform.",
@@ -3990,44 +4023,44 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"0256b4c01c45": 0.028,
+"0256b4c01c45": 0.051,
 "0d4d7aa9b877": 0.009,
 "1437170a0f92": 0.396,
-"1e32c472d8f8": 0.006,
 "2489c864dd73": 0.041,
-"2c63bff240ed": 0.491,
+"2c63bff240ed": 0.411,
 "2f7167805c46": 0.04,
 "30e4d04102ce": 0.527,
-"30f1365a065a": 0.011,
 "336de48f514f": 0.04,
 "35632a9fdb51": 0.031,
 "3653c45f653a": 0.02,
 "38cf5ae83070": 0.013,
+"39a44b97e2f1": 0.021,
+"3e27720d905e": 0.048,
 "4409418c7906": 0.129,
 "48c7676e2be6": 0.021,
 "4b51de5f96b3": 0.018,
-"5a7fbf54fc13": 0.03,
 "5cf6bfa1c224": 0.019,
 "66f2bb766e0a": 0.013,
 "74249ab02dd8": 0.148,
 "789ac8245417": 0.015,
+"7a03d0efff9d": 0.627,
 "8670d8f24193": 0.294,
-"8a3e31f243eb": 0.235,
+"8a3e31f243eb": 0.141,
 "8e6c7e347f3a": 0.014,
-"9569c5d01cbc": 0.582,
+"9569c5d01cbc": 0.426,
 "968dc96fc73b": 0.072,
-"9b1956df845a": 0.044,
 "9ea735c677f8": 0.181,
 "a8e7aeed68c7": 0.029,
+"ac3568f67966": 0.006,
+"b2f5ace15608": 0.102,
 "b7e3a0a614a0": 0.031,
 "c536abcb9bf6": 0.018,
+"cddc33b3638c": 0.033,
 "ce65f49cc143": 0.01,
 "d351a839831f": 0.063,
-"d59482961a57": 0.234,
 "d88d6a257004": 0.027,
 "dab4b8121d0d": 0.053,
-"dd4a593918d1": 0.006,
-"df0b06da2bc4": 0.542,
+"ed60b24992c6": 0.002,
 "f016de0d4005": 0.004,
 "fe23ed6d553f": 0.019
 },
@@ -5107,65 +5140,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"9569c5d01cbc",
-21,
-240,
-2
-],
-[
-"df0b06da2bc4",
-56,
-355,
+"7a03d0efff9d",
+66,
+328,
 7
 ],
 [
 "30e4d04102ce",
 28,
-154,
+164,
+2
+],
+[
+"9569c5d01cbc",
+19,
+250,
 2
 ],
 [
 "2c63bff240ed",
 25,
-18,
+28,
 1
 ],
 [
 "1437170a0f92",
 24,
-44,
+54,
 1
 ],
 [
 "e8e73a80f79b",
 0,
-296,
+306,
 1
 ],
 [
 "8670d8f24193",
-23,
-199,
+22,
+209,
 1
-],
-[
-"8a3e31f243eb",
-20,
-178,
-2
-],
-[
-"d59482961a57",
-77,
-357,
-4
 ],
 [
 "9ea735c677f8",
 25,
-78,
+88,
 1
+],
+[
+"74249ab02dd8",
+24,
+81,
+1
+],
+[
+"8a3e31f243eb",
+19,
+188,
+2
 ]
 ],
-"top_at": 1798662017.766221
+"top_at": 1798662631.4162087
 }
