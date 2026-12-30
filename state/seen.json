@@ -135,7 +135,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798619946.4550438,
+"t": 1798620256.7542307,
 "t0": 1798598924.0,
 "tgtext": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.\n\nSince Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now).\n\nOf these, 201,531 $ETH ($316M) have already been staked.\n\nhttps://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
 "title": "This mysterious whale swapped another 334.88 BTC for 10,387 ETH ($16M) over the past 12 hours.",
@@ -478,7 +478,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798610085.0,
 "tgtext": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates\n\nCoinbase Senior Director Conor Grogan has open-sourced satoshi-bitcoin-ledger, a mining forensics-based ledger linking 1,116,702.49 BTC (~$53.6B) to Satoshi, over 20,000 BTC (~$1B) above public estimates such as Arkham\u2019s 1.096M BTC. Key findings include 350 additional blocks traced through the final two mining lanes beyond block 49,973, potential external payments of 500 BTC to 1PYYj on May 17, 2010, and 100 BTC an hour later (all 12 mining txids ended in \u201cff,\u201d including the previously overlooked block 14,450), and false positives in early Patoshi estimates due to algorithmic bias. Satoshi reportedly phased out parallel mining lanes in 2009\u20132010, reducing his hashrate share from 79.7% to 8.6%, and shut down the final two on May 3, 2010. \u2014 link",
 "title": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates",
@@ -593,10 +593,13 @@
 "coin": "ethereum",
 "src": "Lookonchain",
 "srcs": [
+"Crypto Briefing",
+"CryptoPotato",
 "Lookonchain",
-"Wu Blockchain"
+"PrimeXBT",
+"WEEX"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798614096.0,
 "tgtext": "Bittensor ($TAO) appears to have been exploited!\ud83d\udea8  Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).  This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta\u2026\nBittensor Suspected of Being Exploited as WTAO Plunges 77%, Upbit Suspends TAO Deposits and Withdrawals\n\nAccording to Lookonchain, Bittensor (TAO) may have been exploited. Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then sold them for 7,871 ETH (~$12.36M), causing TAO to drop 9.6% and WTAO to plunge 77%. The analysis also noted that the Bittensor network has not produced a new block for over 30 minutes. Upbit has also suspended TAO deposits and withdrawals due to the suspected security incident. \u2014 link",
 "title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
@@ -643,7 +646,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798601741.0,
 "tgtext": "Arthur Hayes(@CryptoHayes) just bought another 8,271 $VVV ($300K)!\n\nSince Arthur Hayes called for $VVV to hit $40 on Nov 17, $VVV has surged 89% to a new a ATH.\n\nOver the past week, he has bought a total of 64,304 $VVV ($2.07M) at an average price of $32.24 and is now up $255K.\n\nhttps://arkm.com/explorer/address/0xaE0316843710672EBC7452635010f96C8D08214D",
 "title": "Arthur Hayes(@CryptoHayes) just bought another 8,271 VVV ($300K)!",
@@ -729,6 +732,20 @@
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa US stock market falls at open after US strikes on Cuba.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa US stock market falls at open after US strikes on Cuba.",
 "url": "https://t.me/WatcherGuru/16986",
+"urls": []
+},
+"2ab54fdb8309": {
+"coin": "bitcoin",
+"src": "CoinDesk",
+"srcs": [
+"CoinDesk",
+"European Business Magazine"
+],
+"t": 1798620564.2192688,
+"t0": 1798606200.0,
+"tgtext": "",
+"title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXFneERIMUZoMWdBZlZuRVlWVWh5ZjlwQ2xHaHBYSmFCaUY3bjZTYUVheW5XNXh6UGdZRzJ6dlkyY01pWlBsSHA0aFRpcE92VnlvdzQ5MTBSMVFnNUF2RmZjTG5rZE9sMGNONnBOUVl3TGp5Q3p2c0RMdTZ2SEszczJEQ3Z5cl9kVWprbG5BdmRuNlgtdTNQajlScG1fajJHSFFnNERhUHNEU1pyQi1pU01BZmFXVVU4T1ZISkZn?oc=5",
 "urls": []
 },
 "2b76dfd49045": {
@@ -858,7 +875,7 @@
 "Crypto News",
 "Lookonchain"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798608762.0,
 "tgtext": "It looks like a hacker is dumping $TAO!\ud83d\udea8\n\nOver the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).\n\nSelling is ongoing \u2014 be careful!\n\nhttps://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A\nIt looks like a hacker is dumping $TAO!\ud83d\udea8  Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).  Selling is ongoing \u2014 be careful!  https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbFc913A",
 "title": "It looks like a hacker is dumping TAO!\ud83d\udea8 Over the past hour, wallet 0xbace has sold 55,734 TAO for 5,067 ETH($7.9M). Selling is ongoing \u2014 be careful! https://arkm.com/explorer/address/0xBace839997FeAa8BDB0E2cA9485D8D4cFbF",
@@ -1074,10 +1091,13 @@
 "coin": "solana",
 "src": "Wu Blockchain",
 "srcs": [
+"Coinpaper",
 "Cointelegraph",
-"Wu Blockchain"
+"TradingView",
+"Wu Blockchain",
+"grafa.com"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798600562.0,
 "tgtext": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025\n\nCoinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploited a flaw in its Solana deposit verification software, equivalent to about 1% of its cash and cash equivalents as of September 30. The attackers attempted 298 fraudulent deposits across 54 accounts. Coinbase stopped crediting fraudulent deposits within 34 minutes and reversed approximately $11 million in fraudulent credits before withdrawal.\n\nThe vulnerability stemmed from insufficient verification of token account ownership at the end of a Solana transaction. Coinbase traced the earliest related tests to May 2025, with tests involving Coinbase beginning in June 2026. The exchange said the bug has been fixed, no customer funds or accounts were affected, and it has shared vulnerability details with the Solana Foundation, Crypto-ISAC, and other exchanges. Coinbase is working with law enforcement to recover the stolen funds. \u2014 link",
 "title": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker\u2019s Earliest Tests to May 2025",
@@ -1301,7 +1321,7 @@
 "srcs": [
 "Newsfirst"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798603641.0,
 "tgtext": "",
 "title": "$79 Million Smuggled Out of Sri Lanka Under the Guise of Imports, 25-Year-Old Arrested",
@@ -1559,19 +1579,6 @@
 "tgtext": "",
 "title": "Venice (VVV) Token Price Surges Past $37 on Burns, Whale Activity, and Short Liquidations",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcHY5VkI2SmNFMm1JVkwwaGg4ejdUMXF6a20zVnR4b1B2aEtXRTltT1VXckEzWWhDMU9JVHNhN3R2cWMwRG9Pd3U4T2VsLTByMFlGbV9VYmZDMWZhZXU5VTljcFd0cE1yQld0c2pVb2dZaE5pTjlKbDZDTG5qclRLRnBhYjR1RWhfaDZGUnRFc2JpdlJTV19qdzN5MHBOYVROZFp3dXVzWEZFNzVYRURJOHJOZnM4TmxISHUySFNmRzU?oc=5",
-"urls": []
-},
-"573a34038558": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1798447520.281549,
-"t0": 1798426057.0,
-"tgtext": "\ud83c\uddf8\ud83c\uddec LATEST: Malaysia's Maybank Singapore arm hit by a cyberattack that affected about 1,160 customers, with S$227,000 moved in unauthorized transfers.\n\nNews | Markets | YouTube",
-"title": "Malaysia's Maybank Singapore arm hit by a cyberattack that affected about 1,160 customers, with S$227,000 moved in unauthorized transfers.",
-"url": "https://t.me/cointelegraph/74160",
 "urls": []
 },
 "57d49d4f1e97": {
@@ -3017,7 +3024,7 @@
 "Pluang",
 "index.vn"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798602360.0,
 "tgtext": "",
 "title": "Bittensor\u2019s TAO fell 6.50% in 24 hours on Dec. 30, with $360,000 in long liquidations over one hour.",
@@ -3030,7 +3037,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798603447.0,
 "tgtext": "JUST IN: Microsoft AI CEO predicts a \"serious loss of control\" over AI in 2027 and says a major disaster will force world leaders to pause AI development.\n\n@WatcherGuru",
 "title": "Microsoft AI CEO predicts a \"serious loss of control\" over AI in 2027 and says a major disaster will force world leaders to pause AI development.",
@@ -3299,7 +3306,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798619946.4550438,
+"t": 1798620564.2192688,
 "t0": 1798600936.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 NEW: Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.\n\nNews | Markets | YouTube",
 "title": "Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.",
@@ -3826,24 +3833,24 @@
 "1d1354a9b6df": 0.037,
 "1d3ecf1a5599": 0.085,
 "227c7f359aa0": 0.115,
-"246d6e5193c8": 0.987,
-"2ab54fdb8309": 0.177,
-"2b3be027e62a": 0.043,
+"22c30f6fa82e": 0.115,
+"246d6e5193c8": 0.988,
+"2ab54fdb8309": 0.271,
 "32d9115f3e2b": 0.933,
 "346174b8de60": 0.069,
-"3cb818926bf8": 0.672,
+"3cb818926bf8": 0.838,
 "45e37c2d866a": 0.28,
 "460dc8fe5124": 0.011,
 "4693afee6542": 0.04,
 "510487a1dd49": 0.086,
 "54032185ea10": 0.01,
 "5602c184d891": 0.116,
+"5dbb7a42a9fd": 0.018,
 "62a789451e67": 0.082,
 "62a9bcf6382d": 0.06,
 "6309563715e6": 0.037,
 "74a439e655b5": 0.077,
 "787236e4ddf0": 0.031,
-"9aaea9b341d4": 0.041,
 "9c941bede1b7": 0.033,
 "b5067261973a": 0.159,
 "be793d71c697": 0.08,
@@ -5027,64 +5034,64 @@
 "top": [
 [
 "246d6e5193c8",
-65,
-98,
-2
+85,
+108,
+6
 ],
 [
 "32d9115f3e2b",
-36,
-186,
+34,
+197,
 2
-],
-[
-"04e5785e73c0",
-2,
-350,
-1
 ],
 [
 "3cb818926bf8",
-40,
-323,
-2
+59,
+333,
+5
 ],
 [
 "cdf70d0c2ac3",
-26,
-293,
+25,
+303,
 2
 ],
 [
 "d96b2cecfc60",
 0,
-317,
+327,
 1
 ],
 [
 "251f85e1231e",
 0,
-303,
+314,
 1
 ],
 [
 "1ab6c83d546a",
 10,
-164,
+175,
 1
 ],
 [
 "45e37c2d866a",
-22,
-272,
+21,
+282,
 1
+],
+[
+"2ab54fdb8309",
+13,
+239,
+2
 ],
 [
 "ce0cb5c2e859",
 0,
-275,
+285,
 1
 ]
 ],
-"top_at": 1798619946.4550438
+"top_at": 1798620564.2192688
 }
