@@ -337,7 +337,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798668173.3706808,
+"t": 1798669439.5086882,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -691,7 +691,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -755,7 +755,7 @@
 "Cointelegraph",
 "Decrypt"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798652792.0,
 "tgtext": "\ud83d\udea8 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.\n\nNews | Markets | YouTube",
 "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -880,7 +880,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798669096.6439745,
+"t": 1798669134.939731,
 "t0": 1798668478.0,
 "tgtext": "U.S. Agencies Flag DSA, Deprecated Diffie-Hellman Groups and Pairing-Based Cryptography as Most Vulnerable, Urge Accelerated PQC Migration\n\nFive U.S. agencies, including the NSA, CISA, and NIST, issued a joint statement on December 30 urging accelerated migration to post-quantum cryptography (PQC), citing mathematical discoveries by U.S. frontier SI labs that pose risks to certain traditional public-key cryptography. The agencies identified DSA, deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and prime-field elliptic curve cryptography other than P-384 and P-521 as priorities for migration. The first three categories were identified as the most vulnerable, requiring immediate mitigation. High-value assets and related systems should be prioritized where algorithms and exposure levels are equivalent. \u2014 link",
 "title": "U.S. Agencies Flag DSA, Deprecated Diffie-Hellman Groups and Pairing-Based Cryptography as Most Vulnerable, Urge Accelerated PQC Migration",
@@ -1035,6 +1035,22 @@
 "title": "Coinbase Bitcoin Premium Index Remains Negative for 98 Consecutive Days, Marking Longest Streak on Record",
 "url": "https://t.me/wublockchainenglish/27311",
 "urls": []
+},
+"41205a5a0073": {
+"coin": "ethereum",
+"src": "The Block",
+"srcs": [
+"The Block",
+"Watcher.Guru"
+],
+"t": 1798669439.5086882,
+"t0": 1798647861.0,
+"tgtext": "JUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
+"title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
+"url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+"urls": [
+"https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
+]
 },
 "42329d9725d9": {
 "coin": "bittensor",
@@ -1546,23 +1562,6 @@
 "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
 ]
 },
-"6533365b29b9": {
-"coin": "bitcoin",
-"src": "CryptoSlate",
-"srcs": [
-"CryptoSlate",
-"Decrypt"
-],
-"t": 1798496371.9504871,
-"t0": 1798474935.0,
-"tgtext": "",
-"title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
-"url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
-"urls": [
-"https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-"https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/"
-]
-},
 "65893312729a": {
 "coin": "bittensor",
 "src": "Cointelegraph",
@@ -1643,7 +1642,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1926,7 +1925,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798650094.0,
 "tgtext": "\ud83d\udd25 HUGE: $ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.\n\nLaunch target: January. Security audits started: Monday.\n\nNews | Markets | YouTube",
 "title": "HUGE: ZEC rips past $960 after devs unveil a plan to quantum-proof its private payments.",
@@ -2068,7 +2067,7 @@
 "Cointelegraph",
 "The Block"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798651338.0,
 "tgtext": "",
 "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -2125,19 +2124,6 @@
 "tgtext": "\ud83d\udea8 ALERT: Bittensor halts block production amid suspected exploit after 229,000 TAO worth $39 million leaves five accounts.\n\nRead more: https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\n\nNews | Markets | YouTube",
 "title": "Bittensor halts block production amid suspected exploit after 229,000 TAO worth $39 million leaves five accounts.",
 "url": "https://t.me/cointelegraph/74186",
-"urls": []
-},
-"8c3467bac28b": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1798496371.9504871,
-"t0": 1798474993.0,
-"tgtext": "\ud83d\udea8 UPDATE: Bernie Sanders questions Sam Altman\u2019s reported doomsday preparations, his off-grid power and emergency upgrades.\n\nHe asks, \"What do they know that we don\u2019t know?\"\n\nNews | Markets | YouTube",
-"title": "Bernie Sanders questions Sam Altman\u2019s reported doomsday preparations, his off-grid power and emergency upgrades.",
-"url": "https://t.me/cointelegraph/74166",
 "urls": []
 },
 "8e7a4ccd2976": {
@@ -2264,7 +2250,7 @@
 "Watcher.Guru",
 "Wu Blockchain"
 ],
-"t": 1798669096.6439745,
+"t": 1798669134.939731,
 "t0": 1798647637.0,
 "tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
 "title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
@@ -2304,7 +2290,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798657366.0,
 "tgtext": "\ud83d\udea8 NEW: Satoshi may be $1B richer than we thought.\n\nA Coinbase director just linked another 20,800 $BTC to him, taking the estimated stash to $54.3B. Still hasn't sold a single coin of it.\n\nNews | Markets | YouTube",
 "title": "Satoshi may be $1B richer than we thought.",
@@ -2450,7 +2436,7 @@
 "Cointelegraph",
 "Cryptonews"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798653433.0,
 "tgtext": "",
 "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
@@ -2843,7 +2829,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798669096.6439745,
+"t": 1798669439.5086882,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -3975,6 +3961,7 @@
 "07d10ddf7bac": 0.044,
 "0d4d7aa9b877": 0.011,
 "1437170a0f92": 0.169,
+"15aec4490447": 0.012,
 "1935aaf2b411": 0.035,
 "217b9ba6e24b": 0.009,
 "2c63bff240ed": 0.454,
@@ -4000,16 +3987,15 @@
 "aa0b232458f5": 0.014,
 "aaac2bf355ab": 0.029,
 "ac3568f67966": 0.007,
-"b2f5ace15608": 0.171,
+"b2f5ace15608": 0.202,
 "b5a06ed37776": 0.032,
 "b7e3a0a614a0": 0.037,
 "c536abcb9bf6": 0.021,
 "cddc33b3638c": 0.038,
 "ce65f49cc143": 0.006,
 "ebecf20551ab": 0.017,
-"ed60b24992c6": 0.007,
-"fd2b300f53b3": 0.1,
-"fe23ed6d553f": 0.033
+"ed60b24992c6": 0.004,
+"fe23ed6d553f": 0.022
 },
 "sent": [
 {
@@ -5087,65 +5073,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"9569c5d01cbc",
+"41205a5a0073",
 5,
-358,
+360,
 2
 ],
 [
 "2c63bff240ed",
 25,
-136,
+142,
 1
 ],
 [
 "30e4d04102ce",
 16,
-272,
+277,
 2
 ],
 [
 "6a05e0bc4eda",
 33,
-14,
+20,
 1
 ],
 [
 "8670d8f24193",
 7,
-317,
+322,
 1
 ],
 [
 "c9b7e83e7d4f",
 10,
-74,
+80,
 1
 ],
 [
 "9ea735c677f8",
 23,
-196,
-1
-],
-[
-"8a3e31f243eb",
-5,
-296,
-2
-],
-[
-"370c848b7a50",
-10,
-10,
+201,
 1
 ],
 [
 "b2f5ace15608",
-70,
-261,
+69,
+267,
 2
+],
+[
+"8a3e31f243eb",
+4,
+302,
+2
+],
+[
+"1437170a0f92",
+24,
+168,
+1
 ]
 ],
-"top_at": 1798669096.6439745
+"top_at": 1798669439.5086882
 }
