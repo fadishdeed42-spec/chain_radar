@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798575875.1239245,
 1798600802.5106368,
 1798609133.6361349,
 1798610365.9225721,
@@ -18,7 +17,8 @@
 1798650300.9837196,
 1798654087.7986693,
 1798657697.24037,
-1798661086.4899857
+1798661086.4899857,
+1798683584.0403354
 ],
 "menu": {
 "000b661adeb7": {
@@ -397,7 +397,7 @@
 "srcs": [
 "The Defiant"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798667543.0,
 "tgtext": "",
 "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
@@ -649,7 +649,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -1569,7 +1569,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798671644.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 NSA warns AI puts widely used encryption at risk and urges companies to immediately accelerate security upgrades.",
@@ -1582,7 +1582,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1604,6 +1604,19 @@
 "tgtext": "",
 "title": "Coinbase Loses $80 Million in Hack: How Did the \"Most Trusted\" Crypto Exchange Fall Victim?",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NFNpbDA5aXZ2Y0hHSmFkTW0xNzhVamttdzZsZTl4aDFub1NtYVFONUpzcGIwUUpJZzl0Nk5QYVQzSGhtcVBOS1FBdWpSMGJuODlJdmxKQm45U0ZDQ2hqT19ObHdUQzlmNGpsSmVJWVdVZw?oc=5",
+"urls": []
+},
+"6ac9d7f53f55": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798683584.0403354,
+"t0": 1798683404.0,
+"tgtext": "The market rally wiped out trader 0x6fad's $10.87M shorts!\n\nHis shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
+"title": "The market rally wiped out trader 0x6fad's $10.87M shorts!",
+"url": "https://t.me/lookonchainchannel/11842",
 "urls": []
 },
 "6b68236b1673": {
@@ -2044,7 +2057,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798682666.5577798,
+"t": 1798683584.0403354,
 "t0": 1798668687.0,
 "tgtext": "",
 "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -2265,7 +2278,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798682666.5577798,
+"t": 1798683279.4906461,
 "t0": 1798673218.0,
 "tgtext": "",
 "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -2353,7 +2366,7 @@
 "TOKENPOST",
 "bloomingbit"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798668733.0,
 "tgtext": "",
 "title": "Bitcoin Tops $50,000 Despite Fed Rate-Hike Fears as Short Positions Are Squeezed",
@@ -2809,7 +2822,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -2866,7 +2879,7 @@
 "TOKENPOST",
 "The Times of India"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798676280.0,
 "tgtext": "",
 "title": "Forex trader from Pune\u2019s Hinjewadi held in Rs 92.54cr Bank of Maharashtra cyber heist case; cryptocurrenc",
@@ -3828,7 +3841,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798682971.0099983,
+"t": 1798683584.0403354,
 "t0": 1798681636.0,
 "tgtext": "Ethereum OG 0x559D deposited all 2,913 $ETH ($4.62M) into #Binance after 7 years of dormancy.\n\nWhen he received these $ETH 7 years ago, $ETH was trading at ~$119.\n\nhttps://arkm.com/explorer/address/0x559D39b4A34C1d91d7b7E309076C292743368547",
 "title": "Ethereum OG 0x559D deposited all 2,913 ETH ($4.62M) into Binance after 7 years of dormancy.",
@@ -3896,7 +3909,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798682971.0099983,
+"t": 1798683279.4906461,
 "t0": 1798668042.0,
 "tgtext": "",
 "title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
@@ -3966,7 +3979,6 @@
 },
 "probs": {
 "00310d491710": 0.029,
-"07d10ddf7bac": 0.059,
 "0e8942c636c8": 0.014,
 "13b22820d9ca": 0.106,
 "15aec4490447": 0.013,
@@ -3979,59 +3991,35 @@
 "62c643af245a": 0.044,
 "68bf6f639e17": 0.131,
 "6a05e0bc4eda": 0.305,
+"6ac9d7f53f55": 0.97,
 "6f23eae7a0dd": 0.07,
 "7d1d40a2a448": 0.041,
-"7eb5d2c98cb5": 0.038,
+"7eb5d2c98cb5": 0.021,
 "814ad523b17b": 0.068,
 "832d17de45e6": 0.018,
 "83b8368ff075": 0.042,
 "847be899431b": 0.009,
 "84edcb9512f5": 0.056,
 "8a65497d223c": 0.089,
-"8cc1d3bd4c05": 0.124,
+"8cc1d3bd4c05": 0.152,
 "9259c4c56c42": 0.105,
 "99d05dcd1b36": 0.034,
 "9f2a2e10d95c": 0.13,
 "a8d34874846b": 0.225,
 "aaac2bf355ab": 0.043,
-"b0883186d6b2": 0.038,
+"b0883186d6b2": 0.009,
 "b2c4468b3fd0": 0.023,
 "b5a06ed37776": 0.034,
 "bb50035c3c9d": 0.052,
 "c845e2378620": 0.068,
 "cdc9909fdfdc": 0.33,
-"eb3514c15ba1": 0.131,
-"f6e0c938a888": 0.685,
+"eb3514c15ba1": 0.074,
+"f6e0c938a888": 0.612,
 "f82f43edc3c5": 0.116,
 "f93e96ffb84f": 0.054,
 "fd2b300f53b3": 0.131
 },
 "sent": [
-{
-"e": [],
-"k": [],
-"t": 1798508472.5114062,
-"u": [
-"https://t.me/lookonchainchannel/11811"
-],
-"w": [
-"$73m",
-"132",
-"231",
-"average",
-"bought",
-"cut",
-"eth",
-"his",
-"losses",
-"previously",
-"price",
-"selling",
-"started",
-"whale",
-"who"
-]
-},
 {
 "e": [
 "attack",
@@ -5048,71 +5036,90 @@
 "pune",
 "trader"
 ]
+},
+{
+"e": [],
+"k": [],
+"t": 1798683584.0403354,
+"u": [
+"https://t.me/lookonchainchannel/11842"
+],
+"w": [
+"$10",
+"0x6fad",
+"87m",
+"market",
+"out",
+"rally",
+"shorts",
+"trader",
+"wiped"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"6ac9d7f53f55",
+16,
+3,
+1
+],
+[
 "f6e0c938a888",
 24,
-22,
+32,
 1
 ],
 [
 "c9b7e83e7d4f",
 0,
-306,
+316,
 1
 ],
 [
 "cdc9909fdfdc",
 65,
-112,
+122,
 2
 ],
 [
 "2c32cef6dad7",
-6,
-292,
+4,
+302,
 2
 ],
 [
 "6a05e0bc4eda",
-25,
-245,
+23,
+255,
 1
 ],
 [
 "a8d34874846b",
-66,
-237,
+64,
+248,
 3
 ],
 [
 "1935aaf2b411",
-25,
-257,
+24,
+267,
+1
+],
+[
+"8cc1d3bd4c05",
+9,
+248,
 1
 ],
 [
 "68bf6f639e17",
-9,
-189,
-1
-],
-[
-"eb3514c15ba1",
-20,
-212,
-1
-],
-[
-"fd2b300f53b3",
-9,
-249,
+8,
+199,
 1
 ]
 ],
-"top_at": 1798682971.0099983
+"top_at": 1798683584.0403354
 }
