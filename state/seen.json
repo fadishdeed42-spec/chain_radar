@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798639182.7250016,
 1798647858.8093736,
 1798650300.9837196,
 1798654087.7986693,
@@ -18,7 +17,8 @@
 1798710642.7535505,
 1798710946.4992018,
 1798713089.9028153,
-1798723499.8450139
+1798723499.8450139,
+1798725943.6091852
 ],
 "menu": {
 "000b661adeb7": {
@@ -135,7 +135,7 @@
 "FrenchBreaches",
 "Siam Blockchain"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798706520.0,
 "tgtext": "\ud83d\udea8 ALERT: Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.\n\nCustomer funds were never at risk, according to the exchange.\n\nNews | Markets | YouTube",
 "title": "Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.",
@@ -192,6 +192,19 @@
 "urls": [
 "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"0bdb6cb4b5b4": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798726251.3679516,
+"t0": 1798725686.0,
+"tgtext": "\ud83c\uddfa\ud83c\uddf8 UPDATE: US Treasury\u2019s FinCEN delays its ban on certain fund transfers involving crypto exchange MEXC for a second time, pushing the effective date to Feb. 8, 2027.\n\nNews | Markets | YouTube",
+"title": "US Treasury\u2019s FinCEN delays its ban on certain fund transfers involving crypto exchange MEXC for a second time, pushing the effective date to Feb. 8, 2027.",
+"url": "https://t.me/cointelegraph/74205",
+"urls": []
 },
 "0cc07bae51ed": {
 "coin": "zcash",
@@ -255,7 +268,7 @@
 "Howl.Link",
 "Pluang"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798704740.0,
 "tgtext": "",
 "title": "Bitcoin rose above $51,000 as short liquidations surged, while ETF inflows remained modest.",
@@ -455,7 +468,7 @@
 "Cryptonews.net",
 "The Defiant"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798710230.0,
 "tgtext": "",
 "title": "Crypto market sees $592 million in short liquidations over 24 hours",
@@ -504,24 +517,6 @@
 "title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
 "url": "https://t.me/lookonchainchannel/11831",
 "urls": []
-},
-"24f836b31333": {
-"coin": "",
-"src": "Bitcoin Magazine",
-"srcs": [
-"Bitcoin Magazine",
-"Decrypt",
-"FlipItMoney"
-],
-"t": 1798553054.5785794,
-"t0": 1798531551.0,
-"tgtext": "",
-"title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-"url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-"urls": [
-"https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-"https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
-]
 },
 "251f85e1231e": {
 "coin": "venice-token",
@@ -731,7 +726,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798708771.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
@@ -1074,7 +1069,7 @@
 "The Block",
 "The Crypto Times"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798708415.0,
 "tgtext": "",
 "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -1840,7 +1835,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798710187.0,
 "tgtext": "The market is up today, but smart traders are going short.\n\npension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).\n\nThe \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:\n\n2,000 $XYZ100 ($54.87M)\n15,000 $ETH ($24.5M)\n90,000 $ANT ($13.8M)\n200 $BTC ($10.2M)\n\nhttps://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "The market is up today, but smart traders are going short.",
@@ -1853,7 +1848,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798723191.0,
 "tgtext": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027\n\nVanEck Head of Digital Assets Research Matthew Sigel said three draft Bitcoin Improvement Proposals (BIPs) for post-quantum upgrades were published on GitHub a month ahead of schedule for public review. On Polymarket, the odds of a quantum-resistant Bitcoin upgrade by June 2027 have risen from 19% last week to 35%, with roughly two-thirds odds by year-end.\n\nThe revised Waystone proposal makes stronger cryptography optional even for new addresses to build consensus. Sigel noted that the change has sparked some controversy, given the NSA\u2019s renewed call yesterday to accelerate migration away from elliptic curves such as Bitcoin\u2019s secp256k1. The next steps include public review, implementation, testing and ultimately consensus on activation, after which holders could migrate at their own pace. \u2014 link",
 "title": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027",
@@ -2025,7 +2020,7 @@
 "Coinpedia",
 "Wu Blockchain"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798713593.0,
 "tgtext": "Ethereum Researcher Justin Drake: ~$500M at Risk in Privacy Protocols Including Tornado Cash\n\nEthereum researcher Justin Drake strongly urged users of Tornado Cash, RAILGUN, and Privacy Pools to withdraw funds as soon as safely possible. He said Tornado Cash has shrunk by 35% since the Dec. 6 security advisory on the BN254 curve, but ~$500M remains at risk in privacy pools across multiple chains, which could face attacks within days or weeks. Privacy Pools v1 may soon disable new deposits, while RAILGUN plans to migrate to BLS12-381 in about a month, which Drake considers too late. He also urged Ethereum staking operators to stay alert in January 2027. Drake stressed that these were his personal views, not those of the Ethereum Foundation, and provided no publicly verifiable proof. \u2014 link",
 "title": "Ethereum Researcher Justin Drake: ~$500M at Risk in Privacy Protocols Including Tornado Cash",
@@ -2901,7 +2896,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798725635.9933534,
+"t": 1798726251.3679516,
 "t0": 1798712795.0,
 "tgtext": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!\n\nHere's the breakdown:\n\nHyperliquid: $37.66M\nhttps://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more\n\npapertrade.xyz: $3.94M\nhttps://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41\n\n$FRIEND: $16.5M+\nhttps://x.com/lookonchain/status/2092871959864574395\n\nNFTs: ~6,600 $ETH($10.78M)\nhttps://opensea.io/MachiBigBrother/activity?activityTypes=sale",
 "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!",
@@ -4105,7 +4100,7 @@
 },
 "movers": {
 "canton-network": 1798538523.6463382,
-"magma-finance": 1798657697.24037,
+"magma-finance": 1798725943.6091852,
 "memecore": 1798617787.722351,
 "zcash": 1798614068.6823468
 },
@@ -4113,21 +4108,22 @@
 "051efcfd1d52": 0.088,
 "05b9d4e8479b": 0.55,
 "0a29625d769b": 0.178,
-"0a57ef56954c": 0.124,
+"0bdb6cb4b5b4": 0.957,
 "0e8597b2b0b7": 0.636,
 "1191e7f424dd": 0.06,
 "1c3377afdc04": 0.424,
 "27ba72d1cde0": 0.253,
-"31960048f2d4": 0.055,
+"34480f8d2678": 0.044,
 "35f6bc3c5406": 0.174,
 "42e8c04f22d3": 0.057,
 "43e3f6963b9c": 0.724,
-"4592e2c28131": 0.484,
-"5246a1f9debc": 0.068,
+"5246a1f9debc": 0.038,
 "6b3eb94a5045": 0.165,
+"6b98536dcd00": 0.233,
 "7389104a9e95": 0.153,
 "79fce0b0ce68": 0.043,
 "7f295e005419": 0.047,
+"805bc523209b": 0.019,
 "88c87f37e212": 0.714,
 "8adde6d22053": 0.302,
 "8f298f40675e": 0.161,
@@ -4147,9 +4143,8 @@
 "c329b528bfb6": 0.037,
 "dec3095a5fe5": 0.039,
 "e59861ed4403": 0.315,
-"eba1b44ec124": 0.042,
 "ef6ac429c57f": 0.166,
-"f038d2ef30d6": 0.014
+"fd95661d7b76": 0.205
 },
 "sent": [
 {
@@ -5322,71 +5317,105 @@
 "report",
 "transfers"
 ]
+},
+{
+"e": [
+"feb",
+"fincen",
+"mexc",
+"treasury"
+],
+"k": [
+"ban"
+],
+"t": 1798725943.6091852,
+"u": [
+"https://t.me/cointelegraph/74205"
+],
+"w": [
+"2027",
+"ban",
+"certain",
+"date",
+"delays",
+"effective",
+"exchange",
+"feb",
+"fincen",
+"fund",
+"involving",
+"mexc",
+"pushing",
+"second",
+"time",
+"transfers",
+"treasury"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"0bdb6cb4b5b4",
+24,
+9,
+1
+],
+[
 "c2a8a184914b",
-27,
-214,
+26,
+224,
 1
 ],
 [
 "320f4df3cec7",
-7,
-281,
-1
-],
-[
-"825032295e2a",
-10,
-41,
+6,
+291,
 1
 ],
 [
 "43e3f6963b9c",
-59,
-287,
+58,
+297,
 5
 ],
 [
 "88c87f37e212",
-24,
-201,
+22,
+211,
 2
 ],
 [
 "7ff3215f8742",
 0,
-257,
+268,
+1
+],
+[
+"825032295e2a",
+10,
+51,
 1
 ],
 [
 "0e8597b2b0b7",
-63,
-348,
+62,
+359,
 5
 ],
 [
 "05b9d4e8479b",
-37,
-319,
+36,
+329,
 3
 ],
 [
-"4592e2c28131",
-28,
-359,
-2
-],
-[
 "1c3377afdc04",
-31,
-257,
+30,
+267,
 2
 ]
 ],
-"top_at": 1798725635.9933534
+"top_at": 1798726251.3679516
 }
