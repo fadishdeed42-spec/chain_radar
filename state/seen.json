@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798622125.0482633,
 1798625214.7326415,
 1798634549.8397965,
 1798639182.7250016,
@@ -17,7 +16,9 @@
 1798683584.0403354,
 1798700622.739842,
 1798701234.4054966,
-1798703069.896626
+1798703069.896626,
+1798710642.7535505,
+1798710946.4992018
 ],
 "menu": {
 "000b661adeb7": {
@@ -58,7 +59,7 @@
 "Crypto Headlines",
 "Lookonchain"
 ],
-"t": 1798710285.7321997,
+"t": 1798710642.7535505,
 "t0": 1798689172.0,
 "tgtext": "Whales are accumulating $ZEC!\n\nOver the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges.\n\nOver the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance.\n\nhttps://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr1Tz1Y\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH\n\ud83d\udd2a \u0422\u041e\u041f-\u0448\u043e\u0440\u0442\u0438\u0441\u0442 ZEC \u0437\u0430\u043b\u0435\u0442\u0435\u043b \u0432 \u043d\u043e\u0432\u0443\u044e \u043f\u043e\u0437\u0438\u0446\u0438\u044e \u0441\u0440\u0430\u0437\u0443 \u043f\u043e\u0441\u043b\u0435 \u043b\u0438\u043a\u0432\u0438\u0434\u0430\u0446\u0438\u0438.\n\n\u041d\u0435\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u0447\u0430\u0441\u043e\u0432 \u043d\u0430\u0437\u0430\u0434 \u0442\u0440\u0435\u0439\u0434\u0435\u0440 \u043f\u043e\u0442\u0435\u0440\u044f\u043b $2,57m \u0432 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u0435 \u043f\u043e\u043b\u043d\u043e\u0439 \u043b\u0438\u043a\u0432\u0438\u0434\u0430\u0446\u0438\u0438 \u0448\u043e\u0440\u0442\u0430 \u043f\u043e ZEC \u043d\u0430 $14,5m.\n\n\u0421\u0440\u0430\u0437\u0443 \u043f\u043e\u0441\u043b\u0435 \u044d\u0442\u043e\u0433\u043e \u043e\u043d \u043e\u0442\u043a\u0440\u044b\u043b \u043d\u043e\u0432\u044b\u0439 \u0448\u043e\u0440\u0442 \u043d\u0430 $4,87m \u0441 10x \u043f\u043b\u0435\u0447\u043e\u043c.\u00a0\n\n\u25aa\u0422\u043e\u0447\u043a\u0430 \u0432\u0445\u043e\u0434\u0430: $1035.\n\u25aa\u0426\u0435\u043d\u0430 \u043b\u0438\u043a\u0432\u0438\u0434\u0430\u0446\u0438\u0438: $1086.\n\u25aa\u041a\u043e\u0448\u0435\u043b\u0435\u043a: \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c\n\nCrypto Headlines",
 "title": "Whales are accumulating ZEC!",
@@ -124,6 +125,20 @@
 "tgtext": "This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.\n\nSince Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now).\n\nOf these, 201,531 $ETH ($316M) have already been staked.\n\nhttps://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
 "title": "This mysterious whale swapped another 334.88 BTC for 10,387 ETH ($16M) over the past 12 hours.",
 "url": "https://t.me/lookonchainchannel/11821",
+"urls": []
+},
+"05b9d4e8479b": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"FrenchBreaches"
+],
+"t": 1798710946.4992018,
+"t0": 1798706520.0,
+"tgtext": "\ud83d\udea8 ALERT: Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.\n\nCustomer funds were never at risk, according to the exchange.\n\nNews | Markets | YouTube",
+"title": "Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.",
+"url": "https://t.me/cointelegraph/74204",
 "urls": []
 },
 "068a58417359": {
@@ -790,7 +805,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798708771.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
@@ -1027,7 +1042,7 @@
 "CoinDesk",
 "The Block"
 ],
-"t": 1798709495.5042274,
+"t": 1798710946.4992018,
 "t0": 1798702155.0,
 "tgtext": "",
 "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
@@ -1396,7 +1411,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798702899.0,
 "tgtext": "Highlight Clip: Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization\n\nArthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization\n\nOn December 24, BitMEX co-founder Arthur Hayes said in an interview with When Shift Happens that as financial assets such as stocks and bonds increasingly move on-chain, Uniswap could capture more value through trade execution and liquidity pools. He believes UNI is one of the most direct ways to gain exposure to the asset tokenization theme. All UNI tokens are now unlocked, and protocol revenue has also begun flowing back to token holders. WuBlockchain reminds readers that Arthur Hayes has a relatively low historical accuracy rate in market predictions and frequently revises his views. Readers are advised to focus on his analytical framework rather than specific price targets or timing predictions. \u2014 link",
 "title": "Highlight Clip: Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization",
@@ -1521,7 +1536,7 @@
 "Crypto News",
 "Cryptopolitan"
 ],
-"t": 1798710285.7321997,
+"t": 1798710642.7535505,
 "t0": 1798691424.0,
 "tgtext": "",
 "title": "Opentensor Foundation says nearly half of 229,000 TAO stolen in Bittensor exploit has been repaid",
@@ -1552,7 +1567,7 @@
 "Tech Times",
 "Traders Union"
 ],
-"t": 1798710285.7321997,
+"t": 1798710642.7535505,
 "t0": 1798689270.0,
 "tgtext": "",
 "title": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled",
@@ -1889,7 +1904,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798710187.0,
 "tgtext": "The market is up today, but smart traders are going short.\n\npension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).\n\nThe \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:\n\n2,000 $XYZ100 ($54.87M)\n15,000 $ETH ($24.5M)\n90,000 $ANT ($13.8M)\n200 $BTC ($10.2M)\n\nhttps://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "The market is up today, but smart traders are going short.",
@@ -1910,6 +1925,20 @@
 "tgtext": "",
 "title": "Coinbase hack causes about $88 million, as BlockSec finds no funds out of 44 destination wallets",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU9NU1BxYXZGSEdiZmppa0U4b01YUXVKYndvR1dIQlBLV3drX0ZlN2xrUjFGZmVOdENPY3Fqa2RTX1NTT0lta09YMFlfNUJ5SXUwVGhyUGFLQzh1V3VBUGxWaFZDQUlxYTJnLS1XdHhsSVZHU2ZlRTZzSUxZTTBvVg?oc=5",
+"urls": []
+},
+"834128af3ad0": {
+"coin": "",
+"src": "Tech Times",
+"srcs": [
+"HedgeCo.Net",
+"Tech Times"
+],
+"t": 1798710946.4992018,
+"t0": 1798702260.0,
+"tgtext": "",
+"title": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNW1WQWFWZDNCVDJPYjFQV0pmckZrLW1uOGo4RWpQREJsS01EN3pueW9Ea3JFbmdxUnRObjNNSmRJTlFRZzNOcVlFMU9DcmJ6NFhyemlTOVUzS3lMMGZHdDdNZG5sbTU5RU5VTUszTGMzMXN5Z1dkWW5aU1c1enhWSjhwNDRQaEgzMW9pRkprdFhZUThJV0syVU9mVjJxc0JhckJ1U0ZqSjVYcFV3ckJUbTBnQ1NISVQ1alZlVi1wZzdFc0lsdlRrZFJQcHdoVU4ydlFfNWk3SC1nWWZHWXZMMzl0WQ?oc=5",
 "urls": []
 },
 "836808eab3f7": {
@@ -2377,10 +2406,11 @@
 "src": "The Crypto Times",
 "srcs": [
 "Coinpedia",
+"CryptoRank",
 "Cryptonews.net",
 "The Crypto Times"
 ],
-"t": 1798709981.8275762,
+"t": 1798710946.4992018,
 "t0": 1798694470.0,
 "tgtext": "",
 "title": "Bitcoin Price Crosses $51K: Waystone Quantum Upgrade Plan Fuels Year-End BTC Rally",
@@ -2551,7 +2581,7 @@
 "Coinfomania",
 "Lookonchain"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798696595.0,
 "tgtext": "The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation.  Liq. price: $1,016.18  https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
 "title": "The largest ZEC shorter, 0x95fe, is now down over $2M on his 14,116 ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8faperps",
@@ -3566,7 +3596,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798696815.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 NOW: President Trump signs a law to keep Chinese cars out of the US until at least 2042, with room to extend the ban indefinitely.\n\nNews | Markets | YouTube",
 "title": "NOW: President Trump signs a law to keep Chinese cars out of the US until at least 2042, with room to extend the ban indefinitely.",
@@ -3802,7 +3832,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798710285.7321997,
+"t": 1798710946.4992018,
 "t0": 1798689836.0,
 "tgtext": "JUST IN: Elon Musk says SpaceX $SPCX \"will build a civilization on the Moon.\"\n\n@WatcherGuru",
 "title": "Elon Musk says SpaceX SPCX \"will build a civilization on the Moon.\"",
@@ -4121,34 +4151,35 @@
 },
 "probs": {
 "03d9013a42d3": 0.044,
-"05b9d4e8479b": 0.05,
+"05b9d4e8479b": 0.706,
 "0870c6cf90d4": 0.04,
 "0c48bffb1e78": 0.145,
-"0d46df81cba6": 0.026,
 "0ebed3e267aa": 0.07,
 "15f61521fed5": 0.039,
 "17a114a4ed82": 0.336,
-"192040da130c": 0.044,
+"192040da130c": 0.11,
 "197afd4f006c": 0.353,
+"1c3377afdc04": 0.142,
 "2bfa6fa8f274": 0.054,
 "320f4df3cec7": 0.892,
 "36dfbc760045": 0.041,
+"38ffceff9c43": 0.132,
 "3dc3a7948c6d": 0.383,
 "54f5eefb166e": 0.464,
-"5eccf9a4bfd1": 0.505,
-"620b15b22e21": 0.516,
+"55558d666bd5": 0.141,
+"5eccf9a4bfd1": 0.354,
 "720b6b352519": 0.052,
-"78b68334d157": 0.06,
-"7a27f4aa1eac": 0.032,
-"836808eab3f7": 0.426,
+"79fce0b0ce68": 0.048,
+"7ff3215f8742": 0.806,
+"834128af3ad0": 0.447,
+"836808eab3f7": 0.283,
 "8f298f40675e": 0.255,
 "98af663cb4e1": 0.361,
 "9b5a6b8954f6": 0.052,
 "a2932374dc28": 0.064,
-"a9e132792a12": 0.892,
+"a9e132792a12": 0.927,
 "b4c5e9e8623b": 0.082,
 "b8c13dec66ea": 0.06,
-"ba65360e833b": 0.175,
 "c29c118e83bf": 0.034,
 "c50c0b7b378c": 0.184,
 "c73808bff1e9": 0.051,
@@ -4158,110 +4189,9 @@
 "dca8f0a3667b": 0.073,
 "e4079d564042": 0.881,
 "eba1b44ec124": 0.026,
-"ec732e8ab91e": 0.485,
 "ef6ac429c57f": 0.019
 },
 "sent": [
-{
-"e": [
-"billion",
-"end",
-"heists",
-"intelli",
-"korea",
-"korean",
-"nearly",
-"north",
-"sight",
-"south",
-"surge"
-],
-"k": [],
-"t": 1798531732.7260175,
-"u": [
-"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdkZEZzNubDdIb0FSRVByb2I3VWVsTmFfY1BWbnQyTll5QzBwVmU0bkdwSDJSbWZ4Vm1KNHhfaUNBTm1xaWxyQUE4emRiWnI1WTlIeUFYTUVQdENaUloyaUpVN1V3aDR0QXhHYmVDdmluTWxsREp5d2V5R3NLeEt1cVFFQmRHeU5pZzBNRGlpdXF5aFk1Z1FFYnpKWnlURFhDcVY0NC1fTHhaWl9xcndvVnd6RFhyNnFyaHFuZ1ZMcTdEV09aRS16U3VxS3VHU0cwdXBvUDRmdDFkNGZnV2lGZkpmdDDSAeoBQVVfeXFMTXFwR0l6VWROTFpvQXhfVlVnRjVsS3RjeUxzX2U0REtWYnRCc203cmUycjQ4SDJhWWtBT1ZtX1FXb0tXb1VlYUtJWEFFaWt5d2Y3TDA5eURTR2h2UF90T2JQbEpHOGN3akpsNUo3VDU4bWRUQkdDR2lYYm9qdFVucWRiMnNIVUwxZ2JkQ0gzaDVOdklkSGd6TDRIU21kTnFLX3I5Vy1FT3YtYXdlQlVicHplNE9oTlBLWlBSbFdVckVlWER3eGR3T1Eyb3RyQVpEdjljY3pZXzM3YS14WFJfXzhvclFtUWhoRVJR?oc=5",
-"https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWpGdFNjWXZtRmc5dFNxaDdaR2k2RHlZUHhoZjd0dUo2Qmw0RHFLWndFYmlHS1ZwSjduOWpXa25HVG1mZll5UUZfcmQ2WFRKVWtlbEZ5WGVRS0pnMWxVZUNac0JJM0lWVWVkZjZ1OHFLWkJkT2pIMlJmeVFCcDhNVjVtVHdTbnVOSi1wWUJHTURVcEN1QUxHUGV1SUxyN0U?oc=5",
-"https://news.google.com/rss/articles/CBMihAJBVV95cUxPcmlzUlhDNjdpTEtvR2l2d3lRMlhHVU00MTlUSGpNUWo0UUVnZndQaHJYWkZaMlM4VUdHYzNaNTJoWHF2SGIweXFPMnNIRDh2ZV9zVHkxZzl0a2tmRVh5RFduREZDMDZSMEtubzlxZHJYUUJIUHdXM2wwWHN1aTVPYmo4OGV1N1ZnckhQczhQM0VLYW14UU45WHQ5V2JaUXNiMW5HS0x1YnoxYU9yX0VFcV9mWV95ZGpPWE9YTW5OaEM4ZVAyZlVLaktsaWpjeEh0aTBUMk54dWM1Y3ZOZnU3R0VOUnlkbGlNZjFSNGJkOVkzSnRWZ0ZWNTdtdFNUOUxfdmltUg?oc=5"
-],
-"w": [
-"2026",
-"billion",
-"end",
-"heists",
-"intelli",
-"korea",
-"korean",
-"nearly",
-"north",
-"sight",
-"south",
-"surge"
-]
-},
-{
-"e": [
-"allocating",
-"first",
-"kazakhstan",
-"launches",
-"mined",
-"mining",
-"project",
-"reserve",
-"state",
-"strategic"
-],
-"k": [],
-"t": 1798534818.703817,
-"u": [
-"https://t.me/wublockchainenglish/27302"
-],
-"w": [
-"allocating",
-"bitcoin",
-"first",
-"kazakhstan",
-"launches",
-"mined",
-"mining",
-"project",
-"reserve",
-"state",
-"strategic"
-]
-},
-{
-"e": [
-"coinbase",
-"prime",
-"vvv"
-],
-"k": [],
-"t": 1798535434.2816124,
-"u": [
-"https://t.me/lookonchainchannel/11815"
-],
-"w": [
-"$27",
-"0x3",
-"0x63e72ee2f17af9467e7541f9edaf9894dfd019f9",
-"0xeb5021e225cc3fb3e9b76df542ca7edd1958a650",
-"110",
-"33m",
-"826",
-"coinbase",
-"created",
-"days",
-"newly",
-"past",
-"prime",
-"pumping",
-"total",
-"vvv",
-"wallets",
-"withdrawn"
-]
-},
 {
 "e": [
 "across",
@@ -5272,71 +5202,115 @@
 "post",
 "quantum"
 ]
+},
+{
+"e": [
+"scylladb"
+],
+"k": [],
+"t": 1798710642.7535505,
+"u": [
+"https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzJhRjhpSzhZR0pNUXljcTE3R1hldUFJaWRVNGR0UHltdHVHSkQ1bHdPMXhrSllfVUQ5blBjMzlJdlZrS25YdlhzcmQ3Ny0xNXc5MXRqdFlTM3o1UWRxWWFSOVY1NlJsZ09sYlZiOHpJYlpGdlRtMUZkYWRva1k1YjNUU3JWT1A4eHc?oc=5",
+"https://t.me/cointelegraph/74204"
+],
+"w": [
+"com",
+"customers",
+"data",
+"discloses",
+"exchange",
+"exposed",
+"incident",
+"may",
+"party",
+"provider",
+"scylladb",
+"security",
+"third",
+"transaction"
+]
+},
+{
+"e": [],
+"k": [],
+"t": 1798710946.4992018,
+"u": [
+"https://t.me/lookonchainchannel/11852"
+],
+"w": [
+"but",
+"going",
+"market",
+"short",
+"smart",
+"today",
+"traders"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"320f4df3cec7",
-20,
-25,
-1
-],
-[
 "a9e132792a12",
-50,
-228,
+49,
+239,
 2
 ],
 [
+"320f4df3cec7",
+20,
+36,
+1
+],
+[
 "e4079d564042",
-27,
-225,
+25,
+236,
 1
 ],
 [
 "7ff3215f8742",
 10,
-2,
+13,
 1
+],
+[
+"05b9d4e8479b",
+45,
+74,
+2
 ],
 [
 "f010f8534d7d",
 0,
-341,
-1
-],
-[
-"0345ad220a65",
-6,
 352,
-2
-],
-[
-"620b15b22e21",
-53,
-350,
-3
-],
-[
-"5eccf9a4bfd1",
-44,
-314,
-3
-],
-[
-"ec732e8ab91e",
-48,
-356,
-5
+1
 ],
 [
 "54f5eefb166e",
 10,
-123,
+134,
 1
+],
+[
+"834128af3ad0",
+65,
+145,
+2
+],
+[
+"3dc3a7948c6d",
+20,
+147,
+2
+],
+[
+"98af663cb4e1",
+28,
+275,
+4
 ]
 ],
-"top_at": 1798710285.7321997
+"top_at": 1798710946.4992018
 }
