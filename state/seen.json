@@ -397,7 +397,7 @@
 "srcs": [
 "The Defiant"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798667543.0,
 "tgtext": "",
 "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
@@ -649,7 +649,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -1286,6 +1286,22 @@
 "url": "https://t.me/lookonchainchannel/11831",
 "urls": []
 },
+"519f40501203": {
+"coin": "bitcoin",
+"src": "TradingView",
+"srcs": [
+"Cointelegraph",
+"TradingView"
+],
+"t": 1798684197.303493,
+"t0": 1798683240.0,
+"tgtext": "",
+"title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckZOMVdlMHJfdzAzX3BHMkxrUzdwT05IYVpvTm9oTG5VbXFkdHpOMEV2eHlLWGYwWGViVUtycTdqSWttRUhEQ3p5OFRmYnNDaGVzaUlPZXhQbVNjRWw4ZzRuSVppeFhXT2lUN0xYNVQ5OE9QbmRkTFBWV2x5S2VFRzBuYS1vdkR0LWQtVmlxUldJYkRoTUN4NmRoUU8yVWw5ci1qaThpcDBaMnBCY0ZkMGwxZ3dWSElQZkJmN2t3?oc=5",
+"urls": [
+"https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "53868c880dd7": {
 "coin": "binancecoin",
 "src": "\u6df1\u6f6eTechFlow",
@@ -1582,7 +1598,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1612,7 +1628,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798683404.0,
 "tgtext": "The market rally wiped out trader 0x6fad's $10.87M shorts!\n\nHis shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
 "title": "The market rally wiped out trader 0x6fad's $10.87M shorts!",
@@ -2057,7 +2073,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798668687.0,
 "tgtext": "",
 "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -2364,9 +2380,10 @@
 "srcs": [
 "BigGo Finance",
 "TOKENPOST",
-"bloomingbit"
+"bloomingbit",
+"www.tokenpost.com"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798668733.0,
 "tgtext": "",
 "title": "Bitcoin Tops $50,000 Despite Fed Rate-Hike Fears as Short Positions Are Squeezed",
@@ -2822,7 +2839,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -2879,7 +2896,7 @@
 "TOKENPOST",
 "The Times of India"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798676280.0,
 "tgtext": "",
 "title": "Forex trader from Pune\u2019s Hinjewadi held in Rs 92.54cr Bank of Maharashtra cyber heist case; cryptocurrenc",
@@ -3627,19 +3644,6 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZGRNVlZqUmFnaThVampDMnd4N2t0MnBGaUY4SmpMRU9nRXBnQl9GaUp4UFRtU0taUDE0REJ4MGdPNkJidkdIVnl0cjdMbi1iNklyWWtYWlRLVE8tUnhHVXVVQjh2RjFCVFUxQmJLRTRlZXVXdnFtOEFOdVltNktJXzAydXBubk1iVW5WVGh0RkhkWWl3TGNBV1JGTDJ2MmEwdjBXLTNFcVNkNmRzeEpJT29hblFKc3A5ZEx3YmsxaFlKdFdo?oc=5",
 "urls": []
 },
-"ee6639414cbd": {
-"coin": "",
-"src": "bloomingbit",
-"srcs": [
-"bloomingbit"
-],
-"t": 1798510922.9373193,
-"t0": 1798494088.0,
-"tgtext": "",
-"title": "SEC Moves to Ease Broker-Dealer Entry Into Digital Assets, Setting Up Competition With Exchanges",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SjVYeUtXM0MxU2pOZUZvcFluNWExbGZfZF9ERnNOUUxQRVhVSG01XzEtWlQycko2QzVMbDdVWXlhX1lxcVYtaC1mRmszbjJOMFEwRw?oc=5",
-"urls": []
-},
 "ef7ee4ac5969": {
 "coin": "",
 "src": "Substack",
@@ -3841,7 +3845,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798683584.0403354,
+"t": 1798684197.303493,
 "t0": 1798681636.0,
 "tgtext": "Ethereum OG 0x559D deposited all 2,913 $ETH ($4.62M) into #Binance after 7 years of dormancy.\n\nWhen he received these $ETH 7 years ago, $ETH was trading at ~$119.\n\nhttps://arkm.com/explorer/address/0x559D39b4A34C1d91d7b7E309076C292743368547",
 "title": "Ethereum OG 0x559D deposited all 2,913 ETH ($4.62M) into Binance after 7 years of dormancy.",
@@ -3986,26 +3990,25 @@
 "1b5f9f5ce383": 0.05,
 "2c32cef6dad7": 0.318,
 "3e36d97ea4b0": 0.024,
+"519f40501203": 0.324,
 "545607ed790b": 0.068,
 "59536f27b0b9": 0.103,
 "62c643af245a": 0.044,
 "68bf6f639e17": 0.131,
 "6a05e0bc4eda": 0.305,
-"6ac9d7f53f55": 0.97,
+"6ac9d7f53f55": 0.7,
 "6f23eae7a0dd": 0.07,
 "7d1d40a2a448": 0.041,
 "7eb5d2c98cb5": 0.021,
 "814ad523b17b": 0.068,
-"832d17de45e6": 0.018,
 "83b8368ff075": 0.042,
 "847be899431b": 0.009,
-"84edcb9512f5": 0.056,
 "8a65497d223c": 0.089,
 "8cc1d3bd4c05": 0.152,
 "9259c4c56c42": 0.105,
 "99d05dcd1b36": 0.034,
 "9f2a2e10d95c": 0.13,
-"a8d34874846b": 0.225,
+"a8d34874846b": 0.15,
 "aaac2bf355ab": 0.043,
 "b0883186d6b2": 0.009,
 "b2c4468b3fd0": 0.023,
@@ -4014,6 +4017,7 @@
 "c845e2378620": 0.068,
 "cdc9909fdfdc": 0.33,
 "eb3514c15ba1": 0.074,
+"f04d254aab06": 0.08,
 "f6e0c938a888": 0.612,
 "f82f43edc3c5": 0.116,
 "f93e96ffb84f": 0.054,
@@ -5063,63 +5067,63 @@
 [
 "6ac9d7f53f55",
 16,
-3,
+13,
 1
 ],
 [
 "f6e0c938a888",
 24,
-32,
+43,
 1
 ],
 [
 "c9b7e83e7d4f",
 0,
-316,
+326,
 1
 ],
 [
 "cdc9909fdfdc",
 65,
-122,
+132,
+2
+],
+[
+"519f40501203",
+49,
+16,
 2
 ],
 [
 "2c32cef6dad7",
-4,
-302,
+3,
+312,
 2
 ],
 [
 "6a05e0bc4eda",
-23,
-255,
+22,
+266,
 1
 ],
 [
-"a8d34874846b",
-64,
-248,
-3
-],
-[
 "1935aaf2b411",
-24,
-267,
+22,
+278,
 1
 ],
 [
 "8cc1d3bd4c05",
-9,
-248,
+8,
+259,
 1
 ],
 [
-"68bf6f639e17",
-8,
-199,
-1
+"a8d34874846b",
+73,
+258,
+4
 ]
 ],
-"top_at": 1798683584.0403354
+"top_at": 1798684197.303493
 }
