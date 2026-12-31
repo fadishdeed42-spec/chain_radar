@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798625214.7326415,
 1798634549.8397965,
 1798639182.7250016,
 1798647858.8093736,
@@ -18,7 +17,8 @@
 1798701234.4054966,
 1798703069.896626,
 1798710642.7535505,
-1798710946.4992018
+1798710946.4992018,
+1798713089.9028153
 ],
 "menu": {
 "000b661adeb7": {
@@ -135,7 +135,7 @@
 "FrenchBreaches",
 "Siam Blockchain"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798706520.0,
 "tgtext": "\ud83d\udea8 ALERT: Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.\n\nCustomer funds were never at risk, according to the exchange.\n\nNews | Markets | YouTube",
 "title": "Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.",
@@ -441,13 +441,13 @@
 "coin": "",
 "src": "The Block",
 "srcs": [
+"Around Prague",
 "Kiripost",
 "Reuters",
 "The Block",
-"The Crypto Times",
-"grafa.com"
+"The Crypto Times"
 ],
-"t": 1798712479.1324508,
+"t": 1798713393.474552,
 "t0": 1798692681.0,
 "tgtext": "",
 "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -807,7 +807,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798708771.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
@@ -1044,7 +1044,7 @@
 "CoinDesk",
 "The Block"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798702155.0,
 "tgtext": "",
 "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
@@ -1907,7 +1907,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798710187.0,
 "tgtext": "The market is up today, but smart traders are going short.\n\npension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).\n\nThe \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:\n\n2,000 $XYZ100 ($54.87M)\n15,000 $ETH ($24.5M)\n90,000 $ANT ($13.8M)\n200 $BTC ($10.2M)\n\nhttps://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "The market is up today, but smart traders are going short.",
@@ -1938,7 +1938,7 @@
 "Tech Times",
 "shattered.io"
 ],
-"t": 1798712479.1324508,
+"t": 1798713393.474552,
 "t0": 1798702260.0,
 "tgtext": "",
 "title": "Binance Hack Drove About 70% of Record 2026 Crypto Hack Losses; Million-Dollar Hacks Nearly Doubled",
@@ -1952,7 +1952,7 @@
 "Cointelegraph",
 "Invezz"
 ],
-"t": 1798712479.1324508,
+"t": 1798713393.474552,
 "t0": 1798695659.0,
 "tgtext": "\ud83d\udea8 TODAY: Vitalik outlines an updated plan to protect Ethereum accounts from quantum threats, built around EIP-8141.\n\nExisting users could upgrade their current accounts, with the switch handled behind the scenes in their wallet.\n\nNews | Markets | YouTube",
 "title": "TODAY: Vitalik outlines an updated plan to protect Ethereum accounts from quantum threats, built around EIP-8141.",
@@ -2600,7 +2600,7 @@
 "Coinfomania",
 "Lookonchain"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798696595.0,
 "tgtext": "The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation.  Liq. price: $1,016.18  https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
 "title": "The largest ZEC shorter, 0x95fe, is now down over $2M on his 14,116 ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8faperps",
@@ -2830,22 +2830,6 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObHBNWHM5SWhpRU5lUWJHN19RREc2NTRha29kTjZUTThRMkNvNXcxcnFhcDRwUkxPXzk5dV9JaHlNSm56QWNZaVBSWkxaamZIUlZyeGdWU1JHc3hmT2xUbE9MdzhVRzlpZU4xTzQyaUpTQjRVUjVLNEVKTjJ3ZnBPd25SRE5mMU9CWTdURXloTXNPUnBEZ0thRHc5WWVxUk9Ra09CS2wyRWJsdjIzTXBabEZaT3lkOGgtQkIyeFNNbThYTUxPQTE1WGVB?oc=5",
 "urls": []
 },
-"bdbdad3ed8fe": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph",
-"The Block"
-],
-"t": 1798540382.0811932,
-"t0": 1798519012.0,
-"tgtext": "\ud83c\uddf7\ud83c\uddfa TODAY: Russia's President Putin signs a law that makes illegal crypto mining punishable by up to 5 years in prison.\n\nNews | Markets | YouTube",
-"title": "TODAY: Russia's President Putin signs a law that makes illegal crypto mining punishable by up to 5 years in prison.",
-"url": "https://t.me/cointelegraph/74172",
-"urls": [
-"https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
-]
-},
 "be032d60f7b0": {
 "coin": "bitcoin",
 "src": "CoinMarketCap",
@@ -2951,6 +2935,19 @@
 "urls": [
 "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin"
 ]
+},
+"c2a8a184914b": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798713393.474552,
+"t0": 1798712795.0,
+"tgtext": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!\n\nHere's the breakdown:\n\nHyperliquid: $37.66M\nhttps://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more\n\npapertrade.xyz: $3.94M\nhttps://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41\n\n$FRIEND: $16.5M+\nhttps://x.com/lookonchain/status/2092871959864574395\n\nNFTs: ~6,600 $ETH($10.78M)\nhttps://opensea.io/MachiBigBrother/activity?activityTypes=sale",
+"title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!",
+"url": "https://t.me/lookonchainchannel/11854",
+"urls": []
 },
 "c3e60744d0e0": {
 "coin": "",
@@ -3628,7 +3625,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798712782.6174824,
+"t": 1798713393.474552,
 "t0": 1798696815.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 NOW: President Trump signs a law to keep Chinese cars out of the US until at least 2042, with room to extend the ban indefinitely.\n\nNews | Markets | YouTube",
 "title": "NOW: President Trump signs a law to keep Chinese cars out of the US until at least 2042, with room to extend the ban indefinitely.",
@@ -4185,72 +4182,45 @@
 "03d9013a42d3": 0.044,
 "05b9d4e8479b": 0.751,
 "0c48bffb1e78": 0.145,
-"192040da130c": 0.147,
-"197afd4f006c": 0.353,
+"0ebed3e267aa": 0.051,
+"17a114a4ed82": 0.5,
+"192040da130c": 0.11,
 "1c3377afdc04": 0.142,
+"23c5cd563d8e": 0.214,
 "29b316255c28": 0.132,
 "2bfa6fa8f274": 0.054,
-"320f4df3cec7": 0.892,
+"320f4df3cec7": 0.857,
 "36dfbc760045": 0.041,
-"38ffceff9c43": 0.132,
 "3dc3a7948c6d": 0.383,
-"43e3f6963b9c": 0.335,
+"4fcbf4fe83f9": 0.187,
 "54e89a354eb5": 0.285,
 "54f5eefb166e": 0.184,
-"5565c05c4f3b": 0.142,
-"5eccf9a4bfd1": 0.455,
+"5b5d0848e9ac": 0.11,
 "6afc4399aee8": 0.079,
-"720b6b352519": 0.052,
 "7389104a9e95": 0.07,
 "78b68334d157": 0.06,
 "79fce0b0ce68": 0.048,
-"7ff3215f8742": 0.634,
-"834128af3ad0": 0.244,
-"84bb29aa8a60": 0.03,
+"7f1f9bcd58bd": 0.059,
+"834128af3ad0": 0.497,
+"836808eab3f7": 0.603,
 "8f298f40675e": 0.255,
 "9b5a6b8954f6": 0.052,
 "9ed9a634f0cf": 0.072,
 "a2932374dc28": 0.064,
-"a4175aa70c83": 0.351,
 "a9e132792a12": 0.946,
-"b64ef1b59135": 0.352,
+"b4c5e9e8623b": 0.082,
+"c29c118e83bf": 0.034,
+"c2a8a184914b": 0.962,
 "c50c0b7b378c": 0.108,
 "c73808bff1e9": 0.051,
 "c86d1b2063a2": 0.085,
 "d0433a812b8e": 0.082,
 "da07a0c517b6": 0.051,
+"dca8f0a3667b": 0.073,
 "e4079d564042": 0.881,
-"eba1b44ec124": 0.026,
 "ef6ac429c57f": 0.019
 },
 "sent": [
-{
-"e": [
-"across",
-"blockchains",
-"brasil",
-"brazilian",
-"exchange",
-"suspected",
-"theft"
-],
-"k": [],
-"t": 1798538829.8148117,
-"u": [
-"https://t.me/wublockchainenglish/27303"
-],
-"w": [
-"$4m",
-"across",
-"bitcoin",
-"blockchains",
-"brasil",
-"brazilian",
-"exchange",
-"suspected",
-"theft"
-]
-},
 {
 "e": [
 "activity",
@@ -5278,71 +5248,93 @@
 "today",
 "traders"
 ]
+},
+{
+"e": [
+"machi"
+],
+"k": [],
+"t": 1798713089.9028153,
+"u": [
+"https://t.me/lookonchainchannel/11854"
+],
+"w": [
+"$68",
+"28b",
+"88m",
+"chain",
+"data",
+"lost",
+"machi",
+"machibigbrother",
+"nt$2",
+"shows"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"c2a8a184914b",
+31,
+10,
+1
+],
+[
 "a9e132792a12",
-45,
-270,
+43,
+280,
 2
+],
+[
+"e4079d564042",
+20,
+276,
+1
 ],
 [
 "320f4df3cec7",
 20,
-67,
-1
-],
-[
-"e4079d564042",
-21,
-266,
+77,
 1
 ],
 [
 "05b9d4e8479b",
 55,
-104,
+115,
 3
 ],
 [
 "7ff3215f8742",
 10,
-43,
+53,
 1
 ],
 [
-"5eccf9a4bfd1",
-48,
-356,
-4
+"836808eab3f7",
+13,
+296,
+2
+],
+[
+"17a114a4ed82",
+51,
+345,
+6
+],
+[
+"834128af3ad0",
+75,
+186,
+3
 ],
 [
 "3dc3a7948c6d",
 20,
-177,
+187,
 2
-],
-[
-"197afd4f006c",
-12,
-356,
-2
-],
-[
-"b64ef1b59135",
-15,
-205,
-1
-],
-[
-"a4175aa70c83",
-72,
-205,
-3
 ]
 ],
-"top_at": 1798712782.6174824
+"top_at": 1798713393.474552
 }
