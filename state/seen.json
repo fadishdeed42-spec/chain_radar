@@ -397,7 +397,7 @@
 "srcs": [
 "The Defiant"
 ],
-"t": 1798684197.303493,
+"t": 1798684505.892395,
 "t0": 1798667543.0,
 "tgtext": "",
 "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
@@ -649,7 +649,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -1293,7 +1293,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798683240.0,
 "tgtext": "",
 "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -1579,6 +1579,32 @@
 "url": "https://t.me/lookonchainchannel/11812",
 "urls": []
 },
+"67db36478c2a": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798684810.3312318,
+"t0": 1798684209.0,
+"tgtext": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including:\n\n5,581 $PAXG ($19.6M)\n6,625 $ETH ($10.5M)\n162.3 $BTCB ($7.93M)\n333.88B $PEPE ($1.3M)\n1.5M $XRP ($1.13M)\n\nhttps://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d\nhttps://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
+"title": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from Binance, including:",
+"url": "https://t.me/lookonchainchannel/11843",
+"urls": []
+},
+"681d64a65db3": {
+"coin": "ethereum",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798684810.3312318,
+"t0": 1798684656.0,
+"tgtext": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken.\n\nhttps://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19\nhttps://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
+"title": "A whale woke up after 11 months of dormancy, then withdrew 7,390 ETH ($11.74M) and 178,573 SOL ($11.04M) from Kraken.",
+"url": "https://t.me/lookonchainchannel/11845",
+"urls": []
+},
 "68bf6f639e17": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -1598,7 +1624,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798684197.303493,
+"t": 1798684505.892395,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1628,7 +1654,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798683404.0,
 "tgtext": "The market rally wiped out trader 0x6fad's $10.87M shorts!\n\nHis shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
 "title": "The market rally wiped out trader 0x6fad's $10.87M shorts!",
@@ -2071,11 +2097,12 @@
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"Watcher.Guru"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798668687.0,
-"tgtext": "",
+"tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\uddf4 President Trump officially signs executive order to ban money transfers from US to Somalia.\n\n@WatcherGuru",
 "title": "Trump signs law banning war, death bets on US prediction markets: Report",
 "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "urls": [
@@ -2376,18 +2403,17 @@
 },
 "a8d34874846b": {
 "coin": "bitcoin",
-"src": "bloomingbit",
+"src": "BigGo Finance",
 "srcs": [
 "BigGo Finance",
 "TOKENPOST",
-"bloomingbit",
 "www.tokenpost.com"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798668733.0,
 "tgtext": "",
-"title": "Bitcoin Tops $50,000 Despite Fed Rate-Hike Fears as Short Positions Are Squeezed",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaNDFOU2RMVHU2MERpTVF0R2ozTjdlUWNUS1BJaERaamQ4VVJPb2JlclZrRzJMY3lPWFZEWGowcEtWVTJUVGRZWndJSGlpUFo4cTNiaw?oc=5",
+"title": "Bitcoin Breaches $50,000 Despite Fed's Tightening Warning as Short Positions Liquidate En Masse",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb3BPV01Sak83TXc2dkxzSS1aZDItNXB0WHpmWks4S1pUbjlrMW1iaUNjT0VaaWxncENvbGVIS3ZWYkFzNFh0MTRsR2Z1TDhtdjU0c1BxeDFBVnV0QVVlNlBsUGpfdVJVQ1hCNkpaUEo3TDBYb3c?oc=5",
 "urls": []
 },
 "a9cd632c9334": {
@@ -2839,7 +2865,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -2896,7 +2922,7 @@
 "TOKENPOST",
 "The Times of India"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798676280.0,
 "tgtext": "",
 "title": "Forex trader from Pune\u2019s Hinjewadi held in Rs 92.54cr Bank of Maharashtra cyber heist case; cryptocurrenc",
@@ -3845,7 +3871,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798684197.303493,
+"t": 1798684810.3312318,
 "t0": 1798681636.0,
 "tgtext": "Ethereum OG 0x559D deposited all 2,913 $ETH ($4.62M) into #Binance after 7 years of dormancy.\n\nWhen he received these $ETH 7 years ago, $ETH was trading at ~$119.\n\nhttps://arkm.com/explorer/address/0x559D39b4A34C1d91d7b7E309076C292743368547",
 "title": "Ethereum OG 0x559D deposited all 2,913 ETH ($4.62M) into Binance after 7 years of dormancy.",
@@ -3983,38 +4009,38 @@
 },
 "probs": {
 "00310d491710": 0.029,
-"0e8942c636c8": 0.014,
 "13b22820d9ca": 0.106,
 "15aec4490447": 0.013,
 "1935aaf2b411": 0.161,
 "1b5f9f5ce383": 0.05,
-"2c32cef6dad7": 0.318,
 "3e36d97ea4b0": 0.024,
 "519f40501203": 0.324,
 "545607ed790b": 0.068,
-"59536f27b0b9": 0.103,
+"59536f27b0b9": 0.127,
 "62c643af245a": 0.044,
+"67db36478c2a": 0.895,
+"681d64a65db3": 0.985,
 "68bf6f639e17": 0.131,
 "6a05e0bc4eda": 0.305,
 "6ac9d7f53f55": 0.7,
 "6f23eae7a0dd": 0.07,
+"75da38e96821": 0.062,
 "7d1d40a2a448": 0.041,
 "7eb5d2c98cb5": 0.021,
-"814ad523b17b": 0.068,
 "83b8368ff075": 0.042,
-"847be899431b": 0.009,
+"847be899431b": 0.024,
 "8a65497d223c": 0.089,
-"8cc1d3bd4c05": 0.152,
+"8cc1d3bd4c05": 0.724,
 "9259c4c56c42": 0.105,
 "99d05dcd1b36": 0.034,
-"9f2a2e10d95c": 0.13,
-"a8d34874846b": 0.15,
-"aaac2bf355ab": 0.043,
+"9f2a2e10d95c": 0.159,
+"a8d34874846b": 0.455,
+"aaac2bf355ab": 0.106,
 "b0883186d6b2": 0.009,
 "b2c4468b3fd0": 0.023,
-"b5a06ed37776": 0.034,
+"b5a06ed37776": 0.042,
 "bb50035c3c9d": 0.052,
-"c845e2378620": 0.068,
+"c845e2378620": 0.084,
 "cdc9909fdfdc": 0.33,
 "eb3514c15ba1": 0.074,
 "f04d254aab06": 0.08,
@@ -4024,42 +4050,6 @@
 "fd2b300f53b3": 0.131
 },
 "sent": [
-{
-"e": [
-"attack",
-"before",
-"breached",
-"coinbase",
-"either",
-"evidence",
-"hacker",
-"kraken",
-"kucoin",
-"probed",
-"was"
-],
-"k": [
-"hack"
-],
-"t": 1798511535.6594136,
-"u": [
-"https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVVlaU9nU0UzZE9WbDRUOEdkSEpGQm4wbXN1LWlZMGJjV3dJOHBiLUh0b2dQN2NrOG1TTFZaaTFWVzdGcmJJZ25nRzNCclJWbl83VG9SUDFheDktYVBmajhsemxhZU9PYm1ZNGNIYUhRQzVPUWc5eWE4SThPYXhuN3hhbmVFcFdWSHdfWnMxaw?oc=5",
-"https://t.me/wublockchainenglish/27298"
-],
-"w": [
-"attack",
-"before",
-"breached",
-"coinbase",
-"either",
-"evidence",
-"hacker",
-"kraken",
-"kucoin",
-"probed",
-"was"
-]
-},
 {
 "e": [
 "again",
@@ -5059,71 +5049,120 @@
 "trader",
 "wiped"
 ]
+},
+{
+"e": [
+"binance",
+"two"
+],
+"k": [],
+"t": 1798684505.892395,
+"u": [
+"https://t.me/lookonchainchannel/11843"
+],
+"w": [
+"$40",
+"48m",
+"assets",
+"belonging",
+"binance",
+"including",
+"same",
+"two",
+"wallets",
+"whale",
+"withdrew"
+]
+},
+{
+"e": [
+"trump"
+],
+"k": [
+"ban"
+],
+"t": 1798684505.892395,
+"u": [
+"https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://t.me/WatcherGuru/17009"
+],
+"w": [
+"banning",
+"bets",
+"death",
+"law",
+"markets",
+"prediction",
+"report",
+"signs",
+"trump",
+"war"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"681d64a65db3",
+24,
+3,
+1
+],
+[
+"67db36478c2a",
+32,
+10,
+1
+],
+[
+"8cc1d3bd4c05",
+31,
+269,
+2
+],
+[
 "6ac9d7f53f55",
 16,
-13,
+23,
 1
 ],
 [
 "f6e0c938a888",
 24,
-43,
+53,
 1
+],
+[
+"a8d34874846b",
+62,
+268,
+3
 ],
 [
 "c9b7e83e7d4f",
 0,
-326,
+336,
 1
 ],
 [
 "cdc9909fdfdc",
 65,
-132,
+142,
 2
 ],
 [
 "519f40501203",
 49,
-16,
+26,
 2
 ],
 [
 "2c32cef6dad7",
-3,
-312,
+2,
+322,
 2
-],
-[
-"6a05e0bc4eda",
-22,
-266,
-1
-],
-[
-"1935aaf2b411",
-22,
-278,
-1
-],
-[
-"8cc1d3bd4c05",
-8,
-259,
-1
-],
-[
-"a8d34874846b",
-73,
-258,
-4
 ]
 ],
-"top_at": 1798684197.303493
+"top_at": 1798684810.3312318
 }
