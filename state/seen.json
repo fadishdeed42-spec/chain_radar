@@ -219,6 +219,19 @@
 "url": "https://t.me/wublockchainenglish/27299",
 "urls": []
 },
+"0cc07bae51ed": {
+"coin": "zcash",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798686648.973523,
+"t0": 1798686358.0,
+"tgtext": "The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation.\n\nLiq. price: $1,016.18\n\nhttps://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
+"title": "The largest ZEC shorter, 0x95fe, is now down over $2M on his 14,116 ZEC ($14.03M) short and is close to liquidation.",
+"url": "https://t.me/lookonchainchannel/11847",
+"urls": []
+},
 "0d502816e2f2": {
 "coin": "midnight-3",
 "src": "Binance",
@@ -649,7 +662,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798686035.654905,
+"t": 1798686344.4772522,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -1280,7 +1293,7 @@
 "Cointelegraph",
 "TradingView"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798683240.0,
 "tgtext": "",
 "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -1559,7 +1572,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798684209.0,
 "tgtext": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including:\n\n5,581 $PAXG ($19.6M)\n6,625 $ETH ($10.5M)\n162.3 $BTCB ($7.93M)\n333.88B $PEPE ($1.3M)\n1.5M $XRP ($1.13M)\n\nhttps://arkm.com/explorer/address/0xc96EDC8aD7742054b5853219Eca030365fc0787d\nhttps://arkm.com/explorer/address/0x8c58Cc27fe0B940b53EA640B01ADC7ddeE5306e3",
 "title": "Two wallets (belonging to the same whale) withdrew $40.48M in assets from Binance, including:",
@@ -1572,7 +1585,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798684656.0,
 "tgtext": "A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken.\n\nhttps://arkm.com/explorer/address/3GZ9UrroNuUmzrz27RPJ93ShEnPVJaz23xHKAE5KEM19\nhttps://arkm.com/explorer/address/0xBb644a025AeF8f424AA3A6f58b61CBD3658e6Ea6",
 "title": "A whale woke up after 11 months of dormancy, then withdrew 7,390 ETH ($11.74M) and 178,573 SOL ($11.04M) from Kraken.",
@@ -1598,7 +1611,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798684505.892395,
+"t": 1798686648.973523,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -1628,7 +1641,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798683404.0,
 "tgtext": "The market rally wiped out trader 0x6fad's $10.87M shorts!\n\nHis shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x6fadc31ce2fd163b1aeecbd43ef1293e5150430d",
 "title": "The market rally wiped out trader 0x6fad's $10.87M shorts!",
@@ -2055,7 +2068,7 @@
 "Cointelegraph",
 "Watcher.Guru"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798668687.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\uddf4 President Trump officially signs executive order to ban money transfers from US to Somalia.\n\n@WatcherGuru",
 "title": "Trump signs law banning war, death bets on US prediction markets: Report",
@@ -2364,7 +2377,7 @@
 "TOKENPOST",
 "www.tokenpost.com"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798668733.0,
 "tgtext": "",
 "title": "Bitcoin Breaches $50,000 Despite Fed's Tightening Warning as Short Positions Liquidate En Masse",
@@ -2877,7 +2890,7 @@
 "TOKENPOST",
 "The Times of India"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798676280.0,
 "tgtext": "",
 "title": "Forex trader from Pune\u2019s Hinjewadi held in Rs 92.54cr Bank of Maharashtra cyber heist case; cryptocurrenc",
@@ -3007,23 +3020,6 @@
 "urls": [
 "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"d267cfb2e84f": {
-"coin": "ethereum",
-"src": "Forex Crunch",
-"srcs": [
-"Crypto Briefing",
-"Cryptonews.net",
-"Forex Crunch",
-"WEEX",
-"Yahoo Finance"
-],
-"t": 1798513372.7971249,
-"t0": 1798491867.0,
-"tgtext": "",
-"title": "Aave DAO approves up to 39,639 ETH ($63M) to settle Kelp exploit bad debt",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1VCeVF1OG5PUVBOU19FMHNIWEhxOEdzMjFkRWs5bl9FTHR0NWFkaUNKT1NadXVQM0dFbG5QNXhOcXNnM0UxX2Q5djlPRi1HaHVCQXZrT3M1MmE2Uk05Z0t2SDlfY3QzZGM5VTk3a3pHdF9nVjFlTVdLc013Ym1Fa3ZxNjNuZmducjB3TzRn?oc=5",
-"urls": []
 },
 "d465d84a143d": {
 "coin": "",
@@ -3826,7 +3822,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798686035.654905,
+"t": 1798686648.973523,
 "t0": 1798681636.0,
 "tgtext": "Ethereum OG 0x559D deposited all 2,913 $ETH ($4.62M) into #Binance after 7 years of dormancy.\n\nWhen he received these $ETH 7 years ago, $ETH was trading at ~$119.\n\nhttps://arkm.com/explorer/address/0x559D39b4A34C1d91d7b7E309076C292743368547",
 "title": "Ethereum OG 0x559D deposited all 2,913 ETH ($4.62M) into Binance after 7 years of dormancy.",
@@ -3964,8 +3960,9 @@
 },
 "probs": {
 "00310d491710": 0.035,
+"0cc07bae51ed": 0.959,
 "13b22820d9ca": 0.102,
-"15aec4490447": 0.012,
+"15aec4490447": 0.015,
 "1935aaf2b411": 0.089,
 "1b5f9f5ce383": 0.048,
 "3e36d97ea4b0": 0.023,
@@ -3976,10 +3973,9 @@
 "67db36478c2a": 0.817,
 "681d64a65db3": 0.769,
 "68bf6f639e17": 0.127,
-"6a05e0bc4eda": 0.184,
+"6a05e0bc4eda": 0.463,
 "6ac9d7f53f55": 0.618,
 "75da38e96821": 0.06,
-"7d1d40a2a448": 0.039,
 "7eb5d2c98cb5": 0.02,
 "83b8368ff075": 0.04,
 "847be899431b": 0.023,
@@ -3987,6 +3983,7 @@
 "8bb656f848db": 0.055,
 "8cc1d3bd4c05": 0.829,
 "9259c4c56c42": 0.101,
+"990aa3c02c3c": 0.111,
 "99d05dcd1b36": 0.032,
 "9f2a2e10d95c": 0.154,
 "a8d34874846b": 0.362,
@@ -3998,10 +3995,9 @@
 "cdc9909fdfdc": 0.321,
 "d148c9e2f899": 0.012,
 "eb3514c15ba1": 0.072,
-"f04d254aab06": 0.077,
+"f04d254aab06": 0.275,
 "f6e0c938a888": 0.602,
 "f82f43edc3c5": 0.183,
-"f93e96ffb84f": 0.052,
 "fd2b300f53b3": 0.126
 },
 "sent": [
@@ -5053,71 +5049,98 @@
 "trump",
 "war"
 ]
+},
+{
+"e": [
+"zec"
+],
+"k": [
+"crash"
+],
+"t": 1798686648.973523,
+"u": [
+"https://t.me/lookonchainchannel/11847"
+],
+"w": [
+"$14",
+"$2m",
+"03m",
+"0x95fe",
+"116",
+"close",
+"his",
+"largest",
+"liquidation",
+"now",
+"short",
+"shorter",
+"zec"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"0cc07bae51ed",
+46,
+5,
+1
+],
+[
 "8cc1d3bd4c05",
-28,
-289,
+27,
+299,
 2
 ],
 [
 "67db36478c2a",
 32,
-30,
+41,
 1
 ],
 [
 "681d64a65db3",
 24,
-23,
+33,
 1
 ],
 [
 "6ac9d7f53f55",
 16,
-44,
+54,
 1
 ],
 [
 "f6e0c938a888",
 24,
-73,
+84,
 1
 ],
 [
-"c9b7e83e7d4f",
-0,
-357,
+"6a05e0bc4eda",
+17,
+306,
 1
 ],
 [
 "a8d34874846b",
-59,
-288,
+58,
+299,
 3
 ],
 [
 "cdc9909fdfdc",
 65,
-163,
+173,
 2
 ],
 [
 "519f40501203",
 49,
-47,
-2
-],
-[
-"2c32cef6dad7",
-0,
-343,
+57,
 2
 ]
 ],
-"top_at": 1798686035.654905
+"top_at": 1798686648.973523
 }
