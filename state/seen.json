@@ -135,7 +135,7 @@
 "FrenchBreaches",
 "Siam Blockchain"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798706520.0,
 "tgtext": "\ud83d\udea8 ALERT: Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.\n\nCustomer funds were never at risk, according to the exchange.\n\nNews | Markets | YouTube",
 "title": "Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.",
@@ -199,7 +199,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798725686.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 UPDATE: US Treasury\u2019s FinCEN delays its ban on certain fund transfers involving crypto exchange MEXC for a second time, pushing the effective date to Feb. 8, 2027.\n\nNews | Markets | YouTube",
 "title": "US Treasury\u2019s FinCEN delays its ban on certain fund transfers involving crypto exchange MEXC for a second time, pushing the effective date to Feb. 8, 2027.",
@@ -468,7 +468,7 @@
 "Cryptonews.net",
 "The Defiant"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798710230.0,
 "tgtext": "",
 "title": "Crypto market sees $592 million in short liquidations over 24 hours",
@@ -726,7 +726,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798708771.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
@@ -1063,13 +1063,9 @@
 "coin": "",
 "src": "The Block",
 "srcs": [
-"Around Prague",
-"Coin Edition",
-"Cryptopolitan",
-"The Block",
-"The Crypto Times"
+"The Block"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798708415.0,
 "tgtext": "",
 "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -1835,7 +1831,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798710187.0,
 "tgtext": "The market is up today, but smart traders are going short.\n\npension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).\n\nThe \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:\n\n2,000 $XYZ100 ($54.87M)\n15,000 $ETH ($24.5M)\n90,000 $ANT ($13.8M)\n200 $BTC ($10.2M)\n\nhttps://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "The market is up today, but smart traders are going short.",
@@ -1848,7 +1844,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798723191.0,
 "tgtext": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027\n\nVanEck Head of Digital Assets Research Matthew Sigel said three draft Bitcoin Improvement Proposals (BIPs) for post-quantum upgrades were published on GitHub a month ahead of schedule for public review. On Polymarket, the odds of a quantum-resistant Bitcoin upgrade by June 2027 have risen from 19% last week to 35%, with roughly two-thirds odds by year-end.\n\nThe revised Waystone proposal makes stronger cryptography optional even for new addresses to build consensus. Sigel noted that the change has sparked some controversy, given the NSA\u2019s renewed call yesterday to accelerate migration away from elliptic curves such as Bitcoin\u2019s secp256k1. The next steps include public review, implementation, testing and ultimately consensus on activation, after which holders could migrate at their own pace. \u2014 link",
 "title": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027",
@@ -2020,7 +2016,7 @@
 "Coinpedia",
 "Wu Blockchain"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798713593.0,
 "tgtext": "Ethereum Researcher Justin Drake: ~$500M at Risk in Privacy Protocols Including Tornado Cash\n\nEthereum researcher Justin Drake strongly urged users of Tornado Cash, RAILGUN, and Privacy Pools to withdraw funds as soon as safely possible. He said Tornado Cash has shrunk by 35% since the Dec. 6 security advisory on the BN254 curve, but ~$500M remains at risk in privacy pools across multiple chains, which could face attacks within days or weeks. Privacy Pools v1 may soon disable new deposits, while RAILGUN plans to migrate to BLS12-381 in about a month, which Drake considers too late. He also urged Ethereum staking operators to stay alert in January 2027. Drake stressed that these were his personal views, not those of the Ethereum Foundation, and provided no publicly verifiable proof. \u2014 link",
 "title": "Ethereum Researcher Justin Drake: ~$500M at Risk in Privacy Protocols Including Tornado Cash",
@@ -2665,6 +2661,22 @@
 "url": "https://t.me/cointelegraph/74200",
 "urls": []
 },
+"b270a542f931": {
+"coin": "bitcoin",
+"src": "Pluang",
+"srcs": [
+"FinanceFeeds",
+"Howl.Link",
+"NewsBytes",
+"Pluang"
+],
+"t": 1798726866.3796234,
+"t0": 1798705412.0,
+"tgtext": "",
+"title": "Bitcoin rose above $51,000 as short liquidations surged, while ETF inflows remained modest.",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOUHF1cTFYNUxBWjRzX21BZFpQbHNDUlhOZlFYclNlNURnaG53d2tLMVZ6X1FOOWFBc3pza3dEcS01Ry1rR1JSeG05aktUMlhxTk9jLXdpSjZ1NW9UVGFhbEpBMzhjR3gyalJETE50YmxTMGlVZDh0WWVmVEt5QQ?oc=5",
+"urls": []
+},
 "b2f5ace15608": {
 "coin": "bittensor",
 "src": "Cryptonews",
@@ -2896,7 +2908,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798726251.3679516,
+"t": 1798726866.3796234,
 "t0": 1798712795.0,
 "tgtext": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!\n\nHere's the breakdown:\n\nHyperliquid: $37.66M\nhttps://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more\n\npapertrade.xyz: $3.94M\nhttps://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41\n\n$FRIEND: $16.5M+\nhttps://x.com/lookonchain/status/2092871959864574395\n\nNFTs: ~6,600 $ETH($10.78M)\nhttps://opensea.io/MachiBigBrother/activity?activityTypes=sale",
 "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!",
@@ -4108,43 +4120,43 @@
 "051efcfd1d52": 0.088,
 "05b9d4e8479b": 0.55,
 "0a29625d769b": 0.178,
-"0bdb6cb4b5b4": 0.957,
-"0e8597b2b0b7": 0.636,
+"0a57ef56954c": 0.198,
+"0bdb6cb4b5b4": 0.944,
 "1191e7f424dd": 0.06,
-"1c3377afdc04": 0.424,
-"27ba72d1cde0": 0.253,
+"1c3377afdc04": 0.662,
+"2120ebfca3a7": 0.209,
 "34480f8d2678": 0.044,
-"35f6bc3c5406": 0.174,
 "42e8c04f22d3": 0.057,
-"43e3f6963b9c": 0.724,
-"5246a1f9debc": 0.038,
+"43e3f6963b9c": 0.33,
 "6b3eb94a5045": 0.165,
 "6b98536dcd00": 0.233,
 "7389104a9e95": 0.153,
 "79fce0b0ce68": 0.043,
 "7f295e005419": 0.047,
 "805bc523209b": 0.019,
+"825032295e2a": 0.659,
 "88c87f37e212": 0.714,
 "8adde6d22053": 0.302,
-"8f298f40675e": 0.161,
+"8f298f40675e": 0.239,
 "91b2e8631a54": 0.086,
 "9781e705e284": 0.043,
 "99c52b285a44": 0.028,
 "9cfed2dd0b5a": 0.145,
-"9ed9a634f0cf": 0.087,
-"a6020c121aeb": 0.068,
+"9ed9a634f0cf": 0.157,
 "a6a0bd96684a": 0.198,
-"ab8d3821ecd7": 0.075,
 "acc757a38e12": 0.077,
 "b0c0f89a96a2": 0.146,
+"b270a542f931": 0.332,
+"b2de3c93d39e": 0.078,
 "b7b1b962b6e9": 0.092,
-"b9155b1a93db": 0.066,
+"c05ab8230cd7": 0.04,
 "c2a8a184914b": 0.927,
 "c329b528bfb6": 0.037,
-"dec3095a5fe5": 0.039,
+"d557eefaf23a": 0.115,
 "e59861ed4403": 0.315,
+"eba1b44ec124": 0.099,
 "ef6ac429c57f": 0.166,
-"fd95661d7b76": 0.205
+"f2a4bacdfc49": 0.021
 },
 "sent": [
 {
@@ -5359,63 +5371,63 @@
 [
 "0bdb6cb4b5b4",
 24,
-9,
+20,
 1
 ],
 [
 "c2a8a184914b",
-26,
-224,
+24,
+235,
 1
 ],
 [
 "320f4df3cec7",
-6,
-291,
+4,
+302,
 1
 ],
 [
-"43e3f6963b9c",
-58,
-297,
-5
-],
-[
 "88c87f37e212",
-22,
-211,
+21,
+221,
 2
 ],
 [
 "7ff3215f8742",
 0,
-268,
+278,
 1
+],
+[
+"1c3377afdc04",
+29,
+277,
+2
 ],
 [
 "825032295e2a",
 10,
-51,
+61,
 1
 ],
 [
-"0e8597b2b0b7",
-62,
-359,
-5
-],
-[
 "05b9d4e8479b",
-36,
-329,
+34,
+339,
 3
 ],
 [
-"1c3377afdc04",
-30,
-267,
-2
+"b270a542f931",
+62,
+358,
+4
+],
+[
+"43e3f6963b9c",
+26,
+308,
+1
 ]
 ],
-"top_at": 1798726251.3679516
+"top_at": 1798726866.3796234
 }
