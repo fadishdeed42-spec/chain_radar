@@ -324,7 +324,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798680520.3624604,
+"t": 1798680828.6316988,
 "t0": 1798659367.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8 Fed officials warn cyberattacks could threaten the US economy.",
@@ -389,6 +389,19 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 JUST IN: CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.\n\nNews | Markets | YouTube",
 "title": "CFTC Chair Michael Selig says the agency will appeal a court ruling that blocks single-stock perps on Kalshi, Coinbase and Bitnomial.",
 "url": "https://t.me/cointelegraph/74179",
+"urls": []
+},
+"1935aaf2b411": {
+"coin": "",
+"src": "The Defiant",
+"srcs": [
+"The Defiant"
+],
+"t": 1798681133.1622458,
+"t0": 1798667543.0,
+"tgtext": "",
+"title": "Mazrael Says BONE Stakers Are Covered After Exploit",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUdDbDR4NUtxVGYxUXk3cTJ4T0RONjB0aGRMZU1Gc29Qd29ISTlvZ3dSallDQ0pqR0FoY29uMThrQko2TW5PSXJ1cElwLVVwbWlwby1mMHpLVGZqRTNKbVI0c3BoLWNpT2RIZi16MkdxMTNQRDNxMXlZY3NxbTRsRThQdTM5TmVtQmVaRQ?oc=5",
 "urls": []
 },
 "1ab6c83d546a": {
@@ -636,7 +649,7 @@
 "CoinDesk",
 "Wu Blockchain"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798665478.0,
 "tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
 "title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
@@ -649,7 +662,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798660932.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
@@ -1595,7 +1608,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798668267.0,
 "tgtext": "\u26a1 BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.\n\nNews | Markets | YouTube",
 "title": "BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.",
@@ -2108,7 +2121,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798677453.0,
 "tgtext": "\ud83d\udd25 JUST IN: $BTC is back above $50,000.\n\nNews | Markets | YouTube",
 "title": "BTC is back above $50,000.",
@@ -2272,6 +2285,21 @@
 "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss"
 ]
 },
+"9f2a2e10d95c": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798681133.1622458,
+"t0": 1798673218.0,
+"tgtext": "",
+"title": "US agencies name cryptographic algorithms at risk from AI advances",
+"url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"urls": [
+"https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "9f9aa2fd99a5": {
 "coin": "",
 "src": "Crypto News",
@@ -2351,7 +2379,7 @@
 "TOKENPOST",
 "bloomingbit"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798668733.0,
 "tgtext": "",
 "title": "Bitcoin Tops $50,000 Despite Fed Rate-Hike Fears as Short Positions Are Squeezed",
@@ -2805,7 +2833,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798664633.0,
 "tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
 "title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
@@ -2875,7 +2903,7 @@
 "TOKENPOST",
 "The Times of India"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798676280.0,
 "tgtext": "",
 "title": "Forex trader from Pune\u2019s Hinjewadi held in Rs 92.54cr Bank of Maharashtra cyber heist case; cryptocurrenc",
@@ -2997,7 +3025,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798680520.3624604,
+"t": 1798680828.6316988,
 "t0": 1798659507.0,
 "tgtext": "",
 "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
@@ -3865,7 +3893,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798680520.3624604,
+"t": 1798681133.1622458,
 "t0": 1798668042.0,
 "tgtext": "",
 "title": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
@@ -3936,20 +3964,21 @@
 "probs": {
 "00310d491710": 0.061,
 "0256b4c01c45": 0.044,
-"07d10ddf7bac": 0.047,
+"07d10ddf7bac": 0.059,
 "0e8942c636c8": 0.024,
 "13b22820d9ca": 0.088,
 "15aec4490447": 0.023,
-"175835002225": 0.037,
-"1935aaf2b411": 0.067,
+"1935aaf2b411": 0.161,
 "2c32cef6dad7": 0.173,
 "3e36d97ea4b0": 0.05,
+"51789a48d7e1": 0.027,
 "545607ed790b": 0.068,
 "59536f27b0b9": 0.103,
 "5b9b5bcbd621": 0.013,
-"660ee4b3c8d6": 0.129,
+"62c643af245a": 0.091,
+"660ee4b3c8d6": 0.062,
 "68bf6f639e17": 0.107,
-"6a05e0bc4eda": 0.142,
+"6a05e0bc4eda": 0.305,
 "6c84e11c0dd2": 0.022,
 "7d1d40a2a448": 0.068,
 "7eb5d2c98cb5": 0.017,
@@ -3970,7 +3999,6 @@
 "bb50035c3c9d": 0.106,
 "c845e2378620": 0.068,
 "cdc9909fdfdc": 0.33,
-"e620b9dfdb06": 0.042,
 "eb3514c15ba1": 0.062,
 "f93e96ffb84f": 0.089,
 "fd2b300f53b3": 0.205
@@ -5024,64 +5052,64 @@
 "top": [
 [
 "2c63bff240ed",
-6,
-326,
-1
-],
-[
-"1437170a0f92",
-1,
-353,
+5,
+337,
 1
 ],
 [
 "9259c4c56c42",
 20,
-51,
+61,
 1
 ],
 [
 "c9b7e83e7d4f",
 0,
-265,
+275,
 1
 ],
 [
 "cdc9909fdfdc",
 65,
-71,
+81,
 2
 ],
 [
+"6a05e0bc4eda",
+29,
+214,
+1
+],
+[
 "fd2b300f53b3",
-25,
-208,
+23,
+218,
 1
 ],
 [
 "2c32cef6dad7",
-21,
-251,
+20,
+261,
 2
 ],
 [
+"1935aaf2b411",
+29,
+227,
+1
+],
+[
 "a8d34874846b",
-81,
-196,
+80,
+207,
 3
 ],
 [
-"6a05e0bc4eda",
-30,
-204,
-1
-],
-[
-"d256ea366900",
-0,
-350,
+"9f2a2e10d95c",
+10,
+132,
 1
 ]
 ],
-"top_at": 1798680520.3624604
+"top_at": 1798681133.1622458
 }
