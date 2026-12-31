@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798634549.8397965,
 1798639182.7250016,
 1798647858.8093736,
 1798650300.9837196,
@@ -18,7 +17,8 @@
 1798703069.896626,
 1798710642.7535505,
 1798710946.4992018,
-1798713089.9028153
+1798713089.9028153,
+1798723499.8450139
 ],
 "menu": {
 "000b661adeb7": {
@@ -135,7 +135,7 @@
 "FrenchBreaches",
 "Siam Blockchain"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798706520.0,
 "tgtext": "\ud83d\udea8 ALERT: Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.\n\nCustomer funds were never at risk, according to the exchange.\n\nNews | Markets | YouTube",
 "title": "Crypto.com discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers\u2019 transaction data.",
@@ -458,22 +458,6 @@
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OVjgwMUZ4VzlMdVgtNUlVNUtERk9PZmNqUVVxWUhKU1BWNVBOa1dHNno2VXBXWTAwV2gzeklmQkxmZ21QbUVqOTZZYXY5bVVzb0MxMXJaM04?oc=5",
 "urls": []
 },
-"1fc2eb1d505e": {
-"coin": "",
-"src": "Substack",
-"srcs": [
-"ForkLog",
-"Mena FN",
-"Substack",
-"shattered.io"
-],
-"t": 1798550593.3372447,
-"t0": 1798529420.0,
-"tgtext": "",
-"title": "Coinbase Loses $80 Million in Hack: How Did the \"Most Trusted\" Crypto Exchange Fall Victim?",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00NFNpbDA5aXZ2Y0hHSmFkTW0xNzhVamttdzZsZTl4aDFub1NtYVFONUpzcGIwUUpJZzl0Nk5QYVQzSGhtcVBOS1FBdWpSMGJuODlJdmxKQm45U0ZDQ2hqT19ObHdUQzlmNGpsSmVJWVdVZw?oc=5",
-"urls": []
-},
 "22a799f7efbd": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -743,7 +727,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798708771.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Oil prices surge 5% to $80 over fears US may resume strikes on Iran.",
@@ -1273,7 +1257,7 @@
 "Crypto News",
 "PrimeXBT"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798703580.0,
 "tgtext": "",
 "title": "Arisk links $41.25 million Bittensor hack to 19 incidents across at least 12 blockchains",
@@ -1351,7 +1335,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798702899.0,
 "tgtext": "Highlight Clip: Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization\n\nArthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization\n\nOn December 24, BitMEX co-founder Arthur Hayes said in an interview with When Shift Happens that as financial assets such as stocks and bonds increasingly move on-chain, Uniswap could capture more value through trade execution and liquidity pools. He believes UNI is one of the most direct ways to gain exposure to the asset tokenization theme. All UNI tokens are now unlocked, and protocol revenue has also begun flowing back to token holders. WuBlockchain reminds readers that Arthur Hayes has a relatively low historical accuracy rate in market predictions and frequently revises his views. Readers are advised to focus on his analytical framework rather than specific price targets or timing predictions. \u2014 link",
 "title": "Highlight Clip: Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization",
@@ -1819,7 +1803,7 @@
 "FinanceFeeds",
 "Gadgets 360"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798704032.0,
 "tgtext": "",
 "title": "Bitcoin rose above $51,000 as short liquidations surged, while ETF inflows remained modest.",
@@ -1832,11 +1816,24 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798710187.0,
 "tgtext": "The market is up today, but smart traders are going short.\n\npension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).\n\nThe \"$47.4M Profit Trader\" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:\n\n2,000 $XYZ100 ($54.87M)\n15,000 $ETH ($24.5M)\n90,000 $ANT ($13.8M)\n200 $BTC ($10.2M)\n\nhttps://hypurrscan.io/address/0x380b7a85ca1db98b6b11008db09454987ecd5b84#perps\nhttps://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902#perps",
 "title": "The market is up today, but smart traders are going short.",
 "url": "https://t.me/lookonchainchannel/11852",
+"urls": []
+},
+"825032295e2a": {
+"coin": "bitcoin",
+"src": "Wu Blockchain",
+"srcs": [
+"Wu Blockchain"
+],
+"t": 1798723803.6325805,
+"t0": 1798723191.0,
+"tgtext": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027\n\nVanEck Head of Digital Assets Research Matthew Sigel said three draft Bitcoin Improvement Proposals (BIPs) for post-quantum upgrades were published on GitHub a month ahead of schedule for public review. On Polymarket, the odds of a quantum-resistant Bitcoin upgrade by June 2027 have risen from 19% last week to 35%, with roughly two-thirds odds by year-end.\n\nThe revised Waystone proposal makes stronger cryptography optional even for new addresses to build consensus. Sigel noted that the change has sparked some controversy, given the NSA\u2019s renewed call yesterday to accelerate migration away from elliptic curves such as Bitcoin\u2019s secp256k1. The next steps include public review, implementation, testing and ultimately consensus on activation, after which holders could migrate at their own pace. \u2014 link",
+"title": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027",
+"url": "https://t.me/wublockchainenglish/27327",
 "urls": []
 },
 "8336684c5ad0": {
@@ -1865,7 +1862,7 @@
 "Tech Times",
 "shattered.io"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798702260.0,
 "tgtext": "",
 "title": "US Spot Bitcoin ETFs Record Provisional $53.2 Million Net Inflows, Fidelity Leads: 7 outlets compared",
@@ -2178,7 +2175,7 @@
 "srcs": [
 "PrimeXBT"
 ],
-"t": 1798723192.4263222,
+"t": 1798723499.8450139,
 "t0": 1798707720.0,
 "tgtext": "",
 "title": "Zcash whale reopens $4.9 million short after $2.57 million liquidation",
@@ -2881,7 +2878,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798712795.0,
 "tgtext": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!\n\nHere's the breakdown:\n\nHyperliquid: $37.66M\nhttps://hypurrscan.io/address/0x020cA66C30beC2c4Fe3861a94E4DB4A498A35872#more\n\npapertrade.xyz: $3.94M\nhttps://exchange.papertrade.xyz/portfolio?view=0xad1215e79ed05c3e196a4e85066de41ec9004b41\n\n$FRIEND: $16.5M+\nhttps://x.com/lookonchain/status/2092871959864574395\n\nNFTs: ~6,600 $ETH($10.78M)\nhttps://opensea.io/MachiBigBrother/activity?activityTypes=sale",
 "title": "On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!",
@@ -3046,7 +3043,7 @@
 "The Block",
 "The Crypto Times"
 ],
-"t": 1798723192.4263222,
+"t": 1798723803.6325805,
 "t0": 1798702225.0,
 "tgtext": "",
 "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -4101,10 +4098,11 @@
 "35f6bc3c5406": 0.174,
 "42e8c04f22d3": 0.057,
 "4fcbf4fe83f9": 0.772,
-"541140981a49": 0.071,
+"5246a1f9debc": 0.068,
+"6b3eb94a5045": 0.165,
 "7389104a9e95": 0.253,
 "782ab178cd53": 0.073,
-"79fce0b0ce68": 0.079,
+"79fce0b0ce68": 0.043,
 "7e612955639b": 0.708,
 "7f295e005419": 0.047,
 "805bc523209b": 0.019,
@@ -4114,22 +4112,21 @@
 "91b2e8631a54": 0.086,
 "9781e705e284": 0.043,
 "99c52b285a44": 0.028,
-"9cc33fd17f26": 0.036,
-"a6020c121aeb": 0.027,
+"a6020c121aeb": 0.054,
 "a6a0bd96684a": 0.198,
 "ab8d3821ecd7": 0.075,
 "acc757a38e12": 0.077,
 "b0c0f89a96a2": 0.243,
 "b7b1b962b6e9": 0.092,
 "b9155b1a93db": 0.066,
+"c05ab8230cd7": 0.04,
 "c2a8a184914b": 0.826,
 "c329b528bfb6": 0.037,
 "ccc3cf330536": 0.63,
-"dec3095a5fe5": 0.071,
+"dec3095a5fe5": 0.039,
 "eba1b44ec124": 0.042,
 "ef6ac429c57f": 0.166,
-"f038d2ef30d6": 0.014,
-"f1d37da7943b": 0.087
+"f038d2ef30d6": 0.014
 },
 "sent": [
 {
@@ -5226,6 +5223,47 @@
 "surged",
 "while"
 ]
+},
+{
+"e": [
+"end",
+"june",
+"last",
+"odds",
+"polymarket",
+"quantum",
+"resistant",
+"rise",
+"roughly",
+"thirds",
+"two",
+"upgrade",
+"week",
+"year"
+],
+"k": [],
+"t": 1798723499.8450139,
+"u": [
+"https://t.me/wublockchainenglish/27327"
+],
+"w": [
+"2027",
+"bitcoin",
+"end",
+"june",
+"last",
+"odds",
+"polymarket",
+"quantum",
+"resistant",
+"rise",
+"roughly",
+"thirds",
+"two",
+"upgrade",
+"week",
+"year"
+]
 }
 ],
 "stories": {},
@@ -5233,64 +5271,64 @@
 "top": [
 [
 "05b9d4e8479b",
-42,
-278,
+41,
+288,
 3
 ],
 [
 "320f4df3cec7",
-12,
-240,
+11,
+251,
 1
 ],
 [
 "c2a8a184914b",
 31,
-173,
+183,
+1
+],
+[
+"825032295e2a",
+10,
+10,
 1
 ],
 [
 "4fcbf4fe83f9",
-42,
-327,
+41,
+337,
 3
 ],
 [
 "834128af3ad0",
-63,
-349,
+62,
+359,
 5
 ],
 [
 "7e612955639b",
-67,
-319,
+66,
+330,
 9
 ],
 [
 "7ff3215f8742",
-6,
-217,
+4,
+227,
 1
 ],
 [
 "54f5eefb166e",
 0,
-338,
+348,
 1
 ],
 [
 "ccc3cf330536",
-51,
-349,
+50,
+360,
 5
-],
-[
-"8f298f40675e",
-44,
-258,
-1
 ]
 ],
-"top_at": 1798723192.4263222
+"top_at": 1798723803.6325805
 }
