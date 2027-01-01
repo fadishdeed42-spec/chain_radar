@@ -72,7 +72,7 @@
 "The Economic Times",
 "The Week"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798798327.0,
 "tgtext": "",
 "title": "Bank of Maharashtra fraud: Accused woman had Chinese link; exchanged crypto for account details",
@@ -246,7 +246,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798809237.0,
 "tgtext": "Ethereum Spot ETFs Record $19.43M in Net Outflows on December 31\n\nAccording to SoSoValue, Ethereum spot ETFs recorded total net outflows of $19.43 million on December 31 (ET). As of press time, their total net assets stood at $7.927 billion, accounting for 4.08% of Ethereum\u2019s market capitalization, with cumulative net inflows of $10.582 billion. \u2014 link",
 "title": "Ethereum Spot ETFs Record $19.43M in Net Outflows on December 31",
@@ -452,7 +452,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798807722.0,
 "tgtext": "WuBlockchain 2026 Top 10 News\n\nBinance Suffers the Largest Crypto Hack on Record, Bitcoin Falls Nearly 68% From Its ATH, AI and Quantum Threats Accelerate Post-Quantum Migration, Strategy Makes Its First Large-Scale Bitcoin Sale to Fund Dividends, and the U.S. CLARITY Act Stalls in the Senate. For the full 2026 year-end roundup, subscribe to our Substack: \u2014 link",
 "title": "WuBlockchain 2026 Top 10 News",
@@ -478,13 +478,13 @@
 "srcs": [
 "BigGo Finance",
 "Cointelegraph",
+"Crypto Adventure",
 "Crypto Briefing",
-"Crypto News",
-"Kriptofoni"
+"Crypto News"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798792363.0,
-"tgtext": "Relay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr\nAccording to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+"tgtext": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D\nRelay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr",
 "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
 "url": "https://t.me/lookonchainchannel/11867",
 "urls": [
@@ -1243,7 +1243,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798809289.5561879,
+"t": 1798811133.3184893,
 "t0": 1798804999.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: US spot ETF net flows in 2026:\n\nBTC: -$7.36B\nETH: -$1.75B\nSOL: +$624.16M\nXRP: +$591M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: US spot ETF net flows in 2026:",
@@ -1861,23 +1861,6 @@
 "url": "https://t.me/cointelegraph/74187",
 "urls": []
 },
-"86fb04ef0418": {
-"coin": "tether",
-"src": "Pluang",
-"srcs": [
-"ANI News",
-"Crypto News",
-"Free Press Journal",
-"NDTV",
-"Pluang"
-],
-"t": 1798638260.7964556,
-"t0": 1798620060.0,
-"tgtext": "",
-"title": "Delhi Police arrested 23 people over an alleged money-laundering network tied to a suspected $850 million USDT trail.",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWlTaXVNYjlCcGNjZlZoYXotblBBU2xidVlXalVWUEpoNkM4anMtMXZGOEN4NXV2a2ZzenMyemRxNmN3X1ZhV2hTV0VrX25ZQnIxVkNtVUdzZ1ppRWtxSFJERE10SEFDNEpSLWphTW9WWGJSajFTT2lyMVVBZjZSWi1oWE11NFlpdHFhNUJhWnRqT2d3dzhFVkhuUTlYNE1ja0E?oc=5",
-"urls": []
-},
 "88c87f37e212": {
 "coin": "ethereum",
 "src": "Wu Blockchain",
@@ -1977,7 +1960,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1798809289.5561879,
+"t": 1798811133.3184893,
 "t0": 1798806618.0,
 "tgtext": "",
 "title": "It Will \u2018Destroy Our Wealth\u2019\u2014Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake",
@@ -2071,7 +2054,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798804465.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2238,7 +2221,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -3097,15 +3080,16 @@
 },
 "e2303d6af774": {
 "coin": "bitcoin",
-"src": "logos-pres",
+"src": "Substack",
 "srcs": [
+"Substack",
 "logos-pres"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798796248.0,
 "tgtext": "",
-"title": "Crypto in 2026: Bitcoin Falls 44% as Binance Suffers $6.3 Billion Hack",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1QwMHFvc056dXNOdjNnd2RVZVoyLVR3Y2Fhbnp3UFI0ZExFVkR6VWE2RC15eEdLQzktZXZQX3JLUllKUU5WNTN4dEJTbk9hZklLRG11SjJnVEZ3NG9xR2RhWWtxV2pvZ29BaUV5bjlSYjhQbHZoT1NGejM5dUVlY1RiamdBY055elBxUE5SbjN3TmpVeUZfVEFZVndXWklCdElVVDdpMExsS25zWWVtaVU1S1dtdlk?oc=5",
+"title": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum Threats, etc",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03NEpHeXpxd0ZGczB6RUE4dklLR2prczcyNUQ1bTJYV2xLOEt4RVl1WG9NVHlUMm1XelZmM2RVZDhiTnh1ZERLZGVVVWQ1SEdoVVlON1padHNtUExnV184S19VV0U2YzFLeXlteTNwajN1OHBRanc4?oc=5",
 "urls": []
 },
 "e27924ffb90b": {
@@ -3323,7 +3307,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798810519.0365155,
+"t": 1798811133.3184893,
 "t0": 1798790328.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.",
@@ -3600,44 +3584,44 @@
 "probs": {
 "03f5c57a1718": 0.091,
 "04f7acc75bd6": 0.409,
-"10ac4ca5dfc3": 0.621,
+"10ac4ca5dfc3": 0.543,
 "1bfe1fe915ef": 0.05,
 "1dc7094b571d": 0.11,
 "21d30b9dec0a": 0.504,
 "233c8b2ef162": 0.074,
-"24275b273182": 0.954,
+"24275b273182": 0.959,
 "2564255b1f2a": 0.101,
 "27837029939e": 0.086,
-"2dfe6d18460e": 0.035,
 "34c064e4a902": 0.133,
 "37b0a420067c": 0.068,
-"3bfd482a117a": 0.932,
-"3fa920878cd0": 0.104,
+"3fa920878cd0": 0.237,
+"4d85717fa44c": 0.2,
 "507823a964a9": 0.08,
 "54fe8066af98": 0.3,
 "59f8a943c3ae": 0.034,
 "5eee02155d17": 0.069,
 "7366efd51c4d": 0.101,
-"763c62928122": 0.153,
-"7ee977a59828": 0.113,
+"78f7a83e386d": 0.126,
 "8a3ece519b97": 0.289,
 "8ff1f6a45e0d": 0.482,
 "9b0c001e054d": 0.123,
 "9bcdff3dfb2c": 0.068,
 "9bedce7d00ab": 0.032,
 "9e3052128c2a": 0.041,
-"9fa5729c4d4a": 0.507,
 "aa06faeab4f4": 0.077,
 "aadd3265045e": 0.109,
+"ace00271d1c6": 0.179,
 "b13d21491464": 0.088,
 "b371b310fc8a": 0.032,
 "b95d838b82e0": 0.088,
 "bee19415ccb6": 0.053,
+"c230269edbc0": 0.153,
 "d00a38575e53": 0.026,
 "d8d46cc9dbfe": 0.195,
 "da32e7cc798a": 0.077,
-"e2303d6af774": 0.311,
-"fd00aab7d9c6": 0.165
+"e2303d6af774": 0.412,
+"fd00aab7d9c6": 0.165,
+"fd74b84bf8c6": 0.064
 },
 "sent": [
 {
@@ -4720,64 +4704,64 @@
 "top": [
 [
 "24275b273182",
-69,
-303,
-11
-],
-[
-"3bfd482a117a",
-52,
-358,
-3
+68,
+313,
+12
 ],
 [
 "f0a34aa9725f",
 0,
-337,
+347,
 1
 ],
 [
 "10ac4ca5dfc3",
 28,
-21,
+32,
 1
 ],
 [
 "9fa5729c4d4a",
-9,
-299,
+7,
+309,
 1
 ],
 [
 "21d30b9dec0a",
 10,
-47,
+57,
 1
 ],
 [
 "8ff1f6a45e0d",
 40,
-101,
-1
-],
-[
-"04f7acc75bd6",
-45,
-203,
-3
-],
-[
-"19b174acef0b",
-0,
-340,
+111,
 1
 ],
 [
 "e2303d6af774",
-48,
-238,
+56,
+248,
+2
+],
+[
+"04f7acc75bd6",
+44,
+213,
+3
+],
+[
+"54fe8066af98",
+24,
+102,
+1
+],
+[
+"8a3ece519b97",
+32,
+75,
 1
 ]
 ],
-"top_at": 1798810519.0365155
+"top_at": 1798811133.3184893
 }
