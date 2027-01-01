@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798710642.7535505,
 1798710946.4992018,
 1798713089.9028153,
 1798723499.8450139,
@@ -16,7 +15,8 @@
 1798772516.8373923,
 1798779530.2083008,
 1798793612.220109,
-1798795148.4593153
+1798795148.4593153,
+1798797326.60251
 ],
 "menu": {
 "0345ad220a65": {
@@ -453,7 +453,7 @@
 "Lookonchain",
 "bloomingbit"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798792363.0,
 "tgtext": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
 "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
@@ -696,7 +696,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798780384.0,
 "tgtext": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.\n\nHe opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61.\n\nThis guy made $9.49M in less than a month!\n\nWallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
 "title": "The \"$42K BTC Bottom Buyer\" closed his all 1,511 BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on ETH.",
@@ -810,7 +810,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798789046.0,
 "tgtext": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%\n\nCryptoQuant analyst Darkfost summarized key Bitcoin metrics for 2026. Bitcoin\u2019s maximum drawdown from its all-time high to the annual low was 67.6%, while its full-year decline was 43%. The share of Bitcoin supply held at a loss reached a record 75%, excluding BTC held for more than 10 years. Annual realized on-chain losses totaled $291.14B, compared with $152.20B in realized profits. BTC futures liquidations totaled $43.32B, including $23.31B in long liquidations and $20.01B in short liquidations. Spot ETFs recorded their first annual net outflow, totaling approximately 130k BTC.\n\nAdditionally, Bitcoin mining reached the 20M BTC milestone on March 9, 2026. Mining difficulty declined 14.6% over the year, marking its first annual decline, while the network hashrate recorded a maximum drawdown of 28.4% from its all-time high. On December 28, daily Bitcoin transactions reached a record 1.01M. \u2014 link",
 "title": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%",
@@ -1091,7 +1091,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798779410.0,
 "tgtext": "Garrett (@GarrettBullish)  is buying #gold!\n\nHe withdrew 100 $PAXG ($355K) from #Binance an hour ago.\n\nhttps://arkm.com/explorer/address/0x4F83BEe69D205836024A1A0b5c9738854649C2a3",
 "title": "Garrett (@GarrettBullish) is buying gold!",
@@ -1612,7 +1612,7 @@
 "MLQ.ai",
 "The Defiant"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798786727.0,
 "tgtext": "",
 "title": "Brasil Bitcoin says customers won't lose funds after hot wallet hack",
@@ -2233,7 +2233,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -2534,6 +2534,21 @@
 "url": "https://t.me/cointelegraph/74200",
 "urls": []
 },
+"b13d21491464": {
+"coin": "pepe",
+"src": "Coinpaper",
+"srcs": [
+"Coinpaper",
+"Crypto News",
+"Pluang"
+],
+"t": 1798797606.6059062,
+"t0": 1798794447.0,
+"tgtext": "",
+"title": "Can PEPE Reach $0.00001 if Wall Street Gets Its First Meme Coin ETF?",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEg4SjNmbTllMWR2X01GdjdpTE9pQnU1d05XLXVkaElEUG1mM2R0TS01X055RnAtRXh1SGRSWGgxelA3VGxBbm5ETlBMTVdkUDE1R05vZDFnTUFKZ3ZQLThZSUUxbG1GdDA3MUJpaVpFRjBObU1LMTBPanBxWXFhYVE1eDBqTklTYVJVdWFlMjZzWEF1dVJMeVN3?oc=5",
+"urls": []
+},
 "b270a542f931": {
 "coin": "bitcoin",
 "src": "Pluang",
@@ -2565,25 +2580,6 @@
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QM3I4SlQ5bnhFYmotTUJfN2NCMTlGVHd6SEN4TkZrVGVYdllZOHAxRV85VWtYNWNPYWpIaVdlSG9ObElYZlZDLTBFZU81bktJX0R4TnFlWWVJb283NEFfU3N6QnNfX2ZhcUtrZUpWdlh3UnozODZEM1VJQQ?oc=5",
 "urls": [
 "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
-"b3c0538dbe68": {
-"coin": "",
-"src": "Coinpaper",
-"srcs": [
-"BleepingComputer",
-"Coinpaper",
-"Cointelegraph",
-"TradingView",
-"WSJ"
-],
-"t": 1798624599.03743,
-"t0": 1798603080.0,
-"tgtext": "",
-"title": "Coinbase Reveals How Hackers Stole $87.5 Million in Just 34 Minutes",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzNnQzV0bDlmOHhpRkRUZUNOcVJjbEJzNjA3NG00VklSX3lyTzlmVTg5bzFmRHFDeGxoWDREX1JDWW1WR2VISzNCOXZ4UFVyLXVkM09fS3o5c1Zoa01vdzhlcElBcS1mVzBtZTd0S1JtYWt2Y05LOFN3TmRsSlExSVdTYXN2UnhUdWJtb0Q0LXhubm9vV21ITVpn?oc=5",
-"urls": [
-"https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
 "b64ef1b59135": {
@@ -3051,7 +3047,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798795947.0,
 "tgtext": "",
 "title": "Litecoin Price Prediction: Canary's ETF More Than Doubles Its Holdings as LTC Falls Below $40",
@@ -3076,19 +3072,6 @@
 "urls": [
 "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
-},
-"dbdc91839406": {
-"coin": "",
-"src": "Binance",
-"srcs": [
-"Binance"
-],
-"t": 1798624599.03743,
-"t0": 1798621266.0,
-"tgtext": "Binance Updates Interest Rebate Program for Institutional Loans\n\nBinance is introducing an updated Interest Rebate Program for Institutional Loans, effective from 2027-02-01 00:00 (UTC). Eligible borrowers can receive a full rebate of the interest paid on borrowings of up to 10 million USDT by meeting a fixed incremental monthly trading volume target in Spot, Futures or Options.\n\n\ud83d\udc49\ud83c\udffbLearn more here",
-"title": "Binance Updates Interest Rebate Program for Institutional Loans",
-"url": "https://t.me/binance_announcements/9284",
-"urls": []
 },
 "ddc01d511873": {
 "coin": "bitcoin",
@@ -3440,7 +3423,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798790328.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.",
@@ -3484,7 +3467,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798796992.2930746,
+"t": 1798797606.6059062,
 "t0": 1798777386.0,
 "tgtext": "Jameson Lopp: 177 Physical Attacks Targeting Crypto Holders Recorded Across 44 Countries in 2026, With France Leading at 59\n\nAccording to tracking data from Casa co-founder Jameson Lopp, 177 physical attacks targeting cryptocurrency holders were documented across 44 countries and territories in 2026, including five fatal cases. France ranked first with 59 attacks, accounting for 33% of the total. Attacks in India increased from 7 in 2025 to 13 in 2026. January was the busiest month, with 29 documented attacks. The report noted that data breaches, AI-enabled hacks and poor personal security practices have made it easier for criminals to locate cryptocurrency holders. The largest reported loss in 2026 was $24 million in London. \u2014 link",
 "title": "Jameson Lopp: 177 Physical Attacks Targeting Crypto Holders Recorded Across 44 Countries in 2026, With France Leading at 59",
@@ -3750,17 +3733,14 @@
 "6f80fa99189f": 0.015,
 "72ccb7744d72": 0.058,
 "763c62928122": 0.138,
-"7d4a8c933788": 0.03,
 "7ee977a59828": 0.115,
 "88307bef621a": 0.041,
 "8bfcc7eb1bb4": 0.031,
-"9bcdff3dfb2c": 0.03,
 "9fa5729c4d4a": 0.476,
 "a61262709d6e": 0.129,
 "a72c4c3bc901": 0.045,
-"b13d21491464": 0.087,
-"be6dbd2cccec": 0.064,
-"c3539b907dbe": 0.031,
+"b13d21491464": 0.147,
+"c3539b907dbe": 0.032,
 "c8263f0f1954": 0.063,
 "d8d46cc9dbfe": 0.213,
 "da32e7cc798a": 0.034,
@@ -4810,6 +4790,41 @@
 "supply",
 "time"
 ]
+},
+{
+"e": [
+"can",
+"coin",
+"first",
+"gets",
+"meme",
+"pepe",
+"reach",
+"street",
+"wall"
+],
+"k": [
+"etf"
+],
+"t": 1798797301.1236115,
+"u": [
+"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEg4SjNmbTllMWR2X01GdjdpTE9pQnU1d05XLXVkaElEUG1mM2R0TS01X055RnAtRXh1SGRSWGgxelA3VGxBbm5ETlBMTVdkUDE1R05vZDFnTUFKZ3ZQLThZSUUxbG1GdDA3MUJpaVpFRjBObU1LMTBPanBxWXFhYVE1eDBqTklTYVJVdWFlMjZzWEF1dVJMeVN3?oc=5",
+"https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ea0o3WmRIRC1BQjNNcnlqRHBtVlhaVG9aandJZkZBSHozVWRiRlJaODhuSWMtQzh6VmZaZ0JHQzg4bGhxYmY0X0tsQko0QXVfVzA3dEVzNTQ0djk4RVM0eWVKRFFNWlpQaFhZMHVxc1hEUDFwU3ZvanQ5RXhJUQ?oc=5",
+"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUUNsU21IeW5JQThZZ1pmaE5QTmhYR3lxeG5MLWRjMVM5Sm44UTlrQi1uSzNqSE9TSWUtNVlXWndxWjhJdWx2Umg0a1A1WWlJZGc?oc=5"
+],
+"w": [
+"00001",
+"can",
+"coin",
+"etf",
+"first",
+"gets",
+"meme",
+"pepe",
+"reach",
+"street",
+"wall"
+]
 }
 ],
 "stories": {},
@@ -4818,63 +4833,63 @@
 [
 "24275b273182",
 85,
-77,
+87,
 4
 ],
 [
 "348a5cb6ae25",
-4,
-277,
+2,
+287,
 1
 ],
 [
 "f50ec232552d",
 0,
-327,
+337,
 1
 ],
 [
 "9fa5729c4d4a",
 24,
-73,
+84,
 1
 ],
 [
 "481bf6dbabe4",
 0,
-293,
+303,
 1
 ],
 [
 "3bfd482a117a",
 22,
-132,
+143,
 1
 ],
 [
 "d8d46cc9dbfe",
 24,
-17,
+28,
 1
 ],
 [
 "f0a34aa9725f",
 10,
-111,
+121,
 1
 ],
 [
 "6c869debf161",
 45,
-171,
+181,
 2
 ],
 [
-"763c62928122",
-28,
-127,
-1
+"b13d21491464",
+52,
+53,
+3
 ]
 ],
-"top_at": 1798796992.2930746
+"top_at": 1798797606.6059062
 }
