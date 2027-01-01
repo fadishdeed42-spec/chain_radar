@@ -5,7 +5,6 @@
 },
 "init": true,
 "log": [
-1798725943.6091852,
 1798747579.5982778,
 1798751500.4725966,
 1798769619.8765926,
@@ -14,7 +13,8 @@
 1798793612.220109,
 1798795148.4593153,
 1798797326.60251,
-1798812084.1206694
+1798812084.1206694,
+1798814597.4292471
 ],
 "menu": {
 "0345ad220a65": {
@@ -240,17 +240,17 @@
 },
 "10ac4ca5dfc3": {
 "coin": "bitcoin",
-"src": "Wu Blockchain",
+"src": "NewsCord",
 "srcs": [
 "Cointelegraph",
-"TradingView",
+"NewsCord",
 "Wu Blockchain"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798809237.0,
 "tgtext": "Bitcoin spot ETFs recorded total net outflows of $32.34 million on December 31 (ET)\n\nAccording to SoSoValue, on December 31 (ET), Bitcoin spot ETFs recorded total net outflows of $32.34 million, while Ethereum spot ETFs recorded total net outflows of $19.43 million. \u2014 link",
-"title": "Bitcoin spot ETFs recorded total net outflows of $32.34 million on December 31 (ET)",
-"url": "https://t.me/wublockchainenglish/27335",
+"title": "US Spot Bitcoin ETFs Record First Annual Net Outflows, Losing $7.3 Billion in 2026: 7 outlets compared",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUhzZ1hnZnVRak9udkx0cmZVTjFTYWZVVzZ0UVh5M2xNcldSSjBQTzJIdk9zRDJ3MERySjA3bXo5YTBZazRrU0JhbzY4bEppVzUzaTZTOEwxZ1FoaVVvUm04R2xBTFI1bDZFbDhuOGdVX3BPZlZVUTFzbXJUN2YzSnYyN1RHT3BVdlVDZ0NoWlBiRENicTlpTG9feEtnWnZabkF3M3llQkgweDhuQmd4bkFsZDY3X2NGSllEd1BSSUZMSWFrSkZ0RVJiMW9hcWlNRzlqVEU0WDhneEtpdDdsY3luMmFQQW1D?oc=5",
 "urls": [
 "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
@@ -454,7 +454,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798807722.0,
 "tgtext": "WuBlockchain 2026 Top 10 News\n\nBinance Suffers the Largest Crypto Hack on Record, Bitcoin Falls Nearly 68% From Its ATH, AI and Quantum Threats Accelerate Post-Quantum Migration, Strategy Makes Its First Large-Scale Bitcoin Sale to Fund Dividends, and the U.S. CLARITY Act Stalls in the Senate. For the full 2026 year-end roundup, subscribe to our Substack: \u2014 link",
 "title": "WuBlockchain 2026 Top 10 News",
@@ -890,7 +890,7 @@
 "The Hindu",
 "The Week"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798798899.0,
 "tgtext": "",
 "title": "Bank of Maharashtra fraud: Accused woman had Chinese link; exchanged crypto for account details",
@@ -1146,6 +1146,23 @@
 "urls": [
 "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"4bd93395c82d": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"BigGo Finance",
+"Crypto Adventure",
+"Crypto News",
+"Kriptofoni",
+"Lookonchain"
+],
+"t": 1798814902.3924983,
+"t0": 1798793432.0,
+"tgtext": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D\nRelay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr",
+"title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
+"url": "https://t.me/lookonchainchannel/11867",
+"urls": []
 },
 "4c719d23fd56": {
 "coin": "bitcoin",
@@ -1909,23 +1926,6 @@
 "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
 ]
 },
-"89046355d909": {
-"coin": "bitcoin",
-"src": "CryptoSlate",
-"srcs": [
-"Cointelegraph",
-"CryptoSlate"
-],
-"t": 1798641973.077941,
-"t0": 1798626661.0,
-"tgtext": "",
-"title": "US judge freezes stock perpetuals approvals but leaves Kalshi\u2019s Bitcoin contract untouched",
-"url": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-"urls": [
-"https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-"https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "896bf4bd24d5": {
 "coin": "bitcoin",
 "src": "The Crypto Times",
@@ -1977,7 +1977,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798806618.0,
 "tgtext": "",
 "title": "It Will \u2018Destroy Our Wealth\u2019\u2014Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake",
@@ -2071,7 +2071,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1798813059.5769024,
+"t": 1798814902.3924983,
 "t0": 1798804465.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2887,7 +2887,7 @@
 "NewsBreak: Local News & Alerts",
 "Reuters"
 ],
-"t": 1798814288.6298282,
+"t": 1798814597.4292471,
 "t0": 1798804391.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2957,23 +2957,6 @@
 "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
-"d5af1d06aeb6": {
-"coin": "tether",
-"src": "Pluang",
-"srcs": [
-"Bhaskar English",
-"Crypto News",
-"Devdiscourse",
-"Free Press Journal",
-"NDTV"
-],
-"t": 1798641973.077941,
-"t0": 1798620404.0,
-"tgtext": "",
-"title": "Delhi Police arrested 23 people over an alleged money-laundering network tied to a suspected $850 million USDT trail.",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWlTaXVNYjlCcGNjZlZoYXotblBBU2xidVlXalVWUEpoNkM4anMtMXZGOEN4NXV2a2ZzenMyemRxNmN3X1ZhV2hTV0VrX25ZQnIxVkNtVUdzZ1ppRWtxSFJERE10SEFDNEpSLWphTW9WWGJSajFTT2lyMVVBZjZSWi1oWE11NFlpdHFhNUJhWnRqT2d3dzhFVkhuUTlYNE1ja0E?oc=5",
-"urls": []
-},
 "d627fa43ccd7": {
 "coin": "",
 "src": "The Block",
@@ -3012,7 +2995,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798795947.0,
 "tgtext": "",
 "title": "Litecoin Price Prediction: Canary's ETF More Than Doubles Its Holdings as LTC Falls Below $40",
@@ -3135,7 +3118,7 @@
 "Substack",
 "logos-pres"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798796248.0,
 "tgtext": "",
 "title": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum Threats, etc",
@@ -3267,7 +3250,7 @@
 "Crypto News",
 "www.tokenpost.com"
 ],
-"t": 1798814288.6298282,
+"t": 1798814902.3924983,
 "t0": 1798809900.0,
 "tgtext": "",
 "title": "Bitcoin Liquidation Map Tracks Pressure Below $48,000 and Above $51,000",
@@ -3517,6 +3500,23 @@
 "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"fca83c9586ad": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph",
+"MenaFN",
+"TradingView"
+],
+"t": 1798814902.3924983,
+"t0": 1798803793.0,
+"tgtext": "",
+"title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+"url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"urls": [
+"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
+},
 "fd00aab7d9c6": {
 "coin": "near",
 "src": "TOKENPOST",
@@ -3616,7 +3616,7 @@
 "probs": {
 "03f5c57a1718": 0.05,
 "043c92c05f37": 0.036,
-"10ac4ca5dfc3": 0.887,
+"10ac4ca5dfc3": 0.898,
 "131f7c3e7a7c": 0.168,
 "1bfe1fe915ef": 0.05,
 "1dc7094b571d": 0.11,
@@ -3625,15 +3625,16 @@
 "2564255b1f2a": 0.101,
 "27837029939e": 0.086,
 "34c064e4a902": 0.133,
-"368c0fa829d8": 0.12,
 "37b0a420067c": 0.115,
 "3e046714a7a8": 0.075,
 "40f844dec409": 0.265,
+"470dba3f378f": 0.148,
+"4bd93395c82d": 0.997,
 "54fe8066af98": 0.1,
-"5eee02155d17": 0.086,
 "78f7a83e386d": 0.126,
 "82a10964ddb4": 0.104,
 "8a3ece519b97": 0.289,
+"8ff1f6a45e0d": 0.482,
 "9b0c001e054d": 0.123,
 "9bedce7d00ab": 0.032,
 "9e3052128c2a": 0.041,
@@ -3645,37 +3646,16 @@
 "b95d838b82e0": 0.088,
 "bee19415ccb6": 0.053,
 "c8263f0f1954": 0.084,
-"cde12dca1c50": 0.947,
 "cf3aee0bd24d": 0.153,
-"cfab18b5e2db": 0.39,
 "d00a38575e53": 0.026,
-"d8d46cc9dbfe": 0.234,
+"d924992326e9": 0.068,
 "e2303d6af774": 0.517,
 "eba7a3deb1d4": 0.652,
+"fca83c9586ad": 0.722,
 "fd00aab7d9c6": 0.165,
 "fd74b84bf8c6": 0.064
 },
 "sent": [
-{
-"e": [
-"smart"
-],
-"k": [],
-"t": 1798639811.983279,
-"u": [
-"https://t.me/lookonchainchannel/11834"
-],
-"w": [
-"$779k",
-"0x1cf0",
-"buying",
-"dip",
-"made",
-"smart",
-"trader",
-"wtao"
-]
-},
 {
 "e": [
 "account",
@@ -4688,71 +4668,97 @@
 "spot",
 "total"
 ]
+},
+{
+"e": [
+"relay"
+],
+"k": [
+"hack",
+"outage"
+],
+"t": 1798814597.4292471,
+"u": [
+"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2FJd09wSWZfTDdMeGFjclBnb2FyVFRfNXpPMEV2YlktWkVLa21rMldqVnNRekotc0JHRk51TmNRMFFKVm5tLVJnUDF3enFoc2J4V0dfYUprb3NCZ0tUdjJ3clZLNkpuLXNfaUJLR21renJ3eGIyV25QN0lJMkt2VjJhNDR1U3p6Z3BYNzZIWFpaTmlncXU2d0E1OHY2R21nbXpjTEFVbmJCeVBTQktMVWZkX0loR01ySm9oOGpWVUNGb3QtU2JHYw?oc=5",
+"https://news.google.com/rss/articles/CBMilwFBVV95cUxNNXhMbWU0ZmtRVzZ1ak1sSVZUSnlxQzI4a09SZkpvSEIzNkxOUDhwdHluLUNiTnRMME5MWGVnQndhc0J2ZjI4eWYzdG5RdkJRa19WcHpYelZyZlZBWkVjLUtoR05JY3BjdlFrOGpza3lHZDE3M2VZT0xuWlF0VlFLdGh6V0IxMllydHd0Y0FlOUx0UFU2bXpn?oc=5"
+],
+"w": [
+"$11m",
+"2027",
+"exploit",
+"halts",
+"kicks",
+"off",
+"relay",
+"services",
+"suspected"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
-"cde12dca1c50",
+"4bd93395c82d",
 62,
 358,
-12
+9
 ],
 [
 "10ac4ca5dfc3",
-51,
-84,
+63,
+94,
+3
+],
+[
+"fca83c9586ad",
+75,
+185,
 3
 ],
 [
 "eba7a3deb1d4",
 59,
-73,
+83,
 3
 ],
 [
 "e2303d6af774",
-49,
-301,
+48,
+311,
 2
 ],
 [
 "21d30b9dec0a",
 10,
-109,
+120,
 1
 ],
 [
-"cfab18b5e2db",
-50,
-165,
-2
+"8ff1f6a45e0d",
+40,
+174,
+1
 ],
 [
 "8a3ece519b97",
 32,
-128,
+138,
 1
 ],
 [
 "40f844dec409",
-38,
-256,
+37,
+267,
 3
 ],
 [
 "d8d46cc9dbfe",
-8,
-306,
+6,
+316,
 1
-],
-[
-"b13d21491464",
-24,
-331,
-3
 ]
 ],
-"top_at": 1798814288.6298282
+"top_at": 1798814902.3924983
 }
