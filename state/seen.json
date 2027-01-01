@@ -5,8 +5,6 @@
 },
 "init": true,
 "log": [
-1798701234.4054966,
-1798703069.896626,
 1798710642.7535505,
 1798710946.4992018,
 1798713089.9028153,
@@ -16,7 +14,8 @@
 1798751500.4725966,
 1798769619.8765926,
 1798772516.8373923,
-1798779530.2083008
+1798779530.2083008,
+1798793612.220109
 ],
 "menu": {
 "0345ad220a65": {
@@ -57,7 +56,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798773408.0,
 "tgtext": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.\n\nhttps://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
 "title": "A fresh wallet, 0x4dE4, has accumulated 1.236M UNI ($6M) over the past 2 weeks.",
@@ -215,7 +214,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798773698.0,
 "tgtext": "\ud83d\udea8 JUST IN: Anthropic's head of engineering Rahul Patil says \"we've found some mistakes,\" apologizes for two user privacy incidents and slow disclosure.\n\nNews | Markets | YouTube",
 "title": "Anthropic's head of engineering Rahul Patil says \"we've found some mistakes,\" apologizes for two user privacy incidents and slow disclosure.",
@@ -302,7 +301,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798772347.0,
 "tgtext": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours.\n\nhttps://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F\nhttps://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95\nhttps://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4\nhttps://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650\nhttps://arkm.com/explorer/address/0x812664db63117Cf96A930c2Bf18AA29683995d2E",
 "title": "5 newly created wallets have withdrawn a total of 547,479 HYPE ($38.67M) from Flowdesk, BitGo, and FalconX over the past 14 hours.",
@@ -426,6 +425,21 @@
 "tgtext": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026\n\nBinance Co-CEOs Yi He and Richard Teng disclosed in a December 30 year-end letter that Binance\u2019s stock and gold perpetuals trading volume exceeded $3 trillion in 2026, accounting for over half of global volume in these products in November. Users in eligible markets gained access to over 9,000 Hong Kong- and U.S.-listed stocks and ETFs. Binance Pay\u2019s merchant payment volume rose 56% YoY in the first 11 months, while Binance Earn distributed over $880 million in rewards this year.\n\nRegarding the October 29 hot wallet security incident involving $6.34 billion in digital assets, Binance said it covered all direct losses and fully replenished affected assets within two weeks. The affected systems have been rebuilt, with three specialist firms conducting independent security reviews. Binance has also begun making precautionary changes to its cold wallets and established a Post-Quantum Support Program with a commitment of at least $10 million. \u2014 link",
 "title": "Binance\u2019s Stock and Gold Perpetuals Trading Volume Surpasses $3 Trillion in 2026",
 "url": "https://t.me/wublockchainenglish/27316",
+"urls": []
+},
+"24275b273182": {
+"coin": "",
+"src": "Lookonchain",
+"srcs": [
+"Crypto Briefing",
+"Lookonchain",
+"bloomingbit"
+],
+"t": 1798793918.1506457,
+"t0": 1798792363.0,
+"tgtext": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+"title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
+"url": "https://t.me/lookonchainchannel/11867",
 "urls": []
 },
 "246b32245594": {
@@ -677,7 +691,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798780384.0,
 "tgtext": "The \"$42K $BTC Bottom Buyer\" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.\n\nHe opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61.\n\nThis guy made $9.49M in less than a month!\n\nWallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
 "title": "The \"$42K BTC Bottom Buyer\" closed his all 1,511 BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on ETH.",
@@ -791,7 +805,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798789046.0,
 "tgtext": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%\n\nCryptoQuant analyst Darkfost summarized key Bitcoin metrics for 2026. Bitcoin\u2019s maximum drawdown from its all-time high to the annual low was 67.6%, while its full-year decline was 43%. The share of Bitcoin supply held at a loss reached a record 75%, excluding BTC held for more than 10 years. Annual realized on-chain losses totaled $291.14B, compared with $152.20B in realized profits. BTC futures liquidations totaled $43.32B, including $23.31B in long liquidations and $20.01B in short liquidations. Spot ETFs recorded their first annual net outflow, totaling approximately 130k BTC.\n\nAdditionally, Bitcoin mining reached the 20M BTC milestone on March 9, 2026. Mining difficulty declined 14.6% over the year, marking its first annual decline, while the network hashrate recorded a maximum drawdown of 28.4% from its all-time high. On December 28, daily Bitcoin transactions reached a record 1.01M. \u2014 link",
 "title": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%",
@@ -1104,7 +1118,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798779410.0,
 "tgtext": "Garrett (@GarrettBullish)  is buying #gold!\n\nHe withdrew 100 $PAXG ($355K) from #Binance an hour ago.\n\nhttps://arkm.com/explorer/address/0x4F83BEe69D205836024A1A0b5c9738854649C2a3",
 "title": "Garrett (@GarrettBullish) is buying gold!",
@@ -2250,7 +2264,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -3499,7 +3513,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798790328.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.",
@@ -3543,7 +3557,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798793302.8658993,
+"t": 1798793918.1506457,
 "t0": 1798777386.0,
 "tgtext": "Jameson Lopp: 177 Physical Attacks Targeting Crypto Holders Recorded Across 44 Countries in 2026, With France Leading at 59\n\nAccording to tracking data from Casa co-founder Jameson Lopp, 177 physical attacks targeting cryptocurrency holders were documented across 44 countries and territories in 2026, including five fatal cases. France ranked first with 59 attacks, accounting for 33% of the total. Attacks in India increased from 7 in 2025 to 13 in 2026. January was the busiest month, with 29 documented attacks. The report noted that data breaches, AI-enabled hacks and poor personal security practices have made it easier for criminals to locate cryptocurrency holders. The largest reported loss in 2026 was $24 million in London. \u2014 link",
 "title": "Jameson Lopp: 177 Physical Attacks Targeting Crypto Holders Recorded Across 44 Countries in 2026, With France Leading at 59",
@@ -3795,12 +3809,12 @@
 "probs": {
 "01a0b3fe0cc3": 0.034,
 "03ad3c7608cd": 0.673,
-"0e91994811d5": 0.157,
+"0e91994811d5": 0.09,
 "0eeaa09ef7d7": 0.09,
 "12af8a347a37": 0.345,
 "181b3515432c": 0.704,
 "1dc7094b571d": 0.134,
-"24275b273182": 0.182,
+"24275b273182": 0.998,
 "2dfe6d18460e": 0.025,
 "348a5cb6ae25": 0.722,
 "3bfd482a117a": 0.589,
@@ -3810,6 +3824,7 @@
 "6b25b522a903": 0.042,
 "6c869debf161": 0.125,
 "6f0a8575af1e": 0.018,
+"6f80fa99189f": 0.012,
 "72ccb7744d72": 0.047,
 "763c62928122": 0.112,
 "76774386b5aa": 0.103,
@@ -3817,112 +3832,19 @@
 "7ee977a59828": 0.093,
 "8156b10d559a": 0.045,
 "88307bef621a": 0.033,
-"9fa5729c4d4a": 0.499,
+"9fa5729c4d4a": 0.419,
 "a61262709d6e": 0.31,
 "be6dbd2cccec": 0.051,
-"c017493541e1": 0.24,
+"c017493541e1": 0.142,
 "c8263f0f1954": 0.042,
 "da32e7cc798a": 0.022,
 "dd8fb83be54a": 0.071,
+"e70778875a2d": 0.07,
 "ed97da44a6fc": 0.053,
 "f0a34aa9725f": 0.426,
 "f50ec232552d": 0.445
 },
 "sent": [
-{
-"e": [
-"tao"
-],
-"k": [
-"hack",
-"crash"
-],
-"t": 1798609133.6361349,
-"u": [
-"https://t.me/lookonchainchannel/11826"
-],
-"w": [
-"dumping",
-"hacker",
-"like",
-"looks",
-"tao"
-]
-},
-{
-"e": [
-"conor",
-"estimates",
-"grogan",
-"ledger",
-"linking",
-"open",
-"public",
-"satoshi",
-"sources"
-],
-"k": [],
-"t": 1798610365.9225721,
-"u": [
-"https://t.me/wublockchainenglish/27312"
-],
-"w": [
-"000",
-"117m",
-"bitcoin",
-"btc",
-"conor",
-"estimates",
-"grogan",
-"ledger",
-"linking",
-"open",
-"public",
-"satoshi",
-"sources"
-]
-},
-{
-"e": [
-"bittensor",
-"tao",
-"wtao"
-],
-"k": [
-"hack",
-"crash"
-],
-"t": 1798614375.1257796,
-"u": [
-"https://t.me/lookonchainchannel/11831"
-],
-"w": [
-"$12",
-"049",
-"0xbace",
-"139",
-"204",
-"36m",
-"871",
-"appears",
-"been",
-"bittensor",
-"caused",
-"crash",
-"drop",
-"dumped",
-"eth",
-"exploited",
-"hours",
-"past",
-"received",
-"tao",
-"them",
-"then",
-"wallet",
-"wtao"
-]
-},
 {
 "e": [
 "defillama"
@@ -4916,71 +4838,103 @@
 "profit",
 "then"
 ]
+},
+{
+"e": [
+"according",
+"evm",
+"protocol",
+"relay"
+],
+"k": [
+"hack"
+],
+"t": 1798793612.220109,
+"u": [
+"https://news.google.com/rss/articles/CBMid0FVX3lxTE5wVVU5RmpYZk9PV211UC1DWU9iVnRDUVY3S1E2b09oT3Y1YkJrbkdqUHU2YzhBdl8zc1d6YklWRGlwRVJBYTNBVFowWXhydTVnVV9kYy15Q25IcEJMel9jX05sSGtwc2x4QXYtdXhsZW83Ry1yZWtZ?oc=5",
+"https://news.google.com/rss/articles/CBMiVEFVX3lxTE43U2dzU3A2bHRHbnB1cUo3dkxRVVpqWWplb0ctMlBOcHBBbVo0VXp2dzJVWU00Rkh1OFotZTBaVTh0bkx0REpjQm1fVklGS2ZnTy14VA?oc=5",
+"https://t.me/lookonchainchannel/11867"
+],
+"w": [
+"$10",
+"according",
+"across",
+"ago",
+"appears",
+"been",
+"chains",
+"evm",
+"exploited",
+"hour",
+"protocol",
+"relay",
+"zachxbt"
+]
 }
 ],
 "stories": {},
 "tg_offset": 138489119,
 "top": [
 [
+"24275b273182",
+69,
+26,
+3
+],
+[
 "348a5cb6ae25",
-12,
-215,
+10,
+226,
 1
 ],
 [
 "181b3515432c",
 0,
-349,
+360,
 1
 ],
 [
 "03ad3c7608cd",
 0,
-332,
+342,
 1
 ],
 [
 "3bfd482a117a",
 22,
-71,
-1
-],
-[
-"9fa5729c4d4a",
-24,
-12,
+81,
 1
 ],
 [
 "f50ec232552d",
 0,
-265,
+276,
 1
 ],
 [
 "f0a34aa9725f",
 10,
-50,
+60,
+1
+],
+[
+"9fa5729c4d4a",
+24,
+22,
 1
 ],
 [
 "481bf6dbabe4",
-4,
-232,
+2,
+242,
 1
 ],
 [
 "12af8a347a37",
 0,
-327,
-1
-],
-[
-"a61262709d6e",
-25,
-120,
+337,
 1
 ]
 ],
-"top_at": 1798793302.8658993
+"top_at": 1798793918.1506457
 }
