@@ -72,7 +72,7 @@
 "The Economic Times",
 "The Week"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798798327.0,
 "tgtext": "",
 "title": "Bank of Maharashtra fraud: Accused woman had Chinese link; exchanged crypto for account details",
@@ -233,7 +233,7 @@
 "PrimeXBT",
 "Wu Blockchain"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798788720.0,
 "tgtext": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%\n\nCryptoQuant analyst Darkfost summarized key Bitcoin metrics for 2026. Bitcoin\u2019s maximum drawdown from its all-time high to the annual low was 67.6%, while its full-year decline was 43%. The share of Bitcoin supply held at a loss reached a record 75%, excluding BTC held for more than 10 years. Annual realized on-chain losses totaled $291.14B, compared with $152.20B in realized profits. BTC futures liquidations totaled $43.32B, including $23.31B in long liquidations and $20.01B in short liquidations. Spot ETFs recorded their first annual net outflow, totaling approximately 130k BTC.\n\nAdditionally, Bitcoin mining reached the 20M BTC milestone on March 9, 2026. Mining difficulty declined 14.6% over the year, marking its first annual decline, while the network hashrate recorded a maximum drawdown of 28.4% from its all-time high. On December 28, daily Bitcoin transactions reached a record 1.01M. \u2014 link",
 "title": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%",
@@ -360,7 +360,7 @@
 "srcs": [
 "Altcoin Buzz"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798790117.0,
 "tgtext": "",
 "title": "Trump Raises Tariffs on Canadian Autos to 35% With No Start Date",
@@ -450,13 +450,13 @@
 "coin": "",
 "src": "Lookonchain",
 "srcs": [
+"BigGo Finance",
 "Cointelegraph",
 "Crypto Briefing",
 "Crypto News",
-"Kriptofoni",
-"Lookonchain"
+"Kriptofoni"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798792363.0,
 "tgtext": "Relay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr\nAccording to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
 "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
@@ -479,23 +479,6 @@
 "urls": [
 "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
 ]
-},
-"246d6e5193c8": {
-"coin": "ethereum",
-"src": "Lookonchain",
-"srcs": [
-"Bitcoin Sistemi",
-"Coinpedia",
-"Cointelegraph",
-"Crypto Briefing",
-"Howl.Link"
-],
-"t": 1798635471.3126924,
-"t0": 1798614096.0,
-"tgtext": "Bittensor ($TAO) appears to have been exploited!\ud83d\udea8  Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).  This caused $TAO to drop 9.6% and $WTAO to crash 77%. https://x.com/lookonchain/sta\u2026\nBittensor Suspected of Being Exploited as WTAO Plunges 77%, Upbit Suspends TAO Deposits and Withdrawals\n\nAccording to Lookonchain, Bittensor (TAO) may have been exploited. Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then sold them for 7,871 ETH (~$12.36M), causing TAO to drop 9.6% and WTAO to plunge 77%. The analysis also noted that the Bittensor network has not produced a new block for over 30 minutes. Upbit has also suspended TAO deposits and withdrawals due to the suspected security incident. \u2014 link\n\ud83d\udea8 ALERT: Bittensor halts block production amid suspected exploit after 229,000 TAO worth $39 million leaves five accounts.\n\nRead more: https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\n\nNews | Markets | YouTube",
-"title": "Bittensor (TAO) appears to have been exploited!\ud83d\udea8 Over the past 2 hours, wallet 0xBace received 139,204 WTAO and 19,049 TAO, then dumped them for 7,871 ETH ($12.36M). This caused TAO to drop 9.6% and WTAO to crash 77%. ht",
-"url": "https://t.me/lookonchainchannel/11831",
-"urls": []
 },
 "25327a357eb4": {
 "coin": "bitcoin",
@@ -1232,7 +1215,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798804999.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: US spot ETF net flows in 2026:\n\nBTC: -$7.36B\nETH: -$1.75B\nSOL: +$624.16M\nXRP: +$591M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: US spot ETF net flows in 2026:",
@@ -2077,7 +2060,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798804465.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2244,7 +2227,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -2681,21 +2664,6 @@
 "url": "https://t.me/wublockchainenglish/27329",
 "urls": []
 },
-"c0a4c58a6a66": {
-"coin": "",
-"src": "myRepublica",
-"srcs": [
-"Nepalnews.com",
-"OnlineKhabar English News",
-"myRepublica"
-],
-"t": 1798635786.5057962,
-"t0": 1798618307.0,
-"tgtext": "",
-"title": "Two arrested for cryptocurrency transactions worth over Rs 556.7 million",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZGRNVlZqUmFnaThVampDMnd4N2t0MnBGaUY4SmpMRU9nRXBnQl9GaUp4UFRtU0taUDE0REJ4MGdPNkJidkdIVnl0cjdMbi1iNklyWWtYWlRLVE8tUnhHVXVVQjh2RjFCVFUxQmJLRTRlZXVXdnFtOEFOdVltNktJXzAydXBubk1iVW5WVGh0RkhkWWl3TGNBV1JGTDJ2MmEwdjBXLTNFcVNkNmRzeEpJT29hblFKc3A5ZEx3YmsxaFlKdFdo?oc=5",
-"urls": []
-},
 "c15c3d07fd69": {
 "coin": "",
 "src": "Lookonchain",
@@ -3000,7 +2968,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798795947.0,
 "tgtext": "",
 "title": "Litecoin Price Prediction: Canary's ETF More Than Doubles Its Holdings as LTC Falls Below $40",
@@ -3363,7 +3331,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798790328.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.",
@@ -3438,7 +3406,7 @@
 "Substack",
 "Wu Blockchain"
 ],
-"t": 1798808059.473044,
+"t": 1798808674.590585,
 "t0": 1798807182.0,
 "tgtext": "WuBlockchain 2026 Top 10 News\n\nBinance Suffers the Largest Crypto Hack on Record, Bitcoin Falls Nearly 68% From Its ATH, AI and Quantum Threats Accelerate Post-Quantum Migration, Strategy Makes Its First Large-Scale Bitcoin Sale to Fund Dividends, and the U.S. CLARITY Act Stalls in the Senate. For the full 2026 year-end roundup, subscribe to our Substack: \u2014 link",
 "title": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum Threats, etc",
@@ -3658,42 +3626,42 @@
 "03f5c57a1718": 0.091,
 "04f7acc75bd6": 0.409,
 "0eeaa09ef7d7": 0.914,
-"0fa2c4f1b7e5": 0.109,
-"19b174acef0b": 0.363,
+"124c64a453a4": 0.141,
 "1bfe1fe915ef": 0.05,
 "1dc7094b571d": 0.247,
 "233c8b2ef162": 0.074,
-"24275b273182": 0.985,
+"24275b273182": 0.944,
 "2564255b1f2a": 0.101,
+"26f427e8b756": 0.083,
 "27837029939e": 0.086,
 "2dfe6d18460e": 0.028,
 "34c064e4a902": 0.133,
+"368c0fa829d8": 0.203,
 "37b0a420067c": 0.068,
 "507823a964a9": 0.08,
 "54fe8066af98": 0.3,
 "59f8a943c3ae": 0.062,
 "5eee02155d17": 0.069,
-"6c869debf161": 0.15,
 "7366efd51c4d": 0.101,
 "763c62928122": 0.125,
 "82a10964ddb4": 0.104,
+"88403b7f5f13": 0.045,
 "8a3ece519b97": 0.289,
 "8ff1f6a45e0d": 0.482,
 "9b0c001e054d": 0.123,
-"9bcdff3dfb2c": 0.12,
 "9bedce7d00ab": 0.032,
 "9e3052128c2a": 0.041,
 "9fa5729c4d4a": 0.449,
-"a72c4c3bc901": 0.092,
-"aa06faeab4f4": 0.077,
+"a66189a5766c": 0.077,
 "b13d21491464": 0.088,
 "b95d838b82e0": 0.088,
 "bee19415ccb6": 0.053,
 "c8263f0f1954": 0.071,
+"cdf214d10b90": 0.112,
+"cf32e1d72559": 0.039,
 "d8d46cc9dbfe": 0.312,
 "da32e7cc798a": 0.136,
-"f5be69d08678": 0.872,
-"fabe66a9cbc4": 0.122,
+"f5be69d08678": 0.837,
 "fd00aab7d9c6": 0.165
 },
 "sent": [
@@ -4777,64 +4745,64 @@
 "top": [
 [
 "24275b273182",
-75,
-262,
-10
+73,
+272,
+11
 ],
 [
 "0eeaa09ef7d7",
-64,
-322,
+62,
+333,
 4
 ],
 [
 "f5be69d08678",
 65,
-15,
+25,
 2
 ],
 [
 "f0a34aa9725f",
 0,
-296,
+306,
 1
 ],
 [
 "8ff1f6a45e0d",
 40,
-60,
+70,
 1
 ],
 [
 "9fa5729c4d4a",
-14,
-258,
+13,
+268,
 1
 ],
 [
 "04f7acc75bd6",
 48,
-162,
+172,
 3
 ],
 [
 "19b174acef0b",
-3,
-299,
+1,
+309,
 1
 ],
 [
 "d8d46cc9dbfe",
-22,
-202,
+20,
+212,
 1
 ],
 [
 "54fe8066af98",
 24,
-51,
+61,
 1
 ]
 ],
-"top_at": 1798808059.473044
+"top_at": 1798808674.590585
 }
