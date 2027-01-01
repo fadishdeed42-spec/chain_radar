@@ -19,20 +19,6 @@
 1798772516.8373923
 ],
 "menu": {
-"01165fd41bcf": {
-"coin": "",
-"src": "Newswav",
-"srcs": [
-"Denver Gazette",
-"Newswav"
-],
-"t": 1798601111.9265862,
-"t0": 1798579798.0,
-"tgtext": "",
-"title": "Seoul accuses North Korea of US$7b crypto heist spree, including Binance hack",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNktpbklFZVJfcDdiUDU5eVZEc0tmbDFFX2NaQURNS21oNUpPbXJrbnlrb1lldkkybmJIVUpmX3dEUlpLVjJpcDltcFpKcU9ZQzhGTWJWbEtybkRBaGtmeEVadVFKWUZ0WFVhQW80QS15VTgwTW1nQWFza3Zob2J0c1YxN2hVcWk0dnI3TmxwRHNrc2hfOW5Vb1IwM05oWkxVaEhIQ3hGRWVHZDZINlVpUXpUNF9CRm8?oc=5",
-"urls": []
-},
 "0345ad220a65": {
 "coin": "",
 "src": "Lookonchain",
@@ -64,6 +50,19 @@
 "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
 "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
 ]
+},
+"03ad3c7608cd": {
+"coin": "uniswap",
+"src": "Lookonchain",
+"srcs": [
+"Lookonchain"
+],
+"t": 1798774040.682815,
+"t0": 1798773408.0,
+"tgtext": "A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.\n\nhttps://arkm.com/explorer/address/0x4dE4d353a0206D8FAA2fEf3697875d92C2636078",
+"title": "A fresh wallet, 0x4dE4, has accumulated 1.236M UNI ($6M) over the past 2 weeks.",
+"url": "https://t.me/lookonchainchannel/11862",
+"urls": []
 },
 "04c973883bff": {
 "coin": "ethereum",
@@ -148,7 +147,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798769371.0,
 "tgtext": "Whales are accumulating $ETH!\n\n0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago.\n\n0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago.\n\n0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago.\n\n0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex.\n\nhttps://arkm.com/explorer/address/0x363ADF8182fd0fCd0F43d1C904809F85d6f24F7A\nhttps://arkm.com/explorer/address/0x676Aecc97bF721C3cb3329A22D49C0ea0ED375F7\nhttps://arkm.com/explorer/address/0x478523B75b23f43f82220ED2AC08ba6473d7d2EE\nhttps://arkm.com/explorer/address/0x52369383370dE687641c149155397Fa01a8A6e67",
 "title": "Whales are accumulating ETH!",
@@ -240,6 +239,19 @@
 "tgtext": "",
 "title": "Bitcoin rose above $51,000 as short liquidations surged, while ETF inflows remained modest.",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOUHF1cTFYNUxBWjRzX21BZFpQbHNDUlhOZlFYclNlNURnaG53d2tLMVZ6X1FOOWFBc3pza3dEcS01Ry1rR1JSeG05aktUMlhxTk9jLXdpSjZ1NW9UVGFhbEpBMzhjR3gyalJETE50YmxTMGlVZDh0WWVmVEt5QQ?oc=5",
+"urls": []
+},
+"12af8a347a37": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798774040.682815,
+"t0": 1798773698.0,
+"tgtext": "\ud83d\udea8 JUST IN: Anthropic's head of engineering Rahul Patil says \"we've found some mistakes,\" apologizes for two user privacy incidents and slow disclosure.\n\nNews | Markets | YouTube",
+"title": "Anthropic's head of engineering Rahul Patil says \"we've found some mistakes,\" apologizes for two user privacy incidents and slow disclosure.",
+"url": "https://t.me/cointelegraph/74215",
 "urls": []
 },
 "12cf994fec83": {
@@ -338,7 +350,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798772347.0,
 "tgtext": "5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours.\n\nhttps://arkm.com/explorer/address/0xDe634c0553953cB3e598e360A0B4fB23fA82Ee8F\nhttps://arkm.com/explorer/address/0x06601c0D415dEB3455E4C098449c44403838bB95\nhttps://arkm.com/explorer/address/0xe109fF57B7b1fBB20D8B621617ba75264AA546A4\nhttps://arkm.com/explorer/address/0x8E415d3b988169154E743D3cF8b0640B4b53E650\nhttps://arkm.com/explorer/address/0x812664db63117Cf96A930c2Bf18AA29683995d2E",
 "title": "5 newly created wallets have withdrawn a total of 547,479 HYPE ($38.67M) from Flowdesk, BitGo, and FalconX over the past 14 hours.",
@@ -532,7 +544,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798763706.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\udde6 JUST IN: President Trump to hike tariffs on Canadian-made cars and auto parts to 35%.\n\nNews | Markets | YouTube",
 "title": "President Trump to hike tariffs on Canadian-made cars and auto parts to 35%.",
@@ -642,7 +654,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798756333.0,
 "tgtext": "",
 "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
@@ -878,7 +890,7 @@
 "srcs": [
 "www.tokenpost.com"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798762020.0,
 "tgtext": "",
 "title": "Crypto Liquidations Reach $319.8 Million in 24 Hours",
@@ -1330,7 +1342,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798769307.0,
 "tgtext": "Justin Sun Recalls Missing Anthropic Investment: Could Have Owned Approximately 13% Stake by Acquiring FTX\u2019s Shares\n\nTRON founder Justin Sun said that shortly before FTX collapsed in November 2022, he participated in due diligence for the acquisition of FTX and came across a $500 million investment in Anthropic. At the time, he was unfamiliar with AI and failed to recognize the company's value, ultimately missing the investment opportunity. Sun said that if he had acquired FTX\u2019s stake, he could have owned approximately 13% of Anthropic.\n\nHe said he questioned how a company founded only recently could be worth so much and even wondered whether there had been any improper dealings. The person he was communicating with had not handled the investment and could not explain what made the company valuable. ChatGPT was released 19 days after FTX filed for bankruptcy. \u2014 link",
 "title": "Justin Sun Recalls Missing Anthropic Investment: Could Have Owned Approximately 13% Stake by Acquiring FTX\u2019s Shares",
@@ -1527,7 +1539,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798773430.688191,
+"t": 1798774040.682815,
 "t0": 1798767305.0,
 "tgtext": "The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation.\n\nHe now holds a short position of 19,310 $ZEC ($19.08M).\n\nLiq. price: $1,163.35.\nhttps://x.com/lookonchain/status/2138514577059185005",
 "title": "The largest ZEC shorter keeps adding to his ZEC short after a $14.5M liquidation.",
@@ -1651,7 +1663,7 @@
 "srcs": [
 "CryptoSlate"
 ],
-"t": 1798773127.2288327,
+"t": 1798774040.682815,
 "t0": 1798764620.0,
 "tgtext": "",
 "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
@@ -2682,21 +2694,6 @@
 "url": "https://t.me/wublockchainenglish/27324",
 "urls": []
 },
-"b918305b5644": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1798601111.9265862,
-"t0": 1798579513.0,
-"tgtext": "",
-"title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-"url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"urls": [
-"https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-]
-},
 "bb78790576e2": {
 "coin": "bittensor",
 "src": "FinanceFeeds",
@@ -2818,7 +2815,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798773430.688191,
+"t": 1798773737.2413251,
 "t0": 1798767878.0,
 "tgtext": "\ud83d\udea8 NOW: Crypto market finishes 2026 mostly in the red.\n\n$BTC : -43.9%\n$ETH : -46.5%\n$SOL : -52.1%\n$XRP : -59.9%\n$ZEC : +92.6%\n$HYPE : +173.9%\n\nNews | Markets | YouTube",
 "title": "NOW: Crypto market finishes 2026 mostly in the red.",
@@ -3877,20 +3874,25 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
+"03ad3c7608cd": 0.704,
 "09e1c9316d49": 0.498,
+"12af8a347a37": 0.378,
+"13fd4335fa91": 0.047,
 "181b3515432c": 0.666,
+"21b0534d61d9": 0.034,
 "26073fab9920": 0.128,
+"2ef8b7e6fff2": 0.031,
 "3106c58b2314": 0.014,
 "31512b84cb17": 0.149,
-"326dc1571815": 0.044,
+"326dc1571815": 0.055,
 "368055bfb875": 0.022,
-"3f827419d384": 0.062,
+"3f827419d384": 0.149,
 "40cbbd1e16c8": 0.06,
 "471aa2e95f7b": 0.051,
 "4f12c5cc397c": 0.016,
-"507d9f57b118": 0.011,
 "5bb767e34dc0": 0.303,
 "67c3f7b2a889": 0.751,
+"6c830c6ae13c": 0.121,
 "6f0a8575af1e": 0.015,
 "822730e1d8d7": 0.083,
 "9afc9777202b": 0.03,
@@ -3899,46 +3901,6 @@
 "c674963db01e": 0.059
 },
 "sent": [
-{
-"e": [
-"attacker",
-"bug",
-"coinbase",
-"confirms",
-"deposit",
-"earliest",
-"loss",
-"may",
-"solana",
-"tests",
-"traces"
-],
-"k": [
-"hack"
-],
-"t": 1798600802.5106368,
-"u": [
-"https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-"https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
-"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNazJMQUh2Zks4a0N3dkdIQmlyY2Zpb2NzTWsxeFRYOGhXdlNpSmFQeTkwS3RURXlmQlhzRjhBYWNBVHVxczJBN2UycEZRWHFYc1E4UjVrdDZVRHIybXVyX0VYeWtSUVE?oc=5",
-"https://t.me/wublockchainenglish/27310"
-],
-"w": [
-"$87",
-"2025",
-"attacker",
-"bug",
-"coinbase",
-"confirms",
-"deposit",
-"earliest",
-"loss",
-"may",
-"solana",
-"tests",
-"traces"
-]
-},
 {
 "e": [
 "coinbase",
@@ -4956,6 +4918,27 @@
 "wallets",
 "withdrawn"
 ]
+},
+{
+"e": [
+"uni"
+],
+"k": [],
+"t": 1798773737.2413251,
+"u": [
+"https://t.me/lookonchainchannel/11862"
+],
+"w": [
+"$6m",
+"0x4de4",
+"236m",
+"accumulated",
+"fresh",
+"past",
+"uni",
+"wallet",
+"weeks"
+]
 }
 ],
 "stories": {},
@@ -4964,63 +4947,63 @@
 [
 "67c3f7b2a889",
 31,
-102,
+112,
+1
+],
+[
+"03ad3c7608cd",
+16,
+11,
 1
 ],
 [
 "181b3515432c",
 16,
-18,
+28,
 1
 ],
 [
 "09e1c9316d49",
 18,
-68,
+78,
+1
+],
+[
+"12af8a347a37",
+10,
+6,
 1
 ],
 [
 "5bb767e34dc0",
 18,
-69,
+79,
+1
+],
+[
+"3f827419d384",
+29,
+200,
 1
 ],
 [
 "31512b84cb17",
 0,
-285,
+295,
 1
 ],
 [
 "26073fab9920",
 18,
-162,
+172,
 1
 ],
 [
-"c2f01a15e77a",
+"6c830c6ae13c",
 10,
-93,
+157,
 1
-],
-[
-"822730e1d8d7",
-29,
-272,
-1
-],
-[
-"3f827419d384",
-30,
-190,
-1
-],
-[
-"40cbbd1e16c8",
-1,
-323,
-2
 ]
 ],
-"top_at": 1798773430.688191
+"top_at": 1798774040.682815
 }
