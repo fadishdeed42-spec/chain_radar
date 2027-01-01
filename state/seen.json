@@ -72,7 +72,7 @@
 "The Economic Times",
 "The Week"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798798327.0,
 "tgtext": "",
 "title": "Bank of Maharashtra fraud: Accused woman had Chinese link; exchanged crypto for account details",
@@ -233,7 +233,7 @@
 "PrimeXBT",
 "Wu Blockchain"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798788720.0,
 "tgtext": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%\n\nCryptoQuant analyst Darkfost summarized key Bitcoin metrics for 2026. Bitcoin\u2019s maximum drawdown from its all-time high to the annual low was 67.6%, while its full-year decline was 43%. The share of Bitcoin supply held at a loss reached a record 75%, excluding BTC held for more than 10 years. Annual realized on-chain losses totaled $291.14B, compared with $152.20B in realized profits. BTC futures liquidations totaled $43.32B, including $23.31B in long liquidations and $20.01B in short liquidations. Spot ETFs recorded their first annual net outflow, totaling approximately 130k BTC.\n\nAdditionally, Bitcoin mining reached the 20M BTC milestone on March 9, 2026. Mining difficulty declined 14.6% over the year, marking its first annual decline, while the network hashrate recorded a maximum drawdown of 28.4% from its all-time high. On December 28, daily Bitcoin transactions reached a record 1.01M. \u2014 link",
 "title": "Darkfost: Bitcoin\u2019s Maximum Drawdown From Its All-Time High Reached 67.6% in 2026, With Supply in Loss Hitting a Record 75%",
@@ -380,19 +380,6 @@
 "url": "https://t.me/WatcherGuru/17024",
 "urls": []
 },
-"1ab6c83d546a": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1798631440.0326264,
-"t0": 1798610085.0,
-"tgtext": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates\n\nCoinbase Senior Director Conor Grogan has open-sourced satoshi-bitcoin-ledger, a mining forensics-based ledger linking 1,116,702.49 BTC (~$53.6B) to Satoshi, over 20,000 BTC (~$1B) above public estimates such as Arkham\u2019s 1.096M BTC. Key findings include 350 additional blocks traced through the final two mining lanes beyond block 49,973, potential external payments of 500 BTC to 1PYYj on May 17, 2010, and 100 BTC an hour later (all 12 mining txids ended in \u201cff,\u201d including the previously overlooked block 14,450), and false positives in early Patoshi estimates due to algorithmic bias. Satoshi reportedly phased out parallel mining lanes in 2009\u20132010, reducing his hashrate share from 79.7% to 8.6%, and shut down the final two on May 3, 2010. \u2014 link",
-"title": "Conor Grogan Open-Sources Satoshi\u2019s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates",
-"url": "https://t.me/wublockchainenglish/27312",
-"urls": []
-},
 "1c1ffd8fbf5e": {
 "coin": "",
 "src": "Wu Blockchain",
@@ -463,18 +450,20 @@
 "coin": "",
 "src": "Lookonchain",
 "srcs": [
+"Cointelegraph",
 "Crypto Briefing",
 "Crypto News",
 "Kriptofoni",
-"Lookonchain",
-"PrimeXBT"
+"Lookonchain"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798792363.0,
-"tgtext": "Relay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals. \u2014 link\nAccording to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
+"tgtext": "Relay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr\nAccording to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D",
 "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
 "url": "https://t.me/lookonchainchannel/11867",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "246b32245594": {
 "coin": "",
@@ -603,6 +592,20 @@
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.\n\nThe catch: Washington has to approve the state's rules first.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Stablecoin issuers with $10B or less now have a path to pick a state regulator over a federal one.",
 "url": "https://t.me/cointelegraph/74191",
+"urls": []
+},
+"2dfe6d18460e": {
+"coin": "ethereum",
+"src": "PrimeXBT",
+"srcs": [
+"Crypto News",
+"PrimeXBT"
+],
+"t": 1798804370.2511175,
+"t0": 1798790817.0,
+"tgtext": "",
+"title": "Ethereum futures open interest falls to $19.52 billion as ETH-denominated positions near a one-year low",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNG1qN2U3TXN1N29FRm9zQ0FyVzBxU3dPWVN6N0Q2b1ZURnlGY2p3bjE1SjJSa1EwOUxVOVYtNVdNb3owWWVyUHk3QncwQ01LejVJaWc4elFReEJibDctOElKX3hTUGV2M1hpQldwNGJDRHdRWVk1MmMxNGxwdXJWMVl3eVhtNjJLdkRsSnB2SDQzTGVWOWVCejNqcjh5dDBPVnNqTE9uWUNqODVjaFRyNjhrTS0xcm5NYWlaM3ByaWdkbjlManY0?oc=5",
 "urls": []
 },
 "30e4d04102ce": {
@@ -972,7 +975,7 @@
 "srcs": [
 "Benzinga"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798795101.0,
 "tgtext": "",
 "title": "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: \u2018I\u2019m Buying More\u2019",
@@ -1689,7 +1692,7 @@
 "srcs": [
 "NDTV Profit"
 ],
-"t": 1798803755.6341007,
+"t": 1798804064.7541845,
 "t0": 1798789373.0,
 "tgtext": "",
 "title": "British Police Seize Record $408 Million Haul Of Cryptocurrency",
@@ -2245,7 +2248,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -2316,7 +2319,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798786108.0,
 "tgtext": "Hyperliquid 2026 Recap: Users Grow to 3.7M, Peak Open Interest Hits $18B\n\nHyperliquid released its 2026 year-end data, reporting that its user base grew from 1.4M in 2025 to 3.7M. Open interest peaked at $18B, up from $16B in 2025. HIP-3 open interest increased from $280M to $4.7B, while stablecoin TVL peaked at $7.7B, compared with $6B a year earlier. Borrowing through portfolio margin and HyperCore borrow/lend services peaked at $500M. Additionally, hundreds of teams integrated with the platform through Builder Codes, including Trust Wallet and Coinbase Wallet. \u2014 link",
 "title": "Hyperliquid 2026 Recap: Users Grow to 3.7M, Peak Open Interest Hits $18B",
@@ -2541,7 +2544,7 @@
 "Crypto News",
 "Pluang"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798794447.0,
 "tgtext": "",
 "title": "Can PEPE Reach $0.00001 if Wall Street Gets Its First Meme Coin ETF?",
@@ -3016,7 +3019,7 @@
 "srcs": [
 "Coinpaper"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798795947.0,
 "tgtext": "",
 "title": "Litecoin Price Prediction: Canary's ETF More Than Doubles Its Holdings as LTC Falls Below $40",
@@ -3041,6 +3044,19 @@
 "urls": [
 "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
+},
+"dd8fb83be54a": {
+"coin": "bitcoin",
+"src": "The Defiant",
+"srcs": [
+"The Defiant"
+],
+"t": 1798804064.7541845,
+"t0": 1798788636.0,
+"tgtext": "",
+"title": "Coinbase\u2019s Bitcoin Discount Wasn\u2019t Unbroken at Daily Opens",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmhmMlNQdWJ0ZmtrcnBSUzRFcXdVQWxLSURucy05QnpNS1JCY1JaTmVyUDE0anFiNjlPc3NOOW9tY2taVmFpaHlheXZsVnZ4R21Vc0szRHQ1dW5SREFpS2FrZDJ3eXdWb1kyeWJKcHZ3NmdSck5OREVkTGQwd29FdDhiQTlnVnkwZU5CUXlPZVNDUWVUcG04eQ?oc=5",
+"urls": []
 },
 "ddc01d511873": {
 "coin": "bitcoin",
@@ -3392,7 +3408,7 @@
 "srcs": [
 "Watcher.Guru"
 ],
-"t": 1798803755.6341007,
+"t": 1798804370.2511175,
 "t0": 1798790328.0,
 "tgtext": "JUST IN: \ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.\n\n@WatcherGuru",
 "title": "\ud83c\udde8\ud83c\uddf3 China unveils new AI bill, allowing it to retaliate against \"discriminatory\" foreign restrictions.",
@@ -3670,28 +3686,28 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
+"03f5c57a1718": 0.056,
 "04f7acc75bd6": 0.292,
 "0eeaa09ef7d7": 0.838,
 "1dc7094b571d": 0.068,
 "1e773b024e61": 0.026,
-"24275b273182": 0.934,
+"24275b273182": 0.962,
 "2564255b1f2a": 0.063,
 "27837029939e": 0.053,
-"2dfe6d18460e": 0.045,
+"2dfe6d18460e": 0.112,
 "37b0a420067c": 0.041,
 "3fa920878cd0": 0.065,
 "434321227ad6": 0.116,
 "461d3039ac51": 0.07,
 "507823a964a9": 0.088,
-"65ed3f4dbb1a": 0.056,
 "6c869debf161": 0.038,
 "6f80fa99189f": 0.015,
 "7366efd51c4d": 0.062,
-"763c62928122": 0.138,
-"8bfcc7eb1bb4": 0.017,
+"763c62928122": 0.079,
+"8bfcc7eb1bb4": 0.021,
 "9bcdff3dfb2c": 0.03,
 "9fa5729c4d4a": 0.192,
-"a61262709d6e": 0.233,
+"a61262709d6e": 0.277,
 "a72c4c3bc901": 0.045,
 "b13d21491464": 0.208,
 "c8263f0f1954": 0.035,
@@ -4783,64 +4799,64 @@
 "top": [
 [
 "24275b273182",
-84,
-190,
-8
+83,
+200,
+9
 ],
 [
 "0eeaa09ef7d7",
-73,
-251,
+72,
+261,
 4
 ],
 [
 "04f7acc75bd6",
 48,
-90,
+101,
 3
 ],
 [
-"f0a34aa9725f",
-5,
-224,
+"a61262709d6e",
+9,
+304,
 1
 ],
 [
-"a61262709d6e",
-10,
-294,
+"f0a34aa9725f",
+3,
+234,
 1
 ],
 [
 "d8d46cc9dbfe",
 24,
-130,
+140,
 1
 ],
 [
 "b13d21491464",
 44,
-155,
+165,
 3
 ],
 [
 "9fa5729c4d4a",
-24,
-186,
-1
-],
-[
-"763c62928122",
-21,
-240,
+22,
+196,
 1
 ],
 [
 "434321227ad6",
 10,
-144,
+154,
 1
+],
+[
+"2dfe6d18460e",
+29,
+226,
+2
 ]
 ],
-"top_at": 1798803755.6341007
+"top_at": 1798804370.2511175
 }
