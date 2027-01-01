@@ -164,7 +164,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798826483.0,
 "tgtext": "\ud83d\udea8 BIG: Strategy ate more $BTC in 2026 than miners could make. 182,500 coins.\n\nAverage cost is $75,340. Bitcoin is around $49,000. Ouch.\n\nNews | Markets | YouTube",
 "title": "BIG: Strategy ate more BTC in 2026 than miners could make. 182,500 coins.",
@@ -394,7 +394,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798837511.0,
 "tgtext": "\ud83d\udea8 TODAY: Hackers didn't take Christmas off. PeckShield counted 86 major crypto hacks in December, the most of any month in 2026.\n\n$206 million gone. Coinbase took the biggest hit, on Christmas Day.\n\nNews | Markets | YouTube",
 "title": "TODAY: Hackers didn't take Christmas off. PeckShield counted 86 major crypto hacks in December, the most of any month in 2026.",
@@ -495,7 +495,7 @@
 "Watcher.Guru",
 "shattered.io"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798838542.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.\n\nOver $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.",
@@ -551,7 +551,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798840948.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: US debt is now $40.9 trillion. The legal limit is $41.1 trillion.\n\nWashington is running out of room again.\n\nBitcoin's limit is still 21 million.\n\nNews | Markets | YouTube",
 "title": "US debt is now $40.9 trillion. The legal limit is $41.1 trillion.",
@@ -1324,7 +1324,7 @@
 "TOKENPOST",
 "www.tokenpost.com"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798838568.0,
 "tgtext": "",
 "title": "Ether Long Positions Suffer $13.97 Million in Hourly Liquidations",
@@ -2027,7 +2027,7 @@
 "srcs": [
 "Yahoo Finance"
 ],
-"t": 1798840870.5110955,
+"t": 1798842100.7847402,
 "t0": 1798838295.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crucial service after third-party security incident",
@@ -2167,20 +2167,6 @@
 "urls": [
 "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572"
 ]
-},
-"9569c5d01cbc": {
-"coin": "ethereum",
-"src": "Wu Blockchain",
-"srcs": [
-"Watcher.Guru",
-"Wu Blockchain"
-],
-"t": 1798669134.939731,
-"t0": 1798647637.0,
-"tgtext": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum\u2019s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction. \u2014 link\nJUST IN: Vitalik Buterin says proposal to protect Ethereum accounts from quantum and AI threats has been \"very significantly updated.\"\n\n@WatcherGuru",
-"title": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility",
-"url": "https://t.me/wublockchainenglish/27318",
-"urls": []
 },
 "98af663cb4e1": {
 "coin": "bitcoin",
@@ -2350,7 +2336,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798833699.0,
 "tgtext": "\ud83c\uddec\ud83c\uddf7 REGULATION: Happy New Year from the Greek taxman. Crypto gains are now taxed at 10%.\n\nCash out and you pay. Swap one coin for another and you don't.\n\nNews | Markets | YouTube",
 "title": "REGULATION: Happy New Year from the Greek taxman. Crypto gains are now taxed at 10%.",
@@ -2973,6 +2959,20 @@
 "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"ce86fb6d515b": {
+"coin": "bitcoin",
+"src": "Superpower Daily",
+"srcs": [
+"Superpower Daily",
+"The Defiant"
+],
+"t": 1798842100.7847402,
+"t0": 1798821966.0,
+"tgtext": "",
+"title": "Bitcoin mining difficulty falls year over year for the first time as miners shift to AI",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWRxQ3Y4OWFlV3o1RV9wNnU3dWlRX1p1OTN6cVdBQnAwcVVsQTVuV3NPSUxKWlJvWU9uQ0ZWZkFKU2tGaGlMZjh1QWZnQmdURmM5ZDFkcHdONGJ2bExEcjAwM0ZBVXgtM3hhZ1ZMc3JyRVkxTlBjSmc5WG9kVjVBUVYxS2YzTTJxUm5JT3oxUDNkT2VGLWtaMkJ5NHJmT3Q1V1Z3ZXBIOWY1UmxpNTh3RURrMkVZZ21HS2xhb21n?oc=5",
+"urls": []
+},
 "cfab18b5e2db": {
 "coin": "",
 "src": "NewsBreak: Local News & Alerts",
@@ -3010,7 +3010,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798826462.0,
 "tgtext": "",
 "title": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
@@ -3370,7 +3370,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798841485.6673331,
+"t": 1798842100.7847402,
 "t0": 1798830127.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: Uncle Sam wants to keep $8.06 million in seized crypto.\n\nThe bag: 2.6 million $XRP, 66.65 $BTC and 513,900 $USDT. Most of it was seized through Binance.\n\nNothing is final yet. Claimants have 60 days to speak up.\n\nNews | Markets | YouTube",
 "title": "Uncle Sam wants to keep $8.06 million in seized crypto.",
@@ -3600,19 +3600,17 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"032712353022": 0.033,
 "0af0d00fb850": 0.058,
 "0cec38e797ff": 0.224,
 "16706363fc92": 0.025,
 "1d9312cd89f2": 0.279,
 "232f4b1e1b94": 0.012,
 "249f87d68ff0": 0.852,
-"27b21120aa6d": 0.584,
+"27b21120aa6d": 0.514,
 "33381c8cc5f7": 0.047,
 "393e094bc412": 0.029,
 "3fb9af556b7f": 0.064,
 "49f3581e930b": 0.006,
-"4ce0a03cd28b": 0.15,
 "54155ea79b03": 0.155,
 "62de8dc0a997": 0.026,
 "6a584c1385a2": 0.009,
@@ -3620,14 +3618,16 @@
 "8917d858fbc2": 0.043,
 "8ba6990a5630": 0.1,
 "8dc99d93739f": 0.011,
+"98a08d429182": 0.019,
+"99ee9fa29bfb": 0.038,
 "a4dab7d7ed99": 0.354,
 "a88d38fa1c79": 0.014,
-"a9ee00cbd896": 0.012,
 "b1358bf1a886": 0.058,
 "b4fc9f487b25": 0.016,
 "c53b807108e5": 0.038,
 "c7eee476fe62": 0.017,
 "c8263f0f1954": 0.049,
+"ce86fb6d515b": 0.19,
 "cf3134a541f4": 0.039,
 "cf9fdf484727": 0.014,
 "d1dd238eaa1f": 0.123,
@@ -3636,10 +3636,10 @@
 "ddcb118165e0": 0.021,
 "de34056e34c0": 0.09,
 "ea27a3e7ee3b": 0.015,
-"eee0a3091ef6": 0.104,
+"eee0a3091ef6": 0.025,
 "f062d03d09b6": 0.036,
 "f44e00678a9d": 0.147,
-"faedf9ae8d9b": 0.017
+"faedf9ae8d9b": 0.022
 },
 "sent": [
 {
@@ -4637,63 +4637,63 @@
 [
 "249f87d68ff0",
 46,
-49,
+59,
 2
 ],
 [
 "27b21120aa6d",
 10,
-9,
+19,
 1
 ],
 [
 "a4dab7d7ed99",
 10,
-130,
+140,
 1
 ],
 [
 "1d9312cd89f2",
 10,
-66,
+76,
 1
 ],
 [
 "0cec38e797ff",
-11,
-250,
+10,
+260,
 1
+],
+[
+"ce86fb6d515b",
+10,
+336,
+2
 ],
 [
 "54155ea79b03",
 49,
-49,
+59,
 2
 ],
 [
-"4ce0a03cd28b",
-27,
-357,
-4
-],
-[
 "f44e00678a9d",
-15,
-189,
+14,
+200,
 1
 ],
 [
 "d1dd238eaa1f",
-11,
-250,
+10,
+261,
 1
 ],
 [
-"eee0a3091ef6",
+"8ba6990a5630",
 40,
-190,
+63,
 1
 ]
 ],
-"top_at": 1798841485.6673331
+"top_at": 1798842100.7847402
 }
