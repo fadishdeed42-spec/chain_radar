@@ -5,9 +5,6 @@
 },
 "init": true,
 "log": [
-1798710946.4992018,
-1798713089.9028153,
-1798723499.8450139,
 1798725943.6091852,
 1798747579.5982778,
 1798751500.4725966,
@@ -16,7 +13,8 @@
 1798779530.2083008,
 1798793612.220109,
 1798795148.4593153,
-1798797326.60251
+1798797326.60251,
+1798812084.1206694
 ],
 "menu": {
 "0345ad220a65": {
@@ -241,17 +239,21 @@
 "urls": []
 },
 "10ac4ca5dfc3": {
-"coin": "ethereum",
+"coin": "bitcoin",
 "src": "Wu Blockchain",
 "srcs": [
+"Cointelegraph",
+"TradingView",
 "Wu Blockchain"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798809237.0,
-"tgtext": "Ethereum Spot ETFs Record $19.43M in Net Outflows on December 31\n\nAccording to SoSoValue, Ethereum spot ETFs recorded total net outflows of $19.43 million on December 31 (ET). As of press time, their total net assets stood at $7.927 billion, accounting for 4.08% of Ethereum\u2019s market capitalization, with cumulative net inflows of $10.582 billion. \u2014 link",
-"title": "Ethereum Spot ETFs Record $19.43M in Net Outflows on December 31",
+"tgtext": "Bitcoin spot ETFs recorded total net outflows of $32.34 million on December 31 (ET)\n\nAccording to SoSoValue, on December 31 (ET), Bitcoin spot ETFs recorded total net outflows of $32.34 million, while Ethereum spot ETFs recorded total net outflows of $19.43 million. \u2014 link",
+"title": "Bitcoin spot ETFs recorded total net outflows of $32.34 million on December 31 (ET)",
 "url": "https://t.me/wublockchainenglish/27335",
-"urls": []
+"urls": [
+"https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+]
 },
 "12af8a347a37": {
 "coin": "",
@@ -452,7 +454,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798807722.0,
 "tgtext": "WuBlockchain 2026 Top 10 News\n\nBinance Suffers the Largest Crypto Hack on Record, Bitcoin Falls Nearly 68% From Its ATH, AI and Quantum Threats Accelerate Post-Quantum Migration, Strategy Makes Its First Large-Scale Bitcoin Sale to Fund Dividends, and the U.S. CLARITY Act Stalls in the Senate. For the full 2026 year-end roundup, subscribe to our Substack: \u2014 link",
 "title": "WuBlockchain 2026 Top 10 News",
@@ -482,7 +484,7 @@
 "Crypto Briefing",
 "Crypto News"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798792363.0,
 "tgtext": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8\n\nhttps://arkm.com/explorer/address/0xF12f96d0F31614b8Da5853D8Ab8Bf80B2B8d6436\nhttps://arkm.com/explorer/address/0x04dEa25b8661F1e88b769CF75BD3d33e776D811D\nRelay Protocol Pauses Services Across All Chains Following Suspected $10.9M Exploit\n\nOn-chain investigator ZachXBT flagged a suspected exploit targeting Relay Protocol across multiple EVM-compatible networks, with potential losses of approximately $10.9 million. Relay has temporarily paused services across all supported chains and is investigating the incident, with no confirmed timeline for service restoration. Relay stated that no user funds are at risk. Meanwhile, GMGN said it is reviewing wallet approvals associated with Relay and that users who have never exported their private keys and remain within GMGN's security framework do not need to take any action.\n\nMinara AI has temporarily suspended spot trading following Relay Protocol\u2019s security incident. The platform stated that user funds remain safe in Privy wallets and that every transaction requires the user's private key signature.\n\nBinance Wallet has suspended cross-chain routes provided by Relay Protocol and blacklisted affected contracts to prevent new approvals. Its investigation found that the lost funds were held in Relay\u2019s custodial contracts, with no asset losses identified among Binance Wallet\u2019s cross-chain bridge users. Users who previously approved Relay are advised to review and revoke relevant approvals.\n\nAccording to PeckShield, the approximately $10.9 million stolen from cross-chain protocol Relay Protocol has been swapped for 6,662.8 ETH ($10.77 million) and is currently held in two attacker-linked addr",
 "title": "According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.\ud83d\udea8",
@@ -880,6 +882,21 @@
 "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbm5LS0d1VzNBSWNSX0k5R21QNmJDM2RPeFlGeERWTm9wc19INHZabDBYLU5KTDJFTkYtRkpGdm1WU0dnNk1fenhlRm1tMEJuUkE0UEZDc0d5Mm5hTkZDWklINFFCZVdBbEQzMkJ1dE9iTWNOWXQ2Sm5qLUFOTmt2b3l6RUhFa25TMUt6R1c3UlR0M0pRcko5VEdoVWpwNzJQQlVKYzJyOGpkUWRWcmFWcC1SUERhZkJoQkZuX3NhMWloeHRNT3Z6ak02Z1EwWTR0UUxtSzFJMFdzMXNxZjlhVHpnVnQ2aFRLNktYSTZ5SnNGd2tkT25pYzlfTGctZw?oc=5",
 "urls": []
 },
+"40f844dec409": {
+"coin": "",
+"src": "The Week",
+"srcs": [
+"The Economic Times",
+"The Hindu",
+"The Week"
+],
+"t": 1798812389.044817,
+"t0": 1798798899.0,
+"tgtext": "",
+"title": "Bank of Maharashtra fraud: Accused woman had Chinese link; exchanged crypto for account details",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSnhrb0JaRVd2RmRoUHpBSUVlR3Joektnak5aRVp2ZkgyNVhDY0stR3lZdEMyLWg3emdjZklVdWZzNG5IZ2VsbmFYTUtwSC0zRmdZbjdHX2NWOW40SmVrVVRoOElFZWZCQ1ZWWHdqUWdEUHpNeU1SaGJYbFZXaWJlNXFYQWwzYkRTS2phTjBHNzJPdFNUTW9OLWVWMnpvSGo3SmlmVXRNM2x2d1UtNG0wQVZRSTlwZmNlaVhCNW15TnNFZXZlUm9Pdm9oUFo3OTZEWmRyR0I3b2VZVjVoN3Zz0gHkAUFVX3lxTE0zeTkwQUZTbFZydjdOUFlJcXdkemhtczRxQTZtSVl1N1VUMlNaSVZTSF9KSkVDVVBWTHRVQ0ZicndSaFN4NFNsRUd0cThVSlJMOXBYd2U3YkEyZGVFWG5QaThQaHIzX3RUdlJwZmNuSE1hQzdhTFpBelFmcHF1YmVVdDBUR0cxNWpsZGNqZE5kdGdIaG5Kb1V3RzQ1WjdidGJEcW52dnBrVlZFWjNKeURXZVFHWlJVWHU0cW02M3JjMU1HYkdrSGVEdnlnMC1jeDNRRkNZVExZZDhmd08wd3pMZkpFQg?oc=5",
+"urls": []
+},
 "41205a5a0073": {
 "coin": "ethereum",
 "src": "The Block",
@@ -1243,7 +1260,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798804999.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 ETF FLOWS: US spot ETF net flows in 2026:\n\nBTC: -$7.36B\nETH: -$1.75B\nSOL: +$624.16M\nXRP: +$591M\n\nNews | Markets | YouTube",
 "title": "ETF FLOWS: US spot ETF net flows in 2026:",
@@ -1960,7 +1977,7 @@
 "srcs": [
 "Forbes"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798806618.0,
 "tgtext": "",
 "title": "It Will \u2018Destroy Our Wealth\u2019\u2014Trump Issues Serious $16.1 Trillion Fed Warning As Traders Brace For A 2027 Bitcoin Price Earthquake",
@@ -2054,7 +2071,7 @@
 "srcs": [
 "Reuters"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798804465.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2221,7 +2238,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798792584.0,
 "tgtext": "\ud83c\uddec\ud83c\udded NEW: Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately. \n\nNews | Markets | YouTube",
 "title": "Ghana\u2019s SEC and central bank issue new crypto guidelines covering licensing, capital requirements and customer asset protection, effective immediately.",
@@ -3085,7 +3102,7 @@
 "Substack",
 "logos-pres"
 ],
-"t": 1798811747.7198157,
+"t": 1798812389.044817,
 "t0": 1798796248.0,
 "tgtext": "",
 "title": "WuBlockchain 2026 Top 10 News: Largest Crypto Hack on Record, Strategy's First Large-Scale Bitcoin Sale, AI and Quantum Threats, etc",
@@ -3222,6 +3239,21 @@
 "urls": [
 "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
 ]
+},
+"eba7a3deb1d4": {
+"coin": "bitcoin",
+"src": "www.tokenpost.com",
+"srcs": [
+"BigGo Finance",
+"Crypto News",
+"www.tokenpost.com"
+],
+"t": 1798812389.044817,
+"t0": 1798809900.0,
+"tgtext": "",
+"title": "Bitcoin Liquidation Map Tracks Pressure Below $48,000 and Above $51,000",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Bc05NVlVTVzJSVEVBU09uZkI4SmFEclAtaUF2TGdTWTlkSG1uRkQ3LXpIMHVxd1Y0d284REVRWmR3bDJjSUx0X2VxSEI2WHFrVWt5LUFKTEdrUQ?oc=5",
+"urls": []
 },
 "ec732e8ab91e": {
 "coin": "bitcoin",
@@ -3466,6 +3498,19 @@
 "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ]
 },
+"fd00aab7d9c6": {
+"coin": "near",
+"src": "TOKENPOST",
+"srcs": [
+"TOKENPOST"
+],
+"t": 1798812084.1206694,
+"t0": 1798803402.0,
+"tgtext": "",
+"title": "NEAR Protocol Records $130,000 in Short Liquidations in One Hour",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TXzhvR0ROUTZzNGlrS2VkSjlqSHI0dnREYVBqM284MlRLME5Tc2VyN1F2V2RoVnowTHVrSnA4OERPYko1QlNfd3g1MDZMWFNvYmtwWUt3TXZWUQ?oc=5",
+"urls": []
+},
 "fd2b300f53b3": {
 "coin": "ethereum",
 "src": "The Block",
@@ -3550,9 +3595,8 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"03f5c57a1718": 0.091,
-"04f7acc75bd6": 0.409,
-"10ac4ca5dfc3": 0.543,
+"03f5c57a1718": 0.05,
+"10ac4ca5dfc3": 0.887,
 "1bfe1fe915ef": 0.05,
 "1dc7094b571d": 0.11,
 "21d30b9dec0a": 0.504,
@@ -3561,105 +3605,38 @@
 "2564255b1f2a": 0.101,
 "27837029939e": 0.086,
 "34c064e4a902": 0.133,
-"37b0a420067c": 0.068,
-"3fa920878cd0": 0.237,
-"4d85717fa44c": 0.2,
-"507823a964a9": 0.08,
+"368c0fa829d8": 0.12,
+"37b0a420067c": 0.162,
+"3e046714a7a8": 0.075,
+"40f844dec409": 0.623,
+"507823a964a9": 0.099,
 "54fe8066af98": 0.3,
 "59f8a943c3ae": 0.034,
 "5eee02155d17": 0.069,
+"7366efd51c4d": 0.124,
 "78f7a83e386d": 0.126,
-"86f4ff0df84c": 0.141,
+"7ee977a59828": 0.113,
+"82a10964ddb4": 0.104,
 "8a3ece519b97": 0.289,
 "8ff1f6a45e0d": 0.482,
 "9a1eedddfada": 0.153,
 "9b0c001e054d": 0.123,
-"9bcdff3dfb2c": 0.068,
 "9bedce7d00ab": 0.032,
 "9e3052128c2a": 0.041,
 "aa06faeab4f4": 0.077,
 "aadd3265045e": 0.109,
-"ace00271d1c6": 0.179,
-"b13d21491464": 0.088,
+"b13d21491464": 0.205,
 "b371b310fc8a": 0.032,
 "b95d838b82e0": 0.088,
 "bee19415ccb6": 0.053,
-"c230269edbc0": 0.153,
 "d00a38575e53": 0.026,
 "d8d46cc9dbfe": 0.195,
 "da32e7cc798a": 0.077,
 "e2303d6af774": 0.412,
+"eba7a3deb1d4": 0.726,
 "fd00aab7d9c6": 0.165
 },
 "sent": [
-{
-"e": [
-"bittensor"
-],
-"k": [],
-"t": 1798625214.7326415,
-"u": [
-"https://t.me/lookonchainchannel/11832"
-],
-"w": [
-"bittensor",
-"really",
-"smart"
-]
-},
-{
-"e": [
-"binance",
-"gold",
-"perpetuals",
-"stock",
-"surpasses",
-"trading",
-"trillion",
-"volume"
-],
-"k": [],
-"t": 1798634549.8397965,
-"u": [
-"https://t.me/wublockchainenglish/27316"
-],
-"w": [
-"2026",
-"binance",
-"gold",
-"perpetuals",
-"stock",
-"surpasses",
-"trading",
-"trillion",
-"volume"
-]
-},
-{
-"e": [
-"abraxas",
-"binance",
-"capital",
-"kraken"
-],
-"k": [],
-"t": 1798639182.7250016,
-"u": [
-"https://t.me/lookonchainchannel/11835"
-],
-"w": [
-"$142m",
-"919",
-"abraxas",
-"ago",
-"binance",
-"btc",
-"capital",
-"hours",
-"kraken",
-"withdrew"
-]
-},
 {
 "e": [
 "smart"
@@ -4665,6 +4642,33 @@
 "street",
 "wall"
 ]
+},
+{
+"e": [
+"december"
+],
+"k": [
+"etf",
+"record"
+],
+"t": 1798812084.1206694,
+"u": [
+"https://t.me/wublockchainenglish/27335",
+"https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://news.google.com/rss/articles/CBMizgFBVV95cUxQTERqT2dUTkdVdG42cThtNm5pSDhLcG0welA1dVV2RmtIcUpqc0hYVDNWaW1wTHdKUlFIMU1yNFlaa2s4WnVidktTTng4dmZwcWJzTnlCVTI2ZmtVT0ZGbW1ROEhwaWs3ZExnVTZuNFJDX2ZZOTUyRE1vSnJxZTNrSlJOajdTQXNRbWdiWGRySmRqVEpTMTdDaEIzYndya0U4eVhIY1Rfc0xGQXV1VWhzR0VPUlR5Mm1iMExjYVM3RS1vTXdmcmZYN0pPU1h5dw?oc=5"
+],
+"w": [
+"$32",
+"bitcoin",
+"december",
+"etfs",
+"million",
+"net",
+"outflows",
+"recorded",
+"spot",
+"total"
+]
 }
 ],
 "stories": {},
@@ -4672,64 +4676,64 @@
 "top": [
 [
 "24275b273182",
-66,
-323,
-12
-],
-[
-"f0a34aa9725f",
-0,
-357,
-1
+65,
+334,
+13
 ],
 [
 "10ac4ca5dfc3",
-28,
-42,
-1
+59,
+53,
+3
+],
+[
+"eba7a3deb1d4",
+67,
+41,
+3
+],
+[
+"40f844dec409",
+43,
+225,
+3
 ],
 [
 "9fa5729c4d4a",
-6,
-319,
+4,
+330,
 1
 ],
 [
 "21d30b9dec0a",
 10,
-67,
+78,
 1
 ],
 [
 "8ff1f6a45e0d",
 40,
-121,
+132,
 1
 ],
 [
 "e2303d6af774",
-55,
-258,
+54,
+269,
 2
-],
-[
-"04f7acc75bd6",
-43,
-224,
-3
 ],
 [
 "54fe8066af98",
 24,
-112,
+123,
 1
 ],
 [
 "8a3ece519b97",
 32,
-85,
+96,
 1
 ]
 ],
-"top_at": 1798811747.7198157
+"top_at": 1798812389.044817
 }
