@@ -5,9 +5,6 @@
 },
 "init": true,
 "log": [
-1798769619.8765926,
-1798772516.8373923,
-1798779530.2083008,
 1798793612.220109,
 1798795148.4593153,
 1798797326.60251,
@@ -18,7 +15,8 @@
 1798838720.5355334,
 1798841180.1325479,
 1798851013.0680935,
-1798852857.9961784
+1798852857.9961784,
+1798871290.1649272
 ],
 "menu": {
 "0345ad220a65": {
@@ -701,23 +699,6 @@
 "url": "https://t.me/WatcherGuru/17020",
 "urls": []
 },
-"363e7ceb4314": {
-"coin": "bitcoin",
-"src": "Pluang",
-"srcs": [
-"BeritaJejaring.co.id",
-"Demokratis.co.id",
-"Pluang",
-"TOKENPOST",
-"bloomingbit"
-],
-"t": 1798698479.6201,
-"t0": 1798677060.0,
-"tgtext": "",
-"title": "Bitcoin saw $2.74 million in long liquidations and $550,000 in short liquidations over one hour.",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjl4Xy1oYnZHRjYyNHRESXBpUXpWd3B5U0cyZzdTSE4zbTNIdUpSR1dyelNWZ0x6aVZndXpac0NRWkdYS0MwbmtFdmd4OVc5d2FKOWlYM1NhMXU1YlpPc015OHlZdG5NMXNjMy0xRllwZWowWHpiZDFfbk0zb0FRUlhNTzhGNEJaWDd5TXllT0w3d3FD?oc=5",
-"urls": []
-},
 "368c0fa829d8": {
 "coin": "",
 "src": "Dimsum Daily",
@@ -867,6 +848,19 @@
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NVI4LUN6b1lFMjJSVmdYNVBzR3diTjRfeUlQOXlfNnZpRG1sSUFqNGp6YzRJSnZVYWpESVRNV0RJZWdvczh0NEFjZlhJSFlNOXRCS0FHQWRPQQ?oc=5",
 "urls": []
 },
+"3f9b734653cf": {
+"coin": "",
+"src": "Cointelegraph",
+"srcs": [
+"Cointelegraph"
+],
+"t": 1798871594.2019598,
+"t0": 1798870983.0,
+"tgtext": "\ud83d\udea8 BREAKING: The Iran war is spreading across the Gulf. Saudi Arabia says it shot down five ballistic missiles fired from Iran.\n\nThe UAE and Kuwait are also responding to attacks.\n\n$BTC has already dropped as low as $46,346.\n\nNews | Markets | YouTube",
+"title": "The Iran war is spreading across the Gulf. Saudi Arabia says it shot down five ballistic missiles fired from Iran.",
+"url": "https://t.me/cointelegraph/74227",
+"urls": []
+},
 "3fa920878cd0": {
 "coin": "",
 "src": "Newsfirst",
@@ -930,7 +924,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798865564.0,
 "tgtext": "Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027\n\nFranklin Templeton released 14 crypto predictions for 2027, including that AI could confirm the identity of Bitcoin creator Satoshi Nakamoto. The asset manager also expects Bitcoin to introduce optional quantum-resistant addresses, with more than 1 million BTC moving to them, and predicts the community will reach a consensus on how to handle Satoshi\u2019s holdings without a fork.\n\nFranklin Templeton expects assets in tokenized money market funds to exceed $50 billion and an AI agent to launch a token with a $10 billion fully diluted valuation. It also predicts that cybersecurity will attract more venture capital globally than any other sector, while at least 12 token projects once valued above $1 billion will shut down, merge, or convert to equity. The firm expects bank capital reforms to pave the way for crypto lending and spot trading by banks. It also predicts that a blockchain will rank among the world\u2019s top five payment settlement networks or top three equity settlement networks. \u2014 link",
 "title": "Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027",
@@ -1476,7 +1470,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798852695.0,
 "tgtext": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago.\n\nOver the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M).\n\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
 "title": "Whale t1MYTM keeps accumulating ZEC, withdrawing another 4,920 ZEC ($5.11M) from Gate 6 hours ago.",
@@ -1750,7 +1744,7 @@
 "Bitcoin Magazine",
 "CoinDesk"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798855011.0,
 "tgtext": "",
 "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
@@ -1914,11 +1908,24 @@
 "Coinfomania",
 "TOKENPOST"
 ],
-"t": 1798870679.32438,
+"t": 1798871594.2019598,
 "t0": 1798852560.0,
 "tgtext": "",
 "title": "Bitcoin Liquidation Map Shows Long-Side Intensity Below $45,000",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UdUYtdjZHbmJyYWZ6RGYzLTJZVGZsUWJKNFY5aTFlWlVQcUFxbFhUNjNpNGx5YUxPV3JvaElGaGxidURBbWVTVDZTenN3NUxvWG9qdXlFSmFEUQ?oc=5",
+"urls": []
+},
+"86fa69b22ff9": {
+"coin": "",
+"src": "The Crypto Times",
+"srcs": [
+"The Crypto Times"
+],
+"t": 1798871290.1649272,
+"t0": 1798870851.0,
+"tgtext": "",
+"title": "15.6 Million SAND Pulled From Base Contract Linked to August Bridge Exploit",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTURHZTJjRnNfQUd6RV95LUFxTVFGZmZUWUdzU1VxU1lFclBDRDhKRzFsVmZDY3RseXVvRWs3dG50THdyUjM1VFB6UGs2cWg0UzVTck9uR0NYVHEwbHB0QkVfOGhNajFmUkd4azZSdXF3ZDNoYm1fSmloNjFWa3I0a0U2X29mSUVMYk9hUlBXRGg0bHVtb0lNVjQyWk1vZEl2VHp3cTNMaWpiWnFuZk85M2czWXA?oc=5",
 "urls": []
 },
 "88c87f37e212": {
@@ -2097,7 +2104,7 @@
 "srcs": [
 "TOKENPOST"
 ],
-"t": 1798870983.3066142,
+"t": 1798871290.1649272,
 "t0": 1798862520.0,
 "tgtext": "",
 "title": "Bitcoin Liquidation Map Shows Long-Side Intensity Below $45,000",
@@ -2175,7 +2182,7 @@
 "srcs": [
 "MarketWatch"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798851420.0,
 "tgtext": "",
 "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
@@ -2672,7 +2679,7 @@
 "srcs": [
 "The Straits Times"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798851600.0,
 "tgtext": "",
 "title": "Binance Wallet suspends crypto relay services after security incident",
@@ -2712,7 +2719,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798850807.0,
 "tgtext": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M).\n\nHe has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000.\n\nhttps://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs\nThe market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
 "title": "The market drop wiped out whale 0x840a's long on 295.69 BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.",
@@ -2846,7 +2853,7 @@
 "srcs": [
 "Newsfirst"
 ],
-"t": 1798870679.32438,
+"t": 1798871594.2019598,
 "t0": 1798862820.0,
 "tgtext": "",
 "title": "Two Arrested, Over Kohuwala Homicide",
@@ -3120,7 +3127,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798870983.3066142,
+"t": 1798871594.2019598,
 "t0": 1798863365.0,
 "tgtext": "Highlight Clip: Nic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?\n\nNic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?\n\nCastle Island Ventures founding partner Nic Carter said in a December 7 interview with threadguy that his attempt to document Bitcoin community members' positions on quantum risks upset some developers. He explained that many prefer to stay behind the scenes and avoid public scrutiny because they can face pressure or even lawsuits, citing Craig Wright's legal actions against Bitcoin developers. Carter said he reviewed posts on Reddit and Twitter and contacted individuals by email. Some asked to be excluded from his list, claiming they had retired from Bitcoin involvement, yet he later found them still discussing Bitcoin-related issues on social media. \u2014 link",
 "title": "Highlight Clip: Nic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?",
@@ -3228,11 +3235,11 @@
 "TOKENPOST",
 "www.tokenpost.com"
 ],
-"t": 1798870983.3066142,
+"t": 1798871290.1649272,
 "t0": 1798849740.0,
 "tgtext": "",
-"title": "Bitcoin Falls Below $47,000 as Long Liquidations Reach $229 Million",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93SEMwZGRzSFVmbnNtV0pwZGgwSXFMM1NRaGJvZW5mYkRtbXRRX0U5WVd0UmNfb0Z4ZHBnSTE4Tm10LUpsZTYxY0RIWFd3S0RuSWZGdTU0UnhWZw?oc=5",
+"title": "Bitcoin Whale Loses $571,000 as $14 Million Long Is Liquidated",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FU0RMSUQ3SHd1WmdpNlc3bXpyYzVFeWp0NDZCV1NUbEl2LURxQXVHYlVDQTNTelJWRlFWN2taWnVXejUzazJMRkNDUmVmaHdKOXUwSm5ONVRudw?oc=5",
 "urls": []
 },
 "eee0a3091ef6": {
@@ -3520,10 +3527,12 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"1567ad6404bf": 0.033,
+"1567ad6404bf": 0.083,
 "2a432c35449f": 0.018,
 "32d80300baf2": 0.063,
+"3f9b734653cf": 0.644,
 "413a068edf80": 0.534,
+"46145ab7d78d": 0.054,
 "4de871981f7f": 0.05,
 "582b35341890": 0.056,
 "5ee3c606dc95": 0.073,
@@ -3532,9 +3541,8 @@
 "6f949a3aecfb": 0.092,
 "77213093da67": 0.043,
 "7b15d04c8e05": 0.252,
+"852b0a9a6a4a": 0.14,
 "86b4b7c155e1": 0.015,
-"9240608c3c2e": 0.096,
-"92620c82ae22": 0.134,
 "9bf00d6a5837": 0.112,
 "9cdb33cc7f3f": 0.023,
 "a865a60dc7cb": 0.075,
@@ -3542,11 +3550,8 @@
 "be76a803738b": 0.202,
 "c1f22dbb0da4": 0.957,
 "cf8b05475c28": 0.098,
-"d03e17a2fb73": 0.038,
 "dbc7272b5263": 0.043,
 "e7e822947095": 0.139,
-"eb09a0285464": 0.107,
-"ecb518f368d3": 0.135,
 "eead439b4718": 0.041,
 "fd85d1013629": 0.046
 },
@@ -4470,6 +4475,33 @@
 "streak",
 "today"
 ]
+},
+{
+"e": [
+"arabia",
+"gulf",
+"iran",
+"saudi"
+],
+"k": [],
+"t": 1798871290.1649272,
+"u": [
+"https://t.me/cointelegraph/74227"
+],
+"w": [
+"across",
+"arabia",
+"ballistic",
+"fired",
+"five",
+"gulf",
+"iran",
+"missiles",
+"saudi",
+"shot",
+"spreading",
+"war"
+]
 }
 ],
 "stories": {},
@@ -4477,64 +4509,64 @@
 "top": [
 [
 "c1f22dbb0da4",
-4,
-336,
+2,
+346,
 1
 ],
 [
 "66b4b5514671",
-23,
-305,
+22,
+315,
+1
+],
+[
+"3f9b734653cf",
+10,
+10,
 1
 ],
 [
 "413a068edf80",
 10,
-90,
+101,
 1
 ],
 [
 "7b15d04c8e05",
-9,
-266,
+8,
+276,
 2
 ],
 [
 "be76a803738b",
-21,
-323,
+20,
+333,
 1
+],
+[
+"852b0a9a6a4a",
+31,
+317,
+2
 ],
 [
 "e7e822947095",
 10,
-127,
-1
-],
-[
-"ecb518f368d3",
-26,
-354,
-2
-],
-[
-"92620c82ae22",
-25,
-141,
+137,
 1
 ],
 [
 "9bf00d6a5837",
 0,
-326,
+336,
 1
 ],
 [
-"eb09a0285464",
-33,
-112,
+"cf8b05475c28",
+28,
+146,
 1
 ]
 ],
-"top_at": 1798870983.3066142
+"top_at": 1798871594.2019598
 }
