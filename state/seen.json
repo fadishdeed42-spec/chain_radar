@@ -868,7 +868,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798870983.0,
 "tgtext": "\ud83d\udea8 BREAKING: The Iran war is spreading across the Gulf. Saudi Arabia says it shot down five ballistic missiles fired from Iran.\n\nThe UAE and Kuwait are also responding to attacks.\n\n$BTC has already dropped as low as $46,346.\n\nNews | Markets | YouTube",
 "title": "The Iran war is spreading across the Gulf. Saudi Arabia says it shot down five ballistic missiles fired from Iran.",
@@ -938,7 +938,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798865564.0,
 "tgtext": "Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027\n\nFranklin Templeton released 14 crypto predictions for 2027, including that AI could confirm the identity of Bitcoin creator Satoshi Nakamoto. The asset manager also expects Bitcoin to introduce optional quantum-resistant addresses, with more than 1 million BTC moving to them, and predicts the community will reach a consensus on how to handle Satoshi\u2019s holdings without a fork.\n\nFranklin Templeton expects assets in tokenized money market funds to exceed $50 billion and an AI agent to launch a token with a $10 billion fully diluted valuation. It also predicts that cybersecurity will attract more venture capital globally than any other sector, while at least 12 token projects once valued above $1 billion will shut down, merge, or convert to equity. The firm expects bank capital reforms to pave the way for crypto lending and spot trading by banks. It also predicts that a blockchain will rank among the world\u2019s top five payment settlement networks or top three equity settlement networks. \u2014 link",
 "title": "Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027",
@@ -1060,7 +1060,7 @@
 "srcs": [
 "www.tokenpost.com"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798860180.0,
 "tgtext": "",
 "title": "Crypto Liquidations Reach $465.61 Million in 24 Hours",
@@ -1497,7 +1497,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798873651.567716,
+"t": 1798874012.6388297,
 "t0": 1798852695.0,
 "tgtext": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago.\n\nOver the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M).\n\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
 "title": "Whale t1MYTM keeps accumulating ZEC, withdrawing another 4,920 ZEC ($5.11M) from Gate 6 hours ago.",
@@ -1663,7 +1663,7 @@
 "srcs": [
 "Crypto Briefing"
 ],
-"t": 1798865189.1258647,
+"t": 1798874012.6388297,
 "t0": 1798852614.0,
 "tgtext": "",
 "title": "Coinbase-backed Relay shuts down all chains in first major crypto exploit of 2027",
@@ -1769,9 +1769,10 @@
 "src": "CoinDesk",
 "srcs": [
 "Bitcoin Magazine",
-"CoinDesk"
+"CoinDesk",
+"TOKENPOST"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798855011.0,
 "tgtext": "",
 "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
@@ -1932,9 +1933,10 @@
 "coin": "bitcoin",
 "src": "TOKENPOST",
 "srcs": [
+"Coinfomania",
 "TOKENPOST"
 ],
-"t": 1798873651.567716,
+"t": 1798874012.6388297,
 "t0": 1798852560.0,
 "tgtext": "",
 "title": "Bitcoin Liquidation Map Shows Long-Side Intensity Below $45,000",
@@ -2130,7 +2132,7 @@
 "srcs": [
 "TOKENPOST"
 ],
-"t": 1798871290.1649272,
+"t": 1798874317.371201,
 "t0": 1798862520.0,
 "tgtext": "",
 "title": "Bitcoin Liquidation Map Shows Long-Side Intensity Below $45,000",
@@ -2382,6 +2384,19 @@
 "urls": [
 "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran"
 ]
+},
+"a865a60dc7cb": {
+"coin": "",
+"src": "bloomingbit",
+"srcs": [
+"bloomingbit"
+],
+"t": 1798874317.371201,
+"t0": 1798869904.0,
+"tgtext": "",
+"title": "Iran Says It Will Inflict Unprecedented Blow on U.S.",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BLWNhZWVtVVd4aXVWVnF2a29zSXFKTWZ1YlI5dGhkREg1SkYyLTVpaC0taFF6ZEJsN1k5WF9IQ2ZIcHBFaFExYXNwQk9YRlV1ejJoTQ?oc=5",
+"urls": []
 },
 "a9be988e1427": {
 "coin": "",
@@ -2674,19 +2689,6 @@
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOUHF1cTFYNUxBWjRzX21BZFpQbHNDUlhOZlFYclNlNURnaG53d2tLMVZ6X1FOOWFBc3pza3dEcS01Ry1rR1JSeG05aktUMlhxTk9jLXdpSjZ1NW9UVGFhbEpBMzhjR3gyalJETE50YmxTMGlVZDh0WWVmVEt5QQ?oc=5",
 "urls": []
 },
-"b8c13dec66ea": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"Wu Blockchain"
-],
-"t": 1798701234.4054966,
-"t0": 1798701009.0,
-"tgtext": "Bither, a Pioneering Nonprofit Bitcoin Light Wallet, to Shut Down as Rising AI-Era Security Costs Become Unsustainable\n\nBither, an early open-source Bitcoin wallet recommended by Bitcoinorg, announced it will cease operations on Jan. 1, 2027, after more than a decade. The nonprofit project cited rising security costs in the AI era and growing synchronization difficulties since Bitcoin Core disabled Bloom filters by default in 2019. Bither will end software updates and maintenance and remove all official downloads. Existing wallets will remain functional, and users will retain control of their assets. The team urged users to back up their private keys and seed phrases and migrate their funds as soon as possible. \u2014 link",
-"title": "Bither, a Pioneering Nonprofit Bitcoin Light Wallet, to Shut Down as Rising AI-Era Security Costs Become Unsustainable",
-"url": "https://t.me/wublockchainenglish/27324",
-"urls": []
-},
 "be46560ee23f": {
 "coin": "",
 "src": "Watcher.Guru",
@@ -2880,7 +2882,7 @@
 "srcs": [
 "Newsfirst"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798862820.0,
 "tgtext": "",
 "title": "Two Arrested, Over Kohuwala Homicide",
@@ -3154,7 +3156,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798863365.0,
 "tgtext": "Highlight Clip: Nic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?\n\nNic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?\n\nCastle Island Ventures founding partner Nic Carter said in a December 7 interview with threadguy that his attempt to document Bitcoin community members' positions on quantum risks upset some developers. He explained that many prefer to stay behind the scenes and avoid public scrutiny because they can face pressure or even lawsuits, citing Craig Wright's legal actions against Bitcoin developers. Carter said he reviewed posts on Reddit and Twitter and contacted individuals by email. Some asked to be excluded from his list, claiming they had retired from Bitcoin involvement, yet he later found them still discussing Bitcoin-related issues on social media. \u2014 link",
 "title": "Highlight Clip: Nic Carter: Why Do Bitcoin's Core Developers Avoid the Spotlight?",
@@ -3167,7 +3169,7 @@
 "srcs": [
 "Coinfomania"
 ],
-"t": 1798870983.3066142,
+"t": 1798874317.371201,
 "t0": 1798864257.0,
 "tgtext": "",
 "title": "Massive Liquidation: Whale Loses $571K on 295.69 BTC Trade",
@@ -3541,7 +3543,7 @@
 "MarketWatch",
 "South China Morning Post"
 ],
-"t": 1798873651.567716,
+"t": 1798874317.371201,
 "t0": 1798856760.0,
 "tgtext": "",
 "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
@@ -3568,22 +3570,18 @@
 },
 "probs": {
 "0734399e73b6": 0.03,
-"1292bc88a19a": 0.851,
 "2a432c35449f": 0.018,
-"32d80300baf2": 0.063,
 "3f9b734653cf": 0.497,
 "413a068edf80": 0.23,
 "46145ab7d78d": 0.132,
 "4de871981f7f": 0.062,
 "582b35341890": 0.056,
 "5ee3c606dc95": 0.073,
-"66b4b5514671": 0.634,
 "68685d513657": 0.057,
-"6f949a3aecfb": 0.092,
 "77213093da67": 0.043,
-"7b15d04c8e05": 0.252,
-"852b0a9a6a4a": 0.243,
+"7b15d04c8e05": 0.298,
 "86b4b7c155e1": 0.015,
+"92620c82ae22": 0.134,
 "9c6d5f332d77": 0.024,
 "9cdb33cc7f3f": 0.028,
 "a865a60dc7cb": 0.075,
@@ -3591,6 +3589,7 @@
 "cf8b05475c28": 0.098,
 "dbc7272b5263": 0.043,
 "e7e822947095": 0.139,
+"eb09a0285464": 0.107,
 "eead439b4718": 0.041,
 "fd85d1013629": 0.046,
 "ff3b14b07c9c": 0.096
@@ -4548,65 +4547,65 @@
 "tg_offset": 138489119,
 "top": [
 [
-"1292bc88a19a",
-26,
-355,
-2
-],
-[
-"66b4b5514671",
-17,
-349,
-1
-],
-[
 "3f9b734653cf",
 10,
-44,
+56,
 1
 ],
 [
 "7b15d04c8e05",
-3,
-311,
-2
-],
-[
-"852b0a9a6a4a",
-17,
-352,
-1
+33,
+322,
+3
 ],
 [
 "413a068edf80",
 10,
-135,
+146,
 1
 ],
 [
 "e7e822947095",
 10,
-171,
+183,
+1
+],
+[
+"92620c82ae22",
+23,
+197,
 1
 ],
 [
 "46145ab7d78d",
-26,
-225,
+24,
+236,
+1
+],
+[
+"eb09a0285464",
+33,
+168,
 1
 ],
 [
 "cf8b05475c28",
-28,
-181,
+27,
+192,
 1
 ],
 [
 "ff3b14b07c9c",
-17,
-282,
+15,
+293,
 2
+],
+[
+"a865a60dc7cb",
+10,
+74,
+1
 ]
 ],
-"top_at": 1798873651.567716
+"top_at": 1798874317.371201
 }
