@@ -368,9 +368,10 @@
 "coin": "",
 "src": "Cointelegraph",
 "srcs": [
-"Cointelegraph"
+"Cointelegraph",
+"WEEX"
 ],
-"t": 1798858779.7553656,
+"t": 1798859086.8149185,
 "t0": 1798837511.0,
 "tgtext": "\ud83d\udea8 TODAY: Hackers didn't take Christmas off. PeckShield counted 86 major crypto hacks in December, the most of any month in 2026.\n\n$206 million gone. Coinbase took the biggest hit, on Christmas Day.\n\nNews | Markets | YouTube",
 "title": "TODAY: Hackers didn't take Christmas off. PeckShield counted 86 major crypto hacks in December, the most of any month in 2026.",
@@ -514,7 +515,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798840948.0,
 "tgtext": "\ud83c\uddfa\ud83c\uddf8 LATEST: US debt is now $40.9 trillion. The legal limit is $41.1 trillion.\n\nWashington is running out of room again.\n\nBitcoin's limit is still 21 million.\n\nNews | Markets | YouTube",
 "title": "US debt is now $40.9 trillion. The legal limit is $41.1 trillion.",
@@ -546,20 +547,6 @@
 "tgtext": "",
 "title": "Cardano Hit With 439% Liquidation Imbalance as 2027 Begins on the Wrong Foot for Bulls",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeHlWV3BlRXktYzFOWjUtcmZQeldQSU1VdUJrNU5JTkdRV0Y4NE56NzZ5T1BNdEw1aFV5MzRpcG9kNkducHBXSHpKempNeWhuM3FsOHdIRXlfcVMzc1hRbDNKUDRaUkE2cmwyNkNmS1JoOXhJTlpIOVhUNEY0QXRjaFdOYWpuNjAzU0NKbVhvdEZQTDBrRF82Um95UGVYd0V4OUZTM0t0aGNxUTJWVEZTV1BJS1hUTDdMaGdkVjVSZDV5MGQ0MGJRb2tvaFdwbEtSenpNVWN6UjBzZWM?oc=5",
-"urls": []
-},
-"2c32cef6dad7": {
-"coin": "bitcoin",
-"src": "Wu Blockchain",
-"srcs": [
-"CoinDesk",
-"Wu Blockchain"
-],
-"t": 1798686344.4772522,
-"t0": 1798665478.0,
-"tgtext": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader consensus, while continuing to recommend stronger cryptographic schemes. The change helps resolve a key disagreement with Hashstone, a competing upgrade proposal. Corallo noted that recent advances in solving the elliptic curve discrete logarithm problem (ECDLP) may represent a breakthrough, although known algorithms have yet to compromise secp256k1\u2019s 128-bit security level. He advocated upgrading Bitcoin\u2019s cryptography without freezing coins or restricting transactions. Three draft BIPs covering Wayscript, Waystone, and Schnorr signatures for secp521r1 have been published. \u2014 link",
-"title": "Bitcoin\u2019s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone",
-"url": "https://t.me/wublockchainenglish/27320",
 "urls": []
 },
 "2dfe6d18460e": {
@@ -787,7 +774,7 @@
 "UkrMedia News",
 "Watcher.Guru"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798838602.0,
 "tgtext": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.\n\nOver $100,000,000 worth of longs liquidated from the crypto market in the past 15 minutes.\n\n@WatcherGuru\nJUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7 Bitcoin falls under $47,000 as US, Israel and Iran resume war.\n\n$350,000,000 liquidated from the crypto market in the past 3 hours.\n\n@WatcherGuru",
 "title": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Bitcoin falls under $48,000 following reports that President Trump is expected to launch a new wave of major strikes on Iran.",
@@ -1218,7 +1205,7 @@
 "TOKENPOST",
 "www.tokenpost.com"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798838568.0,
 "tgtext": "",
 "title": "Crypto Liquidations Hit $42.71 Million in One Hour Across Three Exchanges",
@@ -1425,7 +1412,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798852695.0,
 "tgtext": "Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago.\n\nOver the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M).\n\nhttps://arkm.com/explorer/address/t1MYTMeWnm791LjZBAF9hxRLuT8VUssgWbH",
 "title": "Whale t1MYTM keeps accumulating ZEC, withdrawing another 4,920 ZEC ($5.11M) from Gate 6 hours ago.",
@@ -1611,6 +1598,19 @@
 "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZnZUdEdVZHNncVI2bVFuajdsY3hsazZCeTdaYVh5TG80aG5UR3dGNWZ5aTJmMXRjUEpvN0dhbWtSUFh1cDF6d0lpMmRDY0NlYjVZN3Q2T0V0UmVhOEdTME5UbTRHd1JVdHAzVUZZVHF1V1VlMFVtcmFsOTNtSE9iQ3R4WHRnVVAzckVBQlduWm9FUkJKbG00TUZwc0c2dTkwLThrcFQ1X1p0S3U4X0dDNnotUW9jQW1KY2szSWtIaHlXOGhNMTVvRWxWZDhpZE9TU25BbnM5a0NnMDNteTFBUWhSM2gxUGRSRkRyM0ZpT3Y1RXJOQjNSU3diWVk5Zw?oc=5",
 "urls": []
 },
+"6f949a3aecfb": {
+"coin": "",
+"src": "Crypto Briefing",
+"srcs": [
+"Crypto Briefing"
+],
+"t": 1798859390.1461337,
+"t0": 1798852614.0,
+"tgtext": "",
+"title": "Coinbase-backed Relay shuts down all chains in first major crypto exploit of 2027",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTVFZ1JHQzkzc012bEZiSkY5S2swUGNIWE9KRnBLZHIzbldlREl6d0dYaFFxWHB2RkdjMF9oVkdvbF9pTWd5ZUFjaE5zTHp3ekh5OGhJZm9FZFNOdUc1bFNZNnc1YUk0aEpiVmlMaWxTdk9kelE3RnVMY0h5a1NIQnY3cG1ERDdLT2pFd3ZZTi1mcHNjMFJhR3BuRUVmUkZEenZ3ekVSaVk4R1otYVE?oc=5",
+"urls": []
+},
 "73537acf649f": {
 "coin": "hyperliquid",
 "src": "The Crypto Times",
@@ -1630,7 +1630,7 @@
 "srcs": [
 "The Block"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798844462.0,
 "tgtext": "",
 "title": "South Korea\u2019s landmark crypto bill stuck in limbo over two major sticking points",
@@ -1929,7 +1929,7 @@
 "srcs": [
 "Cointelegraph"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798844669.0,
 "tgtext": "\ud83d\udd25 TODAY: Coinbase's Bitcoin Premium Index has been red for 100 days straight, the longest streak on record.\n\nOnly 45 days were green in 2026. The other 320, or 88% of the year, were red.\n\nNews | Markets | YouTube",
 "title": "TODAY: Coinbase's Bitcoin Premium Index has been red for 100 days straight, the longest streak on record.",
@@ -2598,7 +2598,7 @@
 "srcs": [
 "Lookonchain"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798850807.0,
 "tgtext": "Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M).\n\nHe has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000.\n\nhttps://hypurrscan.io/address/0x212dce60dcd9aba27b8f3ee21940129fe468f28c#txs\nThe market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.\n\nhttps://app.hyperliquid.xyz/tradeHistory/0x840a04c0f6bed0f6214b33e3305796264047cdd2",
 "title": "The market drop wiped out whale 0x840a's long on 295.69 BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.",
@@ -2674,19 +2674,6 @@
 "tgtext": "JUST IN: Crypto theft hits an all-time high of $10,000,000,000 in 2026.\n\n@WatcherGuru",
 "title": "Crypto theft hits an all-time high of $10,000,000,000 in 2026.",
 "url": "https://t.me/WatcherGuru/17012",
-"urls": []
-},
-"c9b7e83e7d4f": {
-"coin": "",
-"src": "Cointelegraph",
-"srcs": [
-"Cointelegraph"
-],
-"t": 1798686035.654905,
-"t0": 1798664633.0,
-"tgtext": "\ud83d\udea8 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.\n\nNews | Markets | YouTube",
-"title": "Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.",
-"url": "https://t.me/cointelegraph/74193",
 "urls": []
 },
 "cb3d3dc0999f": {
@@ -3262,7 +3249,7 @@
 "srcs": [
 "Superpower Daily"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798840545.0,
 "tgtext": "",
 "title": "Bitcoin mining difficulty falls year over year for the first time as miners shift to AI",
@@ -3368,7 +3355,7 @@
 "srcs": [
 "Wu Blockchain"
 ],
-"t": 1798858779.7553656,
+"t": 1798859390.1461337,
 "t0": 1798845570.0,
 "tgtext": "Just In: Trump Confirms New US Strikes on Iran, Israel Joins Operation\n\nAccording to Bloomberg, US President Donald Trump confirmed that the US launched missile and drone strikes against multiple targets in Iran, while Israel said it also participated. Trump warned that Iranian energy and other infrastructure would be targeted if Iran attacked regional energy infrastructure. Iran's Nour News Agency reported that Iran had begun launching retaliatory strikes against US military bases in the Middle East. Israel suspended all civilian aviation operations nationwide. The extent of the damage remains unclear, and no casualties have been reported so far. \u2014 link",
 "title": "Trump Confirms New US Strikes on Iran, Israel Joins Operation",
@@ -3395,40 +3382,39 @@
 "zcash": 1798614068.6823468
 },
 "probs": {
-"11d3b6b40a17": 0.099,
-"1567ad6404bf": 0.101,
-"1575d0b88940": 0.047,
-"1d9312cd89f2": 0.495,
-"27b21120aa6d": 0.628,
-"32d80300baf2": 0.055,
-"3ef2672eff86": 0.987,
-"3fb9af556b7f": 0.075,
-"421ed5cb7998": 0.018,
-"4a465c362851": 0.066,
-"4de871981f7f": 0.098,
-"54155ea79b03": 0.187,
-"5ee3c606dc95": 0.064,
-"64a3ef09e1a6": 0.052,
-"66b4b5514671": 0.782,
-"6f949a3aecfb": 0.16,
-"755658ad1f59": 0.208,
-"77213093da67": 0.038,
-"8081fae2ba9b": 0.183,
-"86b4b7c155e1": 0.031,
-"8ba6990a5630": 0.142,
-"8e0d5db1f218": 0.598,
-"98a08d429182": 0.018,
-"9bbe1ac70203": 0.021,
-"a70a7d41e44c": 0.072,
-"aa98da73b9a9": 0.025,
-"aec5a6bd218c": 0.054,
-"bb559ae2372b": 0.041,
-"c1f22dbb0da4": 0.973,
-"d301c7b10c32": 0.024,
-"e21f75436636": 0.054,
-"f8fe5c776c4a": 0.313,
+"11d3b6b40a17": 0.095,
+"1567ad6404bf": 0.097,
+"1575d0b88940": 0.046,
+"27b21120aa6d": 0.651,
+"32d80300baf2": 0.053,
+"3ef2672eff86": 0.986,
+"3fb9af556b7f": 0.089,
+"421ed5cb7998": 0.017,
+"4a465c362851": 0.063,
+"4de871981f7f": 0.095,
+"5191ecc8db67": 0.043,
+"54155ea79b03": 0.181,
+"5ee3c606dc95": 0.062,
+"64a3ef09e1a6": 0.05,
+"66b4b5514671": 0.799,
+"6f949a3aecfb": 0.155,
+"755658ad1f59": 0.201,
+"77213093da67": 0.037,
+"86b4b7c155e1": 0.03,
+"8ba6990a5630": 0.137,
+"8e0d5db1f218": 0.587,
+"98a08d429182": 0.017,
+"9bbe1ac70203": 0.011,
+"a70a7d41e44c": 0.069,
+"aa98da73b9a9": 0.024,
+"aec5a6bd218c": 0.052,
+"bb559ae2372b": 0.04,
+"c1f22dbb0da4": 0.972,
+"d03e17a2fb73": 0.032,
+"d301c7b10c32": 0.029,
+"f8fe5c776c4a": 0.304,
 "fa4378493c69": 0.006,
-"fec24a2329ec": 0.582
+"fec24a2329ec": 0.572
 },
 "sent": [
 {
@@ -4445,64 +4431,64 @@
 "top": [
 [
 "3ef2672eff86",
-53,
-336,
+51,
+346,
 7
 ],
 [
 "c1f22dbb0da4",
 24,
-133,
+143,
 1
 ],
 [
 "66b4b5514671",
 24,
-101,
+112,
 1
 ],
 [
 "27b21120aa6d",
 0,
-297,
+307,
 1
 ],
 [
 "8e0d5db1f218",
-23,
-235,
+22,
+245,
 1
 ],
 [
 "fec24a2329ec",
-13,
-220,
-1
-],
-[
-"1d9312cd89f2",
-0,
-354,
+12,
+230,
 1
 ],
 [
 "f8fe5c776c4a",
 0,
-304,
+314,
 1
 ],
 [
 "755658ad1f59",
-3,
-239,
+1,
+249,
 1
 ],
 [
 "54155ea79b03",
-29,
-337,
+27,
+347,
 2
+],
+[
+"6f949a3aecfb",
+43,
+113,
+1
 ]
 ],
-"top_at": 1798858779.7553656
+"top_at": 1798859390.1461337
 }
